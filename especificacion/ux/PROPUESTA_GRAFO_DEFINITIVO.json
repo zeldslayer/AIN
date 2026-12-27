@@ -1,0 +1,1541 @@
+{
+  "spec": "SPEC-001",
+  "status": "alternativa_no_ratificada_no_autorizada",
+  "tickets": [
+    {
+      "id": "AIN-01",
+      "title": "Primer candidato local y reapertura",
+      "blocked_by": [],
+      "us": [
+        "US-003",
+        "US-084",
+        "US-088",
+        "US-089"
+      ],
+      "at_primary": [
+        "AT-14"
+      ],
+      "p101": [],
+      "wave": 1,
+      "parent": "SPEC-001",
+      "status": "closed",
+      "authorization": "historical-completed"
+    },
+    {
+      "id": "AIN-02",
+      "title": "Evidencia y medidas exactas",
+      "blocked_by": [
+        "AIN-01"
+      ],
+      "us": [
+        "US-016",
+        "US-091"
+      ],
+      "at_primary": [
+        "AT-01"
+      ],
+      "p101": [],
+      "wave": 2,
+      "parent": "SPEC-001",
+      "status": "closed",
+      "authorization": "historical-completed"
+    },
+    {
+      "id": "AIN-03",
+      "title": "Editar una sección Ground y sus cotas",
+      "blocked_by": [
+        "AIN-02"
+      ],
+      "us": [
+        "US-014",
+        "US-015",
+        "US-021",
+        "US-023",
+        "US-072"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 3,
+      "parent": "SPEC-001",
+      "status": "in-progress",
+      "authorization": "existing-authorization-only-no-execution-this-session"
+    },
+    {
+      "id": "AIN-04",
+      "title": "Ground zonable, gravel y W8",
+      "blocked_by": [
+        "AIN-03",
+        "AIN-S01",
+        "AIN-S04"
+      ],
+      "us": [
+        "US-017",
+        "US-018",
+        "US-022",
+        "US-026"
+      ],
+      "at_primary": [
+        "AT-02",
+        "AT-03"
+      ],
+      "p101": [],
+      "wave": 4,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-05",
+      "title": "Secciones no zonables, rampas y uniformidad",
+      "blocked_by": [
+        "AIN-03",
+        "AIN-S01",
+        "AIN-S04"
+      ],
+      "us": [
+        "US-019",
+        "US-020",
+        "US-024",
+        "US-025"
+      ],
+      "at_primary": [
+        "AT-05"
+      ],
+      "p101": [],
+      "wave": 4,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-06",
+      "title": "Tipologías, superficies, bordillos y Y local",
+      "blocked_by": [
+        "AIN-03",
+        "AIN-S01"
+      ],
+      "us": [
+        "US-027",
+        "US-028",
+        "US-029",
+        "US-030"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 4,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-07",
+      "title": "Biblioteca de piezas, barreras y red auxiliar",
+      "us": [
+        "US-060",
+        "US-061",
+        "US-062",
+        "US-059"
+      ],
+      "at_primary": [],
+      "p101": [
+        "P101.36"
+      ],
+      "wave": 4,
+      "children": [
+        "AIN-07A",
+        "AIN-07B",
+        "AIN-07C",
+        "AIN-07D",
+        "AIN-07E"
+      ],
+      "parent": "SPEC-001",
+      "status": "aggregate_non_executable",
+      "authorization": "not-authorized",
+      "historical_blocked_by": [
+        "AIN-03"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "AIN-08",
+      "title": "Lanes, overlays, props e inspector nativo",
+      "us": [
+        "US-046",
+        "US-047",
+        "US-063",
+        "US-068",
+        "US-073",
+        "US-074"
+      ],
+      "at_primary": [
+        "AT-08"
+      ],
+      "p101": [],
+      "wave": 5,
+      "children": [
+        "AIN-08A",
+        "AIN-08B",
+        "AIN-08C",
+        "AIN-08D"
+      ],
+      "parent": "SPEC-001",
+      "status": "aggregate_non_executable",
+      "authorization": "not-authorized",
+      "historical_blocked_by": [
+        "AIN-05",
+        "AIN-06",
+        "AIN-07"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "AIN-09",
+      "title": "Proyección Ground y PW local por nivel",
+      "blocked_by": [
+        "AIN-08A",
+        "AIN-08C",
+        "AIN-S04"
+      ],
+      "us": [
+        "US-031",
+        "US-032",
+        "US-033",
+        "US-064"
+      ],
+      "at_primary": [
+        "AT-04",
+        "AT-06"
+      ],
+      "p101": [
+        "P101.35"
+      ],
+      "wave": 6,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-10",
+      "title": "Adaptación de paradas, vegetación y rodadura",
+      "blocked_by": [
+        "AIN-09",
+        "AIN-04"
+      ],
+      "us": [
+        "US-034",
+        "US-035",
+        "US-036",
+        "US-037",
+        "US-038",
+        "US-048"
+      ],
+      "at_primary": [
+        "AT-07"
+      ],
+      "p101": [
+        "P101.33",
+        "P101.34"
+      ],
+      "wave": 7,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-11",
+      "title": "Slope automático y ficha Tunnel",
+      "blocked_by": [
+        "AIN-09"
+      ],
+      "us": [
+        "US-039",
+        "US-040",
+        "US-044"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 7,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-12",
+      "title": "Apoyos E/B y monorraíl integrado",
+      "us": [
+        "US-041",
+        "US-042",
+        "US-043"
+      ],
+      "at_primary": [
+        "AT-10"
+      ],
+      "p101": [
+        "P101.30"
+      ],
+      "wave": 7,
+      "children": [
+        "AIN-12A",
+        "AIN-12B",
+        "AIN-12C"
+      ],
+      "parent": "SPEC-001",
+      "status": "aggregate_non_executable",
+      "authorization": "not-authorized",
+      "historical_blocked_by": [
+        "AIN-09"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "AIN-13",
+      "title": "Compatibilidad de extremos y niveles",
+      "blocked_by": [
+        "AIN-10",
+        "AIN-11",
+        "AIN-12A",
+        "AIN-12B",
+        "AIN-12C"
+      ],
+      "us": [
+        "US-045"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 8,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-14",
+      "title": "Alcance P101: coche, bici y lateralidad",
+      "blocked_by": [
+        "AIN-08A"
+      ],
+      "us": [
+        "US-049",
+        "US-050",
+        "US-051",
+        "US-052",
+        "US-057"
+      ],
+      "at_primary": [],
+      "p101": [
+        "P101.01",
+        "P101.05",
+        "P101.06",
+        "P101.11",
+        "P101.12",
+        "P101.13",
+        "P101.14",
+        "P101.15",
+        "P101.16",
+        "P101.17",
+        "P101.18",
+        "P101.19",
+        "P101.20"
+      ],
+      "wave": 6,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-15",
+      "title": "Alcance P101: transporte, DLC y control",
+      "blocked_by": [
+        "AIN-10",
+        "AIN-14"
+      ],
+      "us": [
+        "US-011",
+        "US-053",
+        "US-054",
+        "US-055",
+        "US-056",
+        "US-058"
+      ],
+      "at_primary": [],
+      "p101": [
+        "P101.02",
+        "P101.03",
+        "P101.04",
+        "P101.07",
+        "P101.08",
+        "P101.09",
+        "P101.10",
+        "P101.21",
+        "P101.22",
+        "P101.23",
+        "P101.24",
+        "P101.25",
+        "P101.26",
+        "P101.27",
+        "P101.28",
+        "P101.29",
+        "P101.31",
+        "P101.32"
+      ],
+      "wave": 8,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-16",
+      "title": "Donantes, parámetros AI y economía",
+      "blocked_by": [
+        "AIN-S02",
+        "AIN-08A"
+      ],
+      "us": [
+        "US-010",
+        "US-069",
+        "US-070",
+        "US-071"
+      ],
+      "at_primary": [
+        "AT-13"
+      ],
+      "p101": [],
+      "wave": 6,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-17",
+      "title": "Identidad descriptiva, regiones y colecciones",
+      "blocked_by": [
+        "AIN-S01"
+      ],
+      "us": [
+        "US-001",
+        "US-004",
+        "US-005",
+        "US-006"
+      ],
+      "at_primary": [
+        "AT-12"
+      ],
+      "p101": [],
+      "wave": 9,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-18",
+      "title": "Matriz de familias y curaduría N/S/W",
+      "blocked_by": [
+        "AIN-17",
+        "AIN-07B",
+        "AIN-07C",
+        "AIN-07D",
+        "AIN-07E"
+      ],
+      "us": [
+        "US-002",
+        "US-009",
+        "US-012",
+        "US-013"
+      ],
+      "at_primary": [
+        "AT-09"
+      ],
+      "p101": [],
+      "wave": 10,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-19",
+      "title": "Recursos nativos, marcas y props fijos",
+      "us": [
+        "US-065",
+        "US-066"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 8,
+      "children": [
+        "AIN-19A",
+        "AIN-19B",
+        "AIN-19C",
+        "AIN-19D",
+        "AIN-19E",
+        "AIN-19F",
+        "AIN-19G"
+      ],
+      "parent": "SPEC-001",
+      "status": "aggregate_non_executable",
+      "authorization": "not-authorized",
+      "historical_blocked_by": [
+        "AIN-11"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "AIN-20",
+      "title": "Comparación D/E/G/F/V y adopción geométrica",
+      "blocked_by": [
+        "AIN-18",
+        "AIN-19F",
+        "AIN-16"
+      ],
+      "us": [
+        "US-007",
+        "US-008"
+      ],
+      "at_primary": [
+        "AT-11"
+      ],
+      "p101": [],
+      "wave": 11,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-21",
+      "title": "Ficha transversal y ficha manual por tipo",
+      "us": [
+        "US-067"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 11,
+      "children": [
+        "AIN-21A",
+        "AIN-21B"
+      ],
+      "parent": "SPEC-001",
+      "status": "aggregate_non_executable",
+      "authorization": "not-authorized",
+      "historical_blocked_by": [
+        "AIN-16",
+        "AIN-19",
+        "AIN-18"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "AIN-22",
+      "title": "Vistas técnicas independientes y snapshot mínimo",
+      "us": [
+        "US-083"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 6,
+      "children": [
+        "AIN-22A",
+        "AIN-22B",
+        "AIN-22C"
+      ],
+      "parent": "SPEC-001",
+      "status": "aggregate_non_executable",
+      "authorization": "not-authorized",
+      "historical_blocked_by": [
+        "AIN-08"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "AIN-23",
+      "title": "Thumbnail vial nativo",
+      "blocked_by": [
+        "AIN-22A",
+        "AIN-19F",
+        "AIN-17"
+      ],
+      "us": [
+        "US-075",
+        "US-077"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 11,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-24",
+      "title": "Tooltip vial y casos densos",
+      "blocked_by": [
+        "AIN-23"
+      ],
+      "us": [
+        "US-076",
+        "US-078"
+      ],
+      "at_primary": [
+        "AT-18",
+        "AT-19"
+      ],
+      "p101": [],
+      "wave": 12,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-25",
+      "title": "Imágenes de auxiliares, props y decals",
+      "us": [
+        "US-079",
+        "US-080",
+        "US-081"
+      ],
+      "at_primary": [
+        "AT-20"
+      ],
+      "p101": [],
+      "wave": 12,
+      "children": [
+        "AIN-25A",
+        "AIN-25B",
+        "AIN-25C",
+        "AIN-25D",
+        "AIN-25E"
+      ],
+      "parent": "SPEC-001",
+      "status": "aggregate_non_executable",
+      "authorization": "not-authorized",
+      "historical_blocked_by": [
+        "AIN-23"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "AIN-26",
+      "title": "Revisiones, obsolescencia y regeneración selectiva",
+      "us": [
+        "US-082",
+        "US-097"
+      ],
+      "at_primary": [
+        "AT-21"
+      ],
+      "p101": [],
+      "wave": 13,
+      "children": [
+        "AIN-26A",
+        "AIN-26B",
+        "AIN-26C"
+      ],
+      "parent": "SPEC-001",
+      "status": "aggregate_non_executable",
+      "authorization": "not-authorized",
+      "historical_blocked_by": [
+        "AIN-20",
+        "AIN-21",
+        "AIN-24",
+        "AIN-25"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "AIN-27",
+      "title": "Intercambio y respaldo JSON versionado",
+      "blocked_by": [
+        "AIN-26A",
+        "AIN-S02"
+      ],
+      "us": [
+        "US-085"
+      ],
+      "at_primary": [
+        "AT-15"
+      ],
+      "p101": [],
+      "wave": 14,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-28",
+      "title": "Exportación derivada XLSX y CSV",
+      "blocked_by": [
+        "AIN-26A",
+        "AIN-21A"
+      ],
+      "us": [
+        "US-086"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 14,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-29",
+      "title": "Importación Excel controlada y atómica",
+      "blocked_by": [
+        "AIN-28",
+        "AIN-S03"
+      ],
+      "us": [
+        "US-087"
+      ],
+      "at_primary": [
+        "AT-16"
+      ],
+      "p101": [],
+      "wave": 15,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-30",
+      "title": "Diagnóstico, compatibilidad y producción manual",
+      "us": [
+        "US-090",
+        "US-092",
+        "US-093",
+        "US-094",
+        "US-095"
+      ],
+      "at_primary": [
+        "AT-22",
+        "AT-23"
+      ],
+      "p101": [],
+      "wave": 14,
+      "children": [
+        "AIN-30A",
+        "AIN-30B",
+        "AIN-30C"
+      ],
+      "parent": "SPEC-001",
+      "status": "aggregate_non_executable",
+      "authorization": "not-authorized",
+      "historical_blocked_by": [
+        "AIN-26"
+      ],
+      "blocked_by": []
+    },
+    {
+      "id": "AIN-31",
+      "title": "Entrega de asset, selección o colección",
+      "blocked_by": [
+        "AIN-27",
+        "AIN-29",
+        "AIN-30C",
+        "AIN-20",
+        "AIN-22C",
+        "AIN-26C"
+      ],
+      "us": [
+        "US-096"
+      ],
+      "at_primary": [
+        "AT-17"
+      ],
+      "p101": [],
+      "wave": 16,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-32",
+      "title": "Flujo completo Windows y cierre de aceptación",
+      "blocked_by": [
+        "AIN-31",
+        "AIN-18",
+        "AIN-08D",
+        "AIN-12B",
+        "AIN-19G",
+        "AIN-S06"
+      ],
+      "us": [],
+      "at_primary": [
+        "AT-24"
+      ],
+      "p101": [],
+      "wave": 17,
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-S01",
+      "title": "Familias, AI y variantes",
+      "blocked_by": [
+        "AIN-03"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P54–56 P67 P136 P183",
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-S02",
+      "title": "Diccionario nativo y flags",
+      "blocked_by": [
+        "AIN-S01"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P68 P85–99",
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-S03",
+      "title": "Edición, transacciones y Undo/Redo",
+      "blocked_by": [
+        "AIN-03"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P72–74",
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-S04",
+      "title": "Diagnósticos contextualizados",
+      "blocked_by": [
+        "AIN-S02"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P69 P76 P92",
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-S05",
+      "title": "Workspace y componentes visuales",
+      "blocked_by": [
+        "AIN-S01",
+        "AIN-S03",
+        "AIN-S04"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P65–71 P100–115",
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-S06",
+      "title": "Preferencias y recuperación",
+      "blocked_by": [
+        "AIN-S03",
+        "AIN-S05"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P79–80",
+      "parent": "SPEC-001",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-07A",
+      "title": "Biblioteca de componentes y barreras",
+      "blocked_by": [
+        "AIN-S01"
+      ],
+      "us": [
+        "US-059",
+        "US-060",
+        "US-061"
+      ],
+      "at_primary": [],
+      "p101": [
+        "P101.36"
+      ],
+      "refs": "P54 P77",
+      "parent": "AIN-07",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-07B",
+      "title": "Editor Quays",
+      "blocked_by": [
+        "AIN-S02",
+        "AIN-S05",
+        "AIN-07A"
+      ],
+      "us": [
+        "US-062"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P54 P56 P104 P163",
+      "parent": "AIN-07",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-07C",
+      "title": "Editor Flood Walls",
+      "blocked_by": [
+        "AIN-S02",
+        "AIN-S05",
+        "AIN-07A"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P54 P56 P104 P163",
+      "parent": "AIN-07",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-07D",
+      "title": "Editor Canals",
+      "blocked_by": [
+        "AIN-S02",
+        "AIN-S05",
+        "AIN-07A"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P54 P56 P104 P163",
+      "parent": "AIN-07",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-07E",
+      "title": "Editor Fences",
+      "blocked_by": [
+        "AIN-S02",
+        "AIN-S05",
+        "AIN-07A"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P54 P56 P104 P163",
+      "parent": "AIN-07",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-08A",
+      "title": "Lanes y geometría funcional",
+      "blocked_by": [
+        "AIN-05",
+        "AIN-06",
+        "AIN-07A",
+        "AIN-S02",
+        "AIN-S03"
+      ],
+      "us": [
+        "US-047",
+        "US-068"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P67 P105",
+      "parent": "AIN-08",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-08B",
+      "title": "Overlays y representación funcional",
+      "blocked_by": [
+        "AIN-08A",
+        "AIN-S05"
+      ],
+      "us": [
+        "US-046",
+        "US-073",
+        "US-074"
+      ],
+      "at_primary": [
+        "AT-08"
+      ],
+      "p101": [],
+      "refs": "P70 P105–114",
+      "parent": "AIN-08",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-08C",
+      "title": "Lane props y condiciones",
+      "blocked_by": [
+        "AIN-08A",
+        "AIN-S02",
+        "AIN-07A"
+      ],
+      "us": [
+        "US-063"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P152–153",
+      "parent": "AIN-08",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-08D",
+      "title": "Inspector contextual",
+      "blocked_by": [
+        "AIN-08A",
+        "AIN-S05",
+        "AIN-S02"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P68–69 P93",
+      "parent": "AIN-08",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-12A",
+      "title": "Pilares Elevated y Bridge",
+      "blocked_by": [
+        "AIN-09",
+        "AIN-S02"
+      ],
+      "us": [
+        "US-041"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P150",
+      "parent": "AIN-12",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-12B",
+      "title": "Monorraíl y estructuras",
+      "blocked_by": [
+        "AIN-12A"
+      ],
+      "us": [
+        "US-042"
+      ],
+      "at_primary": [],
+      "p101": [
+        "P101.30"
+      ],
+      "refs": "P150",
+      "parent": "AIN-12",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-12C",
+      "title": "Double Length y Double Decker",
+      "blocked_by": [
+        "AIN-12A",
+        "AIN-S02"
+      ],
+      "us": [
+        "US-043"
+      ],
+      "at_primary": [
+        "AT-10"
+      ],
+      "p101": [],
+      "refs": "P98 P150–151",
+      "parent": "AIN-12",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-19A",
+      "title": "Biblioteca de recursos versionados",
+      "blocked_by": [
+        "AIN-S01",
+        "AIN-S02"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P154–157",
+      "parent": "AIN-19",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-19B",
+      "title": "Segment Definitions",
+      "blocked_by": [
+        "AIN-19A",
+        "AIN-S02"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P139 P141–142",
+      "parent": "AIN-19",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-19C",
+      "title": "Node Definitions",
+      "blocked_by": [
+        "AIN-19A",
+        "AIN-S02"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P140–142",
+      "parent": "AIN-19",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-19D",
+      "title": "Shader y Texture Profiles",
+      "blocked_by": [
+        "AIN-19A",
+        "AIN-S02"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P143–145",
+      "parent": "AIN-19",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-19E",
+      "title": "Vertex Paint y LOD",
+      "blocked_by": [
+        "AIN-19D"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P147–149",
+      "parent": "AIN-19",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-19F",
+      "title": "Markings y recursos visuales",
+      "blocked_by": [
+        "AIN-19A",
+        "AIN-19D",
+        "AIN-08C"
+      ],
+      "us": [
+        "US-065",
+        "US-066"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P28 P146 P152",
+      "parent": "AIN-19",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-19G",
+      "title": "Integridad y dependencias de recursos",
+      "blocked_by": [
+        "AIN-19B",
+        "AIN-19C",
+        "AIN-19D",
+        "AIN-19E",
+        "AIN-19F"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P154–157",
+      "parent": "AIN-19",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-21A",
+      "title": "Fichas por familia",
+      "blocked_by": [
+        "AIN-S01",
+        "AIN-S02",
+        "AIN-16",
+        "AIN-08D"
+      ],
+      "us": [
+        "US-067"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P54 P93 P104",
+      "parent": "AIN-21",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-21B",
+      "title": "Panel manual Asset Editor",
+      "blocked_by": [
+        "AIN-21A",
+        "AIN-19G",
+        "AIN-S04"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P81 P158",
+      "parent": "AIN-21",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-22A",
+      "title": "Vistas técnicas viales",
+      "blocked_by": [
+        "AIN-S05",
+        "AIN-08B",
+        "AIN-06"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P100–115",
+      "parent": "AIN-22",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-22B",
+      "title": "Vistas técnicas auxiliares",
+      "blocked_by": [
+        "AIN-S05",
+        "AIN-07B",
+        "AIN-07C",
+        "AIN-07D",
+        "AIN-07E"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P104 P118",
+      "parent": "AIN-22",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-22C",
+      "title": "Exportación gráfica y snapshot",
+      "blocked_by": [
+        "AIN-22A",
+        "AIN-22B"
+      ],
+      "us": [
+        "US-083"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P116–119",
+      "parent": "AIN-22",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-25A",
+      "title": "Imágenes Quays",
+      "blocked_by": [
+        "AIN-23",
+        "AIN-07B"
+      ],
+      "us": [
+        "US-079"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P118",
+      "parent": "AIN-25",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-25B",
+      "title": "Imágenes Flood Walls",
+      "blocked_by": [
+        "AIN-23",
+        "AIN-07C"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P118",
+      "parent": "AIN-25",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-25C",
+      "title": "Imágenes Canals",
+      "blocked_by": [
+        "AIN-23",
+        "AIN-07D"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P118",
+      "parent": "AIN-25",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-25D",
+      "title": "Imágenes Fences",
+      "blocked_by": [
+        "AIN-23",
+        "AIN-07E"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P118",
+      "parent": "AIN-25",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-25E",
+      "title": "Imágenes Props y Decals",
+      "blocked_by": [
+        "AIN-23",
+        "AIN-19A"
+      ],
+      "us": [
+        "US-080",
+        "US-081"
+      ],
+      "at_primary": [
+        "AT-20"
+      ],
+      "p101": [],
+      "refs": "P117–119",
+      "parent": "AIN-25",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-26A",
+      "title": "Revisiones y dependencias",
+      "blocked_by": [
+        "AIN-S03",
+        "AIN-S06",
+        "AIN-19A"
+      ],
+      "us": [
+        "US-097"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P73 P79 P135 P155",
+      "parent": "AIN-26",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-26B",
+      "title": "Obsolescencia selectiva",
+      "blocked_by": [
+        "AIN-26A",
+        "AIN-S04"
+      ],
+      "us": [],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P160–161",
+      "parent": "AIN-26",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-26C",
+      "title": "Regeneración selectiva",
+      "blocked_by": [
+        "AIN-26B",
+        "AIN-24",
+        "AIN-25A",
+        "AIN-25B",
+        "AIN-25C",
+        "AIN-25D",
+        "AIN-25E"
+      ],
+      "us": [
+        "US-082"
+      ],
+      "at_primary": [
+        "AT-21"
+      ],
+      "p101": [],
+      "refs": "P119 P161",
+      "parent": "AIN-26",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-30A",
+      "title": "Preparación y estados de producción",
+      "blocked_by": [
+        "AIN-S04",
+        "AIN-21B",
+        "AIN-26B"
+      ],
+      "us": [
+        "US-090",
+        "US-093"
+      ],
+      "at_primary": [
+        "AT-22"
+      ],
+      "p101": [],
+      "refs": "P133 P159",
+      "parent": "AIN-30",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-30B",
+      "title": "Verificación manual CS1",
+      "blocked_by": [
+        "AIN-30A"
+      ],
+      "us": [
+        "US-094"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "refs": "P134 P160",
+      "parent": "AIN-30",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    },
+    {
+      "id": "AIN-30C",
+      "title": "Compatibilidad y autorización de entrega",
+      "blocked_by": [
+        "AIN-30B",
+        "AIN-26C"
+      ],
+      "us": [
+        "US-092",
+        "US-095"
+      ],
+      "at_primary": [
+        "AT-23"
+      ],
+      "p101": [],
+      "refs": "P159–162",
+      "parent": "AIN-30",
+      "status": "not-started",
+      "authorization": "not-authorized"
+    }
+  ],
+  "topological_order": [
+    "AIN-01",
+    "AIN-02",
+    "AIN-03",
+    "AIN-S01",
+    "AIN-S03",
+    "AIN-06",
+    "AIN-17",
+    "AIN-S02",
+    "AIN-07A",
+    "AIN-S04",
+    "AIN-19A",
+    "AIN-04",
+    "AIN-05",
+    "AIN-S05",
+    "AIN-19B",
+    "AIN-19C",
+    "AIN-19D",
+    "AIN-08A",
+    "AIN-S06",
+    "AIN-07B",
+    "AIN-07C",
+    "AIN-07D",
+    "AIN-07E",
+    "AIN-19E",
+    "AIN-14",
+    "AIN-16",
+    "AIN-08B",
+    "AIN-08C",
+    "AIN-08D",
+    "AIN-26A",
+    "AIN-18",
+    "AIN-22B",
+    "AIN-22A",
+    "AIN-09",
+    "AIN-19F",
+    "AIN-21A",
+    "AIN-27",
+    "AIN-26B",
+    "AIN-22C",
+    "AIN-10",
+    "AIN-11",
+    "AIN-12A",
+    "AIN-20",
+    "AIN-23",
+    "AIN-19G",
+    "AIN-28",
+    "AIN-15",
+    "AIN-12B",
+    "AIN-12C",
+    "AIN-24",
+    "AIN-25A",
+    "AIN-25B",
+    "AIN-25C",
+    "AIN-25D",
+    "AIN-25E",
+    "AIN-21B",
+    "AIN-29",
+    "AIN-13",
+    "AIN-26C",
+    "AIN-30A",
+    "AIN-30B",
+    "AIN-30C",
+    "AIN-31",
+    "AIN-32"
+  ],
+  "integration_gate_AIN_32": [
+    "AIN-04",
+    "AIN-10",
+    "AIN-11",
+    "AIN-12C",
+    "AIN-13",
+    "AIN-14",
+    "AIN-15"
+  ]
+}

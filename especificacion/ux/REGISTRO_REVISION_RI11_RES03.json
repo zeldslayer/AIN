@@ -1,0 +1,59 @@
+{
+  "base_sha256": "f08a5dfc00e2b7f13b45a4a274bacb3dbaf123a393536d21674b740b2ebda894",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Ratificación RES03 y preparación de adquisición G7, sin cambio normativo"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES03_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación RES03 y preparación de adquisición G7, sin cambio normativo"
+    },
+    "continuidad/cierres/RI11-RES-03.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación RES03 y preparación de adquisición G7, sin cambio normativo"
+    },
+    "continuidad/planes/RI11-RES-03.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación RES03 y preparación de adquisición G7, sin cambio normativo"
+    },
+    "continuidad/fuentes/RI11_RES_03_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación RES03 y preparación de adquisición G7, sin cambio normativo"
+    },
+    "continuidad/fuentes/RI11_RES_03_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación RES03 y preparación de adquisición G7, sin cambio normativo"
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Ratificación RES03 y preparación de adquisición G7, sin cambio normativo"
+    },
+    "especificacion/ux/G7_OBSERVACIONES.csv": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación RES03 y preparación de adquisición G7, sin cambio normativo"
+    },
+    "especificacion/ux/RI11_RES_03_G7_PROTOCOLO.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación RES03 y preparación de adquisición G7, sin cambio normativo"
+    },
+    "especificacion/ux/RI11_ESTADO_CONSOLIDADO.md": {
+      "accion": "modificado",
+      "justificacion": "Ratificación RES03 y preparación de adquisición G7, sin cambio normativo"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RES03.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Protocolo reproducible, fuentes y observaciones separadas; no código AIN",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Alcance RES03 A–D, US-071 permanece vigente; sin modificación de obligaciones",
+    "hallazgos_materiales_abiertos": []
+  }
+}

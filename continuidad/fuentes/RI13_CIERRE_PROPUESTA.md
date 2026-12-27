@@ -1,0 +1,1 @@
+RI13-CIERRE — ¿Ratificas la publicación definitiva local del tracker Markdown revisado, con 73 registros, 64 ejecutables, 9 agregadores, 159 bloqueos, 5 integraciones y estados/autorizaciones intactos, sin cerrar WF-UX-08 ni iniciar implementación?

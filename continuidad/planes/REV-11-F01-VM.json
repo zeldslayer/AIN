@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "lote": "REV-11-F01-VM",
+  "espacio": "AIN/AIN-03/REV-11/F01/VM",
+  "origen": "Índice retrospectivo de fuente de conversación; no presellado acreditado. Validación manual específica v1.102.1",
+  "ids_esperados": [
+    "VM-F01.01",
+    "VM-F01.02",
+    "VM-F01.03",
+    "VM-F01.04",
+    "VM-F01.05",
+    "VM-F01.06"
+  ],
+  "decisiones": [
+    {
+      "id": "VM-F01.01",
+      "referencia": "Validación manual específica v1.102.1",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_PROPUESTA.md",
+        "sha256": "9043365bc1a6c89515cc740b72b6c7f666e4c9ff2beb6285fcdfa26d01563ee3",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "VM-F01.01"
+    },
+    {
+      "id": "VM-F01.02",
+      "referencia": "Validación manual específica v1.102.1",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_PROPUESTA.md",
+        "sha256": "9043365bc1a6c89515cc740b72b6c7f666e4c9ff2beb6285fcdfa26d01563ee3",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "VM-F01.02"
+    },
+    {
+      "id": "VM-F01.03",
+      "referencia": "Validación manual específica v1.102.1",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_PROPUESTA.md",
+        "sha256": "9043365bc1a6c89515cc740b72b6c7f666e4c9ff2beb6285fcdfa26d01563ee3",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "VM-F01.03"
+    },
+    {
+      "id": "VM-F01.04",
+      "referencia": "Validación manual específica v1.102.1",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_PROPUESTA.md",
+        "sha256": "9043365bc1a6c89515cc740b72b6c7f666e4c9ff2beb6285fcdfa26d01563ee3",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "VM-F01.04"
+    },
+    {
+      "id": "VM-F01.05",
+      "referencia": "Validación manual específica v1.102.1",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_PROPUESTA.md",
+        "sha256": "9043365bc1a6c89515cc740b72b6c7f666e4c9ff2beb6285fcdfa26d01563ee3",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "VM-F01.05"
+    },
+    {
+      "id": "VM-F01.06",
+      "referencia": "Validación manual específica v1.102.1",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_PROPUESTA.md",
+        "sha256": "9043365bc1a6c89515cc740b72b6c7f666e4c9ff2beb6285fcdfa26d01563ee3",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "VM-F01.06"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+test_pw_error_warning_and_recovery (test_rev11.Rev11Tests.test_pw_error_warning_and_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.221s
+
+OK

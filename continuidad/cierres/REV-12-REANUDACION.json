@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "REV-12-REANUDACION",
+  "origen": "Autorización directa del propietario",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/REV-12-REANUDACION_RESPUESTA.md",
+    "sha256": "cd81976e5d2a83ef5e310c6c07bd4f0972c8d616eb275ed7983f531a1c3a1c55",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente etapa**\n\n**A03.4.1-C — REV-12**, utilizando como base el checkpoint definitivo v1.102.1.",
+  "resultados": [
+    {
+      "id": "REV12-AUT01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-REANUDACION_RESPUESTA.md",
+        "sha256": "cd81976e5d2a83ef5e310c6c07bd4f0972c8d616eb275ed7983f531a1c3a1c55",
+        "desde": 1,
+        "hasta": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "version": "AIN03-V11012-REV10-R2",
+  "perfil_previo_sha256": "b6b4d2508667fe36c55e8d94e305d9f171bae5a8b7d35b687a0311536103befb",
+  "validador_previo_sha256": "22bf348021e0ef8800148a1d0ed5f3b15425d7c331d7f8a2c5e8e7b0e7ffc739",
+  "autorizacion": "continuidad/fuentes/AIN03_REV10_R2_AUTORIZACION.md",
+  "cambios": {
+    "codigo/ain/ground_gui.py": {
+      "anterior": "f270f0878eb3a2821baaee7ac41b723d9577d4173308d09da1665a03fdc4ad89",
+      "vigente": "ff93d6b7e8fed54b615c97eaea0088e653a67464fecccae8bc485b853be2fd5b",
+      "archivo_historico": "codigo/evidencia/archivo_v11011/ground_gui.py.txt"
+    },
+    "codigo/ain/ground_view.py": {
+      "anterior": "c65efc5469211fc59b681369f95e7fd089b462de3823e4c7273a7373bb947c18",
+      "vigente": "610135f9da88424cb34ba09231220857794bb78e5d0551644d972beb9356e31c",
+      "archivo_historico": "codigo/evidencia/archivo_v11011/ground_view.py.txt"
+    }
+  },
+  "regresion": {
+    "ruta": "codigo/tests/test_rev10_r2.py",
+    "sha256": "cf32bd7b66fb4bfbfacbd134189679eb71a05f10e1cbc87151bb4719b3752e29",
+    "minimo_producto": 35,
+    "minimo_documental": 45
+  },
+  "fuentes": {
+    "continuidad/fuentes/AIN03_REV10_R2_AUTORIZACION.md": "b68cd8c978fbe03a767c13dbb8bce088f6be50325f3f5b6e43072bc0f68a7c05",
+    "continuidad/fuentes/AIN03_V11011_MANUAL.md": "859adea47182ae58b38b8f397c71471a8eb48c146f13f04d179f9dac893789b6",
+    "continuidad/fuentes/AIN03_V11011_WINDOWS.txt": "d7d1ff50741fe72091f13ccc158e5881c729e8eb7c89dc550181ae6caac8480f",
+    "continuidad/fuentes/AIN03_V1101_MANUAL_F01.md": "6ba4163ac3ec805c3a55d23bf1ad11fb7b3e454ea4927cee10338e396a1f7c9c"
+  }
+}

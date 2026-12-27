@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "RI11-S16",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "registro_retrospectivo_no_pre_sellado_del_turno",
+  "ids_esperados": [
+    "RI11-S16"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-S16",
+      "referencia": "RI11-S15; ejecución S1.6 únicamente",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_S16_AUTORIZACION.md",
+        "sha256": "8d37a2ce29c6e7e420536e36d91903d6b2223b8e7f2a784a0a8f32b064686af4",
+        "desde": 1,
+        "hasta": 2
+      },
+      "ancla": "RI11-S16"
+    }
+  ]
+}

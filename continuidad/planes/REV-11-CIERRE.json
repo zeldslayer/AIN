@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lote": "REV-11-CIERRE",
+  "espacio": "AIN/AIN-03/REV-11-CIERRE",
+  "origen": "Índice retrospectivo de fuente de conversación; no presellado acreditado. Ratificación explícita cierre REV-11",
+  "ids_esperados": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "decisiones": [
+    {
+      "id": "C01",
+      "referencia": "Ratificación explícita cierre REV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_PROPUESTA.md",
+        "sha256": "4ac2a63658c42aa0508ea324e8702f7a0a0b12e7bf402ef954e057bca3c9b270",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "C01"
+    },
+    {
+      "id": "C02",
+      "referencia": "Ratificación explícita cierre REV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_PROPUESTA.md",
+        "sha256": "4ac2a63658c42aa0508ea324e8702f7a0a0b12e7bf402ef954e057bca3c9b270",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "C02"
+    },
+    {
+      "id": "C03",
+      "referencia": "Ratificación explícita cierre REV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_PROPUESTA.md",
+        "sha256": "4ac2a63658c42aa0508ea324e8702f7a0a0b12e7bf402ef954e057bca3c9b270",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "C03"
+    },
+    {
+      "id": "C04",
+      "referencia": "Ratificación explícita cierre REV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_PROPUESTA.md",
+        "sha256": "4ac2a63658c42aa0508ea324e8702f7a0a0b12e7bf402ef954e057bca3c9b270",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "C04"
+    },
+    {
+      "id": "C05",
+      "referencia": "Ratificación explícita cierre REV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_PROPUESTA.md",
+        "sha256": "4ac2a63658c42aa0508ea324e8702f7a0a0b12e7bf402ef954e057bca3c9b270",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "C05"
+    },
+    {
+      "id": "C06",
+      "referencia": "Ratificación explícita cierre REV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_PROPUESTA.md",
+        "sha256": "4ac2a63658c42aa0508ea324e8702f7a0a0b12e7bf402ef954e057bca3c9b270",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "C06"
+    },
+    {
+      "id": "C07",
+      "referencia": "Ratificación explícita cierre REV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_PROPUESTA.md",
+        "sha256": "4ac2a63658c42aa0508ea324e8702f7a0a0b12e7bf402ef954e057bca3c9b270",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "C07"
+    }
+  ]
+}

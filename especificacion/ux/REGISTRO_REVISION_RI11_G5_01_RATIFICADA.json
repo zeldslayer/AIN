@@ -1,0 +1,72 @@
+{
+  "base_sha256": "d728fed7535bcaa0c4aaee19b45dd631043d0a766cde9e04bd36a64d1c9b37b5",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G5_01_COTEJO.txt": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G5_01_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "especificacion/ux/RI11_G5_01_VIGENTE.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "especificacion/ux/RI11_G5_01_RESOLUCION.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "continuidad/fuentes/RI11_G5_01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "continuidad/fuentes/RI11_G5_01_R2_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "continuidad/fuentes/RI11_G5_01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "continuidad/fuentes/RI11_G5_01_R2_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "continuidad/planes/RI11-G5-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "continuidad/planes/RI11-G5-01-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "continuidad/cierres/RI11-G5-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "continuidad/cierres/RI11-G5-01-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G5, trazabilidad, evidencia y continuidad; preserva antecedentes y obligaciones."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_G5_01_RATIFICADA.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff exacto."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Comparación exacta de 129 filas; cuatro cambios G5, condiciones originales y obligaciones preservadas; C01 retrospectivo.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Cotejo de disposiciones A–D y R2 con aprobación final; G6-11/12 interpretados según confirmación R2; evidencia gráfica y funcional pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "limitacion": "Sin presellado C01 ni pruebas funcionales."
+}

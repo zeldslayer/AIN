@@ -1,0 +1,293 @@
+# RI-11 — estado operativo único (AIN-03 / REV-12 / v1.103)
+
+Candidato A03.4.1-C implementado, 44/44 Linux, 45/45 documental; pendiente Windows 44/44 y ocho VM de REV-12. 31 manuales históricos y reserva F03 intactos. AIN-03 y REV-12 abiertos, AIN-04 no iniciado. Leer codigo/evidencia/v1.103-REV12.md y continuidad/fuentes/REV-12-VM_PROPUESTA.md. Verificar SHA-256 externo, extraer en limpio y ejecutar python herramientas_documentales/validar_checkpoint_ain03_rev12.py entrada. No cerrar sin evidencias y autorización.
+
+## Antecedentes históricos (no operativos)
+
+# RI-11 — estado operativo único (AIN-03 / REV-11-CIERRE)
+
+WF-UX-08, AIN-01/02, REV-10 y REV-11 cerrados; v1.102.1 estable para REV-11 y F01 por ratificación C01–C07. 31 PASS manuales acumulados; Windows 41/41 (TXT original), Linux 41/41, documental 45/45. F03 reserva técnica no bloqueante, causalidad no resuelta. AIN-03 abierto. Leer codigo/evidencia/REV11_CIERRE_v1.102.1.md. Verificar SHA-256 externo, extraer en carpeta limpia y ejecutar python herramientas_documentales/validar_checkpoint_ain03_rev11_cierre.py entrada. Próxima etapa A03.4.1-C / REV-12 solo con autorización expresa; no iniciada. AIN-04 no iniciado. No repetir ratificaciones.
+
+## Antecedentes históricos (no operativos)
+
+# RI-11 — estado operativo único (AIN-03 / REV-11-F01)
+
+Candidato v1.102.1: corrección visual F01, 41/41 producto Linux, 45/45 documental. 17 PASS históricos REV-10 y 8 PASS manuales v1.102 preservados; VM05 con observación visual. Pendiente aceptación Windows y manual v1.102.1. Leer codigo/evidencia/v1.102.1-REV11-F01.md y ejecutar herramientas_documentales/validar_checkpoint_ain03_rev11_f01.py entrada después de verificar SHA-256 externo. REV-11 y AIN-03 abiertos. F03 no bloqueante; no REV-12 ni AIN-04.
+
+## Antecedentes históricos (no operativos)
+
+# RI-11 — estado operativo único (cierre general WF-UX-08)
+
+## AIN-03 — estado operativo vigente: A03.4.1-B / REV-11
+
+WF-UX-08, AIN-01/02 y REV-10 cerrados; F03 reserva no bloqueante. AIN-03 abierto. Candidato v1.102 implementado mediante TDD (39/39 producto Linux, 45/45 documental), pendiente de aceptación Windows y manual. Leer codigo/evidencia/v1.102-REV11.md. Verificar SHA-256 externo, extraer en carpeta limpia y ejecutar `python herramientas_documentales/validar_checkpoint_ain03_rev11.py entrada`. No iniciar REV-12 ni AIN-04, no cerrar AIN-03. Los 17 PASS manuales históricos no equivalen a aceptación v1.102.
+
+## Antecedentes históricos (no operativos)
+
+## AIN-03 — estado operativo vigente: REV-10-CIERRE
+
+WF-UX-08 cerrado; AIN-01/02 cerrados; AIN-03 abierto. REV-10 cerrado por ratificación C01–C07, v1.101.2 estable. F01, F01-R2, F02 cerrados; F03 reserva técnica no bloqueante (no causa nativa demostrada). 17 PASS manuales acumulados (8+3+6); Windows v1.101.2 dos corridas 35/35 reportadas (transcripción de evidencia, TXT bruto no adjunto); Linux 35/35 y documental 45/45. Leer codigo/evidencia/REV10_CIERRE_v1.101.2.md. Verificar SHA externo, extraer en carpeta limpia y ejecutar `python herramientas_documentales/validar_checkpoint_ain03_rev10_cierre.py entrada`. REV-11, REV-12 y AIN-04 no iniciados; esperar autorización expresa de REV-11. No cerrar AIN-03 ni alterar tickets protegidos.
+
+## Antecedentes históricos (no operativos)
+
+## AIN-03 — estado operativo vigente: REV-10-R2
+
+WF-UX-08 cerrado; AIN-03 abierto. Candidato v1.101.2: F01-R2 y F02 corregidos y verificados en Linux; F03 revisado, diagnóstico Windows pendiente. Previo v1.101.1 Windows: 33 métodos, 11 fallos de aserción (dos métodos afectados). 8 + 3 testimonios manuales históricos conservados; no constituyen aceptación de v1.101.2. Leer codigo/evidencia/v1.101.2-REV10-R2.md. PQA-01: herramientas_documentales/validar_checkpoint_ain03_v11012.py; validar SHA-256, extraer en carpeta nueva y ejecutar desde codigo en Windows (35/35 sin omisiones), repetir manual dirigida. No iniciar REV-11, REV-12 ni AIN-04; no cerrar AIN-03.
+
+## Antecedentes históricos (no operativos)
+
+## AIN-03 — estado operativo vigente: REV-10-F01
+
+WF-UX-08 cerrado; AIN-03 abierto. Candidato v1.101.1 corrige el margen del selector de zona. v1.101 manual 8/8 reportados con defecto F01; Windows v1.101 automatizado sin acreditar. Leer codigo/evidencia/v1.101.1-REV10-F01.md. Usar herramientas_documentales/validar_checkpoint_ain03_v11011.py (perfil nuevo; originales inmutables) para PQA-01. Pendiente Windows v1.101.1 33/33 y comprobación visual específica F01. No iniciar REV-11, REV-12 ni AIN-04; no cerrar AIN-03.
+
+## Antecedentes históricos (no operativos)
+
+## AIN-03 — estado operativo vigente: A03.4.1-A
+
+WF-UX-08 cerrado; AIN-03 reanudado, solo REV-10 autorizado y candidato v1.101 implementado, pendiente de aceptación Windows 32/32 y manual. Leer codigo/evidencia/v1.101-REV10.md. Usar herramientas_documentales/validar_checkpoint_ain03_v1101.py para PQA-01 de esta fase (perfil anexo; original inmutable). No iniciar REV-11/12, AIN-04 ni cerrar AIN-03. El estado siguiente es histórico.
+
+## Antecedentes históricos (no operativos)
+
+WF-UX-08 cerrado exclusivamente en planificación por WF-UX-08-CIERRE. RI-14 y RI-11/13 cerrados documentalmente; RI-06/07 con reservas históricas ratificadas; M04 preservada. SPEC-001 v1.1 definitiva para planificación. 129 obligaciones funcionales vigentes, 0 aceptaciones funcionales de esas obligaciones. 73 registros, 64 ejecutables, 9 agregadores, 159 bloqueos y 5 integraciones intactos. AIN-01/02 cerrados, AIN-03 protegido; ninguna nueva ejecución autorizada.
+
+Reanudar: verificar SHA-256 externo, extraer en carpeta limpia y ejecutar PQA-01 entrada. Leer `especificacion/ux/WF_UX_08_CIERRE.md`, `especificacion/ux/ESTADO_RI.md` y SPEC v1.1. Esperar autorización expresa separada para retomar AIN-03. No repetir planificación ni ratificaciones.
+
+## Antecedentes históricos (no operativos)
+
+# RI-11 — estado operativo único
+
+RI-14 cerrado exclusivamente en lo documental por RI14-CIERRE. Continuidad recuperable y validada. RI-06/07 cerrados con reservas históricas, RI-11 y RI-13 cerrados documentalmente; WF-UX-08 abierto. M04 histórica aceptada. 129/129 reservas levantadas para planificación, 129 obligaciones funcionales vigentes, 0 aceptaciones funcionales. Grafo y autorizaciones intactos (73 registros, 64 ejecutables, 9 agregadores, 159 bloqueos, 5 integraciones); AIN-01/02 cerrados y AIN-03 protegido. Sin nueva implementación.
+
+**Reanudación:** verificar hash externo y extraer ZIP en carpeta limpia; ejecutar PQA-01 entrada y control complementario `python herramientas_documentales/verificar_recuperacion_ri14.py .`. Leer [cierre RI-14](especificacion/ux/RI14_CIERRE.md), [validación histórica](especificacion/ux/RI14_VALIDACION.md) y [publicación RI-13](especificacion/ux/RI13_CIERRE.md). No repetir ratificaciones. Siguiente: evaluar criterios pendientes de WF-UX-08 solo previa autorización; no cerrar WF-UX-08 ni iniciar implementación. Todos los estados de fase y siguientes pasos anteriores son históricos; los requisitos ratificados permanecen vinculantes.
+
+## HISTÓRICO — RI-14 en espera
+RI-14 en curso: continuidad documental actualizada; ratificación RI14-CIERRE pendiente. RI-06/07 cerrados con sus reservas históricas, RI-11 y RI-13 cerrados documentalmente; WF-UX-08 abierto. 129/129 reservas levantadas para planificación, 129 obligaciones funcionales vigentes, 0 aceptaciones funcionales. Grafo y autorizaciones intactos (73 registros, 64 ejecutables, 9 agregadores, 159 bloqueos, 5 integraciones); AIN-01/02 cerrados y AIN-03 protegido. Sin nueva implementación.
+
+**Reanudación:** verificar hash externo, extraer ZIP en carpeta limpia y ejecutar PQA-01 entrada. Leer [dictamen RI-14](especificacion/ux/RI14_VALIDACION.md), [propuesta presellada](continuidad/fuentes/RI14_CIERRE_PROPUESTA.md) y [publicación RI-13](especificacion/ux/RI13_CIERRE.md). Incorporar respuesta literal al lote antes de nuevas preguntas. No iniciar evaluación de cierre WF-UX-08 ni implementación sin autorización. Siempre prevalece el estado de este primer bloque; antecedentes históricos debajo.
+
+## HISTÓRICO — estado de cierre RI-13
+RI-13 cerrado documentalmente por RI13-CIERRE. Tracker Markdown publicado definitivamente en .scratch/ain-vanilla-edition/revision_ux/INDICE.md (publicación local). P193 validado: 73 registros, 64 ejecutables, 9 agregadores, 159 bloqueos y 5 integraciones preservados. RI-11 cerrado; WF-UX-08 abierto; sin implementación ni cambios de grafo, tickets propietarios o estados de ejecución. Los estados de fase anteriores son históricos. 129 obligaciones funcionales vigentes; cero aceptaciones funcionales. Leer especificacion/ux/RI13_VALIDACION.md.
+
+## HISTÓRICO — cierre RI-11 anterior a RI-13
+RI-11/S1.8 cerrado exclusivamente en lo documental por RI11-S18-CIERRE-R2. M04 aceptada como limitación histórica; 129/129 reservas levantadas para planificación, 129 obligaciones vigentes, cero aceptaciones funcionales. WF-UX-08 abierto; RI-13 e implementación no iniciados ni autorizados. 64 unidades ejecutables, 159 bloqueos, 5 integraciones y tickets protegidos sin cambios. No repetir ratificaciones. Todo estado de fase anterior es histórico. Leer especificacion/ux/RI11_G6_01_VIGENTE.json, especificacion/ux/RI11_PROPAGACION_FINAL_G2_G6.md y especificacion/ux/RI11_CIERRE_DEFINITIVO.md. PQA-01 obligatorio.
+
+# HISTÓRICO — Apuntador anterior — RI11-G4-01 ratificada
+
+123/129 levantadas para planificación (96 P + 27 D); 6 D pendientes (G5: 4; G6: 2). Leer especificacion/ux/RI11_G4_01_VIGENTE.json y RI11_G4_01_RESOLUCION.md. Mantener 129 obligaciones, cero aceptaciones funcionales, 64 ejecutables, 159 bloqueos, 5 integraciones y tickets protegidos. RI-11 y WF-UX-08 abiertos; S1.8 no ratificada; RI-13 e implementación no iniciados. G5 siguiente, no iniciado; presellar C01 antes de presentar nuevas preguntas y ejecutar PQA-01. G4 C01 recuperado retrospectivamente, no presellado.
+
+## HISTÓRICO — Antecedentes históricos (no vigentes como apuntadores)
+
+# HISTÓRICO — Apuntador anterior — RI11-G2-01 ratificada
+
+121/129 levantadas (96 P + 25 D); 8 D pendientes: G4 2, G5 4, G6 2. Leer especificacion/ux/RI11_G2_01_VIGENTE.json y RI11_G2_01_RESOLUCION.md. 129 obligaciones y cero aceptaciones funcionales. RI-11 abierto; S1.8 no ratificada; G4 siguiente, no iniciado; RI-13 e implementación no iniciados. PQA-01 obligatorio. F-R2 sustituye requisito de modelo/puertas.
+
+## Histórico
+
+# HISTÓRICO — Apuntador anterior — RI11-G2-01 (espera de respuesta)
+
+G2 iniciado solo documentalmente; plan C01 presellado en continuidad/planes/RI11-G2-01.json y propuesta literal en continuidad/fuentes/RI11_G2_01_PROPUESTA.md. Leer especificacion/ux/RI11_G2_01_ESPERA.md. Base ratificada: G1 115/129 levantadas para planificación; 14 D vigentes; ninguna resolución G2 ratificada. Incorporar respuesta literal C01 antes de nuevas preguntas y materializar únicamente lo aprobado. 129 obligaciones y pruebas funcionales, 64 ejecutables, 159 bloqueos, 5 integraciones y tickets protegidos intactos. RI-11 abierto; S1.8 no ratificada; no G4, RI-13 ni implementación. PQA-01 obligatoria. Todo apuntador posterior es histórico.
+
+# HISTÓRICO — Apuntador anterior — RI11-G1-01
+
+RI11-G1-01 A–D ratificada y materializada: 96 P + 19 D = 115/129 levantadas para planificación (89,15 %); G1 4/4, G3 14/14, G7 1/1; 14 D pendientes (G2: 6, G4: 2, G5: 4, G6: 2). Las 129 obligaciones, propietarios, criterios y pruebas de aceptación funcional permanecen vigentes; 0 aceptaciones funcionales. RI-11 y WF-UX-08 abiertos; S1.8 no ratificada; RI-13, G2 e implementación no iniciados. 64 unidades ejecutables, 159 bloqueos, 5 integraciones y tickets protegidos sin cambio. Registro histórico de ese checkpoint: `especificacion/ux/RI11_G1_01_VIGENTE.json`. Los anteriores apuntadores de estado quedan como antecedentes históricos; no invalidar las disposiciones previas ratificadas.
+
+Leer `especificacion/ux/RI11_G1_01_RESOLUCION.md` y `especificacion/ux/RI11_G1_REGISTRO_24.md`. PQA-01 obligatorio. Próximo grupo G2 (6 D), no iniciado; presellar C01 antes de presentar preguntas. No repetir la aprobación A–D, no iniciar RI-13 ni implementación. Limitación: C01 de G1 registrado retrospectivamente; no se recuperó enunciado íntegro, no declarar presellado ni aceptación funcional.
+
+## HISTÓRICO — Antecedentes históricos — no usar como apuntador vigente
+
+# HISTÓRICO — Apuntador anterior — RI11-G3-03
+
+RI11-G3-03 A–D materializada: 96 P + 15 D = 111/129 levantadas para planificación (86,05 %); G3 14/14, 18 D restantes. 129 obligaciones y aceptación funcional pendiente preservadas. RI-11 y WF-UX-08 abiertos; S1.8 no ratificada; RI-13 e implementación no iniciados. Registro histórico de ese checkpoint: especificacion/ux/RI11_G3_03_VIGENTE.json. Próximo grupo G1, no iniciado.
+Leer especificacion/ux/RI11_G3_03_RESOLUCION.md. PQA-01 obligatorio. No repetir ratificaciones ni extracción R5.
+
+## Histórico (no vigente)
+
+# HISTÓRICO — Estado vigente — RI11-G7-01
+
+96 P y 1 D levantadas; 32 D vigentes; 129 obligaciones preservadas. US-071: reserva D levantada para planificación por RI11-G7-01; obligación y aceptación funcional pendientes de implementación se conservan. Valores nativos editables, cálculo delegado al motor, sin extrapolación entre familias; pruebas cuantitativas omitidas no condicionan cierre de planificación. No afirmar unidades acústicas ni fórmula presupuestaria no verificadas. Registro vigente: especificacion/ux/RI11_G7_01_VIGENTE.json. Siguiente G3 (14 D), RI-11 abierto, RI-13 e implementación no iniciados.
+
+## Histórico (no vigente)
+
+# HISTÓRICO — RI11-RES-03 ratificada — G7 adquisición iniciada
+
+A–D aprobadas; investigación solo lectura, pruebas controladas y auxiliares separados autorizados. Orden G7 → G3 → G1 → G2 → G4 → G5 → G6. US-071 pendiente de evidencia local; protocolo y CSV en especificacion/ux. 96 P levantadas, 33 D vigentes. RI-11 abierto, RI-13 e implementación no iniciados. No modificar SPEC, tracker, grafo ni partidas originales. No repetir ratificación.
+
+## Histórico (no vigente)
+
+# HISTÓRICO — RI-11 — estado vigente RI11-RES-02 ratificado
+
+96 P levantadas documentalmente (24 directas, 6 transversales, 53 residuos, 13 independientes); 33 D vigentes. Las 129 obligaciones, sus propietarios y criterios permanecen vigentes; ninguna aceptación funcional acreditada. R9 histórica preservada; su estado de reservas queda actualizado exclusivamente por RI11-RES-02. Registro individual operativo: `especificacion/ux/RI11_RES_02_VIGENTE.json`. C01: lote RI11-RES-02 A–D aprobadas. RI-11 y WF-UX-08 abiertos; cierre S1.8 diferido. RI-13, juego e implementación no iniciados ni autorizados. SPEC, tracker, grafo, fuentes, tickets protegidos, 159 bloqueos, 5 integraciones y gate de 7 intactos. No repetir ratificaciones. Próxima actuación requiere autorización según alcance.
+
+## Histórico (no vigente ante RI11-RES-02)
+
+# HISTÓRICO — Apuntador anterior — RI-11 opción B / P1 revisado
+
+63/129 revisadas, 33 D y 30 P, 0 levantadas. Leer especificacion/ux/RI11_RES_B_P1_DICTAMEN.md. Siguiente P2 (53), luego P3 (13). RI-11 abierto; preservar SPEC, tracker, C01, 159 bloqueos, 129 reservas, fuentes y tickets protegidos. No iniciar RI-13, juego ni implementación.
+
+## Histórico
+
+# HISTÓRICO — Apuntador anterior — RI-11, opción B / G7 revisado
+
+33/33 D y 33/129 reservas revisadas, 0 levantadas. Ver especificacion/ux/RI11_RES_B_G7_DICTAMEN.md. Siguen 96 P. RI-11 y WF-UX-08 abiertos, cierre S1.8 diferido. Preservar 159 bloqueos, 5 integraciones, gate de 7, 33 D, 96 P, 80 obligaciones, SPEC, tracker, C01, fuentes y tickets protegidos. RI-13, juego e implementación fuera de alcance.
+
+## Histórico (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — RI-11, opción B / G6 revisado
+
+G3, G1, G5, G2, G4 y G6 revisados. 32/33 D y 32/129 reservas, 0 levantadas. Ver especificacion/ux/RI11_RES_B_G6_DICTAMEN.md. Siguen G7 y 96 P. RI-11 y WF-UX-08 abiertos, cierre S1.8 diferido. Preservar 159 bloqueos, 5 integraciones, gate de 7, 33 D, 96 P, 80 obligaciones, SPEC, tracker, fuentes y tickets protegidos. RI-13, juego e implementación fuera de alcance.
+
+## Histórico (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — RI-11, opción B / G4 revisado
+
+G3, G1, G5, G2 y G4 revisados. 30/33 D y 30/129 reservas, 0 levantadas. Ver especificacion/ux/RI11_RES_B_G4_DICTAMEN.md. Siguen G6, G7 y 96 P. RI-11 y WF-UX-08 abiertos, cierre S1.8 diferido. Preservar 159 bloqueos, 5 integraciones, gate de 7, 33 D, 96 P, 80 obligaciones, SPEC, tracker, fuentes y tickets protegidos. Mantener RI-13, juego e implementación fuera de alcance.
+
+## Histórico (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — RI-11, opción B / G3, G1, G5 y G2 revisados
+
+RI11-RES-01 opción B aprobada. G3 (14), G1 (4), G5 (4), G2 (6): 28/33 D, 28/129 reservas revisadas individualmente, 0 levantadas. Consultar especificacion/ux/RI11_RES_B_G2_DICTAMEN.md y matrices/evidencia JSON. Evidencia oficial de Taxi Stand After Dark, asignación final pendiente. Siguiente G4/G6/G7 y 96 P; juego e implementación requieren autorización separada. RI-11 y WF-UX-08 abiertos, cierre S1.8 diferido. Preservar 159 bloqueos, 5 integraciones, gate de 7, 33 D, 96 P, 80 obligaciones, SPEC original y candidata, tracker, fuentes y tickets protegidos. No iniciar RI-13 ni implementación.
+
+## Histórico (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — RI-11, opción B / G3, G1 y G5 revisados
+
+RI11-RES-01 opción B aprobada. G3 (14), G1 (4), G5 (4): 22/33 D, 22/129 reservas revisadas individualmente, 0 levantadas. Consultar especificacion/ux/RI11_RES_B_G5_DICTAMEN.md y matrices/evidencia JSON. Siguiente G2/G4/G6/G7 y 96 P; juego e implementación requieren autorización separada. RI-11 y WF-UX-08 abiertos, cierre S1.8 diferido. Preservar 159 bloqueos, 5 integraciones, gate de 7, 33 D, 96 P, 80 obligaciones, SPEC original y candidata, tracker, fuentes y tickets protegidos. No iniciar RI-13 ni implementación.
+
+## Histórico (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — RI-11, opción B / G3 y G1 revisados
+
+RI11-RES-01 opción B aprobada. G3 (14) y G1 (4): 18/33 D y 18/129 reservas revisadas individualmente, 0 levantadas. Consultar especificacion/ux/RI11_RES_B_G1_DICTAMEN.md (incluye precisión de evidencia histórica G3) y matrices/evidencia JSON. Siguiente G5, luego G2/G4/G6/G7 y 96 P; juego e implementación requieren autorización separada. RI-11 y WF-UX-08 abiertos, cierre S1.8 diferido. Preservar 159 bloqueos, 5 integraciones, gate de 7, 33 D, 96 P, 80 obligaciones, SPEC original y candidata, tracker, fuentes y tickets protegidos. No iniciar RI-13 ni implementación.
+
+## Histórico (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — RI-11, opción B / G3 revisado
+
+RI11-RES-01 aprobado explícitamente (opción B); G3: 14/33 D y 14/129 reservas revisadas individualmente, 0 D levantadas. Consultar especificacion/ux/RI11_RES_B_G3_DICTAMEN.md y evidencia JSON. Siguiente G1/G5 y demás grupos, luego 96 P; autorización separada para juego/implementación. RI-11 y WF-UX-08 abiertos, cierre S1.8 diferido; preservar 159 bloqueos, 5 integraciones, gate de 7, 33 D, 96 P, 80 obligaciones, SPEC original y candidata, tracker, fuentes y tickets protegidos. No iniciar RI-13 ni implementación.
+
+## Histórico (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — RI-11 abierto, revisión de reservas
+
+RI-11 abierto por instrucción expresa del propietario; S1.8 auditoría documental ejecutada, cierre RI11-S18-CIERRE diferido, no aprobado ni rechazado definitivamente. Revisión exploratoria de reservas en especificacion/ux/RI11_REVISION_RESERVAS_R1.md. C01 RI11-RES-01 pendiente de decisión sobre alcance de revisión; no repetir P/DO ratificadas. SPEC v1.1 candidata, 159 bloqueos, 5 integraciones, gate de 7, 129 reservas R9 (96 P y 33 D), 80 obligaciones, R8/R7.1 intactos. No cerrar RI-11 ni WF-UX-08, no iniciar RI-13 o implementación.
+
+## Histórico (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — RI-11/S1.8 (espera de resolución)
+
+S1.8 auditoría documental ejecutada, dictamen favorable condicionado al PQA-01 de salida y a decisión expresa RI11-S18-CIERRE. S1.1–S1.7 completadas documentalmente. S1.8 tiene ejecución de auditoría completa, resolución del propietario pendiente; RI-11 y WF-UX-08 siguen abiertos. RI-13 e implementación no iniciados. Leer especificacion/ux/RI11_S1_8_DICTAMEN_FINAL.md; responder únicamente a la propuesta C01 pre-sellada continuidad/fuentes/RI11_S18_PROPUESTA_CIERRE.md. No repetir DO ni P ratificadas. No iniciar RI-13 ni editar SPEC, tracker, grafo o código. Mantener 33 D, R8/R9 y evidencias futuras.
+
+## Historia (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — RI-11/S1.7
+
+S1.1–S1.7 tratadas documentalmente; S1.7 integra físicamente 80 obligaciones (47+29+4), 129 disposiciones R9 (96 P, 33 D), ocho sustituciones y propietarios existentes en SPEC v1.1 candidata y tracker revisado. Ver especificacion/ux/RI11_S1_7_CONSOLIDACION.md. PQA-01 de salida condiciona el cierre documental de S1.7; C01 RI11-S17 acredita autorización de ejecución, no ratificación global. S1.8 siguiente únicamente con autorización; RI-11 y WF-UX-08 abiertos, RI-13 e implementación no iniciados. SPEC v1.0, fuentes, tickets AIN-01/02/03, 159 bloqueos, 5 integraciones, gate de 7 y 33 D intactos.
+
+## Histórico (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — S1.6
+
+S1.1–S1.6 tratadas documentalmente; S1.6: ocho reglas aplicadas, 120 verificaciones regla/documento; consultar especificacion/ux/RI11_S1_6_PROPAGACION_VIGENTE.md y especificacion/ux/RI11_S1_6_VERIFICACION_INDIVIDUAL.json. C01 RI11-S16 registra autorización de ejecución, no ratificación de resultados. Cierre condicionado a PQA-01 de salida. Siguiente S1.7 únicamente previa autorización; S1.8 después. RI-11 abierto, RI-13 e implementación no iniciados; SPEC/tracker/grafo/código conservados; 33 D intactas.
+
+## Histórico (no usar como estado vigente)
+
+# HISTÓRICO — Apuntador anterior — RI-11/S1.5
+
+Leer especificacion/ux/RI11_S1_ESTADO.md y RI11_S1_5_DISPOSICION_CONSOLIDADA.md. PQA-01 entrada obligatoria. S1.5 disposición documental 129/129; evidencia funcional pendiente. Próximo S1.6 previa autorización. RI-11 sigue abierto; RI-13 e implementación no iniciados.
+
+## HISTÓRICO — Apuntadores históricos (no utilizar como estado vigente)
+
+# HISTÓRICO — WF-UX-08 — inicio vigente R4.5-E (contraste 95/95; parcial WF-UX-08)
+
+- Antes de trabajar, leer `AGENTS.md`, `PROTOCOLO_CONTINUIDAD.md` y `CONTROL_CALIDAD.md`. Ejecutar desde raíz `python herramientas_documentales/validar_checkpoint.py entrada`. Conservar el ZIP base y su SHA-256 externo para la salida. Sin PASS, detener la fase.
+- PQA-01 obligatorio: mantener el registro de cambios, ejecutar regresión y revisar los dos ejes antes de sellar. Ver `especificacion/ux/R4_4c_PUERTA_CALIDAD.md` para el establecimiento y verificación inicial.
+- Índice canónico: `especificacion/ux/R4_4_INDICE_COMPLETO.md` (293 IDs); `R4_INDICE_R3.md` es histórico incompleto, 262 filas. JSON cotejado: 301 filas (8 capacidades sin ID).
+- Grafo ratificado: `.scratch/ain-vanilla-edition/revision_ux/DEPENDENCIAS.json`. El grafo superior `.scratch/ain-vanilla-edition/DEPENDENCIAS.json` es histórico y `especificacion/ux/PROPUESTA_GRAFO_DEFINITIVO.json` no ratificado.
+- R7/R7.1 ratificadas: S06→26A condicionado a C1–C5 no ejecutados; S06→32 completo; S03/19A→26A intactos.
+- AIN-01/02 cerrados; AIN-03 protegido, Windows v1.100 pendiente 30/30 y control manual. No implementar ni modificar tickets protegidos.
+- WF-UX-08 abierto; SPEC candidata. RI-06/07/11/13 pendientes en sus dimensiones residuales; cobertura documental no equivale a equivalencia normativa ni aceptación de producto.
+- Ver `especificacion/ux/R4_4b_AUDITORIA.md` para resultados y disposición de la segunda pasada. R4.5-A/B: 20 de 95 precisiones contrastadas (R3-A completo); consultar `especificacion/ux/R4_5A_CONTRASTE_LITERAL.md` y `especificacion/ux/R4_5B_CONTRASTE_LITERAL.md`. R4.5-C: 32/32 del núcleo vial contrastadas; consultar `especificacion/ux/R4_5C_CONTRASTE_LITERAL.md`. R4.5-D: 22/22 contrastadas; consultar `especificacion/ux/R4_5D_CONTRASTE_LITERAL.md`. R4.5-E: 21/21 de R3-D contrastadas; consultar `especificacion/ux/R4_5E_CONTRASTE_LITERAL.md` y `especificacion/ux/REGISTRO_REVISION_R4_5E.json`. Acumulado 95/95 precisiones únicas, sin discrepancias normativas materiales nuevas identificadas. US-015 solo aclaración externa; R6 prevalece para RC-095; los casos candidatos no adquieren vigencia autónoma. La cobertura no cierra por sí sola R4.5 ni WF-UX-08. RI-06 residual y RI-07/11/13 abiertos. Próximo punto a evaluar, previa autorización: RI-06 residual y disposición de cierre documental integral (no ejecutar todavía). No habilitar fase posterior ni implementación.
+- Histórico: `INICIO_R4_4a_HISTORICO.md`, `INICIO_WF_UX_08_HISTORIAL.md`, `HANDOFF_AIN_WF_UX_08.md`. No repetir R3 ni R7/R7.1.
+
+## HISTÓRICO — Continuidad RI-06 (dictamen candidato)
+Consultar `especificacion/ux/RI06_DICTAMEN_INDIVIDUAL.md`: 159/159 aristas cotejadas por identidad con R4.4 y grafo, cinco integraciones y siete unidades del gate R5 separadas. 137 contratos mínimos candidatos, 7 precedencias protegidas, 6 bloqueos gráficos R3, 2 bloqueos preservados R7, 6 dependencias directas de aceptación y 1 condición R7.1. RI-06 abierto: falta ratificación y evidencia de suficiencia para cambios de bloqueo. No modificar grafo ni implementar; no repetir inventario. Próximo paso: decidir disposición de los candidatos y delimitar evidencia de suficiencia, sin reabrir R1–R7.1.
+
+## HISTÓRICO — Continuidad RI-06 — suficiencia
+Consultar `especificacion/ux/RI06_SUFICIENCIA.md`: 137 candidatas agrupadas por proveedor; evidencia delimitada, suficiencia no acreditada. Propuesta conservadora de mantener condiciones; requiere decisión del propietario para disposición residual. No iniciar implementación ni RI posteriores.
+
+## HISTÓRICO — R8 ratificada — estado vigente
+RI-06 cerrado con reserva según RATIFICACION_R8.md, condicionado a PASS de salida. RI-07 iniciado: RI07_TRAZABILIDAD_LITERAL.md contiene primera pasada de 121 IDs; revisar diferencias y equivalencia semántica RC/tickets. RI-11/13 abiertos, WF-UX-08 abierto, SPEC candidata. No iniciar implementación ni alterar grafo o tickets protegidos.
+
+## HISTÓRICO — RI-07 — contraste RC104
+Consultar `especificacion/ux/RI07_CONTRASTE_RC104.md`: 104 RC vinculados a propietarios y dictámenes R3 (40 E, 45 P, 19 D), 45 precisiones RC R4.5 enlazadas. No se declara equivalencia de las brechas P ni de los casos D. Próximo paso: disposición de brechas y contraste CV/CP/RI y capacidades sin ID. RI-07 abierto; no iniciar implementación ni RI-11/13.
+
+## HISTÓRICO — RI-07 — contraste residual 76 y disposición RC64
+Consultar `especificacion/ux/RI07_CONTRASTE_RESIDUAL76.md` y `especificacion/ux/RI07_DISPOSICION_RC64.md`. Cobertura acumulada 301/301; CV/CP 32 coincidencias literales, P101 36 referencias, ocho capacidades sin ID. Dictámenes residuales 58 E/8 P/10 D; RC 45 P y 19 D preservados. RI-07 abierto: falta contraste integral de precedencia y disposición final de brechas; no iniciar RI-11/13 ni implementación.
+
+## HISTÓRICO — RI-07 — disposición integral candidata
+Consultar `especificacion/ux/RI07_DISPOSICION_INTEGRAL.md`. 95 P con ID cotejados por pertenencia exacta con R4.5; S01 P sin ID separado; 129 reservas registradas. RI-07 abierto hasta ratificación R9. RI-11/13 e implementación no iniciados.
+
+## HISTÓRICO — R9 ratificada — RI-11 iniciado (vigente)
+RI-07 cerrado con reserva tras PQA-01 salida PASS; ver especificacion/ux/RATIFICACION_R9.md. R8 y R9 complementan SPEC candidata por referencia, sin editarla. RI-11 primera pasada: RI11_CONSOLIDACION_PARCIAL.md; 195 IDs inventariados, contraste focal realizado; falta contraste individual de disposiciones y resolución de discrepancias. RI-13 abierto, no iniciado. WF-UX-08 abierto. No implementar ni modificar tickets/grafo.
+
+## HISTÓRICO — RI-11 — contraste P195 (vigente)
+Consultar `especificacion/ux/RI11_CONTRASTE_P195.md`: 195 registros cotejados; 22 bloques literales, 171 líneas idénticas y dos correcciones vigentes coincidentes. Pendiente cobertura operativa y ocho sustituciones en sus ámbitos completos. RI-11 abierto; RI-13 no iniciado; no implementar ni modificar SPEC, grafo o tickets.
+
+## HISTÓRICO — RI-11 — adenda consolidada (vigente)
+Consultar `especificacion/ux/RI11_ADENDA_CONSOLIDADA.md`: reúne fuentes P01–P195, R1–R9 y ocho sustituciones sin alterar SPEC. Pendientes: 135 detalles operativos y propagación exhaustiva de ocho sustituciones; RI-11 abierto, RI-13 no iniciado. No implementar.
+
+## HISTÓRICO — RI-11 — checkpoint parcial consolidado (apuntador vigente)
+Consultar `especificacion/ux/RI11_ESTADO_CONSOLIDADO.md` y los tres informes allí descritos: RI11_MATRIZ_DO_P.md, RI11_RECONSTRUCCION_SEMANTICA.md y RI11_DICTAMEN_SUFICIENCIA.md. Este estado prevalece sobre los apuntadores históricos anteriores. RI-11 abierto; RI-13 e implementación no iniciados.
+
+## HISTÓRICO — RI-11 — dictamen condicionado (único apuntador vigente)
+Leer `especificacion/ux/RI11_ESTADO_CONSOLIDADO.md` y seguir su reanudación. PQA-01 entrada/salida obligatoria. RI-11 abierto: falta evidencia DO literal; 80 disposiciones registradas, no cerradas. No repetir fases o preguntas aprobadas; no editar SPEC, tracker, grafo ni código. RI-13 e implementación no iniciados.
+
+## HISTÓRICO — RI-11 — recuperación DO y registro C01 (vigente)
+Consultar especificacion/ux/RI11_ESTADO_CONSOLIDADO.md. Texto DO recuperado de transcripción aportada, 115/115, 10 respuestas, no autenticada; RI-11 pendiente de autorización de cierre con reservas. Antes de nuevos bloques aplicar continuidad/README.md. PQA-01 ampliado C01 obligatorio; RI-13 e implementación no iniciados.
+
+## HISTÓRICO — RI-11/S1 — apuntador vigente
+Leer especificacion/ux/RI11_S1_ESTADO.md. Cierre suspendido; continuar conciliación semántica, no repetir inventario.
+
+## HISTÓRICO — RI-11/S1.1 y S1.2 - apuntador vigente unico
+Leer especificacion/ux/RI11_S1_ESTADO.md. S1.1 y S1.2 completadas documentalmente; RI-11 abierto; continuar S1.3 previa autorizacion. Los apuntadores anteriores son historicos. No iniciar RI-13 ni implementacion.
+
+## HISTÓRICO — RI-11/S1.3 — apuntador vigente único
+Leer especificacion/ux/RI11_S1_ESTADO.md; S1.1–S1.3 completadas documentalmente; siguiente S1.4 previa autorización. No iniciar RI-13 ni implementación.
+
+## HISTÓRICO — RI-11/S1.4 — apuntador vigente único
+Leer especificacion/ux/RI11_S1_ESTADO.md. Siguiente S1.5 previa autorización. No iniciar RI-13 ni implementación.
+
+## HISTÓRICO — S1.5 — avance parcial vigente
+Registro individual de 129 reservas en RI11_S1_5_DISPOSICION_PARCIAL.md. 30 remisiones, 53 residuos, 29 técnicas, 17 independientes; falta cotejo de suficiencia y disposición definitiva. R9 intacta. No iniciar S1.6, RI-13 ni implementación.
+
+## HISTÓRICO — RI-11 — revisión B P2 (histórico)
+33 D, 30 P1 y 53 P2 cotejadas; 13 P3 pendientes. P2 acredita incorporación literal de residuos S1.5, no aceptación funcional. Mantener 129 reservas y RI-11 abierto; no iniciar RI-13 ni implementación. Consultar RI11_RES_B_P2_DICTAMEN.md.
+
+## HISTÓRICO — RI-11 — revisión B P3 (vigente)
+33 D, 30 P1, 53 P2 y 13 P3 cotejadas (129/129). P3: 12 incorporaciones literales y US-015 aclaración externa protegida. Mantener 129 reservas hasta disposición formal; siguiente consolidar dictámenes. RI-11 abierto; no iniciar RI-13 ni implementación. Consultar RI11_RES_B_P3_DICTAMEN.md.
+
+## HISTÓRICO — RI-11 — consolidación B (apuntador vigente)
+129/129 disposiciones consolidadas; 90 P candidatas a levantamiento, 6 P transversales para ratificación específica y 33 D mantenidas. Consultar especificacion/ux/RI11_RES_B_CONSOLIDACION.md y matriz JSON. Ninguna reserva levantada formalmente. RI-11 abierto; no iniciar RI-13 ni implementación.
+
+## HISTÓRICO — Apuntador anterior — RI11-G3-01
+# HISTÓRICO — RI-11 — checkpoint G3 previo a ModTools (vigente)
+RI11-G3-01 ratificada. 60 respuestas recopiladas; 14 D de G3 conservadas hasta disposición formal. 97/129 levantadas previamente, 32 D vigentes (14 G3 y 18 restantes). No aceptación funcional. No cambios SPEC, tracker, grafo ni tickets. RI-13 e implementación no iniciados.
+Leer RI11_G3_REGISTRO_60.md y fuentes C01 RI11_G3*. Consultar RI11_RES_B_G3_DICTAMEN.md y matriz original para condiciones individuales. Próximo paso autorizado: preparar extracción ModTools de metadata, perfiles, propiedades, texturas, colores, UV Wire y asociaciones Main/LOD; no se ha creado script. Contrastar diferencias Main/LOD y defaults sin inferir origen de valores efectivos. ACI/XYS desconocidos no bloquean exportación. Conservar pruebas funcionales para tickets, sin declararlas realizadas. No repetir preguntas. PQA entrada/salida obligatoria.
+Limitación C01: el grilling no se preselló por bloque; recuperación retrospectiva, no autenticada; registro de 60 separado del lote formal de ratificación. No afirmar cumplimiento retrospectivo del presellado.
+
+
+## HISTÓRICO — Apuntador anterior — RI11-G3-02
+
+RI11-G3-02 A–D ratificada y materializada. 96 P + 11 D levantadas para planificación (107/129, 82,95 %); 22 D vigentes: cuatro G3 (RC-078, RC-075, RC-068, RC-086) y 18 restantes. Las 129 obligaciones, sus propietarios, criterios y pruebas de aceptación se conservan. Ninguna aceptación funcional. RI-11 abierto; S1.8 no ratificada; RI-13 e implementación no iniciados.
+
+Leer especificacion/ux/RI11_G3_02_RESOLUCION.md y especificacion/ux/RI11_G3_02_VIGENTE.json. Los apuntadores anteriores son históricos. Próximo trabajo, previa delimitación: resolver las cuatro reservas G3 mantenidas y las 18 restantes; no repetir ratificaciones ni extracción R5. PQA-01 entrada/salida obligatorio. No iniciar RI-13 ni implementación.
+
+
+## HISTÓRICO — Apuntador anterior — RI11-G5-01
+
+RI11-G5-01 A-R2, B-R2, C-R2 y D-R2 ratificadas y materializadas. 96 P + 31 D = 127/129 levantadas para planificación (98,45 %). G6: CV-11 y CV-12 pendientes. 129 obligaciones vigentes, 0 aceptaciones funcionales. RI-11 y WF-UX-08 abiertos; S1.8 no ratificada; G6, RI-13 e implementación no iniciados. Registro histórico de ese checkpoint: especificacion/ux/RI11_G5_01_VIGENTE.json. Los apuntadores anteriores son históricos. C01 retrospectivo, sin presellado; no repetir preguntas. G6-11/12 interpretados como G5-11/12 según ratificación R2. No pruebas de juego.
+
+## HISTÓRICO — Apuntador anterior — RI11-G6-01
+
+129/129 reservas levantadas para planificación (96 P + 33 D). 129 obligaciones vigentes, ninguna aceptación funcional. Leer especificacion/ux/RI11_G6_01_VIGENTE.json y RI11_G6_01_RESOLUCION.md; prevalecen sobre apuntadores históricos. B05.2-R3 permite velocidad lateral por calzada. RI-11 y WF-UX-08 abiertos; siguiente auditoría integral previa a propuesta de cierre. No iniciar RI-13 ni implementación. C01 retrospectivo sin presellado.

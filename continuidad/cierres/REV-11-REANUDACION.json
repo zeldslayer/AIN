@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "REV-11-REANUDACION",
+  "origen": "tres mensajes usuario literales concatenados con líneas de separación; no aceptación funcional",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN03_REV11_AUTORIZACION.md",
+    "sha256": "fe3ffa1f78d98874f98f1be65d6b61971d158240c2f5e6b7b0d1ed9cacca41fb",
+    "desde": 1,
+    "hasta": 7
+  },
+  "texto_respuesta": "## **Siguiente etapa**\n\n**A03.4.1-B — REV-11.**\n\nContinua\n\nTrata nuevamente continuar",
+  "resultados": [
+    {
+      "id": "REV-11-REANUDACION",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN03_REV11_AUTORIZACION.md",
+        "sha256": "fe3ffa1f78d98874f98f1be65d6b61971d158240c2f5e6b7b0d1ed9cacca41fb",
+        "desde": 1,
+        "hasta": 7
+      }
+    }
+  ]
+}

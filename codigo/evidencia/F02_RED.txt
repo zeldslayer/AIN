@@ -1,0 +1,58 @@
+test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths (test_rev10_r2.Rev10R2Tests.test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths) ... This plugin does not support propagateSizeHints()
+
+  test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths (test_rev10_r2.Rev10R2Tests.test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths) (width=401, view='Frontal') ... FAIL
+  test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths (test_rev10_r2.Rev10R2Tests.test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths) (width=401, view='Planta') ... FAIL
+  test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths (test_rev10_r2.Rev10R2Tests.test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths) (width=403, view='Frontal') ... FAIL
+  test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths (test_rev10_r2.Rev10R2Tests.test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths) (width=403, view='Planta') ... FAIL
+test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+
+======================================================================
+FAIL: test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths (test_rev10_r2.Rev10R2Tests.test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths) (width=401, view='Frontal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 80, in test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths
+    self.assertEqual(peer.selected_id, expected)
+AssertionError: 'm' != 'b'
+- m
++ b
+
+
+======================================================================
+FAIL: test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths (test_rev10_r2.Rev10R2Tests.test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths) (width=401, view='Planta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 80, in test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths
+    self.assertEqual(peer.selected_id, expected)
+AssertionError: 'm' != 'b'
+- m
++ b
+
+
+======================================================================
+FAIL: test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths (test_rev10_r2.Rev10R2Tests.test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths) (width=403, view='Frontal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 80, in test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths
+    self.assertEqual(peer.selected_id, expected)
+AssertionError: 'b' != 'a'
+- b
++ a
+
+
+======================================================================
+FAIL: test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths (test_rev10_r2.Rev10R2Tests.test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths) (width=403, view='Planta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 80, in test_coincident_mark_cycles_both_surfaces_at_even_and_odd_pixel_widths
+    self.assertEqual(peer.selected_id, expected)
+AssertionError: 'b' != 'a'
+- b
++ a
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.526s
+
+FAILED (failures=4)

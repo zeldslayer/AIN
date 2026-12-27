@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "lote": "RI11-G3-02",
+  "origen": "Mensaje literal propietario; ID de mensaje no disponible",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_G3_02_RESPUESTA.md",
+    "sha256": "962bcc9a1702a662dba5d2eb35a050b0b1c4bfcf6abc49653872fbb4a85f686c",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo RI11-G3-02: A, B, C, D. Materializa exclusivamente las disposiciones aprobadas, aplica PQA-01 y conserva RI-11 abierto. No inicies RI-13 ni implementación.",
+  "resultados": [
+    {
+      "id": "RI11-G3-02/A",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G3_02_RESPUESTA.md",
+        "sha256": "962bcc9a1702a662dba5d2eb35a050b0b1c4bfcf6abc49653872fbb4a85f686c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G3-02/B",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G3_02_RESPUESTA.md",
+        "sha256": "962bcc9a1702a662dba5d2eb35a050b0b1c4bfcf6abc49653872fbb4a85f686c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G3-02/C",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G3_02_RESPUESTA.md",
+        "sha256": "962bcc9a1702a662dba5d2eb35a050b0b1c4bfcf6abc49653872fbb4a85f686c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G3-02/D",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G3_02_RESPUESTA.md",
+        "sha256": "962bcc9a1702a662dba5d2eb35a050b0b1c4bfcf6abc49653872fbb4a85f686c",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

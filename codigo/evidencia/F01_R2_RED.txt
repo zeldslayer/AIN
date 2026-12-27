@@ -1,0 +1,98 @@
+test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) ... This plugin does not support propagateSizeHints()
+
+  test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Windows', points=40, width=950, label='PW izquierdo') ... FAIL
+  test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Windows', points=48, width=950, label='PW izquierdo') ... FAIL
+  test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Windows', points=48, width=950, label='PW derecho') ... FAIL
+  test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Windows', points=60, width=950, label='PW izquierdo') ... FAIL
+  test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Windows', points=60, width=950, label='PW derecho') ... FAIL
+This plugin does not support propagateSizeHints()
+  test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Fusion', points=40, width=950, label='PW izquierdo') ... FAIL
+  test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Fusion', points=48, width=950, label='PW izquierdo') ... FAIL
+  test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Fusion', points=48, width=950, label='PW derecho') ... FAIL
+  test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Fusion', points=60, width=950, label='PW izquierdo') ... FAIL
+  test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Fusion', points=60, width=950, label='PW derecho') ... FAIL
+
+======================================================================
+FAIL: test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Windows', points=40, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 48, in test_zone_clearance_survives_font_growth_in_scroll_area
+    self.assertGreaterEqual(safe, z.fontMetrics().horizontalAdvance(label + '  '))
+AssertionError: 325 not greater than or equal to 343
+
+======================================================================
+FAIL: test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Windows', points=48, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 48, in test_zone_clearance_survives_font_growth_in_scroll_area
+    self.assertGreaterEqual(safe, z.fontMetrics().horizontalAdvance(label + '  '))
+AssertionError: 343 not greater than or equal to 414
+
+======================================================================
+FAIL: test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Windows', points=48, width=950, label='PW derecho')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 48, in test_zone_clearance_survives_font_growth_in_scroll_area
+    self.assertGreaterEqual(safe, z.fontMetrics().horizontalAdvance(label + '  '))
+AssertionError: 343 not greater than or equal to 384
+
+======================================================================
+FAIL: test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Windows', points=60, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 48, in test_zone_clearance_survives_font_growth_in_scroll_area
+    self.assertGreaterEqual(safe, z.fontMetrics().horizontalAdvance(label + '  '))
+AssertionError: 414 not greater than or equal to 517
+
+======================================================================
+FAIL: test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Windows', points=60, width=950, label='PW derecho')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 48, in test_zone_clearance_survives_font_growth_in_scroll_area
+    self.assertGreaterEqual(safe, z.fontMetrics().horizontalAdvance(label + '  '))
+AssertionError: 414 not greater than or equal to 480
+
+======================================================================
+FAIL: test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Fusion', points=40, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 48, in test_zone_clearance_survives_font_growth_in_scroll_area
+    self.assertGreaterEqual(safe, z.fontMetrics().horizontalAdvance(label + '  '))
+AssertionError: 326 not greater than or equal to 343
+
+======================================================================
+FAIL: test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Fusion', points=48, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 48, in test_zone_clearance_survives_font_growth_in_scroll_area
+    self.assertGreaterEqual(safe, z.fontMetrics().horizontalAdvance(label + '  '))
+AssertionError: 343 not greater than or equal to 414
+
+======================================================================
+FAIL: test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Fusion', points=48, width=950, label='PW derecho')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 48, in test_zone_clearance_survives_font_growth_in_scroll_area
+    self.assertGreaterEqual(safe, z.fontMetrics().horizontalAdvance(label + '  '))
+AssertionError: 343 not greater than or equal to 384
+
+======================================================================
+FAIL: test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Fusion', points=60, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 48, in test_zone_clearance_survives_font_growth_in_scroll_area
+    self.assertGreaterEqual(safe, z.fontMetrics().horizontalAdvance(label + '  '))
+AssertionError: 414 not greater than or equal to 517
+
+======================================================================
+FAIL: test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) (style='Fusion', points=60, width=950, label='PW derecho')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/r2/codigo/tests/test_rev10_r2.py", line 48, in test_zone_clearance_survives_font_growth_in_scroll_area
+    self.assertGreaterEqual(safe, z.fontMetrics().horizontalAdvance(label + '  '))
+AssertionError: 414 not greater than or equal to 480
+
+----------------------------------------------------------------------
+Ran 1 test in 0.479s
+
+FAILED (failures=10)

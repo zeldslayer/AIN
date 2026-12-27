@@ -1,0 +1,53 @@
+{
+  "base_sha256": "d27febc6253c9e23453bae598643206fc261088830fbcd62c9d1bfb5df8ffd9c",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza apuntador operativo preservando íntegro el histórico."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RES_B_G5.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diff exacto y revisión de dos ejes."
+    },
+    "especificacion/ux/RI11_RES_B_G5_DICTAMEN.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen individual de las cuatro capacidades de G5."
+    },
+    "especificacion/ux/RI11_RES_B_G5_EVIDENCIA.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia raw del export, donantes, recursos y contexto de medios DOCX."
+    },
+    "especificacion/ux/RI11_RES_B_G5_MATRIZ.json": {
+      "accion": "nuevo",
+      "justificacion": "Resultado individual y condición original por capacidad."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza estado operativo preservando íntegro el histórico."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G5_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "PQA entrada ejecutado."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G5_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Regresión independiente ejecutada."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff cotejado: dos apuntadores modificados preservando histórico y seis adiciones, sin eliminaciones. Exactitud de cuatro capacidades, propietarios y condiciones contra trazabilidad; disjuntas de G3/G1; 22 únicas. Evidencia raw con hash y localizadores; 41 regresiones; referencias normativas y C01 selladas intactas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Opción B preaprobada; se preservan cuatro D G5 y condiciones. Donantes, evidencia histórica, raw y representación se separan. No se extrapolan fórmulas, shaders, dimensiones físicas o agua. No se afirma inexistencia de pareja fuera de fuente. No se inicia juego, implementación ni RI-13; 33 D, 96 P, 80 obligaciones intactas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "4 D G5 y 18 D G1/G3 revisadas y mantenidas.",
+    "11 D y 96 P pendientes de examen B.",
+    "Dimensiones físicas, efectos y parejas gráficas pendientes.",
+    "RI-11 abierto; RI-13 e implementación no iniciados."
+  ]
+}

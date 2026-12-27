@@ -1,0 +1,58 @@
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ERROR
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ERROR
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ERROR
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ERROR
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+
+======================================================================
+ERROR: test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ain_work/codigo/tests/test_catalog.py", line 15, in test_create_confirm_reopen
+    with Catalog(self.path) as catalog:
+         ~~~~~~~^^^^^^^^^^^
+  File "/mnt/data/ain_work/codigo/ain/catalog.py", line 31, in __init__
+    self.db.execute(sql)
+    ~~~~~~~~~~~~~~~^^^^^
+sqlite3.OperationalError: near "confirmed_at": syntax error
+
+======================================================================
+ERROR: test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ain_work/codigo/tests/test_catalog.py", line 42, in test_data_states_original_and_adaptation_survive_reopen
+    with Catalog(self.path) as catalog:
+         ~~~~~~~^^^^^^^^^^^
+  File "/mnt/data/ain_work/codigo/ain/catalog.py", line 31, in __init__
+    self.db.execute(sql)
+    ~~~~~~~~~~~~~~~^^^^^
+sqlite3.OperationalError: near "confirmed_at": syntax error
+
+======================================================================
+ERROR: test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ain_work/codigo/tests/test_catalog.py", line 58, in test_failure_after_insert_rolls_back_and_stale_write_rejected
+    with Catalog(self.path) as catalog:
+         ~~~~~~~^^^^^^^^^^^
+  File "/mnt/data/ain_work/codigo/ain/catalog.py", line 31, in __init__
+    self.db.execute(sql)
+    ~~~~~~~~~~~~~~~^^^^^
+sqlite3.OperationalError: near "confirmed_at": syntax error
+
+======================================================================
+ERROR: test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ain_work/codigo/tests/test_catalog.py", line 24, in test_identity_history_and_retirement
+    with Catalog(self.path) as catalog:
+         ~~~~~~~^^^^^^^^^^^
+  File "/mnt/data/ain_work/codigo/ain/catalog.py", line 31, in __init__
+    self.db.execute(sql)
+    ~~~~~~~~~~~~~~~^^^^^
+sqlite3.OperationalError: near "confirmed_at": syntax error
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.021s
+
+FAILED (errors=4)

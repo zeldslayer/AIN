@@ -1,0 +1,601 @@
+{
+  "spec": "SPEC-001",
+  "status": "ain_03_in_progress",
+  "implementation_authorized": true,
+  "tickets": [
+    {
+      "id": "AIN-01",
+      "title": "Primer candidato local y reapertura",
+      "blocked_by": [],
+      "us": [
+        "US-003",
+        "US-084",
+        "US-088",
+        "US-089"
+      ],
+      "at_primary": [
+        "AT-14"
+      ],
+      "p101": [],
+      "wave": 1
+    },
+    {
+      "id": "AIN-02",
+      "title": "Evidencia y medidas exactas",
+      "blocked_by": [
+        "AIN-01"
+      ],
+      "us": [
+        "US-016",
+        "US-091"
+      ],
+      "at_primary": [
+        "AT-01"
+      ],
+      "p101": [],
+      "wave": 2
+    },
+    {
+      "id": "AIN-03",
+      "title": "Editar una sección Ground y sus cotas",
+      "blocked_by": [
+        "AIN-02"
+      ],
+      "us": [
+        "US-014",
+        "US-015",
+        "US-021",
+        "US-023",
+        "US-072"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 3
+    },
+    {
+      "id": "AIN-04",
+      "title": "Ground zonable, gravel y W8",
+      "blocked_by": [
+        "AIN-03"
+      ],
+      "us": [
+        "US-017",
+        "US-018",
+        "US-022",
+        "US-026"
+      ],
+      "at_primary": [
+        "AT-02",
+        "AT-03"
+      ],
+      "p101": [],
+      "wave": 4
+    },
+    {
+      "id": "AIN-05",
+      "title": "Secciones no zonables, rampas y uniformidad",
+      "blocked_by": [
+        "AIN-03"
+      ],
+      "us": [
+        "US-019",
+        "US-020",
+        "US-024",
+        "US-025"
+      ],
+      "at_primary": [
+        "AT-05"
+      ],
+      "p101": [],
+      "wave": 4
+    },
+    {
+      "id": "AIN-06",
+      "title": "Tipologías, superficies, bordillos y Y local",
+      "blocked_by": [
+        "AIN-03"
+      ],
+      "us": [
+        "US-027",
+        "US-028",
+        "US-029",
+        "US-030"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 4
+    },
+    {
+      "id": "AIN-07",
+      "title": "Biblioteca de piezas, barreras y red auxiliar",
+      "blocked_by": [
+        "AIN-03"
+      ],
+      "us": [
+        "US-060",
+        "US-061",
+        "US-062",
+        "US-059"
+      ],
+      "at_primary": [],
+      "p101": [
+        "P101.36"
+      ],
+      "wave": 4
+    },
+    {
+      "id": "AIN-08",
+      "title": "Lanes, overlays, props e inspector nativo",
+      "blocked_by": [
+        "AIN-05",
+        "AIN-06",
+        "AIN-07"
+      ],
+      "us": [
+        "US-046",
+        "US-047",
+        "US-063",
+        "US-068",
+        "US-073",
+        "US-074"
+      ],
+      "at_primary": [
+        "AT-08"
+      ],
+      "p101": [],
+      "wave": 5
+    },
+    {
+      "id": "AIN-09",
+      "title": "Proyección Ground y PW local por nivel",
+      "blocked_by": [
+        "AIN-08"
+      ],
+      "us": [
+        "US-031",
+        "US-032",
+        "US-033",
+        "US-064"
+      ],
+      "at_primary": [
+        "AT-04",
+        "AT-06"
+      ],
+      "p101": [
+        "P101.35"
+      ],
+      "wave": 6
+    },
+    {
+      "id": "AIN-10",
+      "title": "Adaptación de paradas, vegetación y rodadura",
+      "blocked_by": [
+        "AIN-09",
+        "AIN-04"
+      ],
+      "us": [
+        "US-034",
+        "US-035",
+        "US-036",
+        "US-037",
+        "US-038",
+        "US-048"
+      ],
+      "at_primary": [
+        "AT-07"
+      ],
+      "p101": [
+        "P101.33",
+        "P101.34"
+      ],
+      "wave": 7
+    },
+    {
+      "id": "AIN-11",
+      "title": "Slope automático y ficha Tunnel",
+      "blocked_by": [
+        "AIN-09"
+      ],
+      "us": [
+        "US-039",
+        "US-040",
+        "US-044"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 7
+    },
+    {
+      "id": "AIN-12",
+      "title": "Apoyos E/B y monorraíl integrado",
+      "blocked_by": [
+        "AIN-09"
+      ],
+      "us": [
+        "US-041",
+        "US-042",
+        "US-043"
+      ],
+      "at_primary": [
+        "AT-10"
+      ],
+      "p101": [
+        "P101.30"
+      ],
+      "wave": 7
+    },
+    {
+      "id": "AIN-13",
+      "title": "Compatibilidad de extremos y niveles",
+      "blocked_by": [
+        "AIN-10",
+        "AIN-11",
+        "AIN-12"
+      ],
+      "us": [
+        "US-045"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 8
+    },
+    {
+      "id": "AIN-14",
+      "title": "Alcance P101: coche, bici y lateralidad",
+      "blocked_by": [
+        "AIN-08"
+      ],
+      "us": [
+        "US-049",
+        "US-050",
+        "US-051",
+        "US-052",
+        "US-057"
+      ],
+      "at_primary": [],
+      "p101": [
+        "P101.01",
+        "P101.05",
+        "P101.06",
+        "P101.11",
+        "P101.12",
+        "P101.13",
+        "P101.14",
+        "P101.15",
+        "P101.16",
+        "P101.17",
+        "P101.18",
+        "P101.19",
+        "P101.20"
+      ],
+      "wave": 6
+    },
+    {
+      "id": "AIN-15",
+      "title": "Alcance P101: transporte, DLC y control",
+      "blocked_by": [
+        "AIN-10",
+        "AIN-14"
+      ],
+      "us": [
+        "US-011",
+        "US-053",
+        "US-054",
+        "US-055",
+        "US-056",
+        "US-058"
+      ],
+      "at_primary": [],
+      "p101": [
+        "P101.02",
+        "P101.03",
+        "P101.04",
+        "P101.07",
+        "P101.08",
+        "P101.09",
+        "P101.10",
+        "P101.21",
+        "P101.22",
+        "P101.23",
+        "P101.24",
+        "P101.25",
+        "P101.26",
+        "P101.27",
+        "P101.28",
+        "P101.29",
+        "P101.31",
+        "P101.32"
+      ],
+      "wave": 8
+    },
+    {
+      "id": "AIN-16",
+      "title": "Donantes, parámetros AI y economía",
+      "blocked_by": [
+        "AIN-08"
+      ],
+      "us": [
+        "US-010",
+        "US-069",
+        "US-070",
+        "US-071"
+      ],
+      "at_primary": [
+        "AT-13"
+      ],
+      "p101": [],
+      "wave": 6
+    },
+    {
+      "id": "AIN-17",
+      "title": "Identidad descriptiva, regiones y colecciones",
+      "blocked_by": [
+        "AIN-15"
+      ],
+      "us": [
+        "US-001",
+        "US-004",
+        "US-005",
+        "US-006"
+      ],
+      "at_primary": [
+        "AT-12"
+      ],
+      "p101": [],
+      "wave": 9
+    },
+    {
+      "id": "AIN-18",
+      "title": "Matriz de familias y curaduría N/S/W",
+      "blocked_by": [
+        "AIN-13",
+        "AIN-17"
+      ],
+      "us": [
+        "US-002",
+        "US-009",
+        "US-012",
+        "US-013"
+      ],
+      "at_primary": [
+        "AT-09"
+      ],
+      "p101": [],
+      "wave": 10
+    },
+    {
+      "id": "AIN-19",
+      "title": "Recursos nativos, marcas y props fijos",
+      "blocked_by": [
+        "AIN-11"
+      ],
+      "us": [
+        "US-065",
+        "US-066"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 8
+    },
+    {
+      "id": "AIN-20",
+      "title": "Comparación D/E/G/F/V y adopción geométrica",
+      "blocked_by": [
+        "AIN-18",
+        "AIN-19",
+        "AIN-16"
+      ],
+      "us": [
+        "US-007",
+        "US-008"
+      ],
+      "at_primary": [
+        "AT-11"
+      ],
+      "p101": [],
+      "wave": 11
+    },
+    {
+      "id": "AIN-21",
+      "title": "Ficha transversal y ficha manual por tipo",
+      "blocked_by": [
+        "AIN-16",
+        "AIN-19",
+        "AIN-18"
+      ],
+      "us": [
+        "US-067"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 11
+    },
+    {
+      "id": "AIN-22",
+      "title": "Vistas técnicas independientes y snapshot mínimo",
+      "blocked_by": [
+        "AIN-08"
+      ],
+      "us": [
+        "US-083"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 6
+    },
+    {
+      "id": "AIN-23",
+      "title": "Thumbnail vial nativo",
+      "blocked_by": [
+        "AIN-18",
+        "AIN-19",
+        "AIN-22"
+      ],
+      "us": [
+        "US-075",
+        "US-077"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 11
+    },
+    {
+      "id": "AIN-24",
+      "title": "Tooltip vial y casos densos",
+      "blocked_by": [
+        "AIN-23"
+      ],
+      "us": [
+        "US-076",
+        "US-078"
+      ],
+      "at_primary": [
+        "AT-18",
+        "AT-19"
+      ],
+      "p101": [],
+      "wave": 12
+    },
+    {
+      "id": "AIN-25",
+      "title": "Imágenes de auxiliares, props y decals",
+      "blocked_by": [
+        "AIN-23"
+      ],
+      "us": [
+        "US-079",
+        "US-080",
+        "US-081"
+      ],
+      "at_primary": [
+        "AT-20"
+      ],
+      "p101": [],
+      "wave": 12
+    },
+    {
+      "id": "AIN-26",
+      "title": "Revisiones, obsolescencia y regeneración selectiva",
+      "blocked_by": [
+        "AIN-20",
+        "AIN-21",
+        "AIN-24",
+        "AIN-25"
+      ],
+      "us": [
+        "US-082",
+        "US-097"
+      ],
+      "at_primary": [
+        "AT-21"
+      ],
+      "p101": [],
+      "wave": 13
+    },
+    {
+      "id": "AIN-27",
+      "title": "Intercambio y respaldo JSON versionado",
+      "blocked_by": [
+        "AIN-26"
+      ],
+      "us": [
+        "US-085"
+      ],
+      "at_primary": [
+        "AT-15"
+      ],
+      "p101": [],
+      "wave": 14
+    },
+    {
+      "id": "AIN-28",
+      "title": "Exportación derivada XLSX y CSV",
+      "blocked_by": [
+        "AIN-26"
+      ],
+      "us": [
+        "US-086"
+      ],
+      "at_primary": [],
+      "p101": [],
+      "wave": 14
+    },
+    {
+      "id": "AIN-29",
+      "title": "Importación Excel controlada y atómica",
+      "blocked_by": [
+        "AIN-28"
+      ],
+      "us": [
+        "US-087"
+      ],
+      "at_primary": [
+        "AT-16"
+      ],
+      "p101": [],
+      "wave": 15
+    },
+    {
+      "id": "AIN-30",
+      "title": "Diagnóstico, compatibilidad y producción manual",
+      "blocked_by": [
+        "AIN-26"
+      ],
+      "us": [
+        "US-090",
+        "US-092",
+        "US-093",
+        "US-094",
+        "US-095"
+      ],
+      "at_primary": [
+        "AT-22",
+        "AT-23"
+      ],
+      "p101": [],
+      "wave": 14
+    },
+    {
+      "id": "AIN-31",
+      "title": "Entrega de asset, selección o colección",
+      "blocked_by": [
+        "AIN-27",
+        "AIN-29",
+        "AIN-30"
+      ],
+      "us": [
+        "US-096"
+      ],
+      "at_primary": [
+        "AT-17"
+      ],
+      "p101": [],
+      "wave": 16
+    },
+    {
+      "id": "AIN-32",
+      "title": "Flujo completo Windows y cierre de aceptación",
+      "blocked_by": [
+        "AIN-31"
+      ],
+      "us": [],
+      "at_primary": [
+        "AT-24"
+      ],
+      "p101": [],
+      "wave": 17
+    }
+  ],
+  "approval_date": "2026-12-05",
+  "authorized_tickets": [
+    "AIN-03"
+  ],
+  "completed_tickets": [
+    "AIN-01",
+    "AIN-02"
+  ],
+  "in_progress_tickets": [
+    "AIN-03"
+  ],
+  "execution_note": "AIN-03 autorizado exclusivamente; cuatro fronteras TDD aprobadas. Primer ciclo de dominio geométrico RED/GREEN completado (test_exact_asymmetric_section). Regresión Linux: 9 aprobadas, 2 omitidas por ausencia de PySide6, 0 fallos. AIN-01/02 cerrados; AIN-03 en curso; 29 sin iniciar. Pendientes restantes ciclos de dominio, edición, catálogo SQLite, Qt, revisión y aceptación Windows. No iniciar AIN-04 ni posteriores. AT integrados pendientes. Este estado prevalece sobre notas históricas."
+}

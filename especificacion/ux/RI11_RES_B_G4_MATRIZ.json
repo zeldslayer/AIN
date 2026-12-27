@@ -1,0 +1,27 @@
+{
+  "grupo": "G4",
+  "revisadas": 2,
+  "D_mantenidas": 2,
+  "D_levantadas": 0,
+  "acumulado_D_revisadas": 30,
+  "casos": {
+    "US-038": {
+      "owner": "AIN-10",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Donante por elevación E/B o excepcional S/T, material, estructura y superficie de rodadura, fuente y resultado; madera candidata sin extrapolar autorización por aspecto.",
+      "evidencia": "Gravel Road index 3 enlaza directamente Gravel Road Elevated (48) y Bridge (47) en Master_v2 L5,49–50. Ambos son RoadBridgeAI, con Create Gravel y Create Pavement False. Segmentos L90–91 identifican materiales nominales y shader RoadBridge en Main/LOD. WF-38 §2 registra GravelBridgePillar en ambas variantes. P53 y WF-03 L40 mantienen madera E/B como candidata.",
+      "limite": "La familia aporta donantes E/B y carece de enlaces S/T en esta fila. Material nominal, shader y flags no identifican composición física de tablero ni superficie de rodadura efectiva.",
+      "evidencia_faltante": "Registrar por nivel material físico de estructura, tablero y rodadura con fuente del donante y observación contextual. Requerir donante explícito para S/T y evidencia individual para madera."
+    },
+    "US-043": {
+      "owner": "AIN-12C",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "P151: donante/configuración de apoyo Double Decker, dimensiones y dependencia mod acreditadas, contraste AT-10; distinguir Double Length; sin crear segunda red automáticamente.",
+      "evidencia": "WF-38 §2, E38-07, registra Highway Bridge y Large Road Bridge con Double Length True y middle pillar de suspensión (offsets 48 y 43,5). Master_v2 L16,28 conserva bending True; segmentos L25–26 y L54–55 separan malla del tablero y cables. El informe histórico contabiliza 40 True con middle pillar y 195 False sin él en su población observada. P151 y AIN-12C §AT-10 distinguen apoyo opcional, Double Length y referencia Slope AAH.",
+      "limite": "Se acredita el comparador documental Double Length. Los offsets y cables no acreditan dos tableros ni dimensiones de un apoyo Double Decker. La afirmación de PropertiesC L47 sobre bending desactivado no es universal en los datos raw. El ZIP externo E38-07 no se revalidó.",
+      "evidencia_faltante": "Identificar un apoyo Double Decker concreto y configuración, dimensiones y gálibos, procedencia y dependencia mod para superposición funcional. Cotejar AT-10 con AIN-11 y mantener la generación de segunda red fuera del criterio."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+test_pw_error_warning_and_recovery (test_rev11.Rev11Tests.test_pw_error_warning_and_recovery) ... FAIL
+
+======================================================================
+FAIL: test_pw_error_warning_and_recovery (test_rev11.Rev11Tests.test_pw_error_warning_and_recovery)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev11_work/codigo/tests/test_rev11.py", line 21, in test_pw_error_warning_and_recovery
+    self.assertIn('ERROR', d.pw.toolTip())
+AssertionError: 'ERROR' not found in ''
+
+----------------------------------------------------------------------
+Ran 1 test in 0.192s
+
+FAILED (failures=1)

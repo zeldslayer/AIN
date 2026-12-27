@@ -1,0 +1,2 @@
+PASS: 129/129 obligaciones, 115 casos ajenos a G3 idénticos, 10 levantamientos exactos, 4 mantenidas, 22 D, 107 levantadas; 0 aceptaciones funcionales.
+PASS: RC-079 corregida por adición; perfiles y límites delimitados; 139 huellas protegidas intactas.

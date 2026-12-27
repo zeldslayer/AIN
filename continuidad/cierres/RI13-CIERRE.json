@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI13-CIERRE",
+  "origen": "mensaje_usuario_literal",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI13_CIERRE_RESPUESTA.md",
+    "sha256": "5f6ef036f502b3aee4e4d584b4347595fbbd113ebf4f5507eb337c67c969e379",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ratifico RI13-CIERRE. Materializa la publicación definitiva local del tracker, cierra RI-13, ejecuta PQA-01 y genera el checkpoint consolidado. No inicies implementación ni cierres WF-UX-08.",
+  "resultados": [
+    {
+      "id": "RI13-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI13_CIERRE_RESPUESTA.md",
+        "sha256": "5f6ef036f502b3aee4e4d584b4347595fbbd113ebf4f5507eb337c67c969e379",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

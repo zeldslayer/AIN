@@ -1,0 +1,160 @@
+{
+  "base_sha256": "280090abd8da81c39bb43310b1bbae07b3a4166faa21be8539ccfbfd0e12a532",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente; literal original archivado."
+    },
+    "codigo/ain/__main__.py": {
+      "accion": "modificado",
+      "justificacion": "Cargar Noto Sans mediante arranque centralizado; original archivado."
+    },
+    "codigo/ain/ground_gui.py": {
+      "accion": "modificado",
+      "justificacion": "Desacoplar mínimos mediante scroll horizontal local y preservar ancho natural."
+    },
+    "codigo/ain/resources/fonts/LICENSE.txt": {
+      "accion": "nuevo",
+      "justificacion": "Fuente Noto Sans autorizada o licencia OFL incluida."
+    },
+    "codigo/ain/resources/fonts/NotoSans-Bold.ttf": {
+      "accion": "nuevo",
+      "justificacion": "Fuente Noto Sans autorizada o licencia OFL incluida."
+    },
+    "codigo/ain/resources/fonts/NotoSans-Regular.ttf": {
+      "accion": "nuevo",
+      "justificacion": "Fuente Noto Sans autorizada o licencia OFL incluida."
+    },
+    "codigo/ain/typography.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/AIN03-v1103.2-DIMENSIONAL-Windows.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/AIN03-v1103.2-FUENTES-Windows.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/AIN03-v1103.2-Windows.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/PQA_REV12_R3_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/PQA_REV12_R3_SALIDA_INTENTO01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/R3_DIMENSIONAL_rev12_r2_work.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/R3_DIMENSIONAL_rev12_r3_work.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/REV12_R3_GREEN_FONT.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/REV12_R3_GREEN_LAYOUT.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/REV12_R3_GREEN_VERTICAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/REV12_R3_RED_FONT.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/REV12_R3_RED_LAYOUT.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/REV12_R3_RED_VERTICAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/REV12_R3_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/REV12_R3_SIN_BOOTSTRAP.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/archivo_v11032/INICIO_SIGUIENTE_CHAT.md.txt": {
+      "accion": "nuevo",
+      "justificacion": "Original histórico byte a byte."
+    },
+    "codigo/evidencia/archivo_v11032/__main__.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Original histórico byte a byte."
+    },
+    "codigo/evidencia/archivo_v11032/ground_gui.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Original histórico byte a byte."
+    },
+    "codigo/evidencia/diagnostico_dimensional_r3.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/evidencia/v1.103.3-REV12-F01-R3.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución y diagnóstico R3; Windows originales, red/green, regresión o dictamen."
+    },
+    "codigo/tests/test_00_typography.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresión adicional en frontera pública: arranque o GroundDialog, no modifica tests históricos."
+    },
+    "codigo/tests/test_rev12_f01_r3.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresión adicional en frontera pública: arranque o GroundDialog, no modifica tests históricos."
+    },
+    "continuidad/cierres/REV-12-F01-R3.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de propuesta y autorización R3 literal (Noto Sans)."
+    },
+    "continuidad/fuentes/REV-12-F01-R3_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de propuesta y autorización R3 literal (Noto Sans)."
+    },
+    "continuidad/fuentes/REV-12-F01-R3_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de propuesta y autorización R3 literal (Noto Sans)."
+    },
+    "continuidad/planes/REV-12-F01-R3.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de propuesta y autorización R3 literal (Noto Sans)."
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV12_F01_R3.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión de diff exacto R3."
+    },
+    "herramientas_documentales/perfil_ain03_rev12_f01_r3.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil y validador acumulativo PQA-01 R3."
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_rev12_f01_r3.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil y validador acumulativo PQA-01 R3."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión propia separada sobre ZIP: fuente OFL y metadatos verificados; módulo tipográfico de arranque único; geometría real medida por sonda, sin avisos silenciados; pruebas anteriores byte a byte; RED vertical detectado al revisar y corregido; 48 métodos producto y 45 documentales. Barras locales y fila adicional documentadas para Windows.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Alcance R3.1–R3.7: Noto Sans Regular y Bold, desplazamiento separado, ancho físico constante, tooltip y acciones intactos; preservación exacta de 981 archivos de base con 3 originales archivados, 31 manuales históricos y 14 pendientes; no se declara Windows nativo ni cierre.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "AIN-04"
+}

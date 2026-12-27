@@ -1,0 +1,7 @@
+test_application_starts_with_proportional_noto_sans (test_00_typography.TypographyTests.test_application_starts_with_proportional_noto_sans) ... This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.103s
+
+OK

@@ -1,0 +1,34 @@
+test_catalog_ground_revision_preserves_evidence (test_ground.GroundTests.test_catalog_ground_revision_preserves_evidence) ... ok
+test_complete_component_center_and_integrated_curb (test_ground.GroundTests.test_complete_component_center_and_integrated_curb) ... ok
+test_crossing_partition_and_invalid_draft (test_ground.GroundTests.test_crossing_partition_and_invalid_draft) ... ok
+test_edit_order_and_roundtrip (test_ground.GroundTests.test_edit_order_and_roundtrip) ... ok
+test_exact_asymmetric_section (test_ground.GroundTests.test_exact_asymmetric_section) ... ok
+test_ground_minimum_and_empty_draft_diagnostics (test_ground.GroundTests.test_ground_minimum_and_empty_draft_diagnostics) ... ok
+test_ground_width_range_diagnostic_preserves_exact_draft (test_ground.GroundTests.test_ground_width_range_diagnostic_preserves_exact_draft) ... 
+  test_ground_width_range_diagnostic_preserves_exact_draft (test_ground.GroundTests.test_ground_width_range_diagnostic_preserves_exact_draft) (width='7.99') ... FAIL
+  test_ground_width_range_diagnostic_preserves_exact_draft (test_ground.GroundTests.test_ground_width_range_diagnostic_preserves_exact_draft) (width='64.01') ... FAIL
+test_insert_by_zone_preserves_physical_order (test_ground.GroundTests.test_insert_by_zone_preserves_physical_order) ... ok
+test_zone_insertion_rejects_displaced_component (test_ground.GroundTests.test_zone_insertion_rejects_displaced_component) ... ok
+
+======================================================================
+FAIL: test_ground_width_range_diagnostic_preserves_exact_draft (test_ground.GroundTests.test_ground_width_range_diagnostic_preserves_exact_draft) (width='7.99')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/work89/codigo/tests/test_ground.py", line 86, in test_ground_width_range_diagnostic_preserves_exact_draft
+    self.assertEqual('W_FUERA_RANGO' in g.diagnostics(), width in ('7.99', '64.01'))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False != True
+
+======================================================================
+FAIL: test_ground_width_range_diagnostic_preserves_exact_draft (test_ground.GroundTests.test_ground_width_range_diagnostic_preserves_exact_draft) (width='64.01')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/work89/codigo/tests/test_ground.py", line 86, in test_ground_width_range_diagnostic_preserves_exact_draft
+    self.assertEqual('W_FUERA_RANGO' in g.diagnostics(), width in ('7.99', '64.01'))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False != True
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.024s
+
+FAILED (failures=2)

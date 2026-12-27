@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "RI11-M04",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "recuperacion_retrospectiva_sin_presellado_acreditado",
+  "ids_esperados": [
+    "RI11-M04"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-M04",
+      "referencia": "Auditoría integral RI-11 y criterio original",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_M04_PROPUESTA.md",
+        "sha256": "ec9bd758f011e20a14f487cb0027a7eadafa8addbb700ad15f5e026918c9d9d9",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI11-M04"
+    }
+  ]
+}

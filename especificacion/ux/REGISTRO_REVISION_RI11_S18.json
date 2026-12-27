@@ -1,0 +1,85 @@
+{
+  "base_sha256": "b981b9ef66c58874901578ef60293eacbf8f08f4c2b05dbb664197418e2291ed",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador único de espera de resolución S1.8, historia preservada."
+    },
+    "continuidad/cierres/RI11-S18.json": {
+      "accion": "nuevo",
+      "justificacion": "Respuesta literal de ejecución S1.8."
+    },
+    "continuidad/fuentes/RI11_S18_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Mensaje literal de autorización de auditoría."
+    },
+    "continuidad/fuentes/RI11_S18_PROPUESTA_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Pregunta exacta de resolución pendiente pre-sellada."
+    },
+    "continuidad/planes/RI11-S18-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan persistido antes de preguntar, sin respuesta ni cierre."
+    },
+    "continuidad/planes/RI11-S18.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro retrospectivo de autorización, no cierre."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_S18.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de cambios y revisión de dos ejes."
+    },
+    "especificacion/ux/RI11_S1_8_DICTAMEN_FINAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen de suficiencia documental, incidente y propuesta C01."
+    },
+    "especificacion/ux/RI11_S1_8_MATRIZ_SUFICIENCIA.md": {
+      "accion": "nuevo",
+      "justificacion": "Matriz individual 135 y 33 reservas D con propietarios."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza estado S1.8 sin cerrar RI-11."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S18_AUDITORIA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Salida efectiva de revisión S1.8."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S18_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Salida efectiva PQA entrada."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S18_RED_GREEN.txt": {
+      "accion": "nuevo",
+      "justificacion": "Reproducción del fallo y resultado corregido contra S1.7 sellado."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S18_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Salida efectiva de regresión 41 pruebas, sin alteración de suite."
+    },
+    "herramientas_documentales/revisar_s17_r2.py": {
+      "accion": "nuevo",
+      "justificacion": "Corrige rechazo espurio de manifiesto, conserva revisor anterior; permite árbol congelado."
+    },
+    "herramientas_documentales/revisar_s18.py": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría reproducible P195, 135, reservas, anclas y protección, sin ejecutar producto."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión separada: 139 huellas PQA entrada y corpus/tracker/código C01 histórico bytes exactos; SPEC v1.0 idéntica a S1.6; dos apuntadores actualizados con historia, sin más ediciones existentes. Defecto de revisor S1.7 reproducido y corregido en R2; PASS revisor sobre S1.7 sellado. 41 pruebas existentes PASS. C01 plan de cierre persistido sin falsa aprobación.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión separada: criterio RI-11 original, 195 registros (22 bloques, 171 literales, 2 correcciones), partición 135, 80/156, 129/33 D, 120 pares y 227 anclas (224 literales/3 correcciones), ocho reglas, grafo 159/5/7, R8/R9 y 115 DO preservados. Dictamen candidato favorable, no cierre RI-11; propuesta RI11-S18-CIERRE sin respuesta. No inicio RI-13/implementación. Sin aceptación funcional.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "Plan C01 RI11-S18-CIERRE sin respuesta; pendiente del propietario, no defecto de integridad.",
+    "No autenticar transcripción DO; 85 explícitas/30 contextuales.",
+    "33 D, 80 obligaciones y evidencias futuras, R8/R9 conservadas; no prueba funcional.",
+    "S17 revisor R2 corrige exclusivamente control documental; perfil/suite originales preservados."
+  ]
+}

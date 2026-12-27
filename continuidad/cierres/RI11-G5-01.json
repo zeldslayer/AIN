@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "lote": "RI11-G5-01",
+  "origen": "Respuesta literal del propietario; ID de mensaje desconocido. G6-11/12 interpretados como G5-11/12 y ratificados en R2.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+    "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+    "desde": 1,
+    "hasta": 18
+  },
+  "texto_respuesta": "A. Si\nB. Si\nC. Si\nD. Necesitas que te mande imagenes para definirlo?\nG5-01 si\nG5-02. Props con  distancia simetrica\nG5-03. Solo por segmentos\nG5-04. Si\nG5-05. Si\nG5-06.  Si\nG5-07. Nop, ya definido por el juego.\nG5-08. No, Min Height no determina la profundidad de la depresión del terreno en un Canal. Su función es completamente distinta. En el editor de redes de Cities: Skylines 1, Min Height y Max Height definen los límites verticales de la red (el \"volumen\" que ocupa). Se utilizan para:\n· Detección de colisión con el agua: Cuando la propiedad Block Water está activada (como en canales, presas o muelles), el juego usa Min Height y Max Height para calcular el área vertical que bloqueará el paso del agua.\n· Prevenir la construcción de otras redes demasiado cerca: Sirven para evitar que se construyan carreteras o vías a una altura incompatible con la red actual.\nG5-09. Sí, Water Block Offset se puede editar de forma independiente a Min Height en el caso de un Canal. Son dos propiedades distintas dentro del editor de redes, cada una con una función específica.\nG5-10. No\nG6-11. Si\nG6-12. Si",
+  "resultados": [
+    {
+      "id": "RI11-G5-01/A",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G5-01/B",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "RI11-G5-01/C",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "RI11-G5-01/D",
+      "estado": "diferido",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 4,
+        "hasta": 4
+      }
+    },
+    {
+      "id": "G5-01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 5,
+        "hasta": 5
+      }
+    },
+    {
+      "id": "G5-02",
+      "estado": "correccion",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 6,
+        "hasta": 6
+      }
+    },
+    {
+      "id": "G5-03",
+      "estado": "correccion",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 7,
+        "hasta": 7
+      }
+    },
+    {
+      "id": "G5-04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 8,
+        "hasta": 8
+      }
+    },
+    {
+      "id": "G5-05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 9,
+        "hasta": 9
+      }
+    },
+    {
+      "id": "G5-06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 10,
+        "hasta": 10
+      }
+    },
+    {
+      "id": "G5-07",
+      "estado": "correccion",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 11,
+        "hasta": 11
+      }
+    },
+    {
+      "id": "G5-08",
+      "estado": "correccion",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 12,
+        "hasta": 14
+      }
+    },
+    {
+      "id": "G5-09",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 15,
+        "hasta": 15
+      }
+    },
+    {
+      "id": "G5-10",
+      "estado": "correccion",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 16,
+        "hasta": 16
+      }
+    },
+    {
+      "id": "G5-11",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 17,
+        "hasta": 17
+      }
+    },
+    {
+      "id": "G5-12",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_RESPUESTA.md",
+        "sha256": "09bbe7462449b6fb1aa4e65450311fa01a2c6274fa43c485baab5dfa7626c62c",
+        "desde": 18,
+        "hasta": 18
+      }
+    }
+  ]
+}

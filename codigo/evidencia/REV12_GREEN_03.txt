@@ -1,0 +1,9 @@
+test_dimension_vocabulary_in_edit_controls_and_zone_context (test_rev12.Rev12Tests.test_dimension_vocabulary_in_edit_controls_and_zone_context) ... ok
+test_native_dimension_names_and_exact_values_update (test_rev12.Rev12Tests.test_native_dimension_names_and_exact_values_update) ... ok
+test_physical_limits_and_selected_center_on_both_views (test_rev12.Rev12Tests.test_physical_limits_and_selected_center_on_both_views) ... This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.354s
+
+OK

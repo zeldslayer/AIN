@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI11-G7-01",
+  "origen": "mensaje literal propietario",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_G7_01_RESPUESTA.md",
+    "sha256": "e18ebf923116aded0a5053d2c98ba2b91fbcac85e854a0be7d83525ce87ceec1",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "RI11-G7-01 si",
+  "resultados": [
+    {
+      "id": "RI11-G7-01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G7_01_RESPUESTA.md",
+        "sha256": "e18ebf923116aded0a5053d2c98ba2b91fbcac85e854a0be7d83525ce87ceec1",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

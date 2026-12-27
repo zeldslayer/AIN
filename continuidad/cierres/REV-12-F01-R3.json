@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "REV-12-F01-R3",
+  "origen": "Autorización expresa de ejecución, no aceptación funcional; R3.2 con Noto Sans",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/REV-12-F01-R3_RESPUESTA.md",
+    "sha256": "5ab5d5e45814a98240db7d6133795fe45dda6fe25f6c2e49de695e2f01bddac9",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "R3.1 Sí\nR3.2 Usar Noto Sans regular, Bold y su licencia\nR3.3-R3.7 Sí",
+  "resultados": [
+    {
+      "id": "R3.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_RESPUESTA.md",
+        "sha256": "5ab5d5e45814a98240db7d6133795fe45dda6fe25f6c2e49de695e2f01bddac9",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "R3.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_RESPUESTA.md",
+        "sha256": "5ab5d5e45814a98240db7d6133795fe45dda6fe25f6c2e49de695e2f01bddac9",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "R3.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_RESPUESTA.md",
+        "sha256": "5ab5d5e45814a98240db7d6133795fe45dda6fe25f6c2e49de695e2f01bddac9",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "R3.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_RESPUESTA.md",
+        "sha256": "5ab5d5e45814a98240db7d6133795fe45dda6fe25f6c2e49de695e2f01bddac9",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "R3.5",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_RESPUESTA.md",
+        "sha256": "5ab5d5e45814a98240db7d6133795fe45dda6fe25f6c2e49de695e2f01bddac9",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "R3.6",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_RESPUESTA.md",
+        "sha256": "5ab5d5e45814a98240db7d6133795fe45dda6fe25f6c2e49de695e2f01bddac9",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "R3.7",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_RESPUESTA.md",
+        "sha256": "5ab5d5e45814a98240db7d6133795fe45dda6fe25f6c2e49de695e2f01bddac9",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}

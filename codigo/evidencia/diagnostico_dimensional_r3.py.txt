@@ -1,0 +1,26 @@
+import os
+from pathlib import Path
+from PySide6.QtWidgets import QApplication, QScrollArea
+from PySide6.QtGui import QFont, QFontInfo, QFontDatabase, QFontMetrics
+from ain.ground_gui import GroundDialog
+from ain.ground import Ground, Strip
+
+app = QApplication([])
+for name in ('Regular', 'Bold'):
+    fid = QFontDatabase.addApplicationFont(str(Path(os.environ['AIN_FONT_DIR']) / f'NotoSans-{name}.ttf'))
+    assert fid >= 0
+for style in ('Fusion', 'Windows'):
+    app.setStyle(style)
+    for px, stretch in ((56, 140), (60, 140)):
+        f = QFont('Noto Sans'); f.setPixelSize(px); f.setStretch(stretch); app.setFont(f)
+        d = GroundDialog(None, Ground('1.5', (Strip('a','A','3'),Strip('b','Bordillo de referencia','5'),Strip('c','C','1'))))
+        d.insert_width.setText('1'); d.zone.setCurrentText('PW derecho'); d.show()
+        print(style, px, stretch, QFontInfo(f).family(), 'Nombre', QFontMetrics(f).horizontalAdvance('Nombre'))
+        for w in (950, 1200, 950):
+            d.resize(w,850); app.processEvents()
+            print('request/actual/viewport/content/content-min/position/physical', w,d.width(),d.scroll.viewport().width(),d.scroll.widget().width(),d.scroll.widget().minimumWidth(),d.position.width(),d.insert_width.width())
+            l=d.scroll.widget().layout()
+            print('layout minima',[(type(l.itemAt(i).widget() or l.itemAt(i).layout()).__name__,l.itemAt(i).minimumSize().width()) for i in range(l.count())])
+            for area in d.scroll.findChildren(QScrollArea):
+                print('local scroll viewport/content/maxH/height/child-height',area.viewport().width(),area.widget().width(),area.horizontalScrollBar().maximum(),area.viewport().height(),area.widget().height())
+        d.close()

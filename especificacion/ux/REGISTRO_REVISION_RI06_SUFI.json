@@ -1,0 +1,32 @@
+{
+  "base_sha256": "b3f9eae5d6a4f35b31a58d4da9af19d921b0dfed08b6c91ba5f2726ecb9c3842",
+  "cambios": {
+    "especificacion/ux/RI06_SUFICIENCIA.md": {
+      "accion": "nuevo",
+      "justificacion": "Matriz de evidencia y disposición por proveedor, sin cambiar contratos."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad vigente."
+    },
+    "herramientas_documentales/EVIDENCIA_RI06_SUFI_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia entrada."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI06_SUFI.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "137 identidades únicas; agrupación por proveedor; contrato, límite y fuente copiados del dictamen sin alteración.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Disposición conservadora explícita, sin promover suficiencia ni alterar grafo; RI-06 abierto y sin implementación.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "implementación y RI posteriores"
+}

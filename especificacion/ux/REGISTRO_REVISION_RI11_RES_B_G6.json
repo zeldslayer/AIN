@@ -1,0 +1,39 @@
+{
+  "base_sha256": "c00bbb078a2e8e716011a2157dfd14a704b33a9c9d39f6e43da8c5b3be7b5edc",
+  "cambios": {
+    "especificacion/ux/RI11_RES_B_G6_DICTAMEN.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen individual y límites"
+    },
+    "especificacion/ux/RI11_RES_B_G6_MATRIZ.json": {
+      "accion": "nuevo",
+      "justificacion": "Matriz individual"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar apuntador conservando histórico"
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar apuntador conservando histórico"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G6_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "PQA entrada ejecutado, incluye regresión"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RES_B_G6.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff exacto, histórico conservado, 41 pruebas entrada. Sin cambios a fuentes ni registros sellados.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "CV-11 y CV-12 cotejados con criterios originales, P132 y tickets; ambas D mantenidas, sin pruebas gráficas ni nuevos criterios. RI-11 abierto.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

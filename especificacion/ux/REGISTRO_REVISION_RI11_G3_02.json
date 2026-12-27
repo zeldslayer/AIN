@@ -1,0 +1,95 @@
+{
+  "base_sha256": "592fa18f5e342a63c4fdb4922f19fda8d7785a191fb3a63921eaa98b581ae0d0",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "tickets/SPEC-001.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G3_02_CONTROL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G3_02_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "especificacion/AIN_SPEC_v1.1.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19D.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19G.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19E.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22A.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08D.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "continuidad/planes/RI11-G3-02.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "continuidad/cierres/RI11-G3-02.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "continuidad/fuentes/RI11_G3_02_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "continuidad/fuentes/RI11_G3_02_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "especificacion/ux/RI11_ESTADO_CONSOLIDADO.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "especificacion/ux/RI11_G3_02_VIGENTE.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "especificacion/ux/RI11_G3_02_RESOLUCION.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización exclusiva RI11-G3-02 A–D: registro, complemento operativo, continuidad o evidencia documental"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_G3_02.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto del diferencial y dos ejes"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "C01 conserva literal y cuatro IDs por adición; el plan independiente no fue presellado, limitación expresamente registrada. 139 huellas protegidas, 129 obligaciones y 115 casos ajenos a G3 intactos; sin cambios de código/grafo.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "10 levantamientos de planificación, cuatro D G3 mantenidas, corrección RC-079 por adición a SPEC y propietario, precisión D sin atribuir límites o efectos nativos. 22 reservas de dominio siguen abiertas; no son hallazgos de materialización.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

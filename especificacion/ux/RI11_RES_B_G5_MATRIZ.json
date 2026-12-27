@@ -1,0 +1,49 @@
+{
+  "grupo": "G5",
+  "revisadas": 4,
+  "D_mantenidas": 4,
+  "D_levantadas": 0,
+  "acumulado_D_revisadas": 22,
+  "casos": {
+    "Capacidad sin ID 07E": {
+      "owner": "AIN-07E",
+      "tipo": "D",
+      "condicion_original": "Donante Fence identificado, AI y clase, dimensiones y unidades de fuente, propiedades/efectos observados; sin extrapolar Road/Quay/Flood Wall, desconocido no cero.",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia": "Master_v2: 11 prefabs con Fence en nombre, todos DecorationWallAI/NetAI, 0 nodes/lanes. Suburban Fence (L143, index 141): HW 0,15, TotalWidth 0,3, Min/Max 0/3; Park Fence 01 (L459, 457): 0,4/0,8 y 0/3; ROJ Concrete Railway Fence (L762, 760): 0,5/1 y 0/12. Segmentos L264,1035–1036,1677: shaders Fence y Road. PropertiesC L3–7 (HW y segment length m, Min/Max colisión); 04278/04288 y 05070–05071 precisan independencia y evidencia pendiente.",
+      "limite": "Donantes, clase AI/base y dimensiones nominales raw acreditadas; no altura/espesor físico, separación de postes, continuidad funcional ni efectos por AI. Selección nominal no equivale a taxonomía completa.",
+      "evidencia_faltante": "Export versionado con definición y unidad específica por propiedad Fence, geometría real y recursos/transformaciones; medición de altura, espesor, postes y extremos, contexto de terreno y colisión; contraste de los dos perfiles de shader.",
+      "recomendacion": "Mantener editor independiente. No imponer W/PW/C vial, convertir MaxHeight en altura física, ni inferir shader obligatorio a partir de nombre."
+    },
+    "Capacidad sin ID 25B": {
+      "owner": "AIN-25B",
+      "tipo": "D",
+      "condicion_original": "P34–37/P45/P50/P118: donante Flood Wall, Land/Water Side, perfil propio y pareja gráfica nativa; fuente de representación/colisión/bloqueo agua separada, no inferir efecto por dibujo.",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia": "Flood Wall L224 (222), FloodWallAI/PlayerNetAI, HW20, TotalWidth40, PW11, Min/Max0/12, BlockWater=True, CanCollide=True. Segmento L412 y nodo L485: wall-segment Custom/Net/Road. Bloques 03599,03898,03914,03961/03967: perfil propio, offset histórico +12,5 m, referencia Basic; P118 05166 y P116 pareja gráfica.",
+      "limite": "Corroboración de valores y shader; Water Block Offset ausente en TSV, valor histórico no es prueba nueva. Land/Water Side exigida por condición existente, no orientación deducible de dibujo o nombre. 40 m nominales no equivalen a espesor. No pareja gráfica nativa identificada en fuente.",
+      "evidencia_faltante": "Donante y revisión, perfil físico acotado/orientado, captura de colisión y bloqueo de agua con Water Block Offset explícito, conversión de coordenada vertical nativa a Z interna documentada y pareja thumbnail/tooltip vinculada.",
+      "recomendacion": "No inventar espesor ni envolvente de agua ni usar MaxHeight+0,5 como fórmula general. Mantener Water Block Offset, colisión y representación como capas distintas."
+    },
+    "Capacidad sin ID 25C": {
+      "owner": "AIN-25C",
+      "tipo": "D",
+      "condicion_original": "P39–52/P118: donante Canal (Medium Canal si pertinente), perfil y extensión longitudinal, pareja nativa; fuente de agua/depresión/bloqueo y Ferry, sin inventar envolventes o permisos.",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia": "CanalAI: 6 prefabs, Canal/Canal2/Canal3 (L220–222, 218–220), Canal Wide/Wide2/Wide3 L348–350. HW24/40, nominal48/80; MinHeight −20/−35/−50 en cada familia; MaxHeight −1,1 y BuildHeight −1. Segmentos L405–410, nodos L476–483: Main/LOD RoadBridge; Medium no canal-transition, Shallow/Deep sí. Lanes L1058–1063 y casos Wide: ambas Ferry posición ±8, ancho16, sentidos Backward/Forward, StopType None. 03898,03918,03961/03967 aportan depresión, transiciones y Water Block Offset históricos.",
+      "limite": "Inventario y las dos lanes raw acreditados para las seis referencias, incluyendo segunda lane antes pendiente en Medium/Deep. No se acredita construcción, circulación efectiva, permiso universal, profundidad física o agua dinámica. Igualdad MinHeight/WaterBlockOffset histórica no se impone. Sin pareja nativa identificada.",
+      "evidencia_faltante": "Export de Water Block Offset por donante, perfil y sección/longitud física con orientación y escala, fuente de terreno/agua y transición efectiva, evidencia de operación Ferry contextual y pareja gráfica nativa.",
+      "recomendacion": "Distinguir ancho nominal, de carriles, físico y envolvente; canal-slope como nombre de recurso no prueba variante de elevación. No simular hidráulica ni inferir permisos de flags."
+    },
+    "Capacidad sin ID 25D": {
+      "owner": "AIN-25D",
+      "tipo": "D",
+      "condicion_original": "P54–56/P118: referencia Fence acreditada, dimensiones/material y apariencia, pareja nativa; si falta fuente mostrar pendiente, no fabricar datos.",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia": "Donantes Fence identificados y vinculados a segmentos/material y shaders Main/LOD. Suburban Fence L264; Park Fence L1035–1036 (recurso de extremo); ROJ L1677 con Road. 04278 y 05070/05071; P118 ratificada 05166. Inventario DOCX: 30 medios, ninguno de 109×100 ni 492×147 px; no se identifica pareja nativa atribuible a Fence.",
+      "limite": "Acreditación de inventario nominal y referencias, no material visual efectivo, forma ni apariencia real. Nombre del material y mesh no bastan. Ausencia de pareja en inventario no prueba inexistencia externa.",
+      "evidencia_faltante": "Pareja nativa thumbnail 109×100 y tooltip 492×147 con nombre/revisión, capturas y geometría acotada de paneles, postes y extremos, procedencia de material/colores; separar Main/LOD y vistas.",
+      "recomendacion": "Mantener estado pendiente donde falte evidencia; no fabricar apariencia, inferir altura por colisión ni reutilizar vistas viales."
+    }
+  }
+}

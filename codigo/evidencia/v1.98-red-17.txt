@@ -1,0 +1,16 @@
+test_coincident_selection_cycles_without_losing_surface (test_ground_view.GroundSceneTests.test_coincident_selection_cycles_without_losing_surface) ... ok
+test_exact_bounds_and_semantic_marks (test_ground_view.GroundSceneTests.test_exact_bounds_and_semantic_marks) ... ok
+test_projection_extreme_exact_coordinates (test_ground_view.GroundSceneTests.test_projection_extreme_exact_coordinates) ... ERROR
+
+======================================================================
+ERROR: test_projection_extreme_exact_coordinates (test_ground_view.GroundSceneTests.test_projection_extreme_exact_coordinates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ain98/codigo/tests/test_ground_view.py", line 23, in test_projection_extreme_exact_coordinates
+    from ain.ground_view import project_positions
+ImportError: cannot import name 'project_positions' from 'ain.ground_view' (/mnt/data/ain98/codigo/ain/ground_view.py)
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+FAILED (errors=1)

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "lote": "REV-12-VM",
+  "origen": "Cobertura expresa de criterios anteriores por 20 PASS de v1.103.3; no añade nuevos ensayos ni mapeo individual no aportado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+    "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Validación manual REV-12-F02 v1.103.4: VM-F02.01–04 PASS. Confirmo que los 20 PASS de v1.103.3 cubrieron también los 14 criterios anteriores.",
+  "resultados": [
+    {
+      "id": "VM12.01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM12.02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM12.03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM12.04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM12.05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM12.06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM12.07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM12.08",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

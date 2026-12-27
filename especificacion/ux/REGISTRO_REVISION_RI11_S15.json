@@ -1,0 +1,47 @@
+{
+  "base_sha256": "cfd687b5a1766ceb989619ddde643bf462237b618d54efed28dd2473f06970ec",
+  "cambios": {
+    "especificacion/ux/RI11_S1_5_DISPOSICION_PARCIAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro parcial S1.5, autorización o continuidad; sin cambio normativo."
+    },
+    "continuidad/fuentes/RI11_S15_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro parcial S1.5, autorización o continuidad; sin cambio normativo."
+    },
+    "continuidad/cierres/RI11-S15.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro parcial S1.5, autorización o continuidad; sin cambio normativo."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Registro parcial S1.5, autorización o continuidad; sin cambio normativo."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Registro parcial S1.5, autorización o continuidad; sin cambio normativo."
+    },
+    "continuidad/planes/RI11-S15.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro parcial S1.5, autorización o continuidad; sin cambio normativo."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S15_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro parcial S1.5, autorización o continuidad; sin cambio normativo."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_S15.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión exacta del avance parcial."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "129 IDs únicos y coincidencia exacta de ID, dueño y brecha con R9; C01 registra solo autorización.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Alcance de checkpoint parcial: no se altera autoridad ni se declara suficiencia; pendientes explícitos.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

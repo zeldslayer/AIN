@@ -1,0 +1,17 @@
+test_crossing_partition_and_invalid_draft (test_ground.GroundTests.test_crossing_partition_and_invalid_draft) ... ok
+test_edit_order_and_roundtrip (test_ground.GroundTests.test_edit_order_and_roundtrip) ... ERROR
+test_exact_asymmetric_section (test_ground.GroundTests.test_exact_asymmetric_section) ... ok
+
+======================================================================
+ERROR: test_edit_order_and_roundtrip (test_ground.GroundTests.test_edit_order_and_roundtrip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain84/codigo/tests/test_ground.py", line 19, in test_edit_order_and_roundtrip
+    edited = g.insert(1,Strip('c','separador','0.2')).move('c',0).modify('b',width='4.1').remove('a')
+             ^^^^^^^^
+AttributeError: 'Ground' object has no attribute 'insert'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+FAILED (errors=1)

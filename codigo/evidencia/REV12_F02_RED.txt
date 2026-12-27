@@ -1,0 +1,78 @@
+test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) ... 
+  test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Planta', background='#fafafa', selected=None) ... FAIL
+  test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Planta', background='#fafafa', selected='b') ... FAIL
+  test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Planta', background='#202020', selected=None) ... FAIL
+  test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Planta', background='#202020', selected='b') ... FAIL
+  test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Frontal', background='#fafafa', selected=None) ... FAIL
+  test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Frontal', background='#fafafa', selected='b') ... FAIL
+  test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Frontal', background='#202020', selected=None) ... FAIL
+  test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Frontal', background='#202020', selected='b') ... FAIL
+
+======================================================================
+FAIL: test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Planta', background='#fafafa', selected=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f02_work/codigo/tests/test_rev12_f02.py", line 54, in test_axis_label_contrast_in_both_views_and_selection_states
+    self.assertGreaterEqual(strong, 12, (bg, colors.most_common(5)))
+AssertionError: 0 not greater than or equal to 12 : ((169, 180, 189), [((169, 180, 189), 240), ((89, 101, 112), 25), ((167, 177, 187), 10), ((152, 162, 172), 7), ((167, 179, 188), 7)])
+
+======================================================================
+FAIL: test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Planta', background='#fafafa', selected='b')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f02_work/codigo/tests/test_rev12_f02.py", line 54, in test_axis_label_contrast_in_both_views_and_selection_states
+    self.assertGreaterEqual(strong, 12, (bg, colors.most_common(5)))
+AssertionError: 0 not greater than or equal to 12 : ((50, 121, 173), [((50, 121, 173), 238), ((89, 101, 112), 23), ((50, 121, 172), 12), ((51, 120, 172), 10), ((59, 116, 160), 7)])
+
+======================================================================
+FAIL: test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Planta', background='#202020', selected=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f02_work/codigo/tests/test_rev12_f02.py", line 54, in test_axis_label_contrast_in_both_views_and_selection_states
+    self.assertGreaterEqual(strong, 12, (bg, colors.most_common(5)))
+AssertionError: 0 not greater than or equal to 12 : ((169, 180, 189), [((169, 180, 189), 240), ((89, 101, 112), 25), ((167, 177, 187), 10), ((152, 162, 172), 7), ((167, 179, 188), 7)])
+
+======================================================================
+FAIL: test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Planta', background='#202020', selected='b')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f02_work/codigo/tests/test_rev12_f02.py", line 54, in test_axis_label_contrast_in_both_views_and_selection_states
+    self.assertGreaterEqual(strong, 12, (bg, colors.most_common(5)))
+AssertionError: 0 not greater than or equal to 12 : ((50, 121, 173), [((50, 121, 173), 238), ((89, 101, 112), 23), ((50, 121, 172), 12), ((51, 120, 172), 10), ((59, 116, 160), 7)])
+
+======================================================================
+FAIL: test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Frontal', background='#fafafa', selected=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f02_work/codigo/tests/test_rev12_f02.py", line 54, in test_axis_label_contrast_in_both_views_and_selection_states
+    self.assertGreaterEqual(strong, 12, (bg, colors.most_common(5)))
+AssertionError: 0 not greater than or equal to 12 : ((169, 180, 189), [((169, 180, 189), 240), ((89, 101, 112), 25), ((167, 177, 187), 10), ((152, 162, 172), 7), ((167, 179, 188), 7)])
+
+======================================================================
+FAIL: test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Frontal', background='#fafafa', selected='b')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f02_work/codigo/tests/test_rev12_f02.py", line 54, in test_axis_label_contrast_in_both_views_and_selection_states
+    self.assertGreaterEqual(strong, 12, (bg, colors.most_common(5)))
+AssertionError: 0 not greater than or equal to 12 : ((50, 121, 173), [((50, 121, 173), 238), ((89, 101, 112), 23), ((50, 121, 172), 12), ((51, 120, 172), 10), ((59, 116, 160), 7)])
+
+======================================================================
+FAIL: test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Frontal', background='#202020', selected=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f02_work/codigo/tests/test_rev12_f02.py", line 54, in test_axis_label_contrast_in_both_views_and_selection_states
+    self.assertGreaterEqual(strong, 12, (bg, colors.most_common(5)))
+AssertionError: 0 not greater than or equal to 12 : ((169, 180, 189), [((169, 180, 189), 240), ((89, 101, 112), 25), ((167, 177, 187), 10), ((152, 162, 172), 7), ((167, 179, 188), 7)])
+
+======================================================================
+FAIL: test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) (view='Frontal', background='#202020', selected='b')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f02_work/codigo/tests/test_rev12_f02.py", line 54, in test_axis_label_contrast_in_both_views_and_selection_states
+    self.assertGreaterEqual(strong, 12, (bg, colors.most_common(5)))
+AssertionError: 0 not greater than or equal to 12 : ((50, 121, 173), [((50, 121, 173), 238), ((89, 101, 112), 23), ((50, 121, 172), 12), ((51, 120, 172), 10), ((59, 116, 160), 7)])
+
+----------------------------------------------------------------------
+Ran 1 test in 0.132s
+
+FAILED (failures=8)

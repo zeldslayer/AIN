@@ -1,0 +1,569 @@
+> & $py -W always::ResourceWarning -m unittest discover -s tests -v 2>&1 |
+>>     Tee-Object -FilePath .\AIN03-v1101.1-Windows.txt
+←[31;1mtest_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok←[0m
+←[31;1mtest_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok←[0m
+←[31;1mtest_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok←[0m
+←[31;1mtest_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok←[0m
+←[31;1mtest_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok←[0m
+←[31;1mtest_evidence_revision_reopens_with_raw_and_source (test_evidence.EvidenceTests.test_evidence_revision_reopens_with_raw_and_source) ... ok←[0m
+←[31;1mtest_exact_conversion_and_non_nominal_values (test_evidence.EvidenceTests.test_exact_conversion_and_non_nominal_values) ... ok←[0m
+←[31;1mtest_nominal_and_derived_at01 (test_evidence.EvidenceTests.test_nominal_and_derived_at01) ... ok←[0m
+←[31;1mtest_catalog_ground_revision_preserves_evidence (test_ground.GroundTests.test_catalog_ground_revision_preserves_evidence) ... ok←[0m
+←[31;1mtest_complete_component_center_and_integrated_curb (test_ground.GroundTests.test_complete_component_center_and_integrated_curb) ... ok←[0m
+←[31;1mtest_contextual_positions_after_recalculation (test_ground.GroundTests.test_contextual_positions_after_recalculation) ... ok←[0m
+←[31;1mtest_crossing_partition_and_invalid_draft (test_ground.GroundTests.test_crossing_partition_and_invalid_draft) ... ok←[0m
+←[31;1mtest_edit_order_and_roundtrip (test_ground.GroundTests.test_edit_order_and_roundtrip) ... ok←[0m
+←[31;1mtest_exact_asymmetric_section (test_ground.GroundTests.test_exact_asymmetric_section) ... ok←[0m
+←[31;1mtest_ground_minimum_and_empty_draft_diagnostics (test_ground.GroundTests.test_ground_minimum_and_empty_draft_diagnostics) ... ok←[0m
+←[31;1mtest_ground_width_range_diagnostic_preserves_exact_draft (test_ground.GroundTests.test_ground_width_range_diagnostic_preserves_exact_draft) ... ok←[0m
+←[31;1mtest_insert_by_zone_preserves_physical_order (test_ground.GroundTests.test_insert_by_zone_preserves_physical_order) ... ok←[0m
+←[31;1mtest_zone_insertion_rejects_displaced_component (test_ground.GroundTests.test_zone_insertion_rejects_displaced_component) ... ok←[0m
+←[31;1mtest_coincident_selection_cycles_without_losing_surface (test_ground_view.GroundSceneTests.test_coincident_selection_cycles_without_losing_surface) ... ok←[0m
+←[31;1mtest_exact_bounds_and_semantic_marks (test_ground_view.GroundSceneTests.test_exact_bounds_and_semantic_marks) ... ok←[0m
+←[31;1mtest_projection_extreme_exact_coordinates (test_ground_view.GroundSceneTests.test_projection_extreme_exact_coordinates) ... ok←[0m
+←[31;1mtest_create_edit_reopen_using_widgets (test_gui.GuiTests.test_create_edit_reopen_using_widgets) ... QFontDatabase: Cannot find font directory E:/AIN/codigo/.venv/Lib/site-packages/PySide6/lib/fonts.←[0m
+←[31;1mNote that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1mok←[0m
+←[31;1mtest_evidence_edit_reopen_and_cancel_using_widgets (test_gui.GuiTests.test_evidence_edit_reopen_and_cancel_using_widgets) ... This plugin does not support propagateSizeHints()←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1mok←[0m
+←[31;1mtest_ground_contextual_positions_and_fixed_diagnostics (test_gui.GuiTests.test_ground_contextual_positions_and_fixed_diagnostics) ... ok←[0m
+←[31;1mtest_ground_insert_zone_from_widgets (test_gui.GuiTests.test_ground_insert_zone_from_widgets) ... ok←[0m
+←[31;1mtest_ground_inspector_and_reorder (test_gui.GuiTests.test_ground_inspector_and_reorder) ... ok←[0m
+←[31;1mtest_ground_numeric_draft_confirm_reopen (test_gui.GuiTests.test_ground_numeric_draft_confirm_reopen) ... This plugin does not support propagateSizeHints()←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1mok←[0m
+←[31;1mtest_ground_partition_inspector_and_mouse (test_gui.GuiTests.test_ground_partition_inspector_and_mouse) ... This plugin does not support propagateSizeHints()←[0m
+←[31;1mok←[0m
+←[31;1mtest_ground_scroll_and_coincident_mouse (test_gui.GuiTests.test_ground_scroll_and_coincident_mouse) ... This plugin does not support propagateSizeHints()←[0m
+←[31;1mFAIL←[0m
+←[31;1mtest_ground_views_cross_selection (test_gui.GuiTests.test_ground_views_cross_selection) ... ok←[0m
+←[31;1mtest_position_grows_and_popup_fits_full_label (test_rev10.Rev10Tests.test_position_grows_and_popup_fits_full_label) ... This plugin does not support propagateSizeHints()←[0m
+←[31;1mThis plugin does not support raise()←[0m
+←[31;1mThis plugin does not support grabbing the keyboard←[0m
+←[31;1mQFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0←[0m
+←[31;1mQFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0←[0m
+←[31;1mok←[0m
+←[31;1mtest_positions_are_explicit_and_tooltip_follows_selection (test_rev10.Rev10Tests.test_positions_are_explicit_and_tooltip_follows_selection) ... ok←[0m
+←[31;1mtest_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) ... This plugin does not support propagateSizeHints()←[0m
+←[31;1m←[0m
+←[31;1m  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windows11', points=16, width=950, label='PW izquierdo') ... FAIL←[0m
+←[31;1m  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windows11', points=16, width=950, label='PW derecho') ... FAIL←[0m
+←[31;1m  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windows11', points=24, width=950, label='PW izquierdo') ... FAIL←[0m
+←[31;1m  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windows11', points=24, width=950, label='PW derecho') ... FAIL←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1m  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windowsvista', points=24, width=950, label='PW izquierdo') ... FAIL←[0m
+←[31;1m  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windowsvista', points=24, width=950, label='PW derecho') ... FAIL←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 4 (LISTVIEW). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 3 (HEADER). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 0 (BUTTON). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 1 (COMBOBOX). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 2 (EDIT). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mOpenThemeData() failed for theme 8 (SCROLLBAR). (Controlador no vßlido.)←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1m  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=24, width=950, label='PW izquierdo') ... FAIL←[0m
+←[31;1m  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=24, width=950, label='PW derecho') ... FAIL←[0m
+←[31;1mThis plugin does not support propagateSizeHints()←[0m
+←[31;1m  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=24, width=950, label='PW izquierdo') ... FAIL←[0m
+←[31;1m  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=24, width=950, label='PW derecho') ... FAIL←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_ground_scroll_and_coincident_mouse (test_gui.GuiTests.test_ground_scroll_and_coincident_mouse)←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_gui.py", line 243, in test_ground_scroll_and_coincident_mouse←[0m
+←[31;1m    self.assertEqual(dialog.plan.selected_id, identity)←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 'b' != 'a'←[0m
+←[31;1m- b←[0m
+←[31;1m+ a←[0m
+←[31;1m←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windows11', points=16, width=950, label='PW izquierdo')←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles←[0m
+←[31;1m    self.assertGreaterEqual(←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~~~~~~~~^←[0m
+←[31;1m        safe, zone.fontMetrics().horizontalAdvance(label + '  '),←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1m        f'area={safe}, label={label!r}, arrow={arrow.width()}')←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 172 not greater than or equal to 294 : area=172, label='PW izquierdo', arrow=30←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windows11', points=16, width=950, label='PW derecho')←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles←[0m
+←[31;1m    self.assertGreaterEqual(←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~~~~~~~~^←[0m
+←[31;1m        safe, zone.fontMetrics().horizontalAdvance(label + '  '),←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1m        f'area={safe}, label={label!r}, arrow={arrow.width()}')←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 172 not greater than or equal to 252 : area=172, label='PW derecho', arrow=30←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windows11', points=24, width=950, label='PW izquierdo')←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles←[0m
+←[31;1m    self.assertGreaterEqual(←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~~~~~~~~^←[0m
+←[31;1m        safe, zone.fontMetrics().horizontalAdvance(label + '  '),←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1m        f'area={safe}, label={label!r}, arrow={arrow.width()}')←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 281 not greater than or equal to 448 : area=281, label='PW izquierdo', arrow=43←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windows11', points=24, width=950, label='PW derecho')←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles←[0m
+←[31;1m    self.assertGreaterEqual(←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~~~~~~~~^←[0m
+←[31;1m        safe, zone.fontMetrics().horizontalAdvance(label + '  '),←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1m        f'area={safe}, label={label!r}, arrow={arrow.width()}')←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 281 not greater than or equal to 384 : area=281, label='PW derecho', arrow=43←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windowsvista', points=24, width=950, label='PW izquierdo')←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles←[0m
+←[31;1m    self.assertGreaterEqual(←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~~~~~~~~^←[0m
+←[31;1m        safe, zone.fontMetrics().horizontalAdvance(label + '  '),←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1m        f'area={safe}, label={label!r}, arrow={arrow.width()}')←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 294 not greater than or equal to 448 : area=294, label='PW izquierdo', arrow=18←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='windowsvista', points=24, width=950, label='PW derecho')←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles←[0m
+←[31;1m    self.assertGreaterEqual(←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~~~~~~~~^←[0m
+←[31;1m        safe, zone.fontMetrics().horizontalAdvance(label + '  '),←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1m        f'area={safe}, label={label!r}, arrow={arrow.width()}')←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 294 not greater than or equal to 384 : area=294, label='PW derecho', arrow=18←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=24, width=950, label='PW izquierdo')←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles←[0m
+←[31;1m    self.assertGreaterEqual(←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~~~~~~~~^←[0m
+←[31;1m        safe, zone.fontMetrics().horizontalAdvance(label + '  '),←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1m        f'area={safe}, label={label!r}, arrow={arrow.width()}')←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 294 not greater than or equal to 448 : area=294, label='PW izquierdo', arrow=16←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=24, width=950, label='PW derecho')←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles←[0m
+←[31;1m    self.assertGreaterEqual(←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~~~~~~~~^←[0m
+←[31;1m        safe, zone.fontMetrics().horizontalAdvance(label + '  '),←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1m        f'area={safe}, label={label!r}, arrow={arrow.width()}')←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 294 not greater than or equal to 384 : area=294, label='PW derecho', arrow=16←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=24, width=950, label='PW izquierdo')←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles←[0m
+←[31;1m    self.assertGreaterEqual(←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~~~~~~~~^←[0m
+←[31;1m        safe, zone.fontMetrics().horizontalAdvance(label + '  '),←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1m        f'area={safe}, label={label!r}, arrow={arrow.width()}')←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 294 not greater than or equal to 448 : area=294, label='PW izquierdo', arrow=19←[0m
+←[31;1m←[0m
+←[31;1m======================================================================←[0m
+←[31;1mFAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=24, width=950, label='PW derecho')←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mTraceback (most recent call last):←[0m
+←[31;1m  File "E:\AIN\codigo\tests\test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles←[0m
+←[31;1m    self.assertGreaterEqual(←[0m
+←[31;1m    ~~~~~~~~~~~~~~~~~~~~~~~^←[0m
+←[31;1m        safe, zone.fontMetrics().horizontalAdvance(label + '  '),←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1m        f'area={safe}, label={label!r}, arrow={arrow.width()}')←[0m
+←[31;1m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^←[0m
+←[31;1mAssertionError: 294 not greater than or equal to 384 : area=294, label='PW derecho', arrow=19←[0m
+←[31;1m←[0m
+←[31;1m----------------------------------------------------------------------←[0m
+←[31;1mRan 33 tests in 1.346s←[0m
+←[31;1m←[0m
+←[31;1mFAILED (failures=11)←[0m

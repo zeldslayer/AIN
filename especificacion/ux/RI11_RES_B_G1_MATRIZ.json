@@ -1,0 +1,49 @@
+{
+  "grupo": "G1",
+  "revisadas": 4,
+  "D_levantadas": 0,
+  "D_mantenidas": 4,
+  "acumulado_D_revisadas": 18,
+  "casos": {
+    "RC-062": {
+      "owner": "AIN-S02",
+      "tipo": "D",
+      "condicion_original": "Donante/prefab, Map Theme identificado y superficie, configuración comparable con/sin tema, resultado observado; dependencia solo si acreditada, no equiparar disponibilidad con efecto.",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia": "Fuente original bloque 02502, 02576 (líneas 4178, 4285; anclas por bloque), 02529 y P10: máscaras _r/_p y acabado contextual; paleta técnica neutral. Master_v2 líneas 3,5,7,8 con Basic Road, Gravel Road, Highway y Highway Elevated; segmentos líneas 3–5,9,13–14 identifican shader.",
+      "limite": "Conocimiento práctico de dependencia general aportado por propietario, no evidencia de dependencia específica de donante/tema. No hay ID de tema ni comparativa de resultado.",
+      "evidencia_faltante": "Dos configuraciones comparables del mismo prefab y shader, con Map Theme identificado, mapa _r/_p, estado de dependencia y resultado observado; incluir caso sin evidencia.",
+      "recomendacion": "No etiquetar dependencia obligatoria o efecto por mera disponibilidad de flags; representar acabado como aproximación."
+    },
+    "RC-066": {
+      "owner": "AIN-S04",
+      "tipo": "D",
+      "condicion_original": "Par de superficies y combinación concreta, regla/fuente nativa, entorno y resultado compatible/incompatible; caso no probado permanece hipótesis, no lista universal.",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia": "Bloque 02576 P02: selector exclusivo según experiencia de Asset Editor; 02926 P35: configuración por nivel. Master_v2: 17 de 761 registros tienen dos flags True (12 Gravel+Ruining, 5 Pavement+Ruining); ninguno en AIType exactos RoadAI/RoadBridgeAI/RoadTunnelAI (477 filas). Ejemplos Dam línea 147, Flood Wall 224, Amusement Park Path 01 465, Propless 470.",
+      "limite": "Tensión de alcance: exclusividad del selector no equivale a exclusividad universal de datos raw. Dos flags True no acreditan efectos simultáneos ni que la UI los permita editar. No contradicción funcional demostrada.",
+      "evidencia_faltante": "Comprobar por AI/level, build y shader la regla y efecto de par concreto; documentar interfaz, mapas y resultado de ambos flags; distinguir importado raw, edición y diagnóstico.",
+      "recomendacion": "Conservar selector y restricciones ratificadas dentro de alcance, sin extrapolar a todas las Networks ni corregir raw. P092 impide bloquear por hipótesis."
+    },
+    "RC-076": {
+      "owner": "AIN-S04",
+      "tipo": "D",
+      "condicion_original": "Mismas geometrías coincidentes, dos superficies con función y regla identificadas, evidencia del efecto funcional; coincidencia sola no prueba incompatibilidad ni autoriza autocorrección.",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia": "Transcripción bloques 02745–02746: SHD-13 propuesta advertencia de coincidencia y límite de sección transversal; P105 ratificado distingue geometrías. Segmentos 1042 y 1046: mismo nombre de mesh AmusementParkPath01Segment y shader Custom/Net/Road, con flags distintos (master líneas 465,470).",
+      "limite": "Mismo nombre de mesh no acredita identidad geométrica ni regiones coincidentes; flags del prefab no prueban solapamiento ni incompatibilidad funcional. No hay máscaras ni geometría detallada ni prueba funcional.",
+      "evidencia_faltante": "Comparar misma geometría y posición de dos superficies, máscaras y función identificadas, descartar coincidencia nominal, justificar regla por efecto observado.",
+      "recomendacion": "No atribuir z-fighting, colisión física o daño funcional; advertencia condicionada sin autocorrección."
+    },
+    "RC-061": {
+      "owner": "AIN-08D",
+      "tipo": "D",
+      "condicion_original": "Propiedad de superficie, valor raw, AI/elevación, captura o fuente y efecto observado; acreditar campo separadamente del comportamiento; desconocido explícito.",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia": "PropertiesC.txt líneas 13–20 describe Surface Level, Create Pavement/Gravel/Ruining y terreno; 02576 y 02926 aportan contexto del propietario. Master_v2 compara Basic Road (línea 3), Elevated (15), Bridge (9), Slope (36), Tunnel (35), Highway (7,8,16,45,46); segmentos 3,14,15,24,69–71.",
+      "limite": "Acreditación de nombres/valores raw y asociación con AI/variante; p.ej. RoadAI Highway Gravel=True, Elevated Pavement=True/LowerTerrain=True, Tunnel ambos False. Efecto final, aplicabilidad y presencia de control editable no demostrados.",
+      "evidencia_faltante": "Para propiedad concreta obtener captura/tooltip, build, contexto AI, level y shader, valor raw y variación de resultado; separar evidencia de disponibilidad, aplicabilidad y efecto.",
+      "recomendacion": "No inferir superficie visible, efecto de terreno, regla de colisión ni default por flag o nombre; mantener desconocido según P097."
+    }
+  }
+}

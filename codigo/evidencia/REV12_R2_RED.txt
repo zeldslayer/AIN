@@ -1,0 +1,68 @@
+test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+
+  test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Fusion', pixels=24, stretch=180) ... FAIL
+This plugin does not support propagateSizeHints()
+  test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Fusion', pixels=44, stretch=100) ... FAIL
+This plugin does not support propagateSizeHints()
+  test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Fusion', pixels=48, stretch=100) ... FAIL
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+  test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Windows', pixels=24, stretch=180) ... FAIL
+This plugin does not support propagateSizeHints()
+  test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Windows', pixels=44, stretch=100) ... FAIL
+This plugin does not support propagateSizeHints()
+  test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Windows', pixels=48, stretch=100) ... FAIL
+
+======================================================================
+FAIL: test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Fusion', pixels=24, stretch=180)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r2_work/codigo/tests/test_rev12_f01_r2.py", line 44, in test_large_metrics_keep_position_elastic_and_operation_labels_intact
+    self.assertGreater(sizes[1][0], sizes[0][0], str(sizes))
+AssertionError: 589 not greater than 589 : [(589, 274), (589, 274), (589, 274)]
+
+======================================================================
+FAIL: test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Fusion', pixels=44, stretch=100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r2_work/codigo/tests/test_rev12_f01_r2.py", line 44, in test_large_metrics_keep_position_elastic_and_operation_labels_intact
+    self.assertGreater(sizes[1][0], sizes[0][0], str(sizes))
+AssertionError: 600 not greater than 600 : [(600, 279), (600, 279), (600, 279)]
+
+======================================================================
+FAIL: test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Fusion', pixels=48, stretch=100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r2_work/codigo/tests/test_rev12_f01_r2.py", line 44, in test_large_metrics_keep_position_elastic_and_operation_labels_intact
+    self.assertGreater(sizes[1][0], sizes[0][0], str(sizes))
+AssertionError: 651 not greater than 651 : [(651, 302), (651, 302), (651, 302)]
+
+======================================================================
+FAIL: test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Windows', pixels=24, stretch=180)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r2_work/codigo/tests/test_rev12_f01_r2.py", line 44, in test_large_metrics_keep_position_elastic_and_operation_labels_intact
+    self.assertGreater(sizes[1][0], sizes[0][0], str(sizes))
+AssertionError: 584 not greater than 584 : [(584, 274), (584, 274), (584, 274)]
+
+======================================================================
+FAIL: test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Windows', pixels=44, stretch=100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r2_work/codigo/tests/test_rev12_f01_r2.py", line 44, in test_large_metrics_keep_position_elastic_and_operation_labels_intact
+    self.assertGreater(sizes[1][0], sizes[0][0], str(sizes))
+AssertionError: 595 not greater than 595 : [(595, 279), (595, 279), (595, 279)]
+
+======================================================================
+FAIL: test_large_metrics_keep_position_elastic_and_operation_labels_intact (test_rev12_f01_r2.Rev12F01R2Tests.test_large_metrics_keep_position_elastic_and_operation_labels_intact) (style='Windows', pixels=48, stretch=100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r2_work/codigo/tests/test_rev12_f01_r2.py", line 44, in test_large_metrics_keep_position_elastic_and_operation_labels_intact
+    self.assertGreater(sizes[1][0], sizes[0][0], str(sizes))
+AssertionError: 646 not greater than 646 : [(646, 302), (646, 302), (646, 302)]
+
+----------------------------------------------------------------------
+Ran 1 test in 0.339s
+
+FAILED (failures=6)

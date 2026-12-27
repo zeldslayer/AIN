@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/adc8ac794481/s18/../s17_frozen/herramientas_documentales/revisar_s17.py", line 32, in <module>
+    check(p in allowed or p.startswith('.scratch/ain-vanilla-edition/revision_ux/issues/'),p)
+  File "/workspace/scratch/adc8ac794481/s18/../s17_frozen/herramientas_documentales/revisar_s17.py", line 10, in check
+    if not ok:raise AssertionError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: SHA256SUMS_WF_UX_08.txt
+Código salida revisor original: 1 (esperado no cero)
+ESTÁNDARES PASS: 139 huellas, SPEC v1.0, historial de tickets y metadatos, enlaces nuevos válidos, tabla original 73 exacta, cero bajas.
+ESPECIFICACIÓN PASS: 80 condiciones con pares propietario exactos (156), 129 identidades y categorías S1.1/R9, 33 D, 50 pares S16 en SPEC/tracker (incluido grafo protegido externo), 159 bloqueos, 5 integraciones, gate 7.
+Alcance: sin pruebas funcionales; revisión de traslado literal y destinos, no auditoría global S1.8.

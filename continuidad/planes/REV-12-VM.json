@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "lote": "REV-12-VM",
+  "espacio": "AIN/AIN-03/REV-12/VM",
+  "origen": "Plan prospectivo de validación manual",
+  "ids_esperados": [
+    "VM12.01",
+    "VM12.02",
+    "VM12.03",
+    "VM12.04",
+    "VM12.05",
+    "VM12.06",
+    "VM12.07",
+    "VM12.08"
+  ],
+  "decisiones": [
+    {
+      "id": "VM12.01",
+      "referencia": "REV-12 / A03.4.1-C",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM_PROPUESTA.md",
+        "sha256": "0829e707a426bbbac51dcb6174e18ae291bc42a11d27a99aea5886021a442d50",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "VM12.01"
+    },
+    {
+      "id": "VM12.02",
+      "referencia": "REV-12 / A03.4.1-C",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM_PROPUESTA.md",
+        "sha256": "0829e707a426bbbac51dcb6174e18ae291bc42a11d27a99aea5886021a442d50",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "VM12.02"
+    },
+    {
+      "id": "VM12.03",
+      "referencia": "REV-12 / A03.4.1-C",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM_PROPUESTA.md",
+        "sha256": "0829e707a426bbbac51dcb6174e18ae291bc42a11d27a99aea5886021a442d50",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "VM12.03"
+    },
+    {
+      "id": "VM12.04",
+      "referencia": "REV-12 / A03.4.1-C",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM_PROPUESTA.md",
+        "sha256": "0829e707a426bbbac51dcb6174e18ae291bc42a11d27a99aea5886021a442d50",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "VM12.04"
+    },
+    {
+      "id": "VM12.05",
+      "referencia": "REV-12 / A03.4.1-C",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM_PROPUESTA.md",
+        "sha256": "0829e707a426bbbac51dcb6174e18ae291bc42a11d27a99aea5886021a442d50",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "VM12.05"
+    },
+    {
+      "id": "VM12.06",
+      "referencia": "REV-12 / A03.4.1-C",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM_PROPUESTA.md",
+        "sha256": "0829e707a426bbbac51dcb6174e18ae291bc42a11d27a99aea5886021a442d50",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "VM12.06"
+    },
+    {
+      "id": "VM12.07",
+      "referencia": "REV-12 / A03.4.1-C",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM_PROPUESTA.md",
+        "sha256": "0829e707a426bbbac51dcb6174e18ae291bc42a11d27a99aea5886021a442d50",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "VM12.07"
+    },
+    {
+      "id": "VM12.08",
+      "referencia": "REV-12 / A03.4.1-C",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM_PROPUESTA.md",
+        "sha256": "0829e707a426bbbac51dcb6174e18ae291bc42a11d27a99aea5886021a442d50",
+        "desde": 8,
+        "hasta": 8
+      },
+      "ancla": "VM12.08"
+    }
+  ]
+}

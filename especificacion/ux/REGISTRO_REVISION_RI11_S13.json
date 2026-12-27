@@ -1,0 +1,151 @@
+{
+  "base_sha256": "3b1706c65c313ac32ff5dda3027e32f94e77aa154679bae83f0c81d5310afdeb",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S13_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21A.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-24.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12A.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S05.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-16.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-26A.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12B.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12C.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-17.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-09.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S02.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-23.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19D.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19E.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19G.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19F.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22A.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22C.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19A.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08C.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "especificacion/ux/CONTRATO_UI_UX.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "especificacion/ux/PLAN_IMPLEMENTACION.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "especificacion/ux/RI11_S1_3_CRITERIOS.md": {
+      "accion": "nuevo",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "especificacion/ux/DICCIONARIO_NATIVO.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "especificacion/ux/CONTRATO_PRODUCCION_CS1.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "especificacion/ux/CONTRATO_VISUAL.md": {
+      "accion": "modificado",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "continuidad/cierres/RI11-S13.json": {
+      "accion": "nuevo",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "continuidad/fuentes/RI11_S13_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "continuidad/planes/RI11-S13.json": {
+      "accion": "nuevo",
+      "justificacion": "S1.3: incorporación de condiciones ratificadas, evidencia o continuidad; sin cambios de alcance."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_S13.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff exacto."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "29 IDs exactos, anclajes P y contrato comprobados; referencias por Scope existente; archivos de tickets preservados por prefijo; C01 literal.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Condiciones contrastadas individualmente con P, DO cuando existe y ámbitos candidatos existentes; sin nuevos IDs, gates, propietarios ni ejecución. S1.4–S1.8 pendientes.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

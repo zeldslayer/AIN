@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "lote": "RI11-G5-01-R2",
+  "origen": "Respuesta literal del propietario; ID de mensaje desconocido. G6-11/12 interpretados como G5-11/12 y ratificados en R2.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_G5_01_R2_RESPUESTA.md",
+    "sha256": "26188cc39c445f732b2933ca888cdb6bf2ba3b49078d31e570690c9e39a54a29",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "apruebo conjuntamente A-R2, B-R2, C-R2 y D-R2.",
+  "resultados": [
+    {
+      "id": "RI11-G5-01/A-R2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_R2_RESPUESTA.md",
+        "sha256": "26188cc39c445f732b2933ca888cdb6bf2ba3b49078d31e570690c9e39a54a29",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G5-01/B-R2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_R2_RESPUESTA.md",
+        "sha256": "26188cc39c445f732b2933ca888cdb6bf2ba3b49078d31e570690c9e39a54a29",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G5-01/C-R2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_R2_RESPUESTA.md",
+        "sha256": "26188cc39c445f732b2933ca888cdb6bf2ba3b49078d31e570690c9e39a54a29",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G5-01/D-R2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_R2_RESPUESTA.md",
+        "sha256": "26188cc39c445f732b2933ca888cdb6bf2ba3b49078d31e570690c9e39a54a29",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

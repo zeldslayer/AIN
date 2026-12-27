@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "RI14-CIERRE",
+  "espacio": "AIN/WF-UX-08/RI-14",
+  "origen": "propuesta_pre_sellada_antes_de_preguntar",
+  "ids_esperados": [
+    "RI14-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "RI14-CIERRE",
+      "referencia": "P191/P194 y criterio original RI-14",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI14_CIERRE_PROPUESTA.md",
+        "sha256": "2e20919a60af53b4f934bcca7f11d212092aed86bc314c0637c5172392b46623",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI14-CIERRE"
+    }
+  ]
+}

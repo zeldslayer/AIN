@@ -1,0 +1,216 @@
+counts {'metadata': 15, 'prefabs': 771, 'associations': 12261, 'materials': 5233, 'meshes': 1707, 'properties': 62796, 'vertices': 821462, 'part_fields': 71850, 'issues': 3} total 976098
+native vs lod 16 {'node': 12, 'segment': 4} alias shader 0
+role                                  LOD                  Main_alias                 Main_native
+part_key                                                                                         
+286:node:0                Custom/Net/Road       Custom/Net/RoadBridge       Custom/Net/RoadBridge
+287:node:0                Custom/Net/Road       Custom/Net/RoadBridge       Custom/Net/RoadBridge
+290:node:11        Custom/Net/Electricity      Custom/Net/TrainBridge      Custom/Net/TrainBridge
+291:node:11        Custom/Net/Electricity      Custom/Net/TrainBridge      Custom/Net/TrainBridge
+292:node:11        Custom/Net/Electricity      Custom/Net/TrainBridge      Custom/Net/TrainBridge
+293:node:12        Custom/Net/Electricity      Custom/Net/TrainBridge      Custom/Net/TrainBridge
+689:node:0          Custom/Net/RoadBridge  Custom/Net/EventRoadBridge  Custom/Net/EventRoadBridge
+690:node:0          Custom/Net/RoadBridge  Custom/Net/EventRoadBridge  Custom/Net/EventRoadBridge
+692:node:0          Custom/Net/RoadBridge  Custom/Net/EventRoadBridge  Custom/Net/EventRoadBridge
+693:node:0          Custom/Net/RoadBridge  Custom/Net/EventRoadBridge  Custom/Net/EventRoadBridge
+694:segment:1  Custom/Net/EventRoadBridge       Custom/Net/RoadBridge       Custom/Net/RoadBridge
+702:segment:0       Custom/Net/RoadBridge  Custom/Net/EventRoadBridge  Custom/Net/EventRoadBridge
+704:segment:0       Custom/Net/RoadBridge  Custom/Net/EventRoadBridge  Custom/Net/EventRoadBridge
+705:segment:0       Custom/Net/RoadBridge  Custom/Net/EventRoadBridge  Custom/Net/EventRoadBridge
+711:node:3                Custom/Net/Road       Custom/Net/RoadBridge       Custom/Net/RoadBridge
+713:node:3                Custom/Net/Road       Custom/Net/RoadBridge       Custom/Net/RoadBridge
+mesh_id native alias different 0
+material_id native alias different 4087
+property states by shader
+ shader_name                 property          state            
+Custom/Net/Building         _ACIMap           not_exposed            56
+                            _APRMap           effective_texture      56
+                            _ARPMap           not_exposed            56
+                            _AlphaMap         not_exposed            56
+                            _BumpMap          not_exposed            56
+                            _Color            effective              56
+                            _ColorMap         not_exposed            56
+                            _IlluminationMap  not_exposed            56
+                            _MainTex          effective_texture      56
+                            _SpecGlossMap     not_exposed            56
+                            _XYCAMap          not_exposed            56
+                            _XYSMap           effective_texture      56
+Custom/Net/Electricity      _ACIMap           not_exposed           540
+                            _APRMap           not_exposed           540
+                            _ARPMap           not_exposed           540
+                            _AlphaMap         not_exposed           540
+                            _BumpMap          not_exposed           540
+                            _Color            effective             540
+                            _ColorMap         not_exposed           540
+                            _IlluminationMap  not_exposed           540
+                            _MainTex          effective_null        540
+                            _SpecGlossMap     not_exposed           540
+                            _XYCAMap          not_exposed           540
+                            _XYSMap           not_exposed           540
+Custom/Net/EventRoad        _ACIMap           not_exposed            37
+                            _APRMap           effective_texture      37
+                            _ARPMap           not_exposed            37
+                            _AlphaMap         not_exposed            37
+                            _BumpMap          not_exposed            37
+                            _Color            effective              37
+                            _ColorMap         not_exposed            37
+                            _IlluminationMap  not_exposed            37
+                            _MainTex          effective_texture      37
+                            _SpecGlossMap     not_exposed            37
+                            _XYCAMap          not_exposed            37
+                            _XYSMap           effective_null         30
+                                              effective_texture       7
+Custom/Net/EventRoadBridge  _ACIMap           not_exposed            35
+                            _APRMap           effective_texture      35
+                            _ARPMap           not_exposed            35
+                            _AlphaMap         not_exposed            35
+                            _BumpMap          not_exposed            35
+                            _Color            effective              35
+                            _ColorMap         not_exposed            35
+                            _IlluminationMap  not_exposed            35
+                            _MainTex          effective_texture      35
+                            _SpecGlossMap     not_exposed            35
+                            _XYCAMap          not_exposed            35
+                            _XYSMap           effective_null         29
+                                              effective_texture       6
+Custom/Net/Fence            _ACIMap           not_exposed            40
+                            _APRMap           effective_texture      40
+                            _ARPMap           not_exposed            40
+                            _AlphaMap         not_exposed            40
+                            _BumpMap          not_exposed            40
+                            _Color            effective              40
+                            _ColorMap         not_exposed            40
+                            _IlluminationMap  not_exposed            40
+                            _MainTex          effective_texture      40
+                            _SpecGlossMap     not_exposed            40
+                            _XYCAMap          not_exposed            40
+                            _XYSMap           effective_texture      40
+Custom/Net/Marker           _ACIMap           not_exposed            30
+                            _APRMap           not_exposed            30
+                            _ARPMap           not_exposed            30
+                            _AlphaMap         not_exposed            30
+                            _BumpMap          not_exposed            30
+                            _Color            effective              30
+                            _ColorMap         not_exposed            30
+                            _IlluminationMap  not_exposed            30
+                            _MainTex          effective_null         30
+                            _SpecGlossMap     not_exposed            30
+                            _XYCAMap          not_exposed            30
+                            _XYSMap           not_exposed            30
+Custom/Net/Metro            _ACIMap           not_exposed           357
+                            _APRMap           not_exposed           357
+                            _ARPMap           not_exposed           357
+                            _AlphaMap         not_exposed           357
+                            _BumpMap          not_exposed           357
+                            _Color            effective             357
+                            _ColorMap         not_exposed           357
+                            _IlluminationMap  not_exposed           357
+                            _MainTex          effective_null        357
+                            _SpecGlossMap     not_exposed           357
+                            _XYCAMap          not_exposed           357
+                            _XYSMap           not_exposed           357
+Custom/Net/Road             _ACIMap           not_exposed          1577
+                            _APRMap           effective_texture    1577
+                            _ARPMap           not_exposed          1577
+                            _AlphaMap         not_exposed          1577
+                            _BumpMap          not_exposed          1577
+                            _Color            effective            1577
+                            _ColorMap         not_exposed          1577
+                            _IlluminationMap  not_exposed          1577
+                            _MainTex          effective_texture    1577
+                            _SpecGlossMap     not_exposed          1577
+                            _XYCAMap          not_exposed          1577
+                            _XYSMap           effective_null        725
+                                              effective_texture     852
+Custom/Net/RoadBridge       _ACIMap           not_exposed          2033
+                            _APRMap           effective_null         24
+                                              effective_texture    2009
+                            _ARPMap           not_exposed          2033
+                            _AlphaMap         not_exposed          2033
+                            _BumpMap          not_exposed          2033
+                            _Color            effective            2033
+                            _ColorMap         not_exposed          2033
+                            _IlluminationMap  not_exposed          2033
+                            _MainTex          effective_texture    2033
+                            _SpecGlossMap     not_exposed          2033
+                            _XYCAMap          not_exposed          2033
+                            _XYSMap           effective_null        556
+                                              effective_texture    1477
+Custom/Net/TrainBridge      _ACIMap           not_exposed           524
+                            _APRMap           effective_texture     524
+                            _ARPMap           not_exposed           524
+                            _AlphaMap         not_exposed           524
+                            _BumpMap          not_exposed           524
+                            _Color            effective             524
+                            _ColorMap         not_exposed           524
+                            _IlluminationMap  not_exposed           524
+                            _MainTex          effective_texture     524
+                            _SpecGlossMap     not_exposed           524
+                            _XYCAMap          not_exposed           524
+                            _XYSMap           effective_null          3
+                                              effective_texture     521
+Custom/Net/Water            _ACIMap           not_exposed             4
+                            _APRMap           not_exposed             4
+                            _ARPMap           not_exposed             4
+                            _AlphaMap         not_exposed             4
+                            _BumpMap          not_exposed             4
+                            _Color            effective               4
+                            _ColorMap         not_exposed             4
+                            _IlluminationMap  not_exposed             4
+                            _MainTex          effective_null          4
+                            _SpecGlossMap     not_exposed             4
+                            _XYCAMap          not_exposed             4
+                            _XYSMap           not_exposed             4
+dimensions Main_native 8665 max 2048 2048 over 0 rectangular 4391 unique textures over 0
+Empty DataFrame
+Columns: [prefab_name, shader_name, property, width, height]
+Index: []
+dimensions LOD 9813 max 256 256 over 0 rectangular 153 unique textures over 0
+Empty DataFrame
+Columns: [prefab_name, shader_name, property, width, height]
+Index: []
+wire assoc 1522 mesh count 76 examples      part_key        role mesh_id        name_y material_id                      name_x            shader_name
+273:segment:1 Main_native  150166  TramWire2x2w      -40608  tram-wire-2x2w_LOD-No Name Custom/Net/Electricity
+273:segment:1  Main_alias  150166  TramWire2x2w      149132  tram-wire-2x2w_LOD-No Name Custom/Net/Electricity
+273:segment:1         LOD  150166  TramWire2x2w      149132  tram-wire-2x2w_LOD-No Name Custom/Net/Electricity
+   273:node:1 Main_native  150402  TramWire2x1w      -40614  tram-wire-2x1w_LOD-No Name Custom/Net/Electricity
+   273:node:1  Main_alias  150402  TramWire2x1w      149124  tram-wire-2x1w_LOD-No Name Custom/Net/Electricity
+   273:node:1         LOD  150402  TramWire2x1w      149124  tram-wire-2x1w_LOD-No Name Custom/Net/Electricity
+   273:node:2 Main_native  150530 TramWire2x1wn      -40616 tram-wire-2x1wn_LOD-No Name Custom/Net/Electricity
+   273:node:2  Main_alias  150530 TramWire2x1wn      149126 tram-wire-2x1wn_LOD-No Name Custom/Net/Electricity
+   273:node:2         LOD  150530 TramWire2x1wn      149126 tram-wire-2x1wn_LOD-No Name Custom/Net/Electricity
+276:segment:3 Main_native  150166  TramWire2x2w      -40658  tram-wire-2x2w_LOD-No Name Custom/Net/Electricity
+276:segment:3  Main_alias  150166  TramWire2x2w      149132  tram-wire-2x2w_LOD-No Name Custom/Net/Electricity
+276:segment:3         LOD  150166  TramWire2x2w      149132  tram-wire-2x2w_LOD-No Name Custom/Net/Electricity
+   276:node:3 Main_native  150402  TramWire2x1w      -40666  tram-wire-2x1w_LOD-No Name Custom/Net/Electricity
+   276:node:3  Main_alias  150402  TramWire2x1w      149124  tram-wire-2x1w_LOD-No Name Custom/Net/Electricity
+   276:node:3         LOD  150402  TramWire2x1w      149124  tram-wire-2x1w_LOD-No Name Custom/Net/Electricity
+   276:node:4 Main_native  150530 TramWire2x1wn      -40668 tram-wire-2x1wn_LOD-No Name Custom/Net/Electricity
+   276:node:4  Main_alias  150530 TramWire2x1wn      149126 tram-wire-2x1wn_LOD-No Name Custom/Net/Electricity
+   276:node:4         LOD  150530 TramWire2x1wn      149126 tram-wire-2x1wn_LOD-No Name Custom/Net/Electricity
+wire mesh 150166 12 {'x': (np.float64(-3.100002), np.float64(3.100002)), 'y': (np.float64(3.549999), np.float64(5.550001)), 'z': (np.float64(-32.0), np.float64(32.0)), 'u': (np.float64(-0.01), np.float64(0.01)), 'v': (np.float64(-1.0), np.float64(1.0)), 'r8': (np.float64(0.0), np.float64(0.0)), 'g8': (np.float64(0.0), np.float64(0.0)), 'b8': (np.float64(0.0), np.float64(0.0)), 'a8': (np.float64(255.0), np.float64(255.0))}
+wire mesh 150402 8 {'x': (np.float64(-3.1), np.float64(3.1)), 'y': (np.float64(3.55), np.float64(5.55)), 'z': (np.float64(-32.0), np.float64(32.0)), 'u': (np.float64(-0.01), np.float64(0.01)), 'v': (np.float64(-1.0), np.float64(1.0)), 'r8': (np.float64(0.0), np.float64(0.0)), 'g8': (np.float64(0.0), np.float64(0.0)), 'b8': (np.float64(0.0), np.float64(0.0)), 'a8': (np.float64(255.0), np.float64(255.0))}
+wire mesh 150530 8 {'x': (np.float64(-3.1), np.float64(3.1)), 'y': (np.float64(3.55), np.float64(5.55)), 'z': (np.float64(-32.0), np.float64(32.0)), 'u': (np.float64(-0.01), np.float64(0.01)), 'v': (np.float64(-1.0), np.float64(1.0)), 'r8': (np.float64(0.0), np.float64(0.0)), 'g8': (np.float64(0.0), np.float64(0.0)), 'b8': (np.float64(0.0), np.float64(64.0)), 'a8': (np.float64(255.0), np.float64(255.0))}
+MAGENTA 322691
+PILOT      part_key            shader_name material_id mesh_id
+  0:segment:0        Custom/Net/Road      -37250  109046
+  0:segment:1        Custom/Net/Road      -37252  112058
+  0:segment:2        Custom/Net/Road      -37254  111800
+     0:node:0        Custom/Net/Road      -37256  109046
+273:segment:0        Custom/Net/Road      -40606  150214
+273:segment:1 Custom/Net/Electricity      -40608  150166
+273:segment:2 Custom/Net/TrainBridge      -40610  150116
+   273:node:0        Custom/Net/Road      -40612  150500
+   273:node:1 Custom/Net/Electricity      -40614  150402
+   273:node:2 Custom/Net/Electricity      -40616  150530
+   273:node:3 Custom/Net/TrainBridge      -40618  150116
+   273:node:4 Custom/Net/TrainBridge      -40620  150270
+276:segment:0  Custom/Net/RoadBridge      -40652  150356
+276:segment:1  Custom/Net/RoadBridge      -40654  111482
+276:segment:2 Custom/Net/TrainBridge      -40656  150116
+276:segment:3 Custom/Net/Electricity      -40658  150166
+   276:node:0  Custom/Net/RoadBridge      -40660  150528
+   276:node:1 Custom/Net/TrainBridge      -40662  150116
+   276:node:2 Custom/Net/TrainBridge      -40664  150270
+   276:node:3 Custom/Net/Electricity      -40666  150402
+   276:node:4 Custom/Net/Electricity      -40668  150530
+sha256 {'issues(1).tsv': 'f600f74359d178440017a968958964840670b85cba9008dbcf77ce670a4ce361', 'meshes(1).tsv': 'e0f4d02a43513b88715c64e89b58a8cc9cbf1a87d11e19f4bd4d0f6c4b1aa2b4', 'G3_Extractor_ModTools_R5(1).cs': 'e82b8ef5a5daee6345439100dff6b7eb028fc93deed252d8dc8bc2c6b825668e', 'vertices(1).tsv': '5f6fd8cfd4de7d43a6ce91a51573706f382d7e95b775d94a697174a5ccdf3dc6', 'associations(1).tsv': 'be165f3024c094a78887ec1893600f5978cf79d051212c250b729068c07a7c51', 'materials(1).tsv': 'beaaabef666a570a06f7f9d5b47d32e29fb2ee35adc2a09f38727726b6e077f7', 'properties(1).tsv': '000bed1e3f8208e6eb75f9ab96413c288073eb927cf1dabae250d6780d00614a', 'prefabs(1).tsv': '490bd2b2cb8e1c9749f34e9132cd1a61ca23780f2879108c7204202bae5b2056', 'metadata(1).tsv': '41ce039039adeae1b0154f58f1e845b1a31e54e7d460f07c73bf74d8cfd57ec6', 'part_fields(1).tsv': '54aa803ab98830333639a4e809b537e4a95decdc7ee9cf5e8195a2413cf9b2ec'}

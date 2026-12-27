@@ -1,0 +1,58 @@
+{
+  "base_sha256": "d972f55852c3b782d86ac0f15cca57ee91d57cecbdb4f27df35ceef70cb992f9",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar la entrada vigente a E, 95/95 y pendientes sin habilitar fase posterior; conservar rutas canónicas y estados protegidos."
+    },
+    "especificacion/ux/R4_5E_CONTRASTE_LITERAL.md": {
+      "accion": "nuevo",
+      "justificacion": "21 contrastes individuales, fuentes originales y ratificaciones, alcance y límites de candidatos."
+    },
+    "herramientas_documentales/EVIDENCIA_R4_5E_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Salida íntegra PQA-01 de entrada sobre base intacta; 31 pruebas."
+    },
+    "herramientas_documentales/EVIDENCIA_R4_5E_COBERTURA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Comprobación puntual exacta de 21 IDs, propietarios, anclajes, bloques y 95/95 disjuntos; comparación byte a byte de archivos previos."
+    },
+    "herramientas_documentales/EVIDENCIA_R4_5E_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Regresión del perfil existente previa al sellado, 31/31 sin omisiones."
+    },
+    "especificacion/ux/REGISTRO_REVISION_R4_5E.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de ambos ejes y diff de base fija; manifiesto excluido del diff por definición PQA-01."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Primera pasada sobre el diff ZIP D→E: cotejados todos los archivos previos byte a byte salvo entrada/manifiesto, revisión de las 21 filas y sus anclas exactas, propietario y orden R3-D, forma de tabla, conjunto PRE 95/95 e inexistencia de repetición A–D. Corregidos antes del sellado el recuento por tipo y seis referencias de línea desplazadas; el control puntual comprueba los anclajes resultantes. La entrada distingue vigente e histórico, evidencia de entrada/regresión y cobertura registradas, sin cambios de controles ni nuevas fronteras de prueba. Hallazgos materiales abiertos: ninguno en el diff. Autorrevisión documental en eje separado; no auditor independiente externo.",
+    "hallazgos_materiales_abiertos": [],
+    "reservas": [
+      "La comprobación puntual de bloques verifica existencia, no por sí sola sentido normativo; el segundo eje revisa contenido.",
+      "No se añade una suite ni se modifica el perfil: no hubo defecto de comportamiento de herramienta ni requisito de implementación nuevo."
+    ]
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Segunda pasada por cada fila comparó SPEC v1.0 US/AT, RC y criterios originales, transcripción de preguntas y respuestas, RAT-03/R6, R3-D y PRE. P54 protege US-015; P122 supera P102; P112/132 no fijan HEX; R6 cambia dueño histórico RC-095 a 26A sin aristas nuevas; P159 distingue preparación/recursos/verificación de seis estados SPEC; P157/05490 no exige _c/_i Networks. Casos de ensayo y layout/algoritmo/umbrales no promovidos. Rutas de integración/gates existentes preservadas sin afirmar prueba real. Ningún conflicto nuevo exige intervención del propietario; reservas técnicas y RI preexistentes permanecen abiertas. Autorrevisión en segundo eje sobre base sellada, no revisión externa.",
+    "hallazgos_materiales_abiertos": [],
+    "reservas": [
+      "No prueba CS1, render, legibilidad, Windows ni aceptación funcional.",
+      "No equivalencia integral acreditada ni cierre R4.5/WF-UX-08 por cobertura; RI-06/07/11/13 residuales.",
+      "No se autoriza promoción de casos candidatos ni ejecución R7-C1–C5."
+    ]
+  },
+  "fase_no_iniciada": "RI-06 residual y cualquier fase posterior/implementación; AIN-03 pendiente Windows v1.100 30/30 y controles manuales. WF-UX-08 abierto, SPEC candidata.",
+  "cobertura": {
+    "A": 8,
+    "B": 12,
+    "C": 32,
+    "D": 22,
+    "E": 21,
+    "total": 95,
+    "duplicados": 0
+  }
+}

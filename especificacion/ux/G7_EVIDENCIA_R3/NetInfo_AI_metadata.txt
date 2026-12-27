@@ -1,0 +1,23 @@
+﻿Exporter=AIN_WF18_AI_v1.0
+UTC=20261205_004424_049
+Application.version=1.0
+Unity.version=5.6.7f1
+NetInfo.assembly=Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+GameBuildConfirmed=PLEASE_FILL_FROM_MAIN_MENU
+Environment=PLEASE_FILL_ASSET_EDITOR_OR_GAME
+ActiveDLC=PLEASE_FILL
+ModsChangingPrefabsEconomyNoise=PLEASE_FILL_OR_NONE_KNOWN
+LoadedCount=761
+RowsWritten=761
+UniquePrefabNames=761
+DuplicatePrefabNames=0
+NullPrefabSlots=0
+NullAI=0
+FieldAbsentCells=374
+FieldReadErrors=0
+GetterAbsentCells=0
+GetterErrors=0
+NumericFormat=InvariantCulture; float/double round-trip; no conversion
+TSVEscapes=backslash doubled; tab CR LF escaped
+Errors:
+EXPORT_COMPLETE

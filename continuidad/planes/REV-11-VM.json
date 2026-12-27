@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "lote": "REV-11-VM",
+  "espacio": "AIN/AIN-03/REV-11/VM",
+  "origen": "Recuperación retrospectiva; no se acredita presellado. Validación manual v1.102; VM05 PASS funcional con observación visual F01; captura REV11_VM05.png. No equivale a validación v1.102.1.",
+  "ids_esperados": [
+    "VM01",
+    "VM02",
+    "VM03",
+    "VM04",
+    "VM05",
+    "VM06",
+    "VM07",
+    "VM08"
+  ],
+  "decisiones": [
+    {
+      "id": "VM01",
+      "referencia": "Validación manual v1.102; VM05 PASS funcional con observación visual F01; captura REV11_VM05.png. No equivale a validación v1.102.1.",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-VM_PROPUESTA.md",
+        "sha256": "06f01180e1840efa825d2064088b2804756d98230ff7bd3365ce74005d499051",
+        "desde": 1,
+        "hasta": 8
+      },
+      "ancla": "VM01"
+    },
+    {
+      "id": "VM02",
+      "referencia": "Validación manual v1.102; VM05 PASS funcional con observación visual F01; captura REV11_VM05.png. No equivale a validación v1.102.1.",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-VM_PROPUESTA.md",
+        "sha256": "06f01180e1840efa825d2064088b2804756d98230ff7bd3365ce74005d499051",
+        "desde": 1,
+        "hasta": 8
+      },
+      "ancla": "VM02"
+    },
+    {
+      "id": "VM03",
+      "referencia": "Validación manual v1.102; VM05 PASS funcional con observación visual F01; captura REV11_VM05.png. No equivale a validación v1.102.1.",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-VM_PROPUESTA.md",
+        "sha256": "06f01180e1840efa825d2064088b2804756d98230ff7bd3365ce74005d499051",
+        "desde": 1,
+        "hasta": 8
+      },
+      "ancla": "VM03"
+    },
+    {
+      "id": "VM04",
+      "referencia": "Validación manual v1.102; VM05 PASS funcional con observación visual F01; captura REV11_VM05.png. No equivale a validación v1.102.1.",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-VM_PROPUESTA.md",
+        "sha256": "06f01180e1840efa825d2064088b2804756d98230ff7bd3365ce74005d499051",
+        "desde": 1,
+        "hasta": 8
+      },
+      "ancla": "VM04"
+    },
+    {
+      "id": "VM05",
+      "referencia": "Validación manual v1.102; VM05 PASS funcional con observación visual F01; captura REV11_VM05.png. No equivale a validación v1.102.1.",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-VM_PROPUESTA.md",
+        "sha256": "06f01180e1840efa825d2064088b2804756d98230ff7bd3365ce74005d499051",
+        "desde": 1,
+        "hasta": 8
+      },
+      "ancla": "VM05"
+    },
+    {
+      "id": "VM06",
+      "referencia": "Validación manual v1.102; VM05 PASS funcional con observación visual F01; captura REV11_VM05.png. No equivale a validación v1.102.1.",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-VM_PROPUESTA.md",
+        "sha256": "06f01180e1840efa825d2064088b2804756d98230ff7bd3365ce74005d499051",
+        "desde": 1,
+        "hasta": 8
+      },
+      "ancla": "VM06"
+    },
+    {
+      "id": "VM07",
+      "referencia": "Validación manual v1.102; VM05 PASS funcional con observación visual F01; captura REV11_VM05.png. No equivale a validación v1.102.1.",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-VM_PROPUESTA.md",
+        "sha256": "06f01180e1840efa825d2064088b2804756d98230ff7bd3365ce74005d499051",
+        "desde": 1,
+        "hasta": 8
+      },
+      "ancla": "VM07"
+    },
+    {
+      "id": "VM08",
+      "referencia": "Validación manual v1.102; VM05 PASS funcional con observación visual F01; captura REV11_VM05.png. No equivale a validación v1.102.1.",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-11-VM_PROPUESTA.md",
+        "sha256": "06f01180e1840efa825d2064088b2804756d98230ff7bd3365ce74005d499051",
+        "desde": 1,
+        "hasta": 8
+      },
+      "ancla": "VM08"
+    }
+  ]
+}

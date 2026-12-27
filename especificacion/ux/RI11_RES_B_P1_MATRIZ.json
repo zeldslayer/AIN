@@ -1,0 +1,1981 @@
+[
+  {
+    "id": "RC-001",
+    "owner": "AIN-S02",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:12; AIN_WF-UX-08_R3A_Contraste_Transversal.md:12; R4_5A_CONTRASTE_LITERAL.md:7; RI11_S1_1_CONCILIACION_SEMANTICA.md:16.",
+    "Brecha": "P: equivalencia de dos propiedades no demuestra identidad por entidad+nombre ni uso por todos los consumidores.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:106 (P068); RI11_S1_2_CRITERIOS.md:265 (P087).",
+    "Disposición individual": "Consumidores y clave entidad+nombre son justamente las dos carencias; ambas condiciones incorporadas. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P068",
+        "source": "RI11_S1_2_CRITERIOS.md:106",
+        "condition": "Consultar la misma propiedad contextual desde inspector, diagnóstico, ayuda y ficha; las cuatro superficies consumen el diccionario central con la misma definición y procedencia, sin duplicar o contradecir registros.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S02": true
+        }
+      },
+      {
+        "p": "P087",
+        "source": "RI11_S1_2_CRITERIOS.md:265",
+        "condition": "Consultar propiedades homónimas de dos entidades; identificarlas por entidad y nombre nativo, conservar registros independientes, y resolver la misma entrada contextual en los consumidores.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S02": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 12,
+        "text": "| RC-001 | S02 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:12 | R4_5A_CONTRASTE_LITERAL.md:7 | P: equivalencia de dos propiedades no demuestra identidad por entidad+nombre ni uso por todos los consumidores. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 12,
+        "text": "| S02 RC-001 | P68,85,87 | P: equivalencia de dos propiedades no demuestra identidad por entidad+nombre ni uso por todos los consumidores. | Consultar misma entrada en inspector, ayuda, diagnóstico y ficha; dos nombres iguales de entidades diferentes no se fusionan. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5A_CONTRASTE_LITERAL.md",
+        "line": 7,
+        "text": "| RC-001 | P68 (04683/04715): diccionario centralizado utilizado por inspector, diagnósticos, ayudas y fichas; P87 (04997/05003): entidad y nombre. | Restituir ambos núcleos; consulta cruzada y colisión de nombres son casos observables congruentes, no requisitos de arquitectura. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 16,
+        "text": "| RC-001 | S02 | 12 | P: equivalencia de dos propiedades no demuestra identidad por entidad+nombre ni uso por todos los consumidores. | P068, P087 | Total | Consumidores y clave entidad+nombre son justamente las dos carencias; ambas condiciones incorporadas. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-025",
+    "owner": "AIN-S02",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:13; AIN_WF-UX-08_R3A_Contraste_Transversal.md:13; R4_5A_CONTRASTE_LITERAL.md:8; RI11_S1_1_CONCILIACION_SEMANTICA.md:17.",
+    "Brecha": "P: enlace a definición no demuestra separación literal/traducción/interpretación.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:244 (P085); RI11_S1_2_CRITERIOS.md:255 (P086).",
+    "Disposición individual": "Literal inglés y separación de cuatro clases cubren la carencia. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P085",
+        "source": "RI11_S1_2_CRITERIOS.md:244",
+        "condition": "Comparar descripción inglesa mostrada con fuente nativa y conservarla literalmente, incluidas grafías; traducción/interpretación separadas. Si no existe tooltip, indicarlo sin reconstruirlo; panel manual conserva nombre nativo.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S02": true,
+          "AIN-21B": true
+        }
+      },
+      {
+        "p": "P086",
+        "source": "RI11_S1_2_CRITERIOS.md:255",
+        "condition": "Consultar propiedad con descripción nativa, traducción, interpretación técnica y comportamiento observado como cuatro campos distinguibles y con evidencia correspondiente; una hipótesis o descripción no se presenta como observación; ausencia no se rellena.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S02": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 13,
+        "text": "| RC-025 | S02 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:13 | R4_5A_CONTRASTE_LITERAL.md:8 | P: enlace a definición no demuestra separación literal/traducción/interpretación. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 13,
+        "text": "| S02 RC-025 | P68,85–86 | P: enlace a definición no demuestra separación literal/traducción/interpretación. | Abrir ayuda de propiedad con tooltip inglés y traducción; distinguir ambos de observación; indicar falta de tooltip sin inventarlo. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5A_CONTRASTE_LITERAL.md",
+        "line": 8,
+        "text": "| RC-025 | P85–88 (04997/05003): literal inglés, separación descripción/traducción/interpretación/observación y distinción de ausencia de tooltip. | Caso congruente en esos aspectos; no exige traducir una descripción inexistente ni fija diseño de ayuda. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 17,
+        "text": "| RC-025 | S02 | 13 | P: enlace a definición no demuestra separación literal/traducción/interpretación. | P085, P086 | Total | Literal inglés y separación de cuatro clases cubren la carencia. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-011",
+    "owner": "AIN-S03",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:18; AIN_WF-UX-08_R3A_Contraste_Transversal.md:19; R4_5A_CONTRASTE_LITERAL.md:13; RI11_S1_1_CONCILIACION_SEMANTICA.md:22.",
+    "Brecha": "P: deshacer/rehacer valor no distingue historial persistido de edición.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:161 (P073).",
+    "Disposición individual": "Separación de historial confirmado y edición. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P073",
+        "source": "RI11_S1_2_CRITERIOS.md:161",
+        "condition": "Editar un borrador, Undo y Redo, confirmar según contrato; historial de edición y revisiones persistidas son independientes; Undo/Redo no reescribe automáticamente una revisión confirmada/publicada ni promueve un borrador.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S03": true,
+          "AIN-26A": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 18,
+        "text": "| RC-011 | S03 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:19 | R4_5A_CONTRASTE_LITERAL.md:13 | P: deshacer/rehacer valor no distingue historial persistido de edición. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 19,
+        "text": "| S03 RC-011 | P73 | P: deshacer/rehacer valor no distingue historial persistido de edición. | Editar, deshacer, rehacer y confirmar; historial confirmado permanece independiente; undo no reescribe revisión publicada. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5A_CONTRASTE_LITERAL.md",
+        "line": 13,
+        "text": "| RC-011 | P73 (04683/04715): diferenciar Undo/Redo de historial de revisiones persistidas. | Caso de edición y confirmación congruente; no define política de historial publicado ni mecanismo de almacenamiento. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 22,
+        "text": "| RC-011 | S03 | 18 | P: deshacer/rehacer valor no distingue historial persistido de edición. | P073 | Total | Separación de historial confirmado y edición. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-090",
+    "owner": "AIN-S03",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:20; AIN_WF-UX-08_R3A_Contraste_Transversal.md:21; R4_5B_CONTRASTE_LITERAL.md:11; RI11_S1_1_CONCILIACION_SEMANTICA.md:24.",
+    "Brecha": "P: preservar dirección tras reflexión física no prueba operación inversa ni diferencia de orientación nativa/mesh.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:150 (P072); RI11_S1_2_CRITERIOS.md:518 (P142).",
+    "Disposición individual": "Ambas operaciones y distinción mesh/orientación cubiertas conjuntamente. No exigir todas las operaciones en todas las familias.",
+    "checks": [
+      {
+        "p": "P072",
+        "source": "RI11_S1_2_CRITERIOS.md:150",
+        "condition": "Reflejar físicamente sin invertir función; en caso independiente invertir función sin reflejar físicamente. Mostrar estados distintos para simetría física y funcional; ninguna operación deduce reflexión mesh u orientación nativa.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S03": true,
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P142",
+        "source": "RI11_S1_2_CRITERIOS.md:518",
+        "condition": "Ejercitar por separado reflexión física, inversión funcional, reflexión de mesh y orientación nativa: una no desencadena implícitamente las demás. Registrar valores/condiciones nativas acreditadas, no inferirlas por geometría ni efecto de mesh.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S03": true,
+          "AIN-05": true,
+          "AIN-19B": true,
+          "AIN-19C": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 20,
+        "text": "| RC-090 | S03 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:21 | R4_5B_CONTRASTE_LITERAL.md:11 | P: preservar dirección tras reflexión física no prueba operación inversa ni diferencia de orientación nativa/mesh. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 21,
+        "text": "| S03 RC-090 | P72,142 | P: preservar dirección tras reflexión física no prueba operación inversa ni diferencia de orientación nativa/mesh. | Reflejar geometría y después invertir función separadamente; no inferir mesh u orientación nativa a partir de ambas. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5B_CONTRASTE_LITERAL.md",
+        "line": 11,
+        "text": "| RC-090 | T 04715 P72 y 05490 P142: cuatro operaciones conceptualmente distintas. | Reflexión sin inversión y acción funcional explícita congruentes; no inferir orientación nativa ni mesh. No exigir que todas las familias soporten las cuatro operaciones. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 24,
+        "text": "| RC-090 | S03 | 20 | P: preservar dirección tras reflexión física no prueba operación inversa ni diferencia de orientación nativa/mesh. | P072, P142 | Total | Ambas operaciones y distinción mesh/orientación cubiertas conjuntamente. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-014",
+    "owner": "AIN-S04",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:21; AIN_WF-UX-08_R3A_Contraste_Transversal.md:22; R4_5B_CONTRASTE_LITERAL.md:12; RI11_S1_1_CONCILIACION_SEMANTICA.md:25.",
+    "Brecha": "P: localizar entidad y motivo omite gravedad, revisión y alcance de bloqueo.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:192 (P076); RI11_S1_2_CRITERIOS.md:275 (P092).",
+    "Disposición individual": "Regla, gravedad, revisión y alcance más hipótesis no bloqueantes. R4.5-B: revisión/nivel universal por diagnóstico son detalles candidatos; no imponerlos. P160 rige verificación por revisión.",
+    "checks": [
+      {
+        "p": "P076",
+        "source": "RI11_S1_2_CRITERIOS.md:192",
+        "condition": "Navegar desde diagnóstico hasta entidad/regla/revisión afectada, distinguiendo gravedad y alcance exacto de bloqueo; un error impide únicamente la salida afectada y la advertencia/hipótesis sin evidencia no bloquea por sí sola.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S04": true
+        }
+      },
+      {
+        "p": "P092",
+        "source": "RI11_S1_2_CRITERIOS.md:275",
+        "condition": "Registrar hipótesis no verificada como tal; consultar diagnóstico e intentar salida: la hipótesis por sí sola no la bloquea. Impedir únicamente salidas con incumplimiento acreditado de regla aplicable, sin inventar umbrales ni validar comportamiento por presencia.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S02": true,
+          "AIN-S04": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 21,
+        "text": "| RC-014 | S04 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:22 | R4_5B_CONTRASTE_LITERAL.md:12 | P: localizar entidad y motivo omite gravedad, revisión y alcance de bloqueo. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 22,
+        "text": "| S04 RC-014 | P76,114 | P: localizar entidad y motivo omite gravedad, revisión y alcance de bloqueo. | Navegar advertencia y error desde regla y entidad; identificar nivel/revisión/salida afectada; no bloquear salida independiente. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5B_CONTRASTE_LITERAL.md",
+        "line": 12,
+        "text": "| RC-014 | T 04715 P76 y 05166 P114: navegación, gravedad, alcance de bloqueo y señales no exclusivamente cromáticas; CV10. | Entidad y motivo, gravedad y alcance respaldados. Identificador de revisión y nivel en cada diagnóstico son detalles candidatos; no imponerlos universalmente. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 25,
+        "text": "| RC-014 | S04 | 21 | P: localizar entidad y motivo omite gravedad, revisión y alcance de bloqueo. | P076, P092 | Total | Regla, gravedad, revisión y alcance más hipótesis no bloqueantes. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-004",
+    "owner": "AIN-S05",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:27; AIN_WF-UX-08_R3A_Contraste_Transversal.md:30; R4_5A_CONTRASTE_LITERAL.md:9; RI11_S1_1_CONCILIACION_SEMANTICA.md:31.",
+    "Brecha": "P: redimensionamiento no verifica ocultar/restaurar ni contexto permanente.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:73 (P065); RI11_S1_2_CRITERIOS.md:83 (P066).",
+    "Disposición individual": "Ventana y paneles con contexto, ocultar/restaurar. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P065",
+        "source": "RI11_S1_2_CRITERIOS.md:73",
+        "condition": "Desde una única ventana principal navegar Roads, Quays, Flood Walls, Canals y Fences y acceder al editor especializado correspondiente; cambiar familia no uniformiza cálculos ni obliga a abrir otra ventana principal.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S05": true
+        }
+      },
+      {
+        "p": "P066",
+        "source": "RI11_S1_2_CRITERIOS.md:83",
+        "condition": "Redimensionar, ocultar y restaurar paneles dentro del workspace; en cada transición mantener visible contexto del candidato activo y familia, sin mutar candidato ni revisión.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S05": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 27,
+        "text": "| RC-004 | S05 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:30 | R4_5A_CONTRASTE_LITERAL.md:9 | P: redimensionamiento no verifica ocultar/restaurar ni contexto permanente. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 30,
+        "text": "| S05 RC-004 | P65–67 | P: redimensionamiento no verifica ocultar/restaurar ni contexto permanente. | Ocultar, restaurar y redimensionar panel; contexto de candidato y familia permanece visible; modelo no cambia. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5A_CONTRASTE_LITERAL.md",
+        "line": 9,
+        "text": "| RC-004 | P66 (04683/04715): paneles redimensionables y ocultables, contexto permanente del candidato. | Ocultar/restaurar/redimensionar comprueba núcleo; familia siempre visible no se desprende literalmente de P66, conservar como detalle candidato. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 31,
+        "text": "| RC-004 | S05 | 27 | P: redimensionamiento no verifica ocultar/restaurar ni contexto permanente. | P065, P066 | Total | Ventana y paneles con contexto, ocultar/restaurar. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-005",
+    "owner": "AIN-S05",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:28; AIN_WF-UX-08_R3A_Contraste_Transversal.md:31; R4_5A_CONTRASTE_LITERAL.md:10; RI11_S1_1_CONCILIACION_SEMANTICA.md:32.",
+    "Brecha": "P: alternar una capa no demuestra aplicabilidad a cada familia.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:128 (P070); RI11_S1_2_CRITERIOS.md:355 (P106).",
+    "Disposición individual": "Aplicabilidad de capas y ausencia de contenido ficticio. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P070",
+        "source": "RI11_S1_2_CRITERIOS.md:128",
+        "condition": "En cada familia y contexto aplicable activar, ocultar y combinar capas configurables; las no aplicables no crean gráficos y las desconocidas no simulan datos; ninguna operación modifica datos.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S05": true,
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P106",
+        "source": "RI11_S1_2_CRITERIOS.md:355",
+        "condition": "Contrastar las 16 capas aprobadas: Physical Geometry, Functional Geometry, Mesh Geometry, Dimensions, Coordinates, Direction, Props & Trees, Markings, Terrain, Water, Collision Envelope, Water Blocking, Structures, Reference, Diagnostics, Selection. Cada una tiene aplicabilidad por familia/contexto; ausencia o desconocido no genera datos, ni activa regla técnica sin evidencia.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S05": true,
+          "AIN-22A": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 28,
+        "text": "| RC-005 | S05 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:31 | R4_5A_CONTRASTE_LITERAL.md:10 | P: alternar una capa no demuestra aplicabilidad a cada familia. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 31,
+        "text": "| S05 RC-005 | P70,106 | P: alternar una capa no demuestra aplicabilidad a cada familia. | Alternar capas aplicables en Roads y auxiliar; mostrar no aplicabilidad sin generar contenido; ninguna capa modifica datos. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5A_CONTRASTE_LITERAL.md",
+        "line": 10,
+        "text": "| RC-005 | P70 (04683/04715): capas configurables según familia y contexto; P106 (05157/05166): 16 capas según aplicabilidad. | Alternar en Roads y auxiliar es muestra, no cobertura de todas las familias. No exigir una presentación concreta de no aplicabilidad. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 32,
+        "text": "| RC-005 | S05 | 28 | P: alternar una capa no demuestra aplicabilidad a cada familia. | P070, P106 | Total | Aplicabilidad de capas y ausencia de contenido ficticio. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-008",
+    "owner": "AIN-S05",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:29; AIN_WF-UX-08_R3A_Contraste_Transversal.md:32; R4_5A_CONTRASTE_LITERAL.md:11; RI11_S1_1_CONCILIACION_SEMANTICA.md:33.",
+    "Brecha": "P: zoom+ajuste no cubre desplazamiento, indicador de escala y cuadrícula del contrato visual.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:139 (P071); RI11_S1_2_CRITERIOS.md:396 (P110).",
+    "Disposición individual": "Desplazamiento, cuadrícula, escala y ausencia de mutación. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P071",
+        "source": "RI11_S1_2_CRITERIOS.md:139",
+        "condition": "Ejecutar zoom, pan, encuadre y exageración vertical y regresar a escala normal; dimensiones, coordenadas, identidad y geometría almacenadas permanecen idénticas antes/después. Transformaciones exclusivamente visuales.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S05": true,
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P110",
+        "source": "RI11_S1_2_CRITERIOS.md:396",
+        "condition": "Ejecutar zoom, pan, encuadre, mostrar cuadrícula e indicador de escala; a escala normal comprobar proporcionalidad y relación indicada con distancias conocidas, operaciones sin mutación geométrica ni cambio de identidad.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S05": true,
+          "AIN-22A": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 29,
+        "text": "| RC-008 | S05 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:32 | R4_5A_CONTRASTE_LITERAL.md:11 | P: zoom+ajuste no cubre desplazamiento, indicador de escala y cuadrícula del contrato visual. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 32,
+        "text": "| S05 RC-008 | P71,110 | P: zoom+ajuste no cubre desplazamiento, indicador de escala y cuadrícula del contrato visual. | Zoom, pan, encuadre de selección, cuadrícula y escala: geometría y selección lógica intactas. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5A_CONTRASTE_LITERAL.md",
+        "line": 11,
+        "text": "| RC-008 | P71 (04683/04715): zoom, desplazamiento, encuadre y exageración sin alterar datos; P110 (05157/05166): zoom, pan, encuadre, cuadrícula y escala. | Núcleo congruente; encuadre específicamente de selección y persistencia de selección lógica son detalles del caso, no texto literal P110. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 33,
+        "text": "| RC-008 | S05 | 29 | P: zoom+ajuste no cubre desplazamiento, indicador de escala y cuadrícula del contrato visual. | P071, P110 | Total | Desplazamiento, cuadrícula, escala y ausencia de mutación. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-009",
+    "owner": "AIN-S05",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:30; AIN_WF-UX-08_R3A_Contraste_Transversal.md:33; R4_5A_CONTRASTE_LITERAL.md:12; RI11_S1_1_CONCILIACION_SEMANTICA.md:34.",
+    "Brecha": "P: escala visual sin etiqueta de exageración deja ambigua medida.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:139 (P071); RI11_S1_2_CRITERIOS.md:407 (P111).",
+    "Disposición individual": "Exageración explícita y no modifica dimensiones. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P071",
+        "source": "RI11_S1_2_CRITERIOS.md:139",
+        "condition": "Ejecutar zoom, pan, encuadre y exageración vertical y regresar a escala normal; dimensiones, coordenadas, identidad y geometría almacenadas permanecen idénticas antes/después. Transformaciones exclusivamente visuales.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S05": true,
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P111",
+        "source": "RI11_S1_2_CRITERIOS.md:407",
+        "condition": "Activar exageración vertical, identificar explícitamente que está activa (factor cuando corresponda), restaurar proporcionalidad; cotas, geometría interna y referencias permanecen sin cambio.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S05": true,
+          "AIN-22A": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 30,
+        "text": "| RC-009 | S05 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:33 | R4_5A_CONTRASTE_LITERAL.md:12 | P: escala visual sin etiqueta de exageración deja ambigua medida. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 33,
+        "text": "| S05 RC-009 | P71,111 | P: escala visual sin etiqueta de exageración deja ambigua medida. | Cambiar exageración vertical, identificar modo explícitamente; volver a proporcional; cotas internas constantes. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5A_CONTRASTE_LITERAL.md",
+        "line": 12,
+        "text": "| RC-009 | P71 (04683/04715) y P111 (05157/05166): exageración vertical sin alterar datos, identificada explícitamente. | Cotas constantes e identificación respaldadas; retorno a proporcional es escenario de prueba, no obligación autónoma de control específico. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 34,
+        "text": "| RC-009 | S05 | 30 | P: escala visual sin etiqueta de exageración deja ambigua medida. | P071, P111 | Total | Exageración explícita y no modifica dimensiones. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-021",
+    "owner": "AIN-S06",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:33; AIN_WF-UX-08_R3A_Contraste_Transversal.md:39; R4_5A_CONTRASTE_LITERAL.md:14; RI11_S1_1_CONCILIACION_SEMANTICA.md:37.",
+    "Brecha": "P: recuperar una preferencia no comprueba aislamiento respecto al candidato.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:224 (P080).",
+    "Disposición individual": "Aislamiento por ámbito respecto al candidato/restauración. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P080",
+        "source": "RI11_S1_2_CRITERIOS.md:224",
+        "condition": "Cambiar preferencia en ámbito A, cerrar/reabrir; A restaura su valor, B conserva el suyo y las revisiones del candidato quedan intactas. Sin propagación automática entre ámbitos.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S06": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 33,
+        "text": "| RC-021 | S06 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:39 | R4_5A_CONTRASTE_LITERAL.md:14 | P: recuperar una preferencia no comprueba aislamiento respecto al candidato. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 39,
+        "text": "| S06 RC-021 | P80 | P: recuperar una preferencia no comprueba aislamiento respecto al candidato. | Cambiar preferencia, cerrar y reabrir; restaurar ámbito y comprobar revisión intacta. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5A_CONTRASTE_LITERAL.md",
+        "line": 14,
+        "text": "| RC-021 | P80 (04683/04715): preferencias diferenciadas por ámbito. | Restauración tras reapertura es caso candidato; P80 por sí solo no establece persistencia de cada preferencia. Mantener separación de revisión y preferencia, sin ampliar alcance. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 37,
+        "text": "| RC-021 | S06 | 33 | P: recuperar una preferencia no comprueba aislamiento respecto al candidato. | P080 | Total | Aislamiento por ámbito respecto al candidato/restauración. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-026",
+    "owner": "AIN-S06",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:34; AIN_WF-UX-08_R3A_Contraste_Transversal.md:40; R4_5B_CONTRASTE_LITERAL.md:18; RI11_S1_1_CONCILIACION_SEMANTICA.md:38.",
+    "Brecha": "P: editar y confirmar omite cancelar y diferencia borrador/revisión.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:214 (P079).",
+    "Disposición individual": "R7-C1–C5 explícitos; ejecución de gate no acreditada. R7.1 vinculante solo C1–C5; gate no ejecutado. No promover otros detalles del caso.",
+    "checks": [
+      {
+        "p": "P079",
+        "source": "RI11_S1_2_CRITERIOS.md:214",
+        "condition": "Aplicar los cinco casos completos R7-C1–C5 (R7.1): borrador distinguible, recuperación ofrecida sin sustituir A, identidad y revisión base conservadas, confirmar/cancelar sin alterar historial y ausencia de borrador sin inventarlo. El contrato mínimo S06→26A y el gate completo S06→32 no cambian.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S06": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 34,
+        "text": "| RC-026 | S06 | AIN_WF-UX-08_R3A_Contraste_Transversal.md:40 | R4_5B_CONTRASTE_LITERAL.md:18 | P: editar y confirmar omite cancelar y diferencia borrador/revisión. | R7.1 vinculante solo C1–C5; resto candidato |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+        "line": 40,
+        "text": "| S06 RC-026 | P73,79; RAT-03 | P: editar y confirmar omite cancelar y diferencia borrador/revisión. | Editar, confirmar y cancelar en casos independientes; indicador refleja estado sin promover revisión por sí mismo. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5B_CONTRASTE_LITERAL.md",
+        "line": 18,
+        "text": "| RC-026 | T 04715 P73/79; B RC-026/RAT-03; R7.1 C1/C4: indicador distingue borrador y revisión, confirmación/cancelación coherentes. | Vinculante en alcance R7.1; no promover revisión por indicador ni exigir almacenamiento nuevo; historial confirmado preservado. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 38,
+        "text": "| RC-026 | S06 | 34 | P: editar y confirmar omite cancelar y diferencia borrador/revisión. | P079 | Total | R7-C1–C5 explícitos; ejecución de gate no acreditada. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "US-019",
+    "owner": "AIN-05",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:35; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:15; R4_5C_CONTRASTE_LITERAL.md:7; RI11_S1_1_CONCILIACION_SEMANTICA.md:39.",
+    "Brecha": "P: P74 requiere distinguir modos ancho; CA solo dice ancho libre.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:172 (P074).",
+    "Disposición individual": "Conservar Free/Fixed diferenciados y ajustes autorizados; no cambia reglas históricas de zoning. Conservar restricciones históricas zoning y alcance Road.",
+    "checks": [
+      {
+        "p": "P074",
+        "source": "RI11_S1_2_CRITERIOS.md:172",
+        "condition": "Editar dimensiones en Free Width y Fixed Width distinguiendo variación de ancho total y restricción fija; ante incompatibilidad en Fixed mostrar propuesta de ajustes con prioridad vigente US-020 (aceras/mobiliario/arbolado/parking/mediana preferidos, arcén último, sin ordenar estrictamente los preferidos) o rechazar, y aplicar solo tras autorización expresa; cancelar conserva dimensiones. Sin redistribución automática.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-05": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 35,
+        "text": "| US-019 | 05 | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:15 | R4_5C_CONTRASTE_LITERAL.md:7 | P: P74 requiere distinguir modos ancho; CA solo dice ancho libre. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 15,
+        "text": "| 05 | US-019 | P: P74 requiere distinguir modos ancho; CA solo dice ancho libre. | Evaluar no zonable W no múltiplo; guardar Free/Fixed explícitos; no duplicar por desactivar zoning; unilateral condicionado. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 7,
+        "text": "| US-019 | CA W8–64 no múltiplo obligatorio, unilateral opcional/mod; P74 Free/Fixed y ajustes autorizados. | Conservar modos explícitos y no duplicar solo por quitar zoning; no imponer ancho libre a toda familia. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 39,
+        "text": "| US-019 | 05 | 35 | P: P74 requiere distinguir modos ancho; CA solo dice ancho libre. | P074 | Total | Conservar Free/Fixed diferenciados y ajustes autorizados; no cambia reglas históricas de zoning. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "US-025",
+    "owner": "AIN-05",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:36; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:18; R4_5C_CONTRASTE_LITERAL.md:8; RI11_S1_1_CONCILIACION_SEMANTICA.md:40.",
+    "Brecha": "P: P142 diferencia reflexión geométrica, función, mesh y orientación nativa; CA no distingue.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:150 (P072); RI11_S1_2_CRITERIOS.md:518 (P142).",
+    "Disposición individual": "Las cuatro operaciones quedan diferenciadas; las condiciones históricas de asimetría siguen. No garantizar espejo nativo, barrera universal ni ancho automático.",
+    "checks": [
+      {
+        "p": "P072",
+        "source": "RI11_S1_2_CRITERIOS.md:150",
+        "condition": "Reflejar físicamente sin invertir función; en caso independiente invertir función sin reflejar físicamente. Mostrar estados distintos para simetría física y funcional; ninguna operación deduce reflexión mesh u orientación nativa.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": false,
+        "owner_in_trace": false,
+        "destinos_transversales": {
+          "AIN-S03": true,
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P142",
+        "source": "RI11_S1_2_CRITERIOS.md:518",
+        "condition": "Ejercitar por separado reflexión física, inversión funcional, reflexión de mesh y orientación nativa: una no desencadena implícitamente las demás. Registrar valores/condiciones nativas acreditadas, no inferirlas por geometría ni efecto de mesh.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S03": true,
+          "AIN-05": true,
+          "AIN-19B": true,
+          "AIN-19C": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 36,
+        "text": "| US-025 | 05 | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:18 | R4_5C_CONTRASTE_LITERAL.md:8 | P: P142 diferencia reflexión geométrica, función, mesh y orientación nativa; CA no distingue. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 18,
+        "text": "| 05 | US-025 | P: P142 diferencia reflexión geométrica, función, mesh y orientación nativa; CA no distingue. | Asimetría por reparto de circulación, rampas con barrera evaluable, invertir función independientemente; 4 habitual/6 especial/>6 justificado, sin ancho automático. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 8,
+        "text": "| US-025 | CA 4 habitual, 6 especial, superior justificado, barrera evaluable; P23 asimetría por circulación y P142 cuatro operaciones. | Separar operaciones; no garantizar espejo nativo ni imponer barrera universal o ancho automático. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 40,
+        "text": "| US-025 | 05 | 36 | P: P142 diferencia reflexión geométrica, función, mesh y orientación nativa; CA no distingue. | P072, P142 | Total | Las cuatro operaciones quedan diferenciadas; las condiciones históricas de asimetría siguen. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión transversal acreditada; mantener hasta ratificación de disposición",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-042",
+    "owner": "AIN-05",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:37; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:21; R4_5C_CONTRASTE_LITERAL.md:9; RI11_S1_1_CONCILIACION_SEMANTICA.md:41.",
+    "Brecha": "P: caso genérico de redistribución omite orden de preferencia y consentimiento.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:172 (P074).",
+    "Disposición individual": "Consentimiento y orden de preferencia US-020 quedan explícitos, sin imponer orden entre preferidos. No imponer orden estricto entre elementos preferidos ni ajuste automático de carril.",
+    "checks": [
+      {
+        "p": "P074",
+        "source": "RI11_S1_2_CRITERIOS.md:172",
+        "condition": "Editar dimensiones en Free Width y Fixed Width distinguiendo variación de ancho total y restricción fija; ante incompatibilidad en Fixed mostrar propuesta de ajustes con prioridad vigente US-020 (aceras/mobiliario/arbolado/parking/mediana preferidos, arcén último, sin ordenar estrictamente los preferidos) o rechazar, y aplicar solo tras autorización expresa; cancelar conserva dimensiones. Sin redistribución automática.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-05": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 37,
+        "text": "| RC-042 | 05 | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:21 | R4_5C_CONTRASTE_LITERAL.md:9 | P: caso genérico de redistribución omite orden de preferencia y consentimiento. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 21,
+        "text": "| 05 | RC-042 | P: caso genérico de redistribución omite orden de preferencia y consentimiento. | Mostrar diferencia y propuesta priorizada; no redistribuir carriles sin acción; cancelar intacto. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 9,
+        "text": "| RC-042 | RC distribución controlada; US-020 CA prioriza aceras/mobiliario/arbolado/parking/mediana, arcén último; P74. | Propuesta autorizada, nunca ajuste automático de carril; no inventar orden estricto entre elementos preferidos. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 41,
+        "text": "| RC-042 | 05 | 37 | P: caso genérico de redistribución omite orden de preferencia y consentimiento. | P074 | Total | Consentimiento y orden de preferencia US-020 quedan explícitos, sin imponer orden entre preferidos. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "US-028",
+    "owner": "AIN-06",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:39; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:24; R4_5C_CONTRASTE_LITERAL.md:11; RI11_S1_1_CONCILIACION_SEMANTICA.md:43.",
+    "Brecha": "P: CA Y vertical es histórico, sustituido por P122; altura física no es VerticalOffset nativo.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:467 (P122).",
+    "Disposición individual": "Ejes sustituidos y altura física distinta de VerticalOffset. P122 prevalece; no migrar raw ni reinterpretar VerticalOffset.",
+    "checks": [
+      {
+        "p": "P122",
+        "source": "RI11_S1_2_CRITERIOS.md:467",
+        "condition": "Aplicar X transversal, Y longitudinal, Z vertical en referencias AIN; sección XZ, planta XY, perfil YZ. En consumidores de geometría, ficha, exportación y props cotejar marco/origen y separar raw nativo (incluido VerticalOffset); en 08D editar elevación de superficie no muta VerticalOffset nativo ni viceversa; no renombrar/migrar código o payload ni inferir transformación sin evidencia. La versión Y vertical anterior no rige.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-06": true,
+          "AIN-08C": true,
+          "AIN-08D": true,
+          "AIN-11": true,
+          "AIN-22C": true,
+          "AIN-19F": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 39,
+        "text": "| US-028 | 06 | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:24 | R4_5C_CONTRASTE_LITERAL.md:11 | P: CA Y vertical es histórico, sustituido por P122; altura física no es VerticalOffset nativo. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 24,
+        "text": "| 06 | US-028 | P: CA Y vertical es histórico, sustituido por P122; altura física no es VerticalOffset nativo. | Bordillo ordinario 0.15 m, acera/mediana elevada Z0, calzada/parking/mediana pintada Z−0.15, bici Z0; preservar campo nativo. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 11,
+        "text": "| US-028 | CA h 0.15, acera/mediana elevada 0, calzada/parking/mediana pintada −0.15, bici 0; P122 ratificado. | Z vertical sustituye Y, sin conversión de VerticalOffset nativo. No migración automática de datos nativos. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 43,
+        "text": "| US-028 | 06 | 39 | P: CA Y vertical es histórico, sustituido por P122; altura física no es VerticalOffset nativo. | P122 | Total | Ejes sustituidos y altura física distinta de VerticalOffset. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "US-029",
+    "owner": "AIN-06",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:40; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:25; R4_5C_CONTRASTE_LITERAL.md:12; RI11_S1_1_CONCILIACION_SEMANTICA.md:44.",
+    "Brecha": "P: mismo conflicto de eje P122.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:467 (P122).",
+    "Disposición individual": "Ejes y plano vigente, sin migrar raw. P122 prevalece; no universalizar número de lanes.",
+    "checks": [
+      {
+        "p": "P122",
+        "source": "RI11_S1_2_CRITERIOS.md:467",
+        "condition": "Aplicar X transversal, Y longitudinal, Z vertical en referencias AIN; sección XZ, planta XY, perfil YZ. En consumidores de geometría, ficha, exportación y props cotejar marco/origen y separar raw nativo (incluido VerticalOffset); en 08D editar elevación de superficie no muta VerticalOffset nativo ni viceversa; no renombrar/migrar código o payload ni inferir transformación sin evidencia. La versión Y vertical anterior no rige.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-06": true,
+          "AIN-08C": true,
+          "AIN-08D": true,
+          "AIN-11": true,
+          "AIN-22C": true,
+          "AIN-19F": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 40,
+        "text": "| US-029 | 06 | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:25 | R4_5C_CONTRASTE_LITERAL.md:12 | P: mismo conflicto de eje P122. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 25,
+        "text": "| 06 | US-029 | P: mismo conflicto de eje P122. | Autopista y sin bordillo Z0, gravel superficie Z0; dos lanes ordinarios, >2 documentado; sin migrar offsets. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 12,
+        "text": "| US-029 | CA autopista y pavimentada sin bordillo base 0, gravel superficie 0, dos lanes ordinarios, >2 documentado; P122. | Z0 vigente; no generalizar número de lanes a otras superficies. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 44,
+        "text": "| US-029 | 06 | 40 | P: mismo conflicto de eje P122. | P122 | Total | Ejes y plano vigente, sin migrar raw. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-040",
+    "owner": "AIN-08C",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:48; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:39; R4_5C_CONTRASTE_LITERAL.md:19; RI11_S1_1_CONCILIACION_SEMANTICA.md:52.",
+    "Brecha": "P: P103/122 coordenadas locales/globales necesitan origen/unidades; no reinterpretar offsets.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:320 (P103); RI11_S1_2_CRITERIOS.md:467 (P122).",
+    "Disposición individual": "Marco local/global, origen, unidades y offset literal. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P103",
+        "source": "RI11_S1_2_CRITERIOS.md:320",
+        "condition": "En tablas, vistas y referencias aplicables declarar marco, origen y unidad explícitos; distinguir convención AIN de parámetros raw CS1, referencias locales/globales y transformaciones acreditadas. No reinterpretar offsets sin fuente.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-22B": true,
+          "AIN-08C": true,
+          "AIN-19F": true
+        }
+      },
+      {
+        "p": "P122",
+        "source": "RI11_S1_2_CRITERIOS.md:467",
+        "condition": "Aplicar X transversal, Y longitudinal, Z vertical en referencias AIN; sección XZ, planta XY, perfil YZ. En consumidores de geometría, ficha, exportación y props cotejar marco/origen y separar raw nativo (incluido VerticalOffset); en 08D editar elevación de superficie no muta VerticalOffset nativo ni viceversa; no renombrar/migrar código o payload ni inferir transformación sin evidencia. La versión Y vertical anterior no rige.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-06": true,
+          "AIN-08C": true,
+          "AIN-08D": true,
+          "AIN-11": true,
+          "AIN-22C": true,
+          "AIN-19F": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 48,
+        "text": "| RC-040 | 08C | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:39 | R4_5C_CONTRASTE_LITERAL.md:19 | P: P103/122 coordenadas locales/globales necesitan origen/unidades; no reinterpretar offsets. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 39,
+        "text": "| 08C | RC-040 | P: P103/122 coordenadas locales/globales necesitan origen/unidades; no reinterpretar offsets. | Consultar ambas referencias y origen; conservar offset nativo literal si no hay transformación acreditada. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 19,
+        "text": "| RC-040 | RC coordenadas locales/globales; P103/P122. | Identificar origen y referencia; no transformar offsets sin evidencia; unidades según contrato, no fórmula universal. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 52,
+        "text": "| RC-040 | 08C | 48 | P: P103/122 coordenadas locales/globales necesitan origen/unidades; no reinterpretar offsets. | P103, P122 | Total | Marco local/global, origen, unidades y offset literal. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-049",
+    "owner": "AIN-08D",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:51; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:44; R4_5C_CONTRASTE_LITERAL.md:22; RI11_S1_1_CONCILIACION_SEMANTICA.md:55.",
+    "Brecha": "P: case distingue campos pero falta efecto de editar uno; P122/RAT-03.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:467 (P122).",
+    "Disposición individual": "Eje vigente, diferencia Surface Elevation/VerticalOffset y edición independiente explícitas. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P122",
+        "source": "RI11_S1_2_CRITERIOS.md:467",
+        "condition": "Aplicar X transversal, Y longitudinal, Z vertical en referencias AIN; sección XZ, planta XY, perfil YZ. En consumidores de geometría, ficha, exportación y props cotejar marco/origen y separar raw nativo (incluido VerticalOffset); en 08D editar elevación de superficie no muta VerticalOffset nativo ni viceversa; no renombrar/migrar código o payload ni inferir transformación sin evidencia. La versión Y vertical anterior no rige.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-06": true,
+          "AIN-08C": true,
+          "AIN-08D": true,
+          "AIN-11": true,
+          "AIN-22C": true,
+          "AIN-19F": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 51,
+        "text": "| RC-049 | 08D | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:44 | R4_5C_CONTRASTE_LITERAL.md:22 | P: case distingue campos pero falta efecto de editar uno; P122/RAT-03. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 44,
+        "text": "| 08D | RC-049 | P: case distingue campos pero falta efecto de editar uno; P122/RAT-03. | Mostrar Z de superficie y VerticalOffset nativo; editar uno no muta el otro. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 22,
+        "text": "| RC-049 | B y RAT-03 superficie física y VerticalOffset independientes; P122. | Edición no altera silenciosamente el otro campo; no excluir relaciones explícitas acreditadas. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 55,
+        "text": "| RC-049 | 08D | 51 | P: case distingue campos pero falta efecto de editar uno; P122/RAT-03. | P122 | Total | Eje vigente, diferencia Surface Elevation/VerticalOffset y edición independiente explícitas. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "US-033",
+    "owner": "AIN-09",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:59; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:54; R4_5C_CONTRASTE_LITERAL.md:25; RI11_S1_1_CONCILIACION_SEMANTICA.md:63.",
+    "Brecha": "P: P75/115 casos necesitan correspondencia explícita de roles y excepciones, no índices.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:182 (P075); RI11_S1_3_CRITERIOS.md:86 (P115).",
+    "Disposición individual": "Roles, excepciones y comparación sin edición explícitos en P075; P115 conserva obligación visual adicional. P115 complementa visualización; preservar excepciones y roles; no algoritmo obligatorio.",
+    "checks": [
+      {
+        "p": "P075",
+        "source": "RI11_S1_2_CRITERIOS.md:182",
+        "condition": "Comparar Ground, Elevated, Bridge, Slope y Tunnel existentes con C compartido cuando corresponde, PW local, referencias, correspondencia explícita de roles (no por índices) y excepciones explícitas; diferenciar cambios proyectados y locales. La comparación no edita, elimina huérfanos ni sobrescribe excepciones; toda adaptación sigue reglas de proyección y confirmación vigentes, sin extender excepciones a otra familia.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-09": true
+        }
+      },
+      {
+        "p": "P115",
+        "source": "RI11_S1_3_CRITERIOS.md:86",
+        "condition": "Comparar elevaciones mostrando diferencias mediante estados visuales según aplicabilidad; conservar proyección y datos originales.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-09": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 59,
+        "text": "| US-033 | 09 | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:54 | R4_5C_CONTRASTE_LITERAL.md:25 | P: P75/115 casos necesitan correspondencia explícita de roles y excepciones, no índices. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 54,
+        "text": "| 09 | US-033 | P: P75/115 casos necesitan correspondencia explícita de roles y excepciones, no índices. | Reordenar lanes, preservar campos WF-05 compartidos por rol; offsets/AI/speed/flags/props no heredados solo por regla. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 25,
+        "text": "| US-033 | CA rol explícito, no índice; WF-05 compartidos, offsets/AI/speed/flags/props no por esa sola regla; P75/P115. | Preservar excepciones y correspondencia por rol; reordenar es escenario, no algoritmo obligatorio. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 63,
+        "text": "| US-033 | 09 | 59 | P: P75/115 casos necesitan correspondencia explícita de roles y excepciones, no índices. | P075, P115 | Total | Roles, excepciones y comparación sin edición explícitos en P075; P115 conserva obligación visual adicional. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-032",
+    "owner": "AIN-09",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:60; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:59; R4_5C_CONTRASTE_LITERAL.md:26; RI11_S1_1_CONCILIACION_SEMANTICA.md:64.",
+    "Brecha": "P: RAT-03 excepción local no concede override global entre familias.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:182 (P075).",
+    "Disposición individual": "Excepciones locales y reglas de proyección, sin trasladar a otra familia. Excepción aplicable, no override universal.",
+    "checks": [
+      {
+        "p": "P075",
+        "source": "RI11_S1_2_CRITERIOS.md:182",
+        "condition": "Comparar Ground, Elevated, Bridge, Slope y Tunnel existentes con C compartido cuando corresponde, PW local, referencias, correspondencia explícita de roles (no por índices) y excepciones explícitas; diferenciar cambios proyectados y locales. La comparación no edita, elimina huérfanos ni sobrescribe excepciones; toda adaptación sigue reglas de proyección y confirmación vigentes, sin extender excepciones a otra familia.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-09": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 60,
+        "text": "| RC-032 | 09 | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:59 | R4_5C_CONTRASTE_LITERAL.md:26 | P: RAT-03 excepción local no concede override global entre familias. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 59,
+        "text": "| 09 | RC-032 | P: RAT-03 excepción local no concede override global entre familias. | Cambiar configuración compartida aplicable, conservar excepción válida y diff; no aplicar a auxiliar. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 26,
+        "text": "| RC-032 | B y RAT-03 proyección y excepciones locales; P75/P93/CV14. | Conservar excepción aplicable y mostrar diferencia; no override universal entre familias. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 64,
+        "text": "| RC-032 | 09 | 60 | P: RAT-03 excepción local no concede override global entre familias. | P075 | Total | Excepciones locales y reglas de proyección, sin trasladar a otra familia. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-056",
+    "owner": "AIN-09",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:61; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:61; R4_5C_CONTRASTE_LITERAL.md:27; RI11_S1_1_CONCILIACION_SEMANTICA.md:65.",
+    "Brecha": "P: comparar unidades comunes no explicita referencia y cotas locales.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:182 (P075); RI11_S1_2_CRITERIOS.md:320 (P103).",
+    "Disposición individual": "C/PW/referencia local y comparación no mutante. No extender C/PW/W a auxiliares.",
+    "checks": [
+      {
+        "p": "P075",
+        "source": "RI11_S1_2_CRITERIOS.md:182",
+        "condition": "Comparar Ground, Elevated, Bridge, Slope y Tunnel existentes con C compartido cuando corresponde, PW local, referencias, correspondencia explícita de roles (no por índices) y excepciones explícitas; diferenciar cambios proyectados y locales. La comparación no edita, elimina huérfanos ni sobrescribe excepciones; toda adaptación sigue reglas de proyección y confirmación vigentes, sin extender excepciones a otra familia.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-09": true
+        }
+      },
+      {
+        "p": "P103",
+        "source": "RI11_S1_2_CRITERIOS.md:320",
+        "condition": "En tablas, vistas y referencias aplicables declarar marco, origen y unidad explícitos; distinguir convención AIN de parámetros raw CS1, referencias locales/globales y transformaciones acreditadas. No reinterpretar offsets sin fuente.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": false,
+        "owner_in_trace": false,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-22B": true,
+          "AIN-08C": true,
+          "AIN-19F": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 61,
+        "text": "| RC-056 | 09 | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:61 | R4_5C_CONTRASTE_LITERAL.md:27 | P: comparar unidades comunes no explicita referencia y cotas locales. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 61,
+        "text": "| 09 | RC-056 | P: comparar unidades comunes no explicita referencia y cotas locales. | Comparar C/PW/W por nivel y referencia, distinguir cambio proyectado de excepción local. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 27,
+        "text": "| RC-056 | RC comparación de cotas en unidades comunes; P75/P115 y P103 referencias. | Comparar cotas aplicables con referencia explícita; C/PW/W no se extrapolan fuera dominio vial P54. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 65,
+        "text": "| RC-056 | 09 | 61 | P: comparar unidades comunes no explicita referencia y cotas locales. | P075, P103 | Total | C/PW/referencia local y comparación no mutante. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión transversal acreditada; mantener hasta ratificación de disposición",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "US-040",
+    "owner": "AIN-11",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:65; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:71; R4_5C_CONTRASTE_LITERAL.md:29; RI11_S1_1_CONCILIACION_SEMANTICA.md:69.",
+    "Brecha": "P: P122 plano perfil longitudinal YZ y orígenes explícitos; CA ejemplo 64×12 no norma.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:320 (P103); RI11_S1_2_CRITERIOS.md:467 (P122).",
+    "Disposición individual": "YZ y orígenes explícitos; ejemplo 64×12 histórico no norma. 64×12 ejemplo, no regla universal de pendiente/longitud/gálibo.",
+    "checks": [
+      {
+        "p": "P103",
+        "source": "RI11_S1_2_CRITERIOS.md:320",
+        "condition": "En tablas, vistas y referencias aplicables declarar marco, origen y unidad explícitos; distinguir convención AIN de parámetros raw CS1, referencias locales/globales y transformaciones acreditadas. No reinterpretar offsets sin fuente.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": false,
+        "owner_in_trace": false,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-22B": true,
+          "AIN-08C": true,
+          "AIN-19F": true
+        }
+      },
+      {
+        "p": "P122",
+        "source": "RI11_S1_2_CRITERIOS.md:467",
+        "condition": "Aplicar X transversal, Y longitudinal, Z vertical en referencias AIN; sección XZ, planta XY, perfil YZ. En consumidores de geometría, ficha, exportación y props cotejar marco/origen y separar raw nativo (incluido VerticalOffset); en 08D editar elevación de superficie no muta VerticalOffset nativo ni viceversa; no renombrar/migrar código o payload ni inferir transformación sin evidencia. La versión Y vertical anterior no rige.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-06": true,
+          "AIN-08C": true,
+          "AIN-08D": true,
+          "AIN-11": true,
+          "AIN-22C": true,
+          "AIN-19F": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 65,
+        "text": "| US-040 | 11 | AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:71 | R4_5C_CONTRASTE_LITERAL.md:29 | P: P122 plano perfil longitudinal YZ y orígenes explícitos; CA ejemplo 64×12 no norma. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+        "line": 71,
+        "text": "| 11 | US-040 | P: P122 plano perfil longitudinal YZ y orígenes explícitos; CA ejemplo 64×12 no norma. | Registrar AAH W8 ejemplo con origen ejes YZ; no inferir pendiente/gálibo/PW universal. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5C_CONTRASTE_LITERAL.md",
+        "line": 29,
+        "text": "| US-040 | CA AAH W8 Bézier 64×12 referencia; P122 y P103. | Perfil longitudinal YZ con origen explícito; no regla de pendiente, gálibo, longitud o PW. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 69,
+        "text": "| US-040 | 11 | 65 | P: P122 plano perfil longitudinal YZ y orígenes explícitos; CA ejemplo 64×12 no norma. | P103, P122 | Total | YZ y orígenes explícitos; ejemplo 64×12 histórico no norma. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión transversal acreditada; mantener hasta ratificación de disposición",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-039",
+    "owner": "AIN-19F",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:108; AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md:73; R4_5D_CONTRASTE_LITERAL.md:26; RI11_S1_1_CONCILIACION_SEMANTICA.md:112.",
+    "Brecha": "P: RAT-03/P103/P122: referencia y marco explícitos.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:320 (P103); RI11_S1_2_CRITERIOS.md:467 (P122).",
+    "Disposición individual": "Marco y origen relativos/absolutos explícitos, sin reinterpretar raw. No inventar API o transformación nativa.",
+    "checks": [
+      {
+        "p": "P103",
+        "source": "RI11_S1_2_CRITERIOS.md:320",
+        "condition": "En tablas, vistas y referencias aplicables declarar marco, origen y unidad explícitos; distinguir convención AIN de parámetros raw CS1, referencias locales/globales y transformaciones acreditadas. No reinterpretar offsets sin fuente.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-22B": true,
+          "AIN-08C": true,
+          "AIN-19F": true
+        }
+      },
+      {
+        "p": "P122",
+        "source": "RI11_S1_2_CRITERIOS.md:467",
+        "condition": "Aplicar X transversal, Y longitudinal, Z vertical en referencias AIN; sección XZ, planta XY, perfil YZ. En consumidores de geometría, ficha, exportación y props cotejar marco/origen y separar raw nativo (incluido VerticalOffset); en 08D editar elevación de superficie no muta VerticalOffset nativo ni viceversa; no renombrar/migrar código o payload ni inferir transformación sin evidencia. La versión Y vertical anterior no rige.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-06": true,
+          "AIN-08C": true,
+          "AIN-08D": true,
+          "AIN-11": true,
+          "AIN-22C": true,
+          "AIN-19F": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 108,
+        "text": "| RC-039 | 19F | AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md:73 | R4_5D_CONTRASTE_LITERAL.md:26 | P: RAT-03/P103/P122: referencia y marco explícitos. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+        "line": 73,
+        "text": "| 19F | RC-039 | P: RAT-03/P103/P122: referencia y marco explícitos. | Cambiar geometría anfitriona: anclaje relativo sigue referencia; absoluto conserva coordenadas en marco declarado. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5D_CONTRASTE_LITERAL.md",
+        "line": 26,
+        "text": "| RC-039 | B y RAT-03 anclajes relativos/absolutos; P103/122 marco explícito, P28/146 marcas. | Relativo sigue referencia, absoluto conserva coordenadas en marco declarado; no inferir API nativa ni algoritmo de transformación. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 112,
+        "text": "| RC-039 | 19F | 108 | P: RAT-03/P103/P122: referencia y marco explícitos. | P103, P122 | Total | Marco y origen relativos/absolutos explícitos, sin reinterpretar raw. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-006",
+    "owner": "AIN-22A",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:113; AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:22; R4_5E_CONTRASTE_LITERAL.md:19; RI11_S1_1_CONCILIACION_SEMANTICA.md:117.",
+    "Brecha": "P: P103/P107/P108/P137: coordenadas requieren marco y cuatro niveles de detalle.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:320 (P103); RI11_S1_2_CRITERIOS.md:366 (P107); RI11_S1_2_CRITERIOS.md:376 (P108); RI11_S1_2_CRITERIOS.md:484 (P137).",
+    "Disposición individual": "Origen, marco, cuatro niveles y precisión incorporados; referencia de producción P137. D1–D4 y ejes según pertinencia; no imponer exportación universal.",
+    "checks": [
+      {
+        "p": "P103",
+        "source": "RI11_S1_2_CRITERIOS.md:320",
+        "condition": "En tablas, vistas y referencias aplicables declarar marco, origen y unidad explícitos; distinguir convención AIN de parámetros raw CS1, referencias locales/globales y transformaciones acreditadas. No reinterpretar offsets sin fuente.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true,
+          "AIN-21A": true,
+          "AIN-22B": true,
+          "AIN-08C": true,
+          "AIN-19F": true
+        }
+      },
+      {
+        "p": "P107",
+        "source": "RI11_S1_2_CRITERIOS.md:366",
+        "condition": "Cambiar entre D1 general, D2 componentes, D3 funcional y D4 producción; verificar nivel de detalle y cotas conforme al contrato visual, sin alterar valores del modelo ni forzar datos no aplicables.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P108",
+        "source": "RI11_S1_2_CRITERIOS.md:376",
+        "condition": "Cambiar precisión visual de cotas y comparar datos almacenados y resultados internos antes/después: idénticos; redondeo de presentación no cambia incremento ni precisión del cálculo.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P137",
+        "source": "RI11_S1_2_CRITERIOS.md:484",
+        "condition": "Con la revisión de origen, entregar tabla de coordenadas y geometría de referencia para producción, con marco, origen, unidades y ejes P122. Conservar parámetros raw CS1 separados; no equiparar referencia a mesh ni generar mesh automático.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-21A": true,
+          "AIN-22A": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 113,
+        "text": "| RC-006 | 22A | AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:22 | R4_5E_CONTRASTE_LITERAL.md:19 | P: P103/P107/P108/P137: coordenadas requieren marco y cuatro niveles de detalle. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+        "line": 22,
+        "text": "| 22A | RC-006 | P: P103/P107/P108/P137: coordenadas requieren marco y cuatro niveles de detalle. | Seleccionar vértice/cota en XZ, XY, YZ; mostrar origen, unidad, marco y D1 general/D2 componentes/D3 funcional/D4 producción; dato exacto intacto. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5E_CONTRASTE_LITERAL.md",
+        "line": 19,
+        "text": "| RC-006 | 22A | R:45–51; T 01723 (UX-06), 05144 (CV01/03), 05157/05166 (P103/107/108), 05223/05231 (P122), 05478/05490 (P137); R3-D:22 | Coordenadas y cotas consultables con origen/referencia explícitos; X transversal, Y longitudinal, Z vertical (P122 corrige P102); precisión visual no cambia dato exacto; cuatro niveles de cotas. | P: consultar vértice/cota en XZ, XY, YZ y D1 general/D2 componentes/D3 funcional/D4 producción, según aplicabilidad. D: origen y signo concretos si no acreditados; no imponer transformación ni alterar raw nativo. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 117,
+        "text": "| RC-006 | 22A | 113 | P: P103/P107/P108/P137: coordenadas requieren marco y cuatro niveles de detalle. | P103, P107, P108, P137 | Total | Origen, marco, cuatro niveles y precisión incorporados; referencia de producción P137. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "RC-059",
+    "owner": "AIN-22A",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:114; AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:23; R4_5E_CONTRASTE_LITERAL.md:20; RI11_S1_1_CONCILIACION_SEMANTICA.md:118.",
+    "Brecha": "P: P100/P105/P106: separar representación, no solo alternar apariencia.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:297 (P100); RI11_S1_2_CRITERIOS.md:345 (P105); RI11_S1_2_CRITERIOS.md:355 (P106).",
+    "Disposición individual": "Tipos y capas según aplicabilidad en lugar de alternar apariencia. Conservar condiciones originales y límites del contraste R4.5.",
+    "checks": [
+      {
+        "p": "P100",
+        "source": "RI11_S1_2_CRITERIOS.md:297",
+        "condition": "Consultar desde el mismo candidato representaciones técnica, funcional, de producción y de presentación como modos distinguibles; compartir datos no implica equivalencia de geometría ni composición gráfica. Ningún modo altera los datos ni fabrica mesh.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P105",
+        "source": "RI11_S1_2_CRITERIOS.md:345",
+        "condition": "En un candidato con límites no coincidentes, distinguir geometría física, funcional, mesh y envolventes de comportamiento, cada una con significado y evidencia propios; ausencia de mesh/envolvente acreditada no produce geometría ficticia ni inferencia de efecto.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P106",
+        "source": "RI11_S1_2_CRITERIOS.md:355",
+        "condition": "Contrastar las 16 capas aprobadas: Physical Geometry, Functional Geometry, Mesh Geometry, Dimensions, Coordinates, Direction, Props & Trees, Markings, Terrain, Water, Collision Envelope, Water Blocking, Structures, Reference, Diagnostics, Selection. Cada una tiene aplicabilidad por familia/contexto; ausencia o desconocido no genera datos, ni activa regla técnica sin evidencia.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-S05": true,
+          "AIN-22A": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 114,
+        "text": "| RC-059 | 22A | AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:23 | R4_5E_CONTRASTE_LITERAL.md:20 | P: P100/P105/P106: separar representación, no solo alternar apariencia. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+        "line": 23,
+        "text": "| 22A | RC-059 | P: P100/P105/P106: separar representación, no solo alternar apariencia. | Alternar físico, funcional, mesh, envolventes y máscaras según aplicabilidad; no crear geometría no definida. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5E_CONTRASTE_LITERAL.md",
+        "line": 20,
+        "text": "| RC-059 | 22A | R:469–475; T 02567 (UX-59), 05157/05166 (P100/105/106), 05144 (CV04/05/07), 05478/05490 (P144/164); R3-D:23 | Separar geometría, apariencia y máscaras; representación técnica, funcional, producción y presentación; físico, funcional, mesh y envolventes diferenciados; capas aplicables no inventan geometría. | P: alternar capas sin alterar modelo; no se deduce que cada familia tenga todas las capas. D: interpretación de máscara/Alpha según shader y evidencia; no fabricar visuales ni simular efectos desconocidos. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 118,
+        "text": "| RC-059 | 22A | 114 | P: P100/P105/P106: separar representación, no solo alternar apariencia. | P100, P105, P106 | Total | Tipos y capas según aplicabilidad en lugar de alternar apariencia. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "CV-14",
+    "owner": "AIN-22B",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:117; AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:37; R4_5E_CONTRASTE_LITERAL.md:21; RI11_S1_1_CONCILIACION_SEMANTICA.md:121.",
+    "Brecha": "P: P54/P104/P163: especificidad de cinco familias requiere casos concretos.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:334 (P104); RI11_S1_2_CRITERIOS.md:451 (P118); RI11_S1_2_CRITERIOS.md:576 (P163).",
+    "Disposición individual": "Cinco familias identificadas con casos y contratantes; evidencia nativa sigue exigida. No extrapolar fórmulas Roads; evidencia nativa sigue pendiente.",
+    "checks": [
+      {
+        "p": "P104",
+        "source": "RI11_S1_2_CRITERIOS.md:334",
+        "condition": "Comparar vistas especializadas Roads, Quays, Flood Walls, Canals y Fences según contrato de familia; sólo representar parámetros y capas aplicables. Fence y otros datos sin evidencia permanecen desconocidos, no se extrapolan vistas viales.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22B": true,
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P118",
+        "source": "RI11_S1_2_CRITERIOS.md:451",
+        "condition": "Comprobar plantillas específicas Roads, Quays, Flood Walls, Canals y Fences, incluidas composiciones pertinentes de thumbnail/tooltip según contratos respectivos; no aplicar W/PW/C Roads a auxiliares ni inventar agua/aspecto Fence. Verificación de representación y evidencia nativa pendientes.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-22B": true,
+          "AIN-23": true,
+          "AIN-24": true,
+          "AIN-25A": true,
+          "AIN-25B": true,
+          "AIN-25C": true,
+          "AIN-25D": true
+        }
+      },
+      {
+        "p": "P163",
+        "source": "RI11_S1_2_CRITERIOS.md:576",
+        "condition": "Recorrer producción de las cinco familias (Roads, Quays, Flood Walls, Canals, Fences) con contratos, lógica y parámetros propios en cada etapa aplicable; componentes/servicios comunes no imponen reglas incompatibles ni fórmulas Road a auxiliares. Preservar datos desconocidos, gates de familia/AI y producción manual.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": false,
+        "owner_in_trace": false,
+        "destinos_transversales": {
+          "AIN-21B": true,
+          "AIN-S01": true,
+          "AIN-07B": true,
+          "AIN-07C": true,
+          "AIN-07D": true,
+          "AIN-07E": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 117,
+        "text": "| CV-14 | 22B | AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:37 | R4_5E_CONTRASTE_LITERAL.md:21 | P: P54/P104/P163: especificidad de cinco familias requiere casos concretos. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+        "line": 37,
+        "text": "| 22B | CV-14 | P: P54/P104/P163: especificidad de cinco familias requiere casos concretos. | Comparar Road, Quay (HW Corner Radius), Flood Wall y Canal (HW semiancho), Fence condicionado; sin W/PW/C vial fuera de Road, PW raw no calculado en tres familias, no simular agua. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5E_CONTRASTE_LITERAL.md",
+        "line": 21,
+        "text": "| CV-14 | 22B | C:36; T 05144, 05157/05166 (P104/120), 03961/03967 (P45/46), 04243/04278 (P54), 05478/05490 (P163), 05758/05775 (P190); R3-D:37 | Cinco familias conservan particularidades; Quay HW Corner Radius, Flood Wall y Canal HW semiancho, PW raw no empleado en cálculo de esas tres salvo nueva evidencia; editor propio. | P: comparación Road/Quay/Flood Wall/Canal/Fence según contrato aplicable; no trasladar W/PW/C vial. D: Fence y comportamiento terreno/agua donde no acreditados; no simularlos ni fijar medidas nuevas. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 121,
+        "text": "| CV-14 | 22B | 117 | P: P54/P104/P163: especificidad de cinco familias requiere casos concretos. | P104, P118, P163 | Total | Cinco familias identificadas con casos y contratantes; evidencia nativa sigue exigida. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión transversal acreditada; mantener hasta ratificación de disposición",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "AT-19",
+    "owner": "AIN-24",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:123; AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:48; R4_5E_CONTRASTE_LITERAL.md:26; RI11_S1_1_CONCILIACION_SEMANTICA.md:127.",
+    "Brecha": "P: P72/P105/P106: simetría y límites físicos/funcionales deben distinguirse.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:150 (P072); RI11_S1_2_CRITERIOS.md:345 (P105); RI11_S1_2_CRITERIOS.md:355 (P106).",
+    "Disposición individual": "Simetría física/funcional, límites y capas distinguibles; conservar test original. Conservar parejas originales y prueba real pendiente.",
+    "checks": [
+      {
+        "p": "P072",
+        "source": "RI11_S1_2_CRITERIOS.md:150",
+        "condition": "Reflejar físicamente sin invertir función; en caso independiente invertir función sin reflejar físicamente. Mostrar estados distintos para simetría física y funcional; ninguna operación deduce reflexión mesh u orientación nativa.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": false,
+        "owner_in_trace": false,
+        "destinos_transversales": {
+          "AIN-S03": true,
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P105",
+        "source": "RI11_S1_2_CRITERIOS.md:345",
+        "condition": "En un candidato con límites no coincidentes, distinguir geometría física, funcional, mesh y envolventes de comportamiento, cada una con significado y evidencia propios; ausencia de mesh/envolvente acreditada no produce geometría ficticia ni inferencia de efecto.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": false,
+        "owner_in_trace": false,
+        "destinos_transversales": {
+          "AIN-22A": true
+        }
+      },
+      {
+        "p": "P106",
+        "source": "RI11_S1_2_CRITERIOS.md:355",
+        "condition": "Contrastar las 16 capas aprobadas: Physical Geometry, Functional Geometry, Mesh Geometry, Dimensions, Coordinates, Direction, Props & Trees, Markings, Terrain, Water, Collision Envelope, Water Blocking, Structures, Reference, Diagnostics, Selection. Cada una tiene aplicabilidad por familia/contexto; ausencia o desconocido no genera datos, ni activa regla técnica sin evidencia.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": false,
+        "owner_in_trace": false,
+        "destinos_transversales": {
+          "AIN-S05": true,
+          "AIN-22A": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 123,
+        "text": "| AT-19 | 24 | AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:48 | R4_5E_CONTRASTE_LITERAL.md:26 | P: P72/P105/P106: simetría y límites físicos/funcionales deben distinguirse. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+        "line": 48,
+        "text": "| 24 | AT-19 | P: P72/P105/P106: simetría y límites físicos/funcionales deben distinguirse. | 2+3/3+2, césped/árbol, tram compartido/reservado y 6+6 reconocibles; conflicto visible, no cambiar medidas. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5E_CONTRASTE_LITERAL.md",
+        "line": 26,
+        "text": "| AT-19 | 24 | S:229 y §4.7; A:329–345; T 04683/04715 (P72), 05157/05166 (P105/106); R3-D:48 | Caso original 2+3/3+2, césped/árbol, tram compartido/reservado y 6+6: función/orden/dirección/distintivos reconocibles, conflicto si no cabe y medidas intactas. | P: separar simetría física de funcional y límite de sentidos de X0; no sustituir las parejas originales. D: legibilidad y agrupación concreta requieren prototipo, no densidad máxima o umbral nuevo. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 127,
+        "text": "| AT-19 | 24 | 123 | P: P72/P105/P106: simetría y límites físicos/funcionales deben distinguirse. | P072, P105, P106 | Total | Simetría física/funcional, límites y capas distinguibles; conservar test original. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión transversal acreditada; mantener hasta ratificación de disposición",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "US-090",
+    "owner": "AIN-30A",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:134; AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:73; R4_5E_CONTRASTE_LITERAL.md:33; RI11_S1_1_CONCILIACION_SEMANTICA.md:138.",
+    "Brecha": "P: P76/P114/P159: diagnóstico bloquea solo salida afectada, hipótesis no error probado.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:192 (P076); RI11_S1_2_CRITERIOS.md:275 (P092); RI11_S1_2_CRITERIOS.md:429 (P114); RI11_S1_2_CRITERIOS.md:563 (P159).",
+    "Disposición individual": "Bloqueo concreto, no hipótesis, señales no cromáticas y dimensiones independientes. No bloquear guardado/exportación de borrador identificado por hipótesis.",
+    "checks": [
+      {
+        "p": "P076",
+        "source": "RI11_S1_2_CRITERIOS.md:192",
+        "condition": "Navegar desde diagnóstico hasta entidad/regla/revisión afectada, distinguiendo gravedad y alcance exacto de bloqueo; un error impide únicamente la salida afectada y la advertencia/hipótesis sin evidencia no bloquea por sí sola.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": false,
+        "owner_in_trace": false,
+        "destinos_transversales": {
+          "AIN-S04": true
+        }
+      },
+      {
+        "p": "P092",
+        "source": "RI11_S1_2_CRITERIOS.md:275",
+        "condition": "Registrar hipótesis no verificada como tal; consultar diagnóstico e intentar salida: la hipótesis por sí sola no la bloquea. Impedir únicamente salidas con incumplimiento acreditado de regla aplicable, sin inventar umbrales ni validar comportamiento por presencia.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": false,
+        "owner_in_trace": false,
+        "destinos_transversales": {
+          "AIN-S02": true,
+          "AIN-S04": true
+        }
+      },
+      {
+        "p": "P114",
+        "source": "RI11_S1_2_CRITERIOS.md:429",
+        "condition": "Sin distinguir colores, comprobar que estados, advertencias y diferencias funcionales se reconocen mediante texto, símbolo u otra señal no cromática, tanto en diagnóstico como en vistas aplicables; no certificar accesibilidad integral ni imponer umbrales no aprobados.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": false,
+        "owner_in_trace": false,
+        "destinos_transversales": {
+          "AIN-S04": true,
+          "AIN-S05": true
+        }
+      },
+      {
+        "p": "P159",
+        "source": "RI11_S1_2_CRITERIOS.md:563",
+        "condition": "Registrar preparación del diseño/documental, disponibilidad de recursos y verificación efectiva como dimensiones independientes; comparar diseño preparado con archivo faltante y archivo disponible sin prueba real. Conservar seis estados SPEC §4.8, revisión de evidencia y bloqueo solo de salida afectada; no promover a verificado por preparar/exportar.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-19G": true,
+          "AIN-30B": true,
+          "AIN-30A": true,
+          "AIN-30C": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 134,
+        "text": "| US-090 | 30A | AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:73 | R4_5E_CONTRASTE_LITERAL.md:33 | P: P76/P114/P159: diagnóstico bloquea solo salida afectada, hipótesis no error probado. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+        "line": 73,
+        "text": "| 30A | US-090 | P: P76/P114/P159: diagnóstico bloquea solo salida afectada, hipótesis no error probado. | Borrador inválido guardable/export diagnóstico, mostrar gravedad/regla/alcance sin color exclusivo; no promover automáticamente. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5E_CONTRASTE_LITERAL.md",
+        "line": 33,
+        "text": "| US-090 | 30A | S:137 y §4.8; U:806–813; T 04683/04715 (P76), 05157/05166 (P114), 05478/05490 (P159); R3-D:73 | Borrador inválido guardable/exportable identificado; error vinculante o faltante imprescindible bloquea solo promoción/salida afectada; gravedad, regla, alcance y evidencia, no color exclusivo. | P: navegar diagnóstico y distinguir hipótesis de error probado; no promover al guardar/exportar ni bloquear salida independiente. D: desconocido nativo requiere evidencia, no diagnóstico inventado. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 138,
+        "text": "| US-090 | 30A | 134 | P: P76/P114/P159: diagnóstico bloquea solo salida afectada, hipótesis no error probado. | P076, P092, P114, P159 | Total | Bloqueo concreto, no hipótesis, señales no cromáticas y dimensiones independientes. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión transversal acreditada; mantener hasta ratificación de disposición",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "US-093",
+    "owner": "AIN-30A",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:135; AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:74; R4_5E_CONTRASTE_LITERAL.md:34; RI11_S1_1_CONCILIACION_SEMANTICA.md:139.",
+    "Brecha": "P: P159: seis estados históricos distintos de preparación/disponibilidad/verificación.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:563 (P159).",
+    "Disposición individual": "Seis estados preservados y tres dimensiones separadas. Seis estados originales; no crear nuevos ni promover automáticamente.",
+    "checks": [
+      {
+        "p": "P159",
+        "source": "RI11_S1_2_CRITERIOS.md:563",
+        "condition": "Registrar preparación del diseño/documental, disponibilidad de recursos y verificación efectiva como dimensiones independientes; comparar diseño preparado con archivo faltante y archivo disponible sin prueba real. Conservar seis estados SPEC §4.8, revisión de evidencia y bloqueo solo de salida afectada; no promover a verificado por preparar/exportar.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-19G": true,
+          "AIN-30B": true,
+          "AIN-30A": true,
+          "AIN-30C": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 135,
+        "text": "| US-093 | 30A | AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:74 | R4_5E_CONTRASTE_LITERAL.md:34 | P: P159: seis estados históricos distintos de preparación/disponibilidad/verificación. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+        "line": 74,
+        "text": "| 30A | US-093 | P: P159: seis estados históricos distintos de preparación/disponibilidad/verificación. | Conservar Propuesto, Diseño transversal definido, Parámetros editor definidos, Asset creado, Validado en juego y Publicado según SPEC §4.8; edición/importación/exportación no asciende; Asset creado requiere archivo real de revisión. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5E_CONTRASTE_LITERAL.md",
+        "line": 34,
+        "text": "| US-093 | 30A | S:140 y §4.8; U:833–840; T 05478/05490 (P133/159), 04243/04278 (P53); R3-D:74 | Seis estados manuales originales: Propuesto; Diseño transversal definido; Parámetros editor definidos; Asset creado (archivo real de revisión); Validado en juego; Publicado. Requisitos por tipo/revisión; editar/importar/exportar no asciende. | P: comprobar gate correspondiente, no crear nuevos estados ni equiparar los seis pasos de producción P133 con los estados de SPEC; preparación/disponibilidad/verificación independientes. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 139,
+        "text": "| US-093 | 30A | 135 | P: P159: seis estados históricos distintos de preparación/disponibilidad/verificación. | P159 | Total | Seis estados preservados y tres dimensiones separadas. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  },
+  {
+    "id": "US-092",
+    "owner": "AIN-30C",
+    "Autoridad": "RI07_DISPOSICION_INTEGRAL.md:136; AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:78; R4_5E_CONTRASTE_LITERAL.md:35; RI11_S1_1_CONCILIACION_SEMANTICA.md:140.",
+    "Brecha": "P: P159/P160: preparación, disponibilidad y verificación separadas.",
+    "Cobertura remitida": "RI11_S1_2_CRITERIOS.md:563 (P159).",
+    "Disposición individual": "Preparación, recurso y verificación independientes; P160 conserva revisión concreta. P160 conserva revisión concreta; no transferir verificación.",
+    "checks": [
+      {
+        "p": "P159",
+        "source": "RI11_S1_2_CRITERIOS.md:563",
+        "condition": "Registrar preparación del diseño/documental, disponibilidad de recursos y verificación efectiva como dimensiones independientes; comparar diseño preparado con archivo faltante y archivo disponible sin prueba real. Conservar seis estados SPEC §4.8, revisión de evidencia y bloqueo solo de salida afectada; no promover a verificado por preparar/exportar.",
+        "source_exact": true,
+        "spec_exact": true,
+        "ticket_exact": true,
+        "owner_in_trace": true,
+        "destinos_transversales": {
+          "AIN-19G": true,
+          "AIN-30B": true,
+          "AIN-30A": true,
+          "AIN-30C": true
+        }
+      }
+    ],
+    "authority": [
+      {
+        "file": "RI07_DISPOSICION_INTEGRAL.md",
+        "line": 136,
+        "text": "| US-092 | 30C | AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:78 | R4_5E_CONTRASTE_LITERAL.md:35 | P: P159/P160: preparación, disponibilidad y verificación separadas. | Obligación original vigente; caso no autónomo |",
+        "contains_id": true
+      },
+      {
+        "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+        "line": 78,
+        "text": "| 30C | US-092 | P: P159/P160: preparación, disponibilidad y verificación separadas. | Criterio, fuente, entorno, revisión, resultado y límites; DLC/mod/edificio acreditado o desconocido, diseño válido no validación juego. |",
+        "contains_id": true
+      },
+      {
+        "file": "R4_5E_CONTRASTE_LITERAL.md",
+        "line": 35,
+        "text": "| US-092 | 30C | S:139 y §4.8; U:824–831; T 05478/05490 (P159/160); R3-D:78 | Compatibilidad por revisión/nivel, criterio, fuente, entorno, resultado y límites, DLC/mod/edificio pertinente; diseño válido no equivale a juego validado. | P: registrar por separado preparación, recursos y verificación; dependencia desconocida explícita; no pasar verificación a revisión nueva ni acreditar mediante cálculo, donante o render. D: prueba real fuera de esta fase. |",
+        "contains_id": true
+      },
+      {
+        "file": "RI11_S1_1_CONCILIACION_SEMANTICA.md",
+        "line": 140,
+        "text": "| US-092 | 30C | 136 | P: P159/P160: preparación, disponibilidad y verificación separadas. | P159 | Total | Preparación, recurso y verificación independientes; P160 conserva revisión concreta. |",
+        "contains_id": true
+      }
+    ],
+    "remission_spec": true,
+    "remission_ticket": true,
+    "dictamen": "Remisión directa acreditada; candidata a levantar brecha documental, no aceptación funcional",
+    "reserva": "P conservada"
+  }
+]

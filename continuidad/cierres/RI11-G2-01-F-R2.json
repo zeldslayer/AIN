@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI11-G2-01-F-R2",
+  "origen": "Respuesta literal a F-R2",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_G2_01_F_R2_RESPUESTA.md",
+    "sha256": "c54e86bf46c35a169cdc35dd450657df76ebdb58d862487f067d075a722a37ae",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "APRUEBO",
+  "resultados": [
+    {
+      "id": "RI11-G2-01/F-R2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_F_R2_RESPUESTA.md",
+        "sha256": "c54e86bf46c35a169cdc35dd450657df76ebdb58d862487f067d075a722a37ae",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

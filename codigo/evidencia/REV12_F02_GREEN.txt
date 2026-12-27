@@ -1,0 +1,6 @@
+test_axis_label_contrast_in_both_views_and_selection_states (test_rev12_f02.Rev12F02Tests.test_axis_label_contrast_in_both_views_and_selection_states) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.123s
+
+OK

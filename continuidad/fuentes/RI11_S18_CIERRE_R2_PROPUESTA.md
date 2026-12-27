@@ -1,0 +1,1 @@
+RI11-S18-CIERRE-R2 — ¿Ratificas el cierre exclusivamente documental de RI-11/S1.8, con M04 aceptada como limitación histórica, 129 obligaciones funcionales vigentes, cero aceptaciones funcionales, WF-UX-08 abierto, 64 unidades ejecutables, 159 bloqueos y 5 integraciones preservados, sin iniciar RI-13 ni implementación?

@@ -1,0 +1,772 @@
+﻿Index	PrefabName	AIType	m_constructionCost	m_maintenanceCost	m_noiseAccumulation	m_noiseRadius	GetConstructionCost	GetMaintenanceCost
+0	Basic Road	RoadAI	4000	200	12	40	4000	200
+1	Large Road	RoadAI	8000	600	24	50	8000	600
+2	Gravel Road	RoadAI	2000	120	18	45	2000	120
+3	Medium Road	RoadAI	6000	500	18	45	6000	500
+4	Highway	RoadAI	7000	600	40	55	7000	600
+5	Highway Elevated	RoadBridgeAI	18000	1300	35	55	18000	1300
+6	Basic Road Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+7	Basic Road Decoration Trees	RoadAI	6000	300	3	40	6000	300
+8	HighwayRamp	RoadAI	3000	200	30	40	3000	200
+9	Highway Barrier	RoadAI	9000	800	15	55	9000	800
+10	Medium Road Bridge	RoadBridgeAI	18000	1500	18	45	18000	1500
+11	HighwayRampElevated	RoadBridgeAI	6000	400	30	40	6000	400
+12	Basic Road Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+13	Highway Bridge	RoadBridgeAI	21000	1600	35	55	21000	1600
+14	Large Road Elevated	RoadBridgeAI	24000	1800	24	50	24000	1800
+15	Medium Road Elevated	RoadBridgeAI	15000	1000	18	45	15000	1000
+16	Oneway Road	RoadAI	4000	200	12	40	4000	200
+17	Oneway Road Elevated	RoadBridgeAI	12000	600	12	40	12000	600
+18	Medium Road Decoration Trees	RoadAI	8000	700	6	45	8000	700
+19	Medium Road Decoration Grass	RoadAI	7000	600	10	45	7000	600
+20	Basic Road Decoration Grass	RoadAI	5000	250	5	40	5000	250
+21	Large Road Decoration Grass	RoadAI	9000	700	12	50	9000	700
+22	Oneway Road Decoration Grass	RoadAI	5000	250	5	40	5000	250
+23	Oneway Road Decoration Trees	RoadAI	6000	300	3	40	6000	300
+24	Large Road Decoration Trees	RoadAI	10000	800	8	50	10000	800
+25	Large Road Bridge	RoadBridgeAI	24000	1800	24	50	24000	1800
+26	Oneway Road Bridge	RoadBridgeAI	14000	700	12	40	14000	700
+27	Large Oneway	RoadAI	8000	600	24	50	8000	600
+28	Large Oneway Bridge	RoadBridgeAI	24000	1800	24	50	24000	1800
+29	Large Oneway Decoration Grass	RoadAI	9000	700	12	50	9000	700
+30	Large Oneway Decoration Trees	RoadAI	10000	800	8	50	10000	800
+31	Large Oneway Elevated	RoadBridgeAI	24000	1800	24	50	24000	1800
+32	Basic Road Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+33	Basic Road Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+34	Medium Road Slope	RoadTunnelAI	36000	3000	18	45	36000	3000
+35	Medium Road Tunnel	RoadTunnelAI	36000	3000	0	0	36000	3000
+36	Oneway Road Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+37	Oneway Road Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+38	Large Road Slope	RoadTunnelAI	48000	3600	24	50	48000	3600
+39	Large Road Tunnel	RoadTunnelAI	48000	3600	0	0	48000	3600
+40	Large Oneway Road Slope	RoadTunnelAI	48000	3600	24	50	48000	3600
+41	Large Oneway Road Tunnel	RoadTunnelAI	48000	3600	0	0	48000	3600
+42	Highway Slope	RoadTunnelAI	42000	3200	35	55	42000	3200
+43	Highway Tunnel	RoadTunnelAI	42000	3200	0	0	42000	3200
+44	HighwayRamp Slope	RoadTunnelAI	18000	1200	30	40	18000	1200
+45	HighwayRamp Tunnel	RoadTunnelAI	18000	1200	0	0	18000	1200
+46	Gravel Road Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+47	Gravel Road Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+48	Oneway Toll Road Large 01	RoadAI	0	0	50	65	0	0
+49	Oneway Toll Road Large 01c	RoadAI	0	0	50	65	0	0
+50	Oneway Toll Road Medium 01	RoadAI	0	0	50	65	0	0
+51	Oneway Toll Road Medium 01c	RoadAI	0	0	50	65	0	0
+52	Twoway Toll Road Large 01	RoadAI	0	0	50	65	0	0
+53	Twoway Toll Road Medium 01	RoadAI	0	0	50	65	0	0
+54	Twoway Toll Road Medium 01b	RoadAI	0	0	50	65	0	0
+55	Twoway Toll Road Large 01b	RoadAI	0	0	50	65	0	0
+56	Highway Connection	RoadAI	7000	600	40	55	7000	600
+57	Highway Connection Elevated	RoadBridgeAI	18000	1300	35	55	18000	1300
+58	Highway Barrier Connection	RoadAI	9000	800	15	55	9000	800
+59	Small 4 Lane Road	RoadAI	4000	200	12	40	4000	200
+60	Small 4 Lane Road Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+61	Small 4 Lane Road Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+62	Small 4 Lane Road Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+63	Small 4 Lane Road Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+64	Small 4 Lane Road with Bus Lanes	RoadAI	4000	200	12	40	4000	200
+65	Small 4 Lane Road with Bus Lanes Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+66	Small 4 Lane Road with Bus Lanes Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+67	Small 4 Lane Road with Bus Lanes Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+68	Small 4 Lane Road with Bus Lanes Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+69	Small 3 Lane 1 Way Road	RoadAI	4000	200	12	40	4000	200
+70	Small 3 Lane 1 Way Road Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+71	Small 3 Lane 1 Way Road Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+72	Small 3 Lane 1 Way Road Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+73	Small 3 Lane 1 Way Road Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+74	Highway with Bus Only Lane	RoadAI	7000	600	40	55	7000	600
+75	Highway with Bus Only Lane Barrier	RoadAI	9000	800	15	55	9000	800
+76	Highway with Bus Only Lane Barrier Connection	RoadAI	9000	800	15	55	9000	800
+77	Highway with Bus Only Lane Bridge	RoadBridgeAI	21000	1600	35	55	21000	1600
+78	Highway with Bus Only Lane Connection	RoadAI	7000	600	40	55	7000	600
+79	Highway with Bus Only Lane Connection Elevated	RoadBridgeAI	18000	1300	35	55	18000	1300
+80	Highway with Bus Only Lane Elevated	RoadBridgeAI	18000	1300	35	55	18000	1300
+81	Highway with Bus Only Lane Slope	RoadTunnelAI	42000	3200	35	55	42000	3200
+82	Highway with Bus Only Lane Tunnel	RoadTunnelAI	42000	3200	0	0	42000	3200
+83	Small Road with Wide Sidewalks	RoadAI	4000	200	12	40	4000	200
+84	Twoway Bus Only Expressway	RoadAI	6000	500	35	50	6000	500
+85	Twoway Bus Only Expressway Barrier	RoadAI	8000	700	15	50	8000	700
+86	Twoway Bus Only Expressway Barrier Connection	RoadAI	8000	700	15	50	8000	700
+87	Twoway Bus Only Expressway Bridge	RoadBridgeAI	18000	1500	30	50	18000	1500
+88	Twoway Bus Only Expressway Connection	RoadAI	6000	500	35	50	6000	500
+89	Twoway Bus Only Expressway Connection Elevated	RoadBridgeAI	15000	1300	30	50	15000	1300
+90	Twoway Bus Only Expressway Elevated	RoadBridgeAI	15000	1300	30	50	15000	1300
+91	Twoway Bus Only Expressway Slope	RoadTunnelAI	36000	2800	30	50	36000	2800
+92	Twoway Bus Only Expressway Tunnel	RoadTunnelAI	36000	2800	0	0	36000	2800
+93	Bus Only Expressway Ramp	RoadAI	3000	200	30	40	3000	200
+94	Bus Only Expressway Ramp Slope	RoadTunnelAI	18000	1200	30	40	18000	1200
+95	Bus Only Expressway Ramp Tunnel	RoadTunnelAI	18000	1200	0	0	18000	1200
+96	Bus Only Expressway Ramp Elevated	RoadBridgeAI	6000	400	30	40	6000	400
+97	Small 4 Lane 1 Way Road	RoadAI	4000	200	12	40	4000	200
+98	Small 4 Lane 1 Way Road Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+99	Small 4 Lane 1 Way Road Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+100	Small 4 Lane 1 Way Road Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+101	Small 4 Lane 1 Way Road Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+102	Large Road with Median	RoadAI	8000	600	24	50	8000	600
+103	Large Road with Median Bridge	RoadBridgeAI	24000	1800	24	50	24000	1800
+104	Large Road with Median Elevated	RoadBridgeAI	24000	1800	24	50	24000	1800
+105	Large Road with Median Slope	RoadTunnelAI	48000	3600	24	50	48000	3600
+106	Large Road with Median Tunnel	RoadTunnelAI	48000	3600	0	0	48000	3600
+107	Large Road with Grass Median	RoadAI	9000	700	12	50	9000	700
+108	Large Road with Tree Median	RoadAI	10000	800	8	50	10000	800
+109	Large Road with Tree Median and Bus Lanes	RoadAI	10000	800	8	50	10000	800
+110	Large Road with Tree Median and Bus Lanes Bridge	RoadBridgeAI	24000	1800	24	50	24000	1800
+111	Large Road with Tree Median and Bus Lanes Elevated	RoadBridgeAI	24000	1800	24	50	24000	1800
+112	Large Road with Tree Median and Bus Lanes Slope	RoadTunnelAI	48000	3600	24	50	48000	3600
+113	Large Road with Tree Median and Bus Lanes Tunnel	RoadTunnelAI	48000	3600	0	0	48000	3600
+114	Small Road with Grass Median	RoadAI	5000	250	5	40	5000	250
+115	Small Road with Median	RoadAI	4000	200	12	40	4000	200
+116	Small Road with Median Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+117	Small Road with Median Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+118	Small Road with Median Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+119	Small Road with Median Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+120	Small Road with Tree Median	RoadAI	6000	300	3	40	6000	300
+121	Small Oneway Road with Wide Sidewalks	RoadAI	4000	200	12	40	4000	200
+122	Medium Road with Wide Sidewalks	RoadAI	6000	500	18	45	6000	500
+123	Medium Road with Wide Sidewalks Bridge	RoadBridgeAI	18000	1500	18	45	18000	1500
+124	Medium Road with Wide Sidewalks Elevated	RoadBridgeAI	15000	1000	18	45	15000	1000
+125	Medium Road with Wide Sidewalks Slope	RoadTunnelAI	36000	3000	18	45	36000	3000
+126	Medium Road with Wide Sidewalks Tunnel	RoadTunnelAI	36000	3000	0	0	36000	3000
+127	Medium Road with Wide Sidewalks Grass	RoadAI	7000	600	10	45	7000	600
+128	Medium Road with Wide Sidewalks Trees	RoadAI	8000	700	6	45	8000	700
+129	3 lane 1 Way Road with Bus lane	RoadAI	4000	200	12	40	4000	200
+130	3 lane 1 Way Road with Bus lane Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+131	3 lane 1 Way Road with Bus lane Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+132	3 lane 1 Way Road with Bus lane Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+133	3 lane 1 Way Road with Bus lane Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+134	Water Pipe	WaterPipeAI	2000	50	FIELD_ABSENT	FIELD_ABSENT	2000	50
+135	Power Line	PowerLineAI	2000	300	FIELD_ABSENT	FIELD_ABSENT	2000	300
+136	Dam	DamAI	200000	0	10	40	200000	0
+137	Canal	CanalAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+138	Canal2	CanalAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+139	Canal3	CanalAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+140	Quay	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+141	Flood Wall	FloodWallAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+142	Castle Wall 1	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+143	Castle Wall 2	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+144	Castle Wall 3	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+145	Trench Ruins 01	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+146	Public Transport Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+147	Train Track	TrainTrackAI	6000	600	10	40	6000	600
+148	Train Station Track	TrainTrackAI	0	0	0	0	0	0
+149	Pedestrian Connection	PedestrianPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+150	Bus Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+151	Train Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+152	Airplane Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+153	Airplane Runway	RunwayAI	0	0	10	40	0	0
+154	Airplane Taxiway	TaxiwayAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+155	Airplane Stop	TaxiwayAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+156	Airplane Path	FlightPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+157	Airplane Connection Path	FlightPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+158	Ship Path	ShipPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+159	Ship Connection Path	ShipPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+160	Ship Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+161	Ship Dockway	ShipDockAI	0	0	10	40	0	0
+162	Cargo Connection	CargoPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+163	Train Cargo Track	TrainTrackAI	0	0	0	0	0	0
+164	Train Track Bridge	TrainTrackBridgeAI	18000	1800	10	40	18000	1800
+165	Train Track Elevated	TrainTrackBridgeAI	12000	1200	10	40	12000	1200
+166	Harbor Road	RoadAI	0	0	10	40	0	0
+167	Ship Dock	ShipDockAI	0	0	10	40	0	0
+168	Pedestrian Connection Surface	PedestrianPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+169	Train Connection Track	TrainTrackAI	6000	600	10	40	6000	600
+170	Train Connection Track Elevated	TrainTrackBridgeAI	6000	600	10	40	6000	600
+171	Pedestrian Connection Inside	PedestrianPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+172	Pedestrian Connection Underground	PedestrianPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+173	Train Track Slope	TrainTrackTunnelAI	36000	3600	10	40	36000	3600
+174	Train Track Tunnel	TrainTrackTunnelAI	36000	3600	0	0	36000	3600
+175	Train Cargo Track Elevated	TrainTrackBridgeAI	0	0	0	0	0	0
+176	Bus Depot Road	RoadAI	0	0	0	0	0	0
+177	Bus Station Stop	TransportPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+178	Bus Station Way	TransportPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+179	Train Oneway Track	TrainTrackAI	4000	400	10	40	4000	400
+180	Train Oneway Track Bridge	TrainTrackBridgeAI	15000	1500	10	40	15000	1500
+181	Train Oneway Track Elevated	TrainTrackBridgeAI	9000	900	10	40	9000	900
+182	Train Oneway Track Slope	TrainTrackTunnelAI	30000	3000	10	40	30000	3000
+183	Train Oneway Track Tunnel	TrainTrackTunnelAI	30000	300	0	0	30000	300
+184	Metro Station Track Ground 01	MetroTrackAI	0	0	10	40	0	0
+185	Metro Station Track	MetroTrackTunnelAI	0	0	0	0	0	0
+186	Metro Track Ground 01	MetroTrackAI	8000	400	10	40	8000	400
+187	Metro Track Bridge 01	MetroTrackBridgeAI	20000	700	10	40	20000	700
+188	Metro Track Elevated 01	MetroTrackBridgeAI	14000	600	10	40	14000	600
+189	Metro Track Slope 01	MetroTrackTunnelAI	38000	400	10	40	38000	400
+190	Metro Track	MetroTrackTunnelAI	38000	400	0	0	38000	400
+191	Metro Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+192	Metro Station Track Elevated 01	MetroTrackBridgeAI	0	0	0	0	0	0
+193	Train Station Track Elevated	TrainTrackBridgeAI	0	0	0	0	0	0
+194	Crossings Road	RoadAI	0	0	10	40	0	0
+195	Pedestrian Connection Transition	PedestrianPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+196	Pedestrian Connection Transition Oneway	PedestrianPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+197	Airport Cargo Connection	CargoPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+198	Vehicle Connection	TransportPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+199	Metro Oneway Track	MetroTrackAI	6000	300	10	40	6000	300
+200	Metro Oneway Track Bridge	MetroTrackBridgeAI	15000	1500	10	40	15000	1500
+201	Metro Oneway Track Elevated	MetroTrackBridgeAI	9000	900	10	40	9000	900
+202	Metro Oneway Track Slope	MetroTrackTunnelAI	30000	3000	10	40	30000	3000
+203	Metro Oneway Track Tunnel	TrainTrackTunnelAI	30000	300	0	0	30000	300
+204	Metro Station Below Ground Bypass	MetroTrackTunnelAI	0	0	0	0	0	0
+205	Metro Station Below Ground Dual Island	MetroTrackTunnelAI	0	0	0	0	0	0
+206	Metro Station Below Ground Island	MetroTrackTunnelAI	0	0	0	0	0	0
+207	Metro Station Track Elevated Bypass	MetroTrackBridgeAI	0	0	0	0	0	0
+208	Metro Station Track Elevated Dual Island	MetroTrackBridgeAI	0	0	0	0	0	0
+209	Metro Station Track Elevated Island Platform	MetroTrackBridgeAI	0	0	0	0	0	0
+210	Train Station Track Elevated Bypass	TrainTrackBridgeAI	0	0	0	0	0	0
+211	Train Station Track Elevated Dual Island	TrainTrackBridgeAI	0	0	0	0	0	0
+212	Train Station Track Elevated Island	TrainTrackBridgeAI	0	0	0	0	0	0
+213	Train Station Track Ground Bypass	TrainTrackAI	0	0	0	0	0	0
+214	Train Station Track Ground Dual Island	TrainTrackAI	0	0	0	0	0	0
+215	Train Station Track Ground Island	TrainTrackAI	0	0	0	0	0	0
+216	Warehouse Train Track	TrainTrackAI	0	0	0	0	0	0
+217	Pedestrian Connection Path	PedestrianPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+218	Pedestrian Gravel	PedestrianPathAI	1000	150	FIELD_ABSENT	FIELD_ABSENT	1000	150
+219	Pedestrian Pavement	PedestrianPathAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+220	Pedestrian Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+221	Pedestrian Slope	PedestrianTunnelAI	4000	500	FIELD_ABSENT	FIELD_ABSENT	4000	500
+222	Pedestrian Tunnel	PedestrianTunnelAI	4000	500	FIELD_ABSENT	FIELD_ABSENT	4000	500
+223	Pedestrian Gravel Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+224	Suburban Fence	DecorationWallAI	800	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	800	0
+225	City Quay	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+226	Pedestrian Pavement Level	PedestrianPathAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+227	Basic Road Bicycle	RoadAI	4000	200	12	40	4000	200
+228	Pedestrian Pavement Bicycle	PedestrianPathAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+229	Pedestrian Elevated Bicycle	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+230	Medium Road Bicycle	RoadAI	6000	500	18	45	6000	500
+231	Large Road Bicycle	RoadAI	8000	600	24	50	8000	600
+232	Large Road Bus	RoadAI	8000	600	24	50	8000	600
+233	Medium Road Bus	RoadAI	6000	500	18	45	6000	500
+234	Pedestrian Slope Bicycle	PedestrianTunnelAI	4000	500	FIELD_ABSENT	FIELD_ABSENT	4000	500
+235	Pedestrian Tunnel Bicycle	PedestrianTunnelAI	4000	500	FIELD_ABSENT	FIELD_ABSENT	4000	500
+236	Medium Road Bridge Bus	RoadBridgeAI	18000	1500	18	45	18000	1500
+237	Medium Road Elevated Bus	RoadBridgeAI	15000	1000	18	45	15000	1000
+238	Medium Road Slope Bus	RoadTunnelAI	36000	3000	18	45	36000	3000
+239	Medium Road Tunnel Bus	RoadTunnelAI	36000	3000	0	0	36000	3000
+240	Large Road Bridge Bus	RoadBridgeAI	24000	1800	24	50	24000	1800
+241	Large Road Elevated Bus	RoadBridgeAI	24000	1800	24	50	24000	1800
+242	Large Road Slope Bus	RoadTunnelAI	48000	3600	24	50	48000	3600
+243	Large Road Tunnel Bus	RoadTunnelAI	48000	3600	0	0	48000	3600
+244	Basic Road Elevated Bike	RoadBridgeAI	10000	500	12	40	10000	500
+245	Basic Road Bridge Bike	RoadBridgeAI	10000	500	12	40	10000	500
+246	Medium Road Bridge Bike	RoadBridgeAI	15000	1000	18	45	15000	1000
+247	Medium Road Elevated Bike	RoadBridgeAI	15000	1000	18	45	15000	1000
+248	Large Road Bridge Bike	RoadBridgeAI	24000	1800	24	50	24000	1800
+249	Large Road Elevated Bike	RoadBridgeAI	24000	1800	24	50	24000	1800
+250	Small Road with Tree Median and Bike Lanes	RoadAI	6000	300	3	40	6000	300
+251	Small Road with Tree Median and Bike Lanes Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+252	Small Road with Tree Median and Bike Lanes Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+253	Small Road with Tree Median and Bike Lanes Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+254	Small Road with Tree Median and Bike Lanes Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+255	Small 3 Lane 1 Way Road with Bike	RoadAI	4000	200	12	40	4000	200
+256	Small 3 Lane 1 Way Road with Bike Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+257	Small 3 Lane 1 Way Road with Bike Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+258	Small 3 Lane 1 Way Road with Bike Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+259	Small 3 Lane 1 Way Road with Bike Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+260	Small Road with Median and Bike Lanes	RoadAI	4000	200	12	40	4000	200
+261	Medium Road Bicycle Decoration Trees	RoadAI	8000	700	6	45	8000	700
+262	Medium Road Bicycle Decoration Grass	RoadAI	7000	600	10	45	7000	600
+263	Small Road with Grass Median and Bike Lanes	RoadAI	4000	200	12	40	4000	200
+264	Large Road with Tree Median and Bike Lanes	RoadAI	10000	800	8	50	10000	800
+265	Large Road with Median and Bike Lanes Elevated	RoadBridgeAI	24000	1800	24	50	24000	1800
+266	Large Road with Median and Bike Lanes Bridge	RoadBridgeAI	24000	1800	24	50	24000	1800
+267	Basic Road Tram	RoadAI	7000	350	12	40	7000	350
+268	Tram Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+269	Basic Road Elevated Tram	RoadBridgeAI	14000	700	12	40	14000	700
+270	Basic Road Bridge Tram	RoadBridgeAI	16000	800	12	40	16000	800
+271	Basic Road Slope Tram	RoadTunnelAI	28000	1600	12	40	28000	1600
+272	Basic Road Tunnel Tram	RoadTunnelAI	28000	1600	0	0	28000	1600
+273	Medium Road Tram	RoadAI	10000	850	18	45	10000	850
+274	Tram Depot Road	RoadAI	0	0	0	0	0	0
+275	Medium Road Elevated Tram	RoadBridgeAI	20000	1400	18	45	20000	1400
+276	Medium Road Bridge Tram	RoadBridgeAI	23000	2000	18	45	23000	2000
+277	Medium Road Slope Tram	RoadTunnelAI	41000	3400	18	45	41000	3400
+278	Medium Road Tunnel Tram	RoadTunnelAI	41000	3400	0	0	41000	3400
+279	Heating Pipe	WaterPipeAI	10000	125	FIELD_ABSENT	FIELD_ABSENT	10000	125
+280	Oneway Road Tram	RoadAI	6000	350	12	40	6000	350
+281	Oneway Road Bridge Tram	RoadBridgeAI	18000	800	12	40	18000	800
+282	Oneway Road Elevated Tram	RoadBridgeAI	16000	750	12	40	16000	750
+283	Oneway Road Slope Tram	RoadTunnelAI	28000	1600	12	40	28000	1600
+284	Oneway Road Tunnel Tram	RoadTunnelAI	28000	1600	0	0	28000	1600
+285	Tram Track	RoadAI	6500	300	12	40	6500	300
+286	Tram Track Bridge	RoadBridgeAI	14000	700	12	40	14000	700
+287	Tram Track Elevated	RoadBridgeAI	14000	700	12	40	14000	700
+288	Tram Track Slope	RoadTunnelAI	26000	1400	12	40	26000	1400
+289	Tram Track Tunnel	RoadTunnelAI	26000	1400	0	0	26000	1400
+290	Oneway Tram Track	RoadAI	4500	200	12	40	4500	200
+291	Oneway Tram Track Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+292	Oneway Tram Track Elevated	RoadBridgeAI	12000	600	12	40	12000	600
+293	Oneway Tram Track Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+294	Oneway Tram Track Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+295	Small 2 Lane Road with Tram	RoadAI	7000	350	12	40	7000	350
+296	Small 2 Lane Road with Tram Bridge	RoadBridgeAI	16000	800	12	40	16000	800
+297	Small 2 Lane Road with Tram Elevated	RoadBridgeAI	14000	700	12	40	14000	700
+298	Small 2 Lane Road with Tram Slope	RoadTunnelAI	28000	1600	12	40	28000	1600
+299	Small 2 Lane Road with Tram Tunnel	RoadTunnelAI	28000	1600	0	0	28000	1600
+300	Small 4 Lane Road with Shared Tram	RoadAI	7000	350	12	40	7000	350
+301	Small 4 Lane Road with Shared Tram Bridge	RoadBridgeAI	16000	800	12	40	16000	800
+302	Small 4 Lane Road with Shared Tram Elevated	RoadBridgeAI	14000	700	12	40	14000	700
+303	Small 4 Lane Road with Shared Tram Slope	RoadTunnelAI	28000	1600	12	40	28000	1600
+304	Small 4 Lane Road with Shared Tram Tunnel	RoadTunnelAI	28000	1600	0	0	28000	1600
+305	Medium Tram Road with Trees	RoadAI	12000	1050	6	45	12000	1050
+306	Large Road with Tram	RoadAI	12000	950	24	50	12000	950
+307	Large Road with Tram Bridge	RoadBridgeAI	26000	1900	24	50	26000	1900
+308	Large Road with Tram Elevated	RoadBridgeAI	26000	1900	24	50	26000	1900
+309	Large Road with Tram Slope	RoadTunnelAI	43000	3500	24	50	43000	3500
+310	Large Road with Tram Tunnel	RoadTunnelAI	43000	3500	0	0	43000	3500
+311	Medium Tram Road with Bikes	RoadAI	12000	1050	6	45	12000	1050
+312	Medium Tram Road with Bikes Bridge	RoadBridgeAI	23000	2000	18	45	23000	2000
+313	Medium Tram Road with Bikes Elevated	RoadBridgeAI	20000	1400	18	45	20000	1400
+314	Medium Tram Road with Bikes Slope	RoadTunnelAI	41000	3400	18	45	41000	3400
+315	Medium Tram Road with Bikes Tunnel	RoadTunnelAI	41000	3400	0	0	41000	3400
+316	Small Tram Road with Median	RoadAI	7000	350	12	40	7000	350
+317	Small Tram Road with Median Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+318	Small Tram Road with Median Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+319	Small Tram Road with Median Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+320	Small Tram Road with Median Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+321	Small Tram Road with Median and Bikes	RoadAI	7200	400	12	40	7200	400
+322	Small Tram Road with Median and Bikes Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+323	Small Tram Road with Median and Bikes Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+324	Small Tram Road with Median and Bikes Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+325	Small Tram Road with Median and Bikes Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+326	Large Wide Tram Road	RoadAI	12000	950	24	50	12000	950
+327	Large Wide Tram Road Bridge	RoadBridgeAI	24000	1800	24	50	24000	1800
+328	Large Wide Tram Road Elevated	RoadBridgeAI	24000	1800	24	50	24000	1800
+329	Large Wide Tram Road Slope	RoadTunnelAI	48000	3600	24	50	48000	3600
+330	Large Wide Tram Road Tunnel	RoadTunnelAI	48000	3600	0	0	48000	3600
+331	Large Wide Tram Road Decoration Grass	RoadAI	9000	700	12	50	9000	700
+332	Large Wide Tram Road Decoration Trees	RoadAI	10000	800	8	50	10000	800
+333	Large Wide Tram Road Bikes	RoadAI	8000	600	24	50	8000	600
+334	Large Wide Tram Road Bridge Bike	RoadBridgeAI	24000	1800	24	50	24000	1800
+335	Large Wide Tram Road Elevated Bike	RoadBridgeAI	24000	1800	24	50	24000	1800
+336	Large Wide Tram Road Bikes Bus	RoadAI	8000	600	24	50	8000	600
+337	Large Wide Tram Road Bikes Bus Bridge	RoadBridgeAI	24000	1800	24	50	24000	1800
+338	Large Wide Tram Road Bikes Bus Elevated	RoadBridgeAI	24000	1800	24	50	24000	1800
+339	Large Wide Tram Road Bikes Bus Slope	RoadTunnelAI	48000	3600	24	50	48000	3600
+340	Large Wide Tram Road Bikes Bus Tunnel	RoadTunnelAI	48000	3600	0	0	48000	3600
+341	Bus-Train-Tram Hub Station Track	RoadAI	0	0	0	0	0	0
+342	Metro-Tram Hub Station Track	RoadAI	8000	800	24	50	8000	800
+343	Harbor Road with Tram	RoadAI	0	0	12	40	0	0
+344	Radio Mast Support Cables	SupportCableAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+345	Evacuation Bus Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+346	Canal Wide	CanalAI	1200	90	FIELD_ABSENT	FIELD_ABSENT	1200	90
+347	Canal Wide2	CanalAI	1200	90	FIELD_ABSENT	FIELD_ABSENT	1200	90
+348	Canal Wide3	CanalAI	1200	90	FIELD_ABSENT	FIELD_ABSENT	1200	90
+349	Two Lane Highway Twoway	RoadAI	6000	500	35	50	6000	500
+350	Two Lane Highway Twoway Barrier	RoadAI	8000	700	15	50	8000	700
+351	Two Lane Highway Twoway Bridge	RoadBridgeAI	18000	1500	30	50	18000	1500
+352	Two Lane Highway Twoway Elevated	RoadBridgeAI	15000	1300	30	50	15000	1300
+353	Two Lane Highway Twoway Slope	RoadTunnelAI	36000	2800	30	50	36000	2800
+354	Two Lane Highway Twoway Tunnel	RoadTunnelAI	36000	2800	0	0	36000	2800
+355	Four Lane Highway	RoadAI	11000	1100	50	65	11000	1100
+356	Four Lane Highway Barrier	RoadAI	13000	1300	25	65	13000	1300
+357	Four Lane Highway Bridge	RoadBridgeAI	33000	3300	45	65	33000	3300
+358	Four Lane Highway Elevated	RoadBridgeAI	27000	2200	45	65	27000	2200
+359	Four Lane Highway Slope	RoadTunnelAI	66000	6600	45	65	66000	6600
+360	Four Lane Highway Tunnel	RoadTunnelAI	66000	6700	0	0	66000	6700
+361	Avenue Large With Grass	RoadAI	6000	500	18	45	6000	500
+362	Avenue Large With Grass Bridge	RoadBridgeAI	18000	1500	18	45	18000	1500
+363	Avenue Large With Grass Elevated	RoadBridgeAI	15000	1000	18	45	15000	1000
+364	Avenue Large With Grass Slope	RoadTunnelAI	36000	3000	18	45	36000	3000
+365	Avenue Large With Grass Tunnel	RoadTunnelAI	36000	3000	0	0	36000	3000
+366	Ferry Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+367	Avenue Large With Buslanes Grass	RoadAI	6000	500	18	45	6000	500
+368	Avenue Large With Buslanes Grass Bridge	RoadBridgeAI	18000	1500	18	45	18000	1500
+369	Avenue Large With Buslanes Grass Elevated	RoadBridgeAI	15000	1000	18	45	15000	1000
+370	Avenue Large With Buslanes Grass Slope	RoadTunnelAI	36000	3000	18	45	36000	3000
+371	Avenue Large With Buslanes Grass Tunnel	RoadTunnelAI	36000	3000	0	0	36000	3000
+372	Ferry Path	ShipPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+373	Two Lane Highway	RoadAI	5000	500	35	50	5000	500
+374	Two Lane Highway Barrier	RoadAI	6500	650	15	50	6500	650
+375	Two Lane Highway Bridge	RoadBridgeAI	5000	500	30	50	5000	500
+376	Two Lane Highway Elevated	RoadBridgeAI	15000	1400	30	50	15000	1400
+377	Two Lane Highway Slope	RoadTunnelAI	32000	2200	30	50	32000	2200
+378	Two Lane Highway Tunnel	RoadTunnelAI	32000	2200	0	0	32000	2200
+379	Ferry Dock	ShipDockAI	0	0	10	40	0	0
+380	Asymmetrical Three Lane Road	RoadAI	6000	500	12	40	6000	500
+381	Asymmetrical Three Lane Road Bridge	RoadBridgeAI	12000	600	12	40	12000	600
+382	Asymmetrical Three Lane Road Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+383	Asymmetrical Three Lane Road Slope	RoadTunnelAI	24000	1200	12	40	24000	1200
+384	Asymmetrical Three Lane Road Tunnel	RoadTunnelAI	24000	1200	0	0	24000	1200
+385	Ferry Dockway	ShipDockAI	0	0	10	40	0	0
+386	CableCar Path	CableCarPathAI	2000	300	FIELD_ABSENT	FIELD_ABSENT	2000	300
+387	CableCar Stop	CableCarPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+388	CableCar Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+389	Monorail Track	MonorailTrackAI	7500	800	10	40	7500	800
+390	Medium Road Monorail	RoadAI	11000	1100	18	45	11000	1100
+391	Monorail Station Track	MonorailTrackAI	0	0	0	0	0	0
+392	Monorail Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+393	Monorail Oneway Track	MonorailTrackAI	5000	600	10	40	5000	600
+394	Medium Road Monorail Station	RoadAI	6000	500	18	45	6000	500
+395	Blimp Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+396	Blimp Stop	FlightPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+397	Blimp Path	FlightPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+398	Medium Road Monorail Elevated	RoadBridgeAI	22000	2200	18	45	22000	2200
+399	Blimp Depot Path	FlightPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+400	Small Road Monorail	RoadAI	8000	800	12	40	8000	800
+401	Small Road Monorail Bridge	RoadBridgeAI	16000	1600	12	40	16000	1600
+402	Small Road Monorail Elevated	RoadBridgeAI	19000	1900	12	40	19000	1900
+403	Four Lane Highway Connection	RoadAI	11000	1100	50	65	11000	1100
+404	Four Lane Highway Connection Elevated	RoadBridgeAI	27000	2200	45	65	27000	2200
+405	Two Lane Highway Connection	RoadAI	5000	500	35	50	5000	500
+406	Two Lane Highway Connection Elevated	RoadBridgeAI	15000	1400	30	50	15000	1400
+407	Two Lane Highway Twoway Connection	RoadAI	6000	500	35	50	6000	500
+408	Two Lane Highway Twoway Connection Elevated	RoadBridgeAI	15000	1300	30	50	15000	1300
+409	Four Lane Highway Barrier Connection	RoadAI	13000	1300	25	65	13000	1300
+410	Two Lane Highway Barrier Connection	RoadAI	6500	650	15	50	6500	650
+411	Two Lane Highway Twoway Barrier Connection	RoadAI	8000	700	15	50	8000	700
+412	Large Road with Monorail	RoadAI	15000	1500	24	50	15000	1500
+413	Large Road with Monorail and Trees	RoadAI	17000	1700	8	50	17000	1700
+414	Large Road with Monorail Bridge	RoadBridgeAI	36000	3600	24	50	36000	3600
+415	Large Road with Monorail Elevated	RoadBridgeAI	30000	3000	24	50	30000	3000
+416	Medium Asymmetric Road	RoadAI	8000	700	18	45	8000	700
+417	Medium Asymmetric Road Bridge	RoadBridgeAI	20000	2000	18	45	20000	2000
+418	Medium Asymmetric Road Elevated	RoadBridgeAI	20000	2000	18	45	20000	2000
+419	Medium Asymmetric Road Slope	RoadTunnelAI	48000	3600	18	45	48000	3600
+420	Medium Asymmetric Road Tunnel	RoadTunnelAI	48000	3600	0	0	48000	3600
+421	Large Asymmetric Road	RoadAI	10000	800	24	50	10000	800
+422	Large Asymmetric Road Bridge	RoadBridgeAI	26000	2000	24	50	26000	2000
+423	Large Asymmetric Road Elevated	RoadBridgeAI	26000	2000	24	50	26000	2000
+424	Large Asymmetric Road Slope	RoadTunnelAI	50000	3800	24	50	50000	3800
+425	Large Asymmetric Road Tunnel	RoadTunnelAI	50000	3800	0	0	50000	3800
+426	Asymmetric Highway	RoadAI	7000	600	40	55	7000	600
+427	Asymmetric Highway Barrier	RoadAI	9000	800	15	55	9000	800
+428	Asymmetric Highway Barrier Connection	RoadAI	9000	800	15	55	9000	800
+429	Asymmetric Highway Bridge	RoadBridgeAI	21000	1600	35	55	21000	1600
+430	Asymmetric Highway Connection	RoadAI	7000	600	40	55	7000	600
+431	Asymmetric Highway Connection Elevated	RoadBridgeAI	18000	1300	35	55	18000	1300
+432	Asymmetric Highway Elevated	RoadBridgeAI	18000	1300	35	55	18000	1300
+433	Asymmetric Highway Slope	RoadTunnelAI	42000	3200	35	55	42000	3200
+434	Asymmetric Highway Tunnel	RoadTunnelAI	42000	3200	0	0	42000	3200
+435	Four Lane Two Way Highway	RoadAI	11000	1100	50	65	11000	1100
+436	Four Lane Two Way Highway Barrier	RoadAI	13000	1300	25	65	13000	1300
+437	Four Lane Two Way Highway Barrier Connection	RoadAI	13000	1300	25	65	13000	1300
+438	Four Lane Two Way Highway Bridge	RoadBridgeAI	33000	3300	45	65	33000	3300
+439	Four Lane Two Way Highway Connection	RoadAI	11000	1100	50	65	11000	1100
+440	Four Lane Two Way Highway Connection Elevated	RoadBridgeAI	27000	2200	45	65	27000	2200
+441	Four Lane Two Way Highway Elevated	RoadBridgeAI	27000	2200	45	65	27000	2200
+442	Four Lane Two Way Highway Slope	RoadTunnelAI	66000	6600	45	65	66000	6600
+443	Four Lane Two Way Highway Tunnel	RoadTunnelAI	66000	6700	0	0	66000	6700
+444	Medium Road Monorail and Trees	RoadAI	13000	1300	7	45	13000	1300
+445	Small Monorail Road with Tram	RoadAI	9000	950	14	40	9000	950
+446	Small Monorail Road with Tram Elevated	RoadBridgeAI	21000	2100	14	40	21000	2100
+447	Small Monorail Road with Tram Bridge	RoadBridgeAI	21000	2100	14	40	21000	2100
+448	Monorail-Tram Hub Station Track	RoadAI	8000	800	24	50	8000	800
+449	Large Monorail Road with Wide Tram	RoadAI	17000	1250	26	50	17000	1250
+450	Large Monorail Road with Wide Tram Bridge	RoadBridgeAI	38000	3800	26	50	38000	3800
+451	Large Monorail Road with Wide Tram Elevated	RoadBridgeAI	34000	3400	26	50	34000	3400
+452	Metro-Tram-Monorail Hub Station Track	RoadAI	8000	800	24	50	8000	800
+453	Harbor Road with Monorail	RoadAI	0	0	10	40	0	0
+454	Monorail Station Track - No Pylons	MonorailTrackAI	0	0	0	0	0	0
+455	Monorail Track - No Pylons	MonorailTrackAI	7500	800	10	40	7500	800
+456	Pedestrian Line	TourLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+457	Park Fence 01	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+458	Nature Reserve Path 01	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+459	Park Path 01	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+460	Nature Reserve Fence 01	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+461	Zoo Fence 01	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+462	Park Path 01 Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+463	Amusement Park Path 01	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+464	Sightseeing Bus Line	TourLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+465	Amusement Park Path 01 Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+466	Nature Reserve Path 01 Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+467	Amusement Park Fence	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+468	Amusement Park Path 01 Propless	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+469	Nature Reserve Path 01 Propless	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+470	Park Path 01 Propless	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+471	Nature Reserve Path 02	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+472	Nature Reserve Path 02 Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+473	Park Path 02	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+474	Amusement Park Path 02	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+475	Amusement Park Path 01 Propless Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+476	Nature Reserve Path 01 Propless Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+477	Park Path 01 Propless Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+478	Zoo Path 01 Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+479	Zoo Path 01 Propless Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+480	Zoo Path 01 Propless	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+481	Zoo Path 01	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+482	Zoo Path 02	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+483	Farm Fence 01	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+484	Forestry Fence 01	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+485	Oil Industry Fence 01	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+486	Ore Industry Fence 01	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+487	Industry Road Medium 01	RoadAI	5000	400	30	55	5000	400
+488	Industry Road Small 01	RoadAI	3000	155	24	50	3000	155
+489	Industry Road Medium 01 Bridge	RoadBridgeAI	15000	1400	30	55	15000	1400
+490	Industry Road Medium 01 Elevated	RoadBridgeAI	12000	900	30	55	12000	900
+491	Industry Road Small 01 Bridge	RoadBridgeAI	9000	450	24	50	9000	450
+492	Industry Road Small 01 Elevated	RoadBridgeAI	7000	350	24	50	7000	350
+493	Industry Road Small 01 Slope	RoadTunnelAI	18000	900	24	50	18000	900
+494	Industry Road Small 01 Tunnel	RoadTunnelAI	18000	900	0	0	18000	900
+495	Industry Road Medium 01 Slope	RoadTunnelAI	30000	2500	30	55	30000	2500
+496	Industry Road Medium 01 Tunnel	RoadTunnelAI	30000	2500	0	0	30000	2500
+497	Airplane Cargo Stop	TaxiwayAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+498	Industry Road Small 01 Oneway	RoadAI	3000	155	24	50	3000	155
+499	Industry Road Small 01 Oneway Bridge	RoadBridgeAI	9000	450	24	50	9000	450
+500	Industry Road Small 01 Oneway Elevated	RoadBridgeAI	7000	350	24	50	7000	350
+501	Industry Road Small 01 Oneway Slope	RoadTunnelAI	18000	900	24	50	18000	900
+502	Industry Road Small 01 Oneway Tunnel	RoadTunnelAI	18000	900	0	0	18000	900
+503	Small 4 Lane Industry Road	RoadAI	3000	155	24	50	3000	155
+504	Small 4 Lane Industry Road Bridge	RoadBridgeAI	9000	450	24	50	9000	450
+505	Small 4 Lane Industry Road Elevated	RoadBridgeAI	7000	350	24	50	7000	350
+506	Small 4 Lane Industry Road Slope	RoadTunnelAI	18000	900	24	50	18000	900
+507	Small 4 Lane Industry Road Tunnel	RoadTunnelAI	18000	900	0	0	18000	900
+508	Industry Road Large 01	RoadAI	7000	500	40	60	7000	500
+509	Industry Road Large 01 Bridge	RoadBridgeAI	21000	1700	35	55	21000	1700
+510	Industry Road Large 01 Elevated	RoadBridgeAI	21000	1700	35	55	21000	1700
+511	Industry Road Large 01 Slope	RoadTunnelAI	42000	3100	35	55	42000	3100
+512	Industry Road Large 01 Tunnel	RoadTunnelAI	42000	3100	0	0	42000	3100
+513	Industry Highway 01	RoadAI	6000	500	65	70	6000	500
+514	Industry Highway 01 Bridge	RoadBridgeAI	18000	1500	65	70	18000	1500
+515	Industry Highway Connection	RoadAI	6000	500	65	70	6000	500
+516	Industry Highway Elevated Connection	RoadBridgeAI	15000	1200	65	70	15000	1200
+517	Industry Highway Elevated	RoadBridgeAI	15000	1200	65	70	15000	1200
+518	Industry Highway Slope	RoadTunnelAI	36000	2700	65	70	36000	2700
+519	Industry Highway Tunnel	RoadTunnelAI	36000	2700	0	0	36000	2700
+520	Liberal Arts Path 01	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+521	Liberal Arts Path 01 Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+522	Liberal Arts Path 01 Propless	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+523	Liberal Arts Path 01 Propless Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+524	Liberal Arts Path 02	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+525	Trade School Path 01	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+526	Trade School Path 01 Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+527	Trade School Path 01 Propless	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+528	Trade School Path 01 Propless Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+529	Trade School Path 02	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+530	University Path 01	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+531	University Path 01 Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+532	University Path 01 Propless	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+533	University Path 01 Propless Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+534	University Path 02	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+535	Helicopter Depot Path	FlightPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+536	Helicopter Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+537	Helicopter Path	FlightPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+538	Helicopter Stop	FlightPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+539	Intercity Bus Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+540	Fishing Path	FishingPathAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+541	Fishing Dockway	ShipDockAI	0	0	10	40	0	0
+542	Basic Road Bridge Trolleybus	RoadBridgeAI	13000	650	12	40	13000	650
+543	Basic Road Elevated Trolleybus	RoadBridgeAI	11000	550	12	40	11000	550
+544	Basic Road Slope Trolleybus	RoadTunnelAI	25000	1300	12	40	25000	1300
+545	Basic Road Trolleybus	RoadAI	4500	225	12	40	4500	225
+546	Basic Road Tunnel Trolleybus	RoadTunnelAI	25000	1300	0	0	25000	1300
+547	Medium Road Bridge Trolleybus	RoadBridgeAI	19000	1600	18	45	19000	1600
+548	Medium Road Elevated Trolleybus	RoadBridgeAI	16000	1100	18	45	16000	1100
+549	Medium Road Slope Trolleybus	RoadTunnelAI	37000	3100	18	45	37000	3100
+550	Medium Road Trolleybus	RoadAI	7000	550	18	45	7000	550
+551	Medium Road Tunnel Trolleybus	RoadTunnelAI	37000	3100	0	0	37000	3100
+552	Oneway Road Bridge Trolleybus	RoadBridgeAI	15000	750	12	40	15000	750
+553	Oneway Road Elevated Trolleybus	RoadBridgeAI	13000	650	12	40	13000	650
+554	Oneway Road Slope Trolleybus	RoadTunnelAI	25000	1300	12	40	25000	1300
+555	Oneway Road Trolleybus	RoadAI	4500	225	12	40	4500	225
+556	Oneway Road Tunnel Trolleybus	RoadTunnelAI	25000	1300	0	0	25000	1300
+557	Trolleybus Line	TransportLineAI	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	0	0
+558	Trolleybus Depot Road	RoadAI	0	0	0	0	0	0
+559	Medium Road Fixed Height	RoadAI	6000	500	18	45	6000	500
+560	Aviation Club Runway	RunwayAI	0	0	10	40	0	0
+561	Large Road with Median Trolleybus	RoadAI	9000	650	24	50	9000	650
+562	Large Road with Median Elevated Trolleybus	RoadBridgeAI	25000	1900	24	50	25000	1900
+563	Large Road with Median Bridge Trolleybus	RoadBridgeAI	25000	1900	24	50	25000	1900
+564	Large Road with Median Slope Trolleybus	RoadTunnelAI	49000	3700	24	50	49000	3700
+565	Large Road with Median Tunnel Trolleybus	RoadTunnelAI	49000	3700	0	0	49000	3700
+566	Large Road with Grass Median Trolleybus	RoadAI	10000	800	12	50	10000	800
+567	Large Road with Tree Median Trolleybus	RoadAI	11000	900	8	50	11000	900
+568	Large Road with Tree Median Trolleybus Bike	RoadAI	11000	900	8	50	11000	900
+569	Large Road with Median Elevated Trolleybus Bike	RoadBridgeAI	25000	1900	24	50	25000	1900
+570	Large Road with Median Bridge Trolleybus Bike	RoadBridgeAI	25000	1900	24	50	25000	1900
+571	Medium Road Trolleybus Bike	RoadAI	7000	550	18	45	7000	550
+572	Medium Road Elevated Trolleybus Bike	RoadBridgeAI	16000	1100	18	45	16000	1100
+573	Medium Road Bridge Trolleybus Bike	RoadBridgeAI	19000	1600	18	45	19000	1600
+574	Medium Road with Tree Median Trolleybus	RoadAI	9000	750	6	45	9000	750
+575	Basic Road Trolleybus Bike	RoadAI	4500	225	12	40	4500	225
+576	Basic Road Elevated Trolleybus Bike	RoadBridgeAI	11000	550	12	40	11000	550
+577	Basic Road Bridge Trolleybus Bike	RoadBridgeAI	13000	650	12	40	13000	650
+578	Airport Area Runway	AirportAreaRunwayAI	6000	600	10	40	6000	600
+579	Airport Area Taxiway	AirportAreaTaxiwayAI	3000	300	FIELD_ABSENT	FIELD_ABSENT	3000	300
+580	DLC Small Airplane Stop	TaxiwayAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+581	DLC Airplane Cargo Stop	TaxiwayAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+582	Airport Concourse 01 Style A	ConcourseAI	9000	900	FIELD_ABSENT	FIELD_ABSENT	9000	900
+583	Airport Concourse 02 Style B	ConcourseAI	11000	1100	FIELD_ABSENT	FIELD_ABSENT	11000	1100
+584	Airport Concourse 03 Style C	ConcourseAI	13000	1300	FIELD_ABSENT	FIELD_ABSENT	13000	1300
+585	Elevated Airport Terminal Road	RoadBridgeAI	0	0	10	40	0	0
+586	Airport Terminal Road	RoadAI	0	0	10	40	0	0
+587	Airport Area Fence 01	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+588	Large Cargo Airport Road	RoadAI	7500	750	30	60	7500	750
+589	Medium Cargo Airport Road 01	RoadAI	6000	600	25	50	6000	600
+590	Airport Terminal Concourse 01 Style A	ConcourseBaseAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+591	Airport Terminal Concourse 02 Style B	ConcourseBaseAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+592	Airport Terminal Concourse 03 Style C	ConcourseBaseAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+593	DLC Medium Large Airplane Stop	TaxiwayAI	0	0	FIELD_ABSENT	FIELD_ABSENT	0	0
+594	Small Pedestrian Street 01	PedestrianZoneRoadAI	4000	200	5	10	4000	200
+595	Small Pedestrian Street 01 Bridge	PedestrianZoneBridgeAI	12000	600	5	10	12000	600
+596	Small Pedestrian Street 01 Elevated	PedestrianZoneBridgeAI	10000	500	5	10	10000	500
+597	Large Pedestrian Street 01	PedestrianZoneRoadAI	6000	500	8	20	6000	500
+598	Large Pedestrian Street 01 Bridge	PedestrianZoneBridgeAI	18000	1500	8	20	18000	1500
+599	Large Pedestrian Street 01 Elevated	PedestrianZoneBridgeAI	15000	1000	8	20	15000	1000
+600	Small Pedestrian Street 02	PedestrianZoneRoadAI	4000	200	5	10	4000	200
+601	Small Pedestrian Street 02 Bridge	PedestrianZoneBridgeAI	12000	600	5	10	12000	600
+602	Small Pedestrian Street 02 Elevated	PedestrianZoneBridgeAI	10000	500	5	10	10000	500
+603	Large Pedestrian Street 02	PedestrianZoneRoadAI	6000	500	8	20	6000	500
+604	Large Pedestrian Street 02 Bridge	PedestrianZoneBridgeAI	18000	1500	8	20	18000	1500
+605	Large Pedestrian Street 02 Elevated	PedestrianZoneBridgeAI	15000	1000	8	20	15000	1000
+606	Small Pedestrian Street 03	PedestrianZoneRoadAI	4000	200	5	10	4000	200
+607	Small Pedestrian Street 03 Bridge	PedestrianZoneBridgeAI	12000	600	5	10	12000	600
+608	Small Pedestrian Street 03 Elevated	PedestrianZoneBridgeAI	10000	500	5	10	10000	500
+609	Large Pedestrian Street 03	PedestrianZoneRoadAI	6000	500	8	20	6000	500
+610	Large Pedestrian Street 03 Bridge	PedestrianZoneBridgeAI	18000	1500	8	20	18000	1500
+611	Large Pedestrian Street 03 Elevated	PedestrianZoneBridgeAI	15000	1000	8	20	15000	1000
+612	Large Pedestrian Street 01 with Trees	PedestrianZoneRoadAI	6000	500	6	20	6000	500
+613	Large Pedestrian Street 02 with Trees	PedestrianZoneRoadAI	6000	500	6	20	6000	500
+614	Large Pedestrian Street 03 with Trees	PedestrianZoneRoadAI	6000	500	6	20	6000	500
+615	Small Pedestrian Street 01 with Trees	PedestrianZoneRoadAI	4000	200	3	10	4000	200
+616	Small Pedestrian Street 02 with Trees	PedestrianZoneRoadAI	4000	200	3	10	4000	200
+617	Small Pedestrian Street 03 with Trees	PedestrianZoneRoadAI	4000	200	3	10	4000	200
+618	Large Pedestrian Street 01 with Grass	PedestrianZoneRoadAI	6000	500	7	20	6000	500
+619	Large Pedestrian Street 01 with Grass and Trees	PedestrianZoneRoadAI	6000	500	5	20	6000	500
+620	Large Pedestrian Street 02 with Grass	PedestrianZoneRoadAI	6000	500	7	20	6000	500
+621	Large Pedestrian Street 02 with Grass and Trees	PedestrianZoneRoadAI	6000	500	5	20	6000	500
+622	Large Pedestrian Street 03 with Grass	PedestrianZoneRoadAI	6000	500	7	20	6000	500
+623	Large Pedestrian Street 03 with Grass and Trees	PedestrianZoneRoadAI	6000	500	5	20	6000	500
+624	Small Pedestrian Street 01 with Grass	PedestrianZoneRoadAI	4000	200	4	10	4000	200
+625	Small Pedestrian Street 01 with Grass and Trees	PedestrianZoneRoadAI	4000	200	2	10	4000	200
+626	Small Pedestrian Street 02 with Grass	PedestrianZoneRoadAI	4000	200	4	10	4000	200
+627	Small Pedestrian Street 02 with Grass and Trees	PedestrianZoneRoadAI	4000	200	2	10	4000	200
+628	Small Pedestrian Street 03 with Grass	PedestrianZoneRoadAI	4000	200	4	10	4000	200
+629	Small Pedestrian Street 03 with Grass and Trees	PedestrianZoneRoadAI	4000	200	2	10	4000	200
+630	Small Pedestrian Street 01 with Bus Only Lanes	RoadAI	4000	200	6	10	4000	200
+631	Small Pedestrian Street 01 with Bus Only Lanes Bridge	RoadBridgeAI	12000	600	6	10	12000	600
+632	Small Pedestrian Street 01 with Bus Only Lanes Elevated	RoadBridgeAI	10000	500	6	10	10000	500
+633	Small Pedestrian Street 02 with Bus Only Lanes	RoadAI	4000	200	6	10	4000	200
+634	Small Pedestrian Street 02 with Bus Only Lanes Bridge	RoadBridgeAI	12000	600	6	10	12000	600
+635	Small Pedestrian Street 02 with Bus Only Lanes Elevated	RoadBridgeAI	10000	500	6	10	10000	500
+636	Small Pedestrian Street 03 with Bus Only Lanes	RoadAI	4000	200	6	10	4000	200
+637	Small Pedestrian Street 03 with Bus Only Lanes Bridge	RoadBridgeAI	12000	600	6	10	12000	600
+638	Small Pedestrian Street 03 with Bus Only Lanes Elevated	RoadBridgeAI	10000	500	6	10	10000	500
+639	Large Pedestrian Street 01 with Bus Only Lanes	RoadAI	6000	500	9	20	6000	500
+640	Large Pedestrian Street 01 with Bus Only Lanes Bridge	RoadBridgeAI	18000	1500	9	20	18000	1500
+641	Large Pedestrian Street 01 with Bus Only Lanes Elevated	RoadBridgeAI	15000	1000	9	20	15000	1000
+642	Large Pedestrian Street 02 with Bus Only Lanes	RoadAI	6000	500	9	20	6000	500
+643	Large Pedestrian Street 02 with Bus Only Lanes Bridge	RoadBridgeAI	18000	1500	9	20	18000	1500
+644	Large Pedestrian Street 02 with Bus Only Lanes Elevated	RoadBridgeAI	15000	1000	9	20	15000	1000
+645	Large Pedestrian Street 03 with Bus Only Lanes	RoadAI	6000	500	9	20	6000	500
+646	Large Pedestrian Street 03 with Bus Only Lanes Bridge	RoadBridgeAI	18000	1500	9	20	18000	1500
+647	Large Pedestrian Street 03 with Bus Only Lanes Elevated	RoadBridgeAI	15000	1000	9	20	15000	1000
+648	Small Pedestrian Street 01 Fixed	PedestrianZoneRoadAI	0	0	5	10	0	0
+649	Large Pedestrian Street 01 with Tram Tracks	RoadAI	10000	500	9	20	10000	500
+650	Large Pedestrian Street 01 with Tram Tracks Bridge	RoadBridgeAI	24000	1200	9	20	24000	1200
+651	Large Pedestrian Street 01 with Tram Tracks Elevated	RoadBridgeAI	20000	1000	9	20	20000	1000
+652	Large Pedestrian Street 02 with Tram Tracks	RoadAI	10000	500	9	20	10000	500
+653	Large Pedestrian Street 02 with Tram Tracks Bridge	RoadBridgeAI	24000	1200	9	20	24000	1200
+654	Large Pedestrian Street 02 with Tram Tracks Elevated	RoadBridgeAI	20000	1000	9	20	20000	1000
+655	Large Pedestrian Street 03 with Tram Tracks	RoadAI	10000	500	9	20	10000	500
+656	Large Pedestrian Street 03 with Tram Tracks Bridge	RoadBridgeAI	24000	1200	9	20	24000	1200
+657	Large Pedestrian Street 03 with Tram Tracks Elevated	RoadBridgeAI	20000	1000	9	20	20000	1000
+658	Small Pedestrian Street 01 with Tram Tracks	RoadAI	7000	350	6	10	7000	350
+659	Small Pedestrian Street 01 with Tram Tracks Bridge	RoadBridgeAI	16000	800	6	10	16000	800
+660	Small Pedestrian Street 01 with Tram Tracks Elevated	RoadBridgeAI	14000	700	6	10	14000	700
+661	Small Pedestrian Street 02 with Tram Tracks	RoadAI	7000	350	6	10	7000	350
+662	Small Pedestrian Street 02 with Tram Tracks Bridge	RoadBridgeAI	16000	800	6	10	16000	800
+663	Small Pedestrian Street 02 with Tram Tracks Elevated	RoadBridgeAI	14000	700	6	10	14000	700
+664	Small Pedestrian Street 03 with Tram Tracks	RoadAI	7000	350	6	10	7000	350
+665	Small Pedestrian Street 03 with Tram Tracks Bridge	RoadBridgeAI	16000	800	6	10	16000	800
+666	Small Pedestrian Street 03 with Tram Tracks Elevated	RoadBridgeAI	14000	700	6	10	14000	700
+667	Small Pedestrian Street 01 with Trolleybus Lanes	RoadAI	4500	225	6	10	4500	225
+668	Small Pedestrian Street 01 with Trolleybus Lanes Bridge	RoadBridgeAI	13000	650	6	10	13000	650
+669	Small Pedestrian Street 01 with Trolleybus Lanes Elevated	RoadBridgeAI	11000	550	6	10	11000	550
+670	Small Pedestrian Street 02 with Trolleybus Lanes	RoadAI	4500	225	6	10	4500	225
+671	Small Pedestrian Street 02 with Trolleybus Lanes Bridge	RoadBridgeAI	13000	650	6	10	13000	650
+672	Small Pedestrian Street 02 with Trolleybus Lanes Elevated	RoadBridgeAI	11000	550	6	10	11000	550
+673	Small Pedestrian Street 03 with Trolleybus Lanes	RoadAI	4500	225	6	10	4500	225
+674	Small Pedestrian Street 03 with Trolleybus Lanes Bridge	RoadBridgeAI	13000	650	6	10	13000	650
+675	Small Pedestrian Street 03 with Trolleybus Lanes Elevated	RoadBridgeAI	11000	550	6	10	11000	550
+676	Large Pedestrian Street 01 with Trolleybus Lanes	RoadAI	7000	550	9	20	7000	550
+677	Large Pedestrian Street 01 with Trolleybus Lanes Bridge	RoadBridgeAI	19000	1550	9	20	19000	1550
+678	Large Pedestrian Street 01 with Trolleybus Lanes Elevated	RoadBridgeAI	16000	1050	9	20	16000	1050
+679	Large Pedestrian Street 02 with Trolleybus Lanes	RoadAI	7000	550	9	20	7000	550
+680	Large Pedestrian Street 02 with Trolleybus Lanes Bridge	RoadBridgeAI	1900	1550	9	20	1900	1550
+681	Large Pedestrian Street 02 with Trolleybus Lanes Elevated	RoadBridgeAI	16000	1050	9	20	16000	1050
+682	Large Pedestrian Street 03 with Trolleybus Lanes	RoadAI	7000	550	9	20	7000	550
+683	Large Pedestrian Street 03 with Trolleybus Lanes Bridge	RoadBridgeAI	19000	1550	9	20	19000	1550
+684	Large Pedestrian Street 03 with Trolleybus Lanes Elevated	RoadBridgeAI	16000	1050	9	20	16000	1050
+685	Boardwalk	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+686	Boardwalk Level	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+687	Wharf	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+688	Event Road	RaceRoadAI	8000	600	24	50	8000	600
+689	Event Road Bridge	RaceRoadBridgeAI	24000	1800	24	50	24000	1800
+690	Event Road Elevated	RaceRoadBridgeAI	24000	1800	24	50	24000	1800
+691	Event Road Oneway	RaceRoadAI	8000	600	24	50	8000	600
+692	Event Road Oneway Bridge	RaceRoadBridgeAI	24000	1800	24	50	24000	1800
+693	Event Road Oneway Elevated	RaceRoadBridgeAI	24000	1800	24	50	24000	1800
+694	Event Road Oneway Slope	RaceRoadTunnelAI	48000	3600	24	50	48000	3600
+695	Event Road Oneway Tunnel	RaceRoadTunnelAI	48000	3600	0	0	48000	3600
+696	Event Road Slope	RaceRoadTunnelAI	48000	3600	24	50	48000	3600
+697	Event Road Tunnel	RaceRoadTunnelAI	48000	3600	0	0	48000	3600
+698	Pit Lane 1 Lane	RaceRoadAI	3000	200	30	40	3000	200
+699	Pit Lane 2 Lanes	RaceRoadAI	4000	260	24	50	4000	260
+700	Pit Lane 2 Lanes Connection	RaceRoadAI	4000	260	24	50	4000	260
+701	Race Road	RaceRoadAI	10000	700	20	150	10000	700
+702	Race Road Bridge	RaceRoadBridgeAI	21000	1600	30	170	21000	1600
+703	Race Road Connection	RaceRoadAI	10000	700	20	150	10000	700
+704	Race Road Connection Elevated	RaceRoadBridgeAI	18000	1300	35	55	18000	1300
+705	Race Road Elevated	RaceRoadBridgeAI	18000	1300	30	170	18000	1300
+706	Race Road Slope	RaceRoadTunnelAI	42000	3200	20	150	42000	3200
+707	Race Road Tunnel	RaceRoadTunnelAI	42000	3200	0	0	42000	3200
+708	Race Barriers Concrete	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+709	Race Barriers Metal	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+710	Race Event Path 01	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+711	Race Event Path 01 Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+712	Race Event Path 01 Propless	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+713	Race Event Path 01 Propless Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+714	Race Event Path 02	PedestrianWayAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+715	Cobblestone Alley	AlleyAI	4000	200	12	40	4000	200
+716	Race Road Curb Left	RaceRoadAI	10000	700	20	150	10000	700
+717	Race Road Curb Both	RaceRoadAI	10000	700	20	150	10000	700
+718	Race Road Start Grid	RaceRoadAI	10000	700	40	150	10000	700
+719	Race Barriers Tire Wall	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+720	Event Road Park	RaceRoadAI	8000	600	24	50	8000	600
+721	Parking Lot 01	RoadAI	0	0	0	0	0	0
+722	ccp8-eurorail2	TrainTrackAI	4000	400	10	40	4000	400
+723	ccp8-eurorail2 Elevated	TrainTrackBridgeAI	12000	1200	10	40	12000	1200
+724	ccp8-eurorail1	TrainTrackAI	4000	400	10	40	4000	400
+725	ccp8-eurorail1 Elevated	TrainTrackBridgeAI	12000	1200	10	40	12000	1200
+726	ccp8-europed	PedestrianPathAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+727	ccp8-europed Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+728	ccp8-naped	PedestrianPathAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+729	ccp8-naped Elevated	PedestrianBridgeAI	2000	250	FIELD_ABSENT	FIELD_ABSENT	2000	250
+730	ccp8-hstrail	TrainTrackAI	6000	600	10	40	6000	600
+731	ccp8-hstrail Elevated	TrainTrackBridgeAI	12000	1200	10	40	12000	1200
+732	ccp8-euro2lane	RoadAI	4000	200	12	40	4000	200
+733	ccp8-euro2lane Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+734	ccp8-na2lane	RoadAI	4000	200	12	40	4000	200
+735	ccp8-na2lane Elevated	RoadBridgeAI	10000	500	12	40	10000	500
+736	ccp8-highway	RoadAI	7000	600	40	55	7000	600
+737	ccp8-highway Elevated	RoadBridgeAI	18000	1300	35	55	18000	1300
+738	ccp8-euro4lane	RoadAI	6000	500	18	45	6000	500
+739	ccp8-euro4lane Elevated	RoadBridgeAI	15000	1000	18	45	15000	1000
+740	ccp8-euro6lane	RoadAI	8000	600	24	50	8000	600
+741	ccp8-euro6lane Elevated	RoadBridgeAI	24000	1800	24	50	24000	1800
+742	ccp8-na6lane	RoadAI	8000	600	24	50	8000	600
+743	ccp8-na6lane Elevated	RoadBridgeAI	24000	1800	24	50	24000	1800
+744	ccp8-na4lane	RoadAI	6000	500	18	45	6000	500
+745	ccp8-na4lane Elevated	RoadBridgeAI	15000	1000	18	45	15000	1000
+746	ccp8-riviere-05	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+747	ccp8-riviere-06	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+748	ccp8-riviere-02	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+749	ccp8-riviere-01	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+750	ccp8-riviere-03	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+751	ccp8-riviere-04	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+752	ccp8-riazor-02	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+753	ccp8-riazor-01	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+754	ccp8-riazor-03	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+755	ccp8-riazor-06	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+756	ccp8-riazor-05	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+757	ccp8-riazor-08	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+758	ccp8-riazor-04	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+759	ccp8-riazor-07	QuayAI	1000	70	FIELD_ABSENT	FIELD_ABSENT	1000	70
+760	ROJ Concrete Railway Fence	DecorationWallAI	1000	FIELD_ABSENT	FIELD_ABSENT	FIELD_ABSENT	1000	0
+761	RBR C+2C test.RBR C+2C E	RoadBridgeAI	8000	407	2	15	8000	407
+762	RBR C+2C test.RBR C+2C B	RoadBridgeAI	9600	488	2	15	9600	488
+763	RBR C+2C test.RBR C+2C S	RoadTunnelAI	19200	975	2	15	19200	975
+764	RBR C+2C test.RBR C+2C T	RoadTunnelAI	19200	975	2	15	19200	975
+765	RBR C+2C test.RBR C+2C_Data	RoadAI	3200	163	2	15	3200	163
+766	RBR C+C test.RBR C+C E	RoadBridgeAI	5500	282	2	15	5500	282
+767	RBR C+C test.RBR C+C B	RoadBridgeAI	6600	338	2	15	6600	338
+768	RBR C+C test.RBR C+C S	RoadTunnelAI	13200	675	2	15	13200	675
+769	RBR C+C test.RBR C+C T	RoadTunnelAI	13200	675	2	15	13200	675
+770	RBR C+C test.RBR C+C_Data	RoadAI	2200	113	2	15	2200	113

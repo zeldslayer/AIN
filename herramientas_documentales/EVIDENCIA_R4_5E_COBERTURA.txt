@@ -1,0 +1,23 @@
+PASS: US-015 / 03 — anclajes originales, bloques T citados y fila R3-D:18
+PASS: RC-006 / 22A — anclajes originales, bloques T citados y fila R3-D:22
+PASS: RC-059 / 22A — anclajes originales, bloques T citados y fila R3-D:23
+PASS: CV-14 / 22B — anclajes originales, bloques T citados y fila R3-D:37
+PASS: US-083 / 22C — anclajes originales, bloques T citados y fila R3-D:38
+PASS: US-077 / 23 — anclajes originales, bloques T citados y fila R3-D:40
+PASS: RC-097 / 23 — anclajes originales, bloques T citados y fila R3-D:43
+PASS: AT-18 / 24 — anclajes originales, bloques T citados y fila R3-D:47
+PASS: AT-19 / 24 — anclajes originales, bloques T citados y fila R3-D:48
+PASS: US-079 / 25A — anclajes originales, bloques T citados y fila R3-D:50
+PASS: AT-20 / 25E — anclajes originales, bloques T citados y fila R3-D:56
+PASS: US-097 / 26A — anclajes originales, bloques T citados y fila R3-D:57
+PASS: RC-095 / 26A — anclajes originales, bloques T citados y fila R3-D:59
+PASS: US-082 / 26C — anclajes originales, bloques T citados y fila R3-D:63
+PASS: US-085 / 27 — anclajes originales, bloques T citados y fila R3-D:66
+PASS: US-090 / 30A — anclajes originales, bloques T citados y fila R3-D:73
+PASS: US-093 / 30A — anclajes originales, bloques T citados y fila R3-D:74
+PASS: US-092 / 30C — anclajes originales, bloques T citados y fila R3-D:78
+PASS: US-096 / 31 — anclajes originales, bloques T citados y fila R3-D:82
+PASS: AT-17 / 31 — anclajes originales, bloques T citados y fila R3-D:83
+PASS: AT-24 / 32 — anclajes originales, bloques T citados y fila R3-D:84
+PASS: 21/21 IDs exactos, propietarios, referencias y orden R3-D; A/B/C/D 8+12+32+22 disjuntos de E; conjunto PRE exacto 95/95
+PASS: todos los archivos previos salvo inicio vigente y manifiesto intactos byte a byte; sin cambio de fuentes, grafo, tickets, producto ni controles

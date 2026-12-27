@@ -1,0 +1,61 @@
+﻿id,contrato_ratificado,clasificacion,cotejo_y_limite,reservas_relacionadas
+G3-01,Cinco perfiles Basic Bridge Rail Wire Fence; Fence usa shader Fence.,O,"11 nombres runtime; cinco perfiles de autoría, no equivalencia exhaustiva; Fence nativo observado.",RC-065/068
+G3-02,"Selección independiente por segmento/nodo, salvo Fence. G2-02 interpretado como G3-02.",O,273 y 276: shaders distintos por parte; Fence 14 partes segment y ningún nodo. No prueba de selección UI.,RC-065/063
+G3-03,LOD asignado automáticamente según respuesta experta; diferencias históricas Main/LOD requieren contraste.,D,"16 diferencias Main_native/LOD (4 segmentos, 12 nodos); asignación automática no ensayada. Conservar ambos perfiles.",RC-065/088
+G3-04,"Mismos campos, cambia interpretación.",O,part_fields y properties registran campos efectivos; compartir estructura no garantiza semántica.,RC-065
+G3-05,"Basic: normal defectuoso, especular ignorado.",R,Road tiene mapas empaquetados; R5 no mide normal ni especular visual. Regla experta.,RC-068
+G3-06,Rail sin restricción de tipo Network.,R,TrainBridge aparece en Tram; no se demuestra compatibilidad universal por tipo Network.,RC-063
+G3-07,"Wire: plano vertical subdivisible/curvable, U -1 a 1; V -H/2 a H/2; G=0, B magnitud viento, R fase.",D,"Power Line 135 cumple U±1,V±2, G=0,A=255; TramWire U±0,01,V±1. R/B varían; efecto no ensayado.",RC-071/079/081/085
+G3-08,Fence sigue terreno; sin nodos ni mezcla con otros shaders; lane props pueden no ajustarse según AI/settings.,O,"Fence 14 segmentos, sin nodos en R5; conformación y lane props no observados.",RC-063/068
+G3-09,Cambio shader conserva recursos y reinterpreta canales.,R,No se cambió shader; conservar recursos/reinterpretar es contrato experto.,RC-065
+G3-10,Sin restricciones generales por variante.,R,AI y shader independientes; muestra no prueba ausencia de restricciones.,RC-063
+G3-11,Incompatibilidad Fence dentro de Network.,R,No se ensayó mezcla Fence; no confundir asociación con incompatibilidad.,RC-068
+G3-12,"Basic especular ignorado, normal parcial.",R,"Basic: especular ignorado, normal parcial según experto; no ensayo.",RC-068
+G3-13,"Wire Alpha ignorado, 255.",O,Power Line y TramWire muestreados A=255; que alpha sea ignorado no medido.,RC-085
+G3-14,UV vertical generalizable -H/2 a H/2.,O,Power Line V±2; TramWire V±1 para altura aproximada 2; no inferir geometría individual por bounding box global.,RC-071
+G3-15,Wire sin texturas.,O,"540 materiales Electricity: _MainTex effective_null, mapas candidatos restantes no expuestos; no prueba universal de importación.",RC-063/088
+G3-16,_c no usado; conservar exclusión histórica _i.,R,_c/_i excluidos por S16-05; R5 no mide archivos fuente. _Color propiedad no equivale a _c.,RC-074
+G3-17,"Matriz literal en fuente de respuestas; S compatible, P parcial, N no usado.",R,Matriz S/P/N ratificada; inventario de propiedades no demuestra compatibilidad de archivos ni efectos.,RC-068
+G3-18,"Defaults propuestos aceptados excepto diffuse: alpha blanco, normal plana 128/128/255, specular/pavement/road/color negro; color no usado en Networks.",I,"Valor efectivo y origen desconocido; defaults de autoría ratificados, sin equivalencia a unset.",RC-078/075
+G3-19,_d obligatorio excepto Wire.,R,_d obligatorio de autoría excepto Wire; _MainTex runtime no equivale a archivo _d.,RC-088
+G3-20,Empaquetado automático ACI/XYS.,I,R5 registra _APRMap y _XYSMap; _ACIMap no expuesto. No confirmar algoritmo ACI/XYS ni corregir nombres por equivalencia.,RC-078/075
+G3-21,Main rectangular potencia de dos; LOD cuadrado potencia de dos.,D,"153 asociaciones LOD-textura rectangulares; regla cuadrada se conserva como autoría AIN, no como invariancia runtime; importación no probada.",RC-068/086
+G3-22,Mapas pueden tener distintas resoluciones.,O,Dimensiones efectivas variables por mapa; no prueba de importación de toda combinación.,RC-086
+G3-23,LOD mismos mapas que Main.,O,Inventario Main/LOD disponible; no demuestra obligación ni mismos archivos de entrada.,RC-088
+G3-24,LOD personalizado sin texturas: error de importación.,R,No probado error de importación sin texturas.,RC-088
+G3-25,PNG JPG TGA 8 bits.,R,"R5 formato Unity, no formato fuente ni profundidad de archivo.",RC-063
+G3-26,"ACI canales desconocidos, empaquetado automático.",I,Canales ACI desconocidos; no reconstruir.,RC-075
+G3-27,"XYS canales desconocidos, empaquetado automático.",I,Canales XYS desconocidos; no reconstruir.,RC-075
+G3-28,"Diffuse RGB, alpha de archivo ignorado.",R,R5 no exporta píxeles ni alpha fuente.,RC-073/083
+G3-29,"Alpha negro transparente, blanco opaco.",R,Semántica blanco/negro ratificada; no ensayo.,RC-073/083
+G3-30,Alpha igual Basic Bridge Rail Fence.,R,"Misma alpha en cuatro perfiles por ratificación, no prueba de render.",RC-073/083
+G3-31,_p mezcla pavimento tema con Diffuse.,R,Mezcla pavimento ratificada; empaquetado no determina canal.,RC-068
+G3-32,_r mezcla asfalto tema con Diffuse.,R,Mezcla asfalto ratificada; sin extracción de píxeles.,RC-068
+G3-33,Superposición _p/_r resultado incorrecto.,R,No se ejecutó combinación _p/_r; advertencia de autoría.,RC-068
+G3-34,"Specular intensidad, negro ausencia reflejo.",R,"No se midió reflejo; contrato experto, excepción Basic.",RC-068
+G3-35,"Normal -Y Networks tileables, +Y props/similares; inversión automática no acreditada.",R,Orientación normal -Y/+Y ratificada; fuera de alcance Props; no inversión automática demostrada.,RC-068/074
+G3-36,Visualización esquemática aprobada.,R,"Representación esquemática es requisito AIN, no funcionalidad probada.",RC-083
+G3-37,Alpha gradual permitido.,R,Alpha gradual ratificado; no píxeles o render.,RC-073
+G3-38,"Máscaras _p/_r negro sin mezcla, blanco máxima, gris intermedia.",R,Gradientes _p/_r ratificados; no píxeles.,RC-068
+G3-39,Magenta puro desactiva UV stretching en no Wire.,O,322691 vértices magenta RGB en muestra total; no demuestra efecto UV stretching ni aplicabilidad universal.,RC-081/085
+G3-40,Default RGBA blanco 255.,I,660 mallas con color vacío; no equivale a RGBA blanco efectivo. Blanco 255 regla de autoría.,RC-075/081
+G3-41,Vertex Paint no obligatorio salvo Wire.,O,"1044 con color explícito, 660 sin color, 3 inaccesibles; Electricity 75 legibles con colores, 1 inaccesible.",RC-081
+G3-42,Autoría: color uniforme por cara; no inferir incapacidad de interpolación del motor.,R,"No hay índices de triángulos; uniformidad por cara es regla de autoría, no prueba GPU.",RC-081
+G3-43,Mismo significado Main/LOD.,O,Power Line Main/LOD rangos RGBA coherentes; significado por canal no ensayado.,RC-081/085
+G3-44,Mismo significado segmentos/nodos.,O,TramWire segmento y nodo con RGBA; compartir significado es ratificación.,RC-081/085
+G3-45,"Props/edificios: amarillo 255/255/0 sin nieve; 255/255/128 sin nieve 3D; negro AnimUV, resto blanco. Complementario, no ampliar alcance.",R,Props/Buildings no incluidos en NetInfo; no extrapolar ni ampliar alcance.,RC-074
+G3-46,FBX conserva colores.,R,No se ensayó importación FBX.,RC-081
+G3-47,"Visualización canales, RGB, semántica e incompatibilidades aprobada.",R,Visualización canales y compatibilidad pendiente aceptación AIN.,RC-083
+G3-48,"Asignación automática según función y shader, sin inventar valores.",R,No se ejecutó asignador AIN; no inferir valores ausentes.,RC-065/088
+G3-49,"Máximos declarados Main 2048x2048, LOD 512x512.",O,"Main máx observado 2048x2048; LOD 256x256, no se acredita umbral 512 ni máximo del motor.",RC-086
+G3-50,Orientativas Main 512/1024/2048 cuadrados; LOD 64/128/256 cuadrados; Main rectangular permitido.,D,LOD nativo rectangular existe; tamaños orientativos de autoría no describen todo runtime.,RC-086
+G3-51,Sin generación automática LOD; carretera desaparece a distancia.,R,Todos los roles LOD presentes en muestra; no se ensayó omisión ni desaparición.,RC-088
+G3-52,"Main mesh obligatorio, diffuse obligatorio salvo Wire; otros mapas opcionales; Vertex Paint obligatorio Wire; LOD opcional, diffuse LOD personalizado obligatorio salvo Wire.",R,Obligatoriedad/opcionalidad ratificada; presencia runtime no prueba importación.,RC-088
+G3-53,Compartir texturas permitido; LSM optimiza carga según experto.,O,IDs compartidos observados; optimización LSM no medida.,RC-088
+G3-54,Omitir mapas opcionales ausentes salvo necesidad explícita.,R,Regla de omitir recursos opcionales; R5 no genera salidas.,RC-088
+G3-55,"Solo advertencias: ausencia recursos obligatorios, dimensiones incompatibles, LOD incompleto, Fence incompatible, Wire incompatible, superposición _p/_r.",R,Advertencias no bloqueantes aprobadas; aceptación funcional pendiente.,RC-068
+G3-56,"Advertencias aprobadas: resolución alta, mapas no usados, normal/specular Basic, diferencias resolución, ausencia LOD.",R,Advertencias aprobadas; no se implementaron diagnósticos.,RC-068/086
+G3-57,No generación automática texturas LOD desde Main.,R,R5 no observa generación desde Main.,RC-088
+G3-58,Wire mismas reglas Main/LOD.,O,"Donantes Wire con Main/LOD, algunos comparten mesh; no universalizar ni inferir auto-generación.",RC-071/088
+G3-59,Magenta selectivo por caras.,R,Sin topología de caras ni ensayo visual; selectividad magenta de autoría ratificada.,RC-081/085
+G3-60,"Diffuse no generado, debe suministrarse.",R,No genera diffuse: ratificación; no ensayo de importación/exportación.,RC-088

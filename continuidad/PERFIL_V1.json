@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "lotes_genesis": [
+    "RI11-DO-01",
+    "RI11-DO-02",
+    "RI11-DO-03",
+    "RI11-DO-04",
+    "RI11-DO-05",
+    "RI11-DO-06",
+    "RI11-DO-07",
+    "RI11-DO-08",
+    "RI11-DO-09",
+    "RI11-DO-10"
+  ],
+  "huellas": {
+    "herramientas_documentales/verificar_continuidad.py": "5ca01fb10dda19caa8e16d42708a31ab80545733542a1a665de5ad619e9bd759",
+    "herramientas_documentales/validar_checkpoint.py": "74b8ac13d5ee49eb75230d6095746b760b9b8c1375a6b14ceccb534f8d2ac5b7",
+    "especificacion/ux/RI11_MATRIZ_DO_P.md": "6a6f1b7ff160850fa87167ff036c96c3187ee552aebd432a4895af6416b0d9e5",
+    "continuidad/planes/RI11-DO-01.json": "8880ade9dd836c405e76d600f79469931233edfcdf0a3d988903111974fb99a2",
+    "continuidad/planes/RI11-DO-02.json": "a371b9514c35897bb362ea1176df39b7b45b30670d4c83d88bb675e65f44f9ef",
+    "continuidad/planes/RI11-DO-03.json": "6601b1577be8170d667bc227b643ce36e075a96fc8cb05904dd60bff39eec067",
+    "continuidad/planes/RI11-DO-04.json": "c6faa84701767867faeeaa135ccb87841a6694d0834ee0ddac5e8f2ea9bb74e8",
+    "continuidad/planes/RI11-DO-05.json": "839a82685440a1b7cf31510590d8bc5a82bf8371accb8a0503efb1a472fde5fc",
+    "continuidad/planes/RI11-DO-06.json": "689ba769f715f17ca242be07cda573d3c60910b48d3234468720a8b2335cde2d",
+    "continuidad/planes/RI11-DO-07.json": "9f237bd0757ecae707cabfdfe6501c9cc283f57acabffbe52f163947e4d0b53a",
+    "continuidad/planes/RI11-DO-08.json": "a543f51fe80c7ff4f912ead4b15b8b5d172ae4e75899d3e1a7671cd6df96869f",
+    "continuidad/planes/RI11-DO-09.json": "61ddf477aee7024872e8eb4fa537830b166925ab94a6132d639dc42827c3a42f",
+    "continuidad/planes/RI11-DO-10.json": "0941ae30c5138356c2dc0eddf602fe20e4b0dc9ad00d76229778fc7ef55d6dc1",
+    "continuidad/cierres/RI11-DO-01.json": "646288076712ba13da55ac42e0d38142959e807c79f44ebd9d1908b1ea3b4b2f",
+    "continuidad/cierres/RI11-DO-02.json": "a6868314fb4bee73e28849fecbdc4c64824bf565175143b330efcf1c1f8987d1",
+    "continuidad/cierres/RI11-DO-03.json": "9986fb23a9e56fdfd9ec0597a2abd405330403f47bbe3eb26ee6d465f6b9bcae",
+    "continuidad/cierres/RI11-DO-04.json": "0df9e204f22286317772e61a88ef4dc9fb454c80e7ddb5780feaeeabf2a7cdab",
+    "continuidad/cierres/RI11-DO-05.json": "169b1a76323f5a80b3241854e19da0ca791b5b5f22bb4edc1631e02e38fc2f1a",
+    "continuidad/cierres/RI11-DO-06.json": "e7d43f7ca8d1f565263576e28dc8b1904444238cbbca898dbf44a5ec3067b128",
+    "continuidad/cierres/RI11-DO-07.json": "c9d5b4feeff26b0df55cc719f2fab0111d445e10ed30bc86f46f41f974aadb67",
+    "continuidad/cierres/RI11-DO-08.json": "d630b6d92f1d9ec43d2a6453fa74ee6c7fd4ac08082494567746c769f61c424b",
+    "continuidad/cierres/RI11-DO-09.json": "7276f72d11902e43f671da39d5d21b96224ed53042807065d4e87fe10f093b4e",
+    "continuidad/cierres/RI11-DO-10.json": "1ebb11a5fce2ecb8c90a343b402b6f1b3466ad5021a08e5256b1726afa63f8e2",
+    "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+    "herramientas_documentales/test_continuidad.py": "1591369aa972e2bd4af7ce7101bc15d939f186a45c7526fb1f28e2319e80394d"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "base_sha256": "d87bceec152925dd5284b57d00673ec1d70f24a64cc8765257e84476f189e6eb",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualización estado vigente; historia preservada"
+    },
+    "codigo/ain/ground_gui.py": {
+      "accion": "modificado",
+      "justificacion": "Corrección de margen F01 únicamente en selector zona"
+    },
+    "codigo/evidencia/REV10_F01_GREEN.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "codigo/evidencia/REV10_F01_GREEN_FINAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "codigo/evidencia/REV10_F01_RED.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "codigo/evidencia/REV10_F01_RED_FINAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "codigo/evidencia/REV10_F01_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "codigo/evidencia/archivo_v1101/ground_gui.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "codigo/evidencia/v1.101.1-REV10-F01.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "codigo/tests/test_rev10_f01.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "continuidad/cierres/REV-10-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "continuidad/fuentes/AIN03_REV10_F01_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "continuidad/fuentes/AIN03_REV10_F01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "continuidad/fuentes/AIN03_V1101_MANUAL_F01.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "continuidad/planes/REV-10-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "herramientas_documentales/PQA_REV10_F01_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV10_F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "herramientas_documentales/perfil_ain03_v11011.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_v11011.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal, prueba, archivo histórico, perfil, validador adicional o registro de revisión F01"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión propia sobre diff: subclase local QComboBox, sizeHint/minimumSizeHint, métricas Qt y espacio entre campo/flecha; test frontera existente con 36 subcasos, RED reproducido en base limpia, GREEN, 33/33 Qt. V1.100/v1.101 y perfiles previos intactos. Dos archivos preexistentes modificados. Sin pretendida validación Windows.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Autorización literal REV-10-F01 y 8/8 manual con salvedad conservados. Solo zona; posición flexible, algoritmo, persistencia, otras pruebas intactos. No REV-11/12, AIN-04 ni cierre. Windows 33/33 y prueba visual pendientes. No se reproduce exactamente defecto nativo Windows; sí margen insuficiente en Qt Linux.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "estado": "candidato v1.101.1; aceptación Windows pendiente"
+}

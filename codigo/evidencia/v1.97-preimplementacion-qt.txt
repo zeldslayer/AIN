@@ -1,0 +1,12 @@
+test_create_edit_reopen_using_widgets (test_gui.GuiTests.test_create_edit_reopen_using_widgets) ... skipped 'PySide6 no instalado; flujo Qt no ejecutado'
+test_evidence_edit_reopen_and_cancel_using_widgets (test_gui.GuiTests.test_evidence_edit_reopen_and_cancel_using_widgets) ... skipped 'PySide6 no instalado; flujo Qt no ejecutado'
+test_ground_insert_zone_from_widgets (test_gui.GuiTests.test_ground_insert_zone_from_widgets) ... skipped 'PySide6 no instalado; flujo Qt no ejecutado'
+test_ground_inspector_and_reorder (test_gui.GuiTests.test_ground_inspector_and_reorder) ... skipped 'PySide6 no instalado; flujo Qt no ejecutado'
+test_ground_numeric_draft_confirm_reopen (test_gui.GuiTests.test_ground_numeric_draft_confirm_reopen) ... skipped 'PySide6 no instalado; flujo Qt no ejecutado'
+test_ground_partition_inspector_and_mouse (test_gui.GuiTests.test_ground_partition_inspector_and_mouse) ... skipped 'PySide6 no instalado; flujo Qt no ejecutado'
+test_ground_views_cross_selection (test_gui.GuiTests.test_ground_views_cross_selection) ... skipped 'PySide6 no instalado; flujo Qt no ejecutado'
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK (skipped=7)

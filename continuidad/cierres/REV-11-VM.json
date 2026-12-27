@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "lote": "REV-11-VM",
+  "origen": "Respuesta literal del propietario; Validación manual v1.102; VM05 PASS funcional con observación visual F01; captura REV11_VM05.png. No equivale a validación v1.102.1.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/REV-11-VM_RESPUESTA.md",
+    "sha256": "d8a68c7152a61fe3f7e7cc884b4deb84851eb2df96010e0c63742772475f2089",
+    "desde": 1,
+    "hasta": 9
+  },
+  "texto_respuesta": "Validación manual AIN v1.102 — REV-11:\nPASS — VM01: PW = abc: error rojo, tooltip explicativo y Aplicar deshabilitado.\nPASS — VM02: PW = 0.5: advertencia ámbar, tooltip y Aplicar habilitado.\nPASS — VM03: Restaurar PW = 1.5: desaparece el indicador de incidencia.\nPASS — VM04: Entrada no numérica en tabla o inspector: error contextual y selección sincronizada.\nPASS — VM05: Ancho negativo o dimensiones incompatibles en una franja: advertencia contextual no bloqueante. (mensaje extraño esta parte)\nPASS — VM06: Ancho de inserción = abc: error visible e Insertar deshabilitado, sin bloquear Aplicar.\nPASS — VM07: Posición incompatible: advertencia y recuperación al restablecer valores válidos.\nPASS — VM08: Redimensionamiento: controles legibles, diagnósticos visibles y ciclo Marca → A → B → Marca preservado.",
+  "resultados": [
+    {
+      "id": "VM01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-VM_RESPUESTA.md",
+        "sha256": "d8a68c7152a61fe3f7e7cc884b4deb84851eb2df96010e0c63742772475f2089",
+        "desde": 1,
+        "hasta": 9
+      }
+    },
+    {
+      "id": "VM02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-VM_RESPUESTA.md",
+        "sha256": "d8a68c7152a61fe3f7e7cc884b4deb84851eb2df96010e0c63742772475f2089",
+        "desde": 1,
+        "hasta": 9
+      }
+    },
+    {
+      "id": "VM03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-VM_RESPUESTA.md",
+        "sha256": "d8a68c7152a61fe3f7e7cc884b4deb84851eb2df96010e0c63742772475f2089",
+        "desde": 1,
+        "hasta": 9
+      }
+    },
+    {
+      "id": "VM04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-VM_RESPUESTA.md",
+        "sha256": "d8a68c7152a61fe3f7e7cc884b4deb84851eb2df96010e0c63742772475f2089",
+        "desde": 1,
+        "hasta": 9
+      }
+    },
+    {
+      "id": "VM05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-VM_RESPUESTA.md",
+        "sha256": "d8a68c7152a61fe3f7e7cc884b4deb84851eb2df96010e0c63742772475f2089",
+        "desde": 1,
+        "hasta": 9
+      }
+    },
+    {
+      "id": "VM06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-VM_RESPUESTA.md",
+        "sha256": "d8a68c7152a61fe3f7e7cc884b4deb84851eb2df96010e0c63742772475f2089",
+        "desde": 1,
+        "hasta": 9
+      }
+    },
+    {
+      "id": "VM07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-VM_RESPUESTA.md",
+        "sha256": "d8a68c7152a61fe3f7e7cc884b4deb84851eb2df96010e0c63742772475f2089",
+        "desde": 1,
+        "hasta": 9
+      }
+    },
+    {
+      "id": "VM08",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-VM_RESPUESTA.md",
+        "sha256": "d8a68c7152a61fe3f7e7cc884b4deb84851eb2df96010e0c63742772475f2089",
+        "desde": 1,
+        "hasta": 9
+      }
+    }
+  ]
+}

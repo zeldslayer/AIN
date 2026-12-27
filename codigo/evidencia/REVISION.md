@@ -1,0 +1,9 @@
+# AIN-01 — revisión de alcance y estándares
+Base Git: main (v1.76 documental); rama integration/ain-01. Sin subagentes disponibles: revisión propia, no revisión independiente.
+
+**Estándares:** separación de dominio, persistencia/casos de uso y GUI; sin estándares de código previos en paquete. Se detectó equivalencia Python 0==False; corregida comparación de payload por JSON canónico. DDL inicial de v2 falló por orden de columna/constraint; corregido y repetida suite. GUI no ejecutada, riesgo de errores en tiempo de ejecución. Se decidió guardar referencias como lista JSON en GUI para evitar pérdida por comas; W vial no editable fuera de Roads. Pendiente revisión interactiva Windows y fijar versión Qt. No empaquetado ejecutable ni dependencias vendorizadas.
+
+**Spec:** US-003, 084, 088, 089 verificadas en núcleo dentro del alcance sintético; flujo GUI pendiente, por tanto AIN-01 no se cierra. AT-14 parte local comprobada, integrada pendiente de AIN-27/29/32, que no se iniciaron. AT-12/24 no ejecutados. No dimensiones reales ni publicación. Persistencia de geometría y referencias como payload provisional; no es implementación de geometría/evidencia posterior. El fixture anterior es sintético, no migración de datos de una release real. No cambio de SPEC-001 ni del DAG. Ningún ticket posterior autorizado ni iniciado.
+
+## Revisión incremental v1.78
+Base: integration/ain-01 v1.77. Estándares: cierre explícito de dos conexiones de fixture, sin relajar aserciones ni ocultar errores; los logs antes/después demuestran desaparición de ResourceWarning local. Spec: cambio exclusivo de prueba AIN-01 y continuidad, sin cambios en producción ni criterios. GUI offscreen Windows verificada por salida del usuario v1.77; falta suite corregida Windows y demo nativa. Revisión propia sin subagentes independientes.

@@ -1,0 +1,46 @@
+test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) ... This plugin does not support propagateSizeHints()
+
+  test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Fusion', pixels=56, stretch=140) ... FAIL
+This plugin does not support propagateSizeHints()
+  test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Fusion', pixels=60, stretch=140) ... FAIL
+This plugin does not support propagateSizeHints()
+  test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Windows', pixels=56, stretch=140) ... FAIL
+This plugin does not support propagateSizeHints()
+  test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Windows', pixels=60, stretch=140) ... FAIL
+
+======================================================================
+FAIL: test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Fusion', pixels=56, stretch=140)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/tests/test_rev12_f01_r3.py", line 47, in test_wide_metrics_do_not_lock_position_or_clip_operations
+    self.assertGreaterEqual(area.viewport().height(), area.widget().height())
+AssertionError: 85 not greater than or equal to 231
+
+======================================================================
+FAIL: test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Fusion', pixels=60, stretch=140)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/tests/test_rev12_f01_r3.py", line 47, in test_wide_metrics_do_not_lock_position_or_clip_operations
+    self.assertGreaterEqual(area.viewport().height(), area.widget().height())
+AssertionError: 90 not greater than or equal to 246
+
+======================================================================
+FAIL: test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Windows', pixels=56, stretch=140)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/tests/test_rev12_f01_r3.py", line 47, in test_wide_metrics_do_not_lock_position_or_clip_operations
+    self.assertGreaterEqual(area.viewport().height(), area.widget().height())
+AssertionError: 87 not greater than or equal to 231
+
+======================================================================
+FAIL: test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Windows', pixels=60, stretch=140)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/tests/test_rev12_f01_r3.py", line 47, in test_wide_metrics_do_not_lock_position_or_clip_operations
+    self.assertGreaterEqual(area.viewport().height(), area.widget().height())
+AssertionError: 92 not greater than or equal to 246
+
+----------------------------------------------------------------------
+Ran 1 test in 0.179s
+
+FAILED (failures=4)

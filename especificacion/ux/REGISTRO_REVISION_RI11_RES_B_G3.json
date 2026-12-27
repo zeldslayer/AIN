@@ -1,0 +1,60 @@
+{
+  "base_sha256": "360e9f0b347df1ab18dab97aa301019b0ab2f63ff9c0c718ae2f5bac44748952",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza apuntador operativo preservando histórico."
+    },
+    "continuidad/cierres/RI11-RES-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registra aprobación explícita C01 de opción B."
+    },
+    "continuidad/fuentes/RI11_RES_01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Preserva respuesta literal y ancla."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RES_B_G3.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diff exacto y revisión de dos ejes."
+    },
+    "especificacion/ux/RI11_RES_B_G3_DICTAMEN.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen individual de G3."
+    },
+    "especificacion/ux/RI11_RES_B_G3_EVIDENCIA.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia raw de export, anclas y hashes."
+    },
+    "especificacion/ux/RI11_RES_B_G3_MATRIZ.json": {
+      "accion": "nuevo",
+      "justificacion": "Resultado individual y condición original por ID."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza estado operativo preservando histórico."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G3_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "PQA de entrada ejecutado."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G3_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Regresión independiente ejecutada."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff cotejado por identidad contra base: 2 apuntadores modificados y 8 adiciones; sin eliminaciones. 14 IDs, propietarios y condiciones exactos; SPEC original/candidata, tracker, fuentes, tickets y grafo no modificados. Regresión 41/41.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Opción B literal, no cierre; 14 reservas G3 con evidencia por ID y condición preservada. 33 D y 96 P sin cambios. No se confunde asociación raw ni código externo con verificación nativa; incertidumbre documentada, no implementación.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "14 D G3 mantienen disposición vigente; evidencia funcional pendiente.",
+    "19 D y 96 P pendientes de examen individual B.",
+    "RI-11 abierto; RI-13 e implementación prohibidos."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "RI11-S18-CIERRE-R2",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "propuesta_pre_sellada_antes_de_preguntar",
+  "ids_esperados": [
+    "RI11-S18-CIERRE-R2"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-S18-CIERRE-R2",
+      "referencia": "Auditoría integral RI-11 y criterio original",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_S18_CIERRE_R2_PROPUESTA.md",
+        "sha256": "10e2f07f50b4404fff83f4a58293bf3a1b24e1528f80b62cca5b7366bb31c672",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI11-S18-CIERRE-R2"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI11-S16",
+  "origen": "mensaje_usuario_literal_sin_ID_tecnico",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_S16_AUTORIZACION.md",
+    "sha256": "8d37a2ce29c6e7e420536e36d91903d6b2223b8e7f2a784a0a8f32b064686af4",
+    "desde": 4,
+    "hasta": 4
+  },
+  "texto_respuesta": "Ejecuta íntegramente RI-11/S1.6 sobre el checkpoint S1.5 consolidado: propaga las ocho sustituciones normativas, verifica individualmente los documentos afectados, registra C01, ejecuta PQA-01 de entrada y salida y las 41 pruebas de regresión, verifica los archivos protegidos y genera el ZIP descargable con manifiesto SHA-256. Aplica las skills Matt Pocock y conserva todas las restricciones vigentes. No inicies S1.7 ni implementación. Entrega resultados efectivos, no otro plan de trabajo.",
+  "resultados": [
+    {
+      "id": "RI11-S16",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_S16_AUTORIZACION.md",
+        "sha256": "8d37a2ce29c6e7e420536e36d91903d6b2223b8e7f2a784a0a8f32b064686af4",
+        "desde": 4,
+        "hasta": 4
+      }
+    }
+  ]
+}

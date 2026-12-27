@@ -1,0 +1,127 @@
+{
+  "base_sha256": "1d5c695c05764c7c1007db3747281f600c9a50a56e4422f18977d64a3e155608",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza apuntador operativo, conserva anterior archivado."
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_rev11_f01.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil versionado o validador acumulativo PQA-01; no reemplaza anteriores."
+    },
+    "herramientas_documentales/perfil_ain03_rev11_f01.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil versionado o validador acumulativo PQA-01; no reemplaza anteriores."
+    },
+    "codigo/tests/test_rev11_f01.py": {
+      "accion": "nuevo",
+      "justificacion": "Pruebas de comportamiento de panel Ground y controles existentes."
+    },
+    "codigo/evidencia/REV11_F01_RED_01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia empírica PQA/TDD/regresión o informe de incidencia."
+    },
+    "codigo/evidencia/REV11_F01_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia empírica PQA/TDD/regresión o informe de incidencia."
+    },
+    "codigo/evidencia/REV11_F01_RED_02.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia empírica PQA/TDD/regresión o informe de incidencia."
+    },
+    "codigo/evidencia/PQA_REV11_F01_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia empírica PQA/TDD/regresión o informe de incidencia."
+    },
+    "codigo/evidencia/REV11_F01_GREEN_02.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia empírica PQA/TDD/regresión o informe de incidencia."
+    },
+    "codigo/evidencia/REV11_F01_GREEN_01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia empírica PQA/TDD/regresión o informe de incidencia."
+    },
+    "codigo/evidencia/v1.102.1-REV11-F01.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia empírica PQA/TDD/regresión o informe de incidencia."
+    },
+    "codigo/ain/ground_gui.py": {
+      "accion": "modificado",
+      "justificacion": "Presentación de diagnósticos, tooltip técnico y scroll; sin alterar validación."
+    },
+    "codigo/evidencia/archivo_v1102/INICIO_SIGUIENTE_CHAT.md.txt": {
+      "accion": "nuevo",
+      "justificacion": "Versión histórica byte a byte."
+    },
+    "codigo/evidencia/archivo_v1102/ground_gui.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Versión histórica byte a byte."
+    },
+    "continuidad/planes/REV-11-VM.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, captura o índice retrospectivo de autorización y manuales."
+    },
+    "continuidad/planes/REV-11-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, captura o índice retrospectivo de autorización y manuales."
+    },
+    "continuidad/cierres/REV-11-VM.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, captura o índice retrospectivo de autorización y manuales."
+    },
+    "continuidad/cierres/REV-11-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, captura o índice retrospectivo de autorización y manuales."
+    },
+    "continuidad/fuentes/REV-11-VM_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, captura o índice retrospectivo de autorización y manuales."
+    },
+    "continuidad/fuentes/REV11_F01_REANUDACION.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, captura o índice retrospectivo de autorización y manuales."
+    },
+    "continuidad/fuentes/REV-11-F01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, captura o índice retrospectivo de autorización y manuales."
+    },
+    "continuidad/fuentes/REV-11-F01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, captura o índice retrospectivo de autorización y manuales."
+    },
+    "continuidad/fuentes/REV11_VM05.png": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, captura o índice retrospectivo de autorización y manuales."
+    },
+    "continuidad/fuentes/REV-11-VM_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, captura o índice retrospectivo de autorización y manuales."
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV11_F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de revisión y alcance."
+    },
+    "codigo/evidencia/PQA_REV11_F01_SALIDA_INTENTO_02.txt": {
+      "accion": "nuevo",
+      "justificacion": "Conserva intento de salida fallido y causa; corrección sin debilitar controles."
+    },
+    "codigo/evidencia/PQA_REV11_F01_SALIDA_INTENTO_01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Conserva intento de salida fallido y causa; corrección sin debilitar controles."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Pasada separada sobre diff ZIP: tabla de mensajes centralizada, texto plano y panel desplazable; métodos existentes de aviso compatibles; dos pruebas en frontera Ground aprobada; archivos nuevos de continuidad con referencias a fuente literal; perfil y validador aditivos. Sin cambios en pruebas previas, reglas, dependencias, tickets ni documentos protegidos. Sin revisión Git independiente (ZIP sin Git). Se corrigieron dos fallos de sellado: prefijo ./ del manifiesto y encabezado histórico M01, preservando ambos logs y pruebas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "F01.1–7: ocho códigos traducidos fielmente a condiciones ground.py, número/nombre actuales, líneas separadas, ajuste y scroll vertical, detalle técnico exacto, severidad y habilitación intactas. 8 manuales REV-11 con observación VM05 y 17 REV-10 históricos; 41/41 producto y entrada documental 45/45. Windows y manual v1.102.1 pendientes.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "REV-12",
+    "AIN-04"
+  ]
+}

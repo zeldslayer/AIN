@@ -1,0 +1,36 @@
+{
+  "base_sha256": "6dc5f67ba0439f31c2360f259054c898dd3dfb31b41a43f46796af3f399aabe6",
+  "cambios": {
+    "especificacion/ux/RI07_CONTRASTE_RC104.md": {
+      "accion": "nuevo",
+      "justificacion": "Matriz RC y disposiciones previas"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad"
+    },
+    "especificacion/ux/ESTADO_RI.md": {
+      "accion": "modificado",
+      "justificacion": "Estado parcial"
+    },
+    "herramientas_documentales/EVIDENCIA_RI07_RC_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia entrada"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI07_RC.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro diff"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "104 IDs únicos; referencias de líneas de tickets cotejadas literalmente; 45 filas R4.5 enlazadas; revisión documental de cambios.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Dictámenes R3 preservados, R6 explícita, casos candidatos no promovidos; RI-07 sigue abierto.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "implementación, RI-11/13"
+}

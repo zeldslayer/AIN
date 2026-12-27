@@ -1,0 +1,115 @@
+{
+  "base_sha256": "8ef0bbb899e2e9ed989609598d72340c4f67c9bed2f91b3e4ef02fd88512580f",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador candidato; anterior archivado íntegro."
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_rev12.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil/validador acumulativo nuevo; perfiles anteriores inmutables."
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV12.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro revisión de estándares y especificación."
+    },
+    "herramientas_documentales/perfil_ain03_rev12.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil/validador acumulativo nuevo; perfiles anteriores inmutables."
+    },
+    "codigo/tests/test_rev12.py": {
+      "accion": "nuevo",
+      "justificacion": "TDD, tres pruebas adicionales en frontera widget preacordada."
+    },
+    "codigo/evidencia/REV12_GREEN_01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de PQA/TDD/regresión o informe de candidato."
+    },
+    "codigo/evidencia/REV12_GREEN_02.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de PQA/TDD/regresión o informe de candidato."
+    },
+    "codigo/evidencia/REV12_RED_03.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de PQA/TDD/regresión o informe de candidato."
+    },
+    "codigo/evidencia/REV12_RED_02.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de PQA/TDD/regresión o informe de candidato."
+    },
+    "codigo/evidencia/REV12_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de PQA/TDD/regresión o informe de candidato."
+    },
+    "codigo/evidencia/REV12_RED_01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de PQA/TDD/regresión o informe de candidato."
+    },
+    "codigo/evidencia/PQA_REV12_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de PQA/TDD/regresión o informe de candidato."
+    },
+    "codigo/evidencia/v1.103-REV12.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de PQA/TDD/regresión o informe de candidato."
+    },
+    "codigo/evidencia/REV12_GREEN_03.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de PQA/TDD/regresión o informe de candidato."
+    },
+    "codigo/evidencia/PQA_REV12_SALIDA_INTENTO_FAIL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de PQA/TDD/regresión o informe de candidato."
+    },
+    "codigo/ain/ground_gui.py": {
+      "accion": "modificado",
+      "justificacion": "Presentación dimensional nativa, límites X y selección visual REV-12; motor y reglas intactos."
+    },
+    "codigo/evidencia/archivo_v11021_rev12/INICIO_SIGUIENTE_CHAT.md.txt": {
+      "accion": "nuevo",
+      "justificacion": "Versión histórica byte a byte."
+    },
+    "codigo/evidencia/archivo_v11021_rev12/ground_gui.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Versión histórica byte a byte."
+    },
+    "continuidad/planes/REV-12-REANUDACION.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice de autorización retrospectivo, plan prospectivo VM."
+    },
+    "continuidad/planes/REV-12-VM.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice de autorización retrospectivo, plan prospectivo VM."
+    },
+    "continuidad/cierres/REV-12-REANUDACION.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice de autorización retrospectivo, plan prospectivo VM."
+    },
+    "continuidad/fuentes/REV-12-VM_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice de autorización retrospectivo, plan prospectivo VM."
+    },
+    "continuidad/fuentes/REV-12-REANUDACION_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice de autorización retrospectivo, plan prospectivo VM."
+    },
+    "continuidad/fuentes/REV-12-REANUDACION_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice de autorización retrospectivo, plan prospectivo VM."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Pasada separada sobre diff ZIP: 919 hashes históricos conservados con dos versiones archivadas; cambios concentrados en GUI; pruebas públicas con literales independientes y punto renderizado, ajuste DPR; 44/44 sin skip, no se alteran 41 pruebas previas; C01, referencias y logs completos; revisión propia sin Git.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Alcance protegido de FUENTE_TRASPASO y bloques 01462–01529, 03304–03325, 04661–04680: W/HW/PW/C, controles físicos, puntos y X exactos, eje/centro discretos; selección, diagnósticos, motor y persistencia no cambian. Sin inferir Mesh/Lane o alturas. Leyenda ordenada bajo cada vista para evitar colisiones. 31 aprobaciones y F03 preservadas; Windows y 8 manuales pendientes. No cierre formal.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "AIN-04"
+  ],
+  "estado": "REV-12 candidato pendiente de aceptación"
+}

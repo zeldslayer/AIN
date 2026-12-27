@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "lote": "RI11-G2-01-F-R2",
+  "espacio": "AIN/WF-UX-08/RI-11/S1/G2",
+  "origen": "Reconstrucción retrospectiva del enunciado visible anterior a APRUEBO; no presellado.",
+  "ids_esperados": [
+    "RI11-G2-01/F-R2"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-G2-01/F-R2",
+      "referencia": "P101.26",
+      "forma": "correccion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_F_R2_PROPUESTA.md",
+        "sha256": "38371e59df006c9853899e565e2479dda88a1fa89f657f897520b149c5faf662",
+        "desde": 1,
+        "hasta": 8
+      },
+      "ancla": "RI11-G2-01/F-R2",
+      "sustituye": {
+        "espacio": "AIN/WF-UX-08/RI-11/S1/G2",
+        "id": "RI11-G2-01/F"
+      }
+    }
+  ]
+}

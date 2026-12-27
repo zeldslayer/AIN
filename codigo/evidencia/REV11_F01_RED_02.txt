@@ -1,0 +1,17 @@
+test_human_messages_keep_raw_codes_in_detail (test_rev11_f01.Rev11F01Tests.test_human_messages_keep_raw_codes_in_detail) ... ok
+test_many_diagnostics_can_be_read_without_hiding_apply (test_rev11_f01.Rev11F01Tests.test_many_diagnostics_can_be_read_without_hiding_apply) ... This plugin does not support propagateSizeHints()
+ERROR
+
+======================================================================
+ERROR: test_many_diagnostics_can_be_read_without_hiding_apply (test_rev11_f01.Rev11F01Tests.test_many_diagnostics_can_be_read_without_hiding_apply)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev11_f01_work/codigo/tests/test_rev11_f01.py", line 54, in test_many_diagnostics_can_be_read_without_hiding_apply
+    self.assertGreater(d.notice.verticalScrollBar().maximum(), 0)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PySide6.QtWidgets.QLabel' object has no attribute 'verticalScrollBar'
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.262s
+
+FAILED (errors=1)

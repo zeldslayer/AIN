@@ -1,0 +1,10 @@
+test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.224s
+
+OK

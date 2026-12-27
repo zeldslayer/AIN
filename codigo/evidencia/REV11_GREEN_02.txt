@@ -1,0 +1,8 @@
+test_dimensional_warnings_do_not_block_apply (test_rev11.Rev11Tests.test_dimensional_warnings_do_not_block_apply) ... ok
+test_pw_error_warning_and_recovery (test_rev11.Rev11Tests.test_pw_error_warning_and_recovery) ... ok
+test_table_and_inspector_errors_follow_selection_and_clear (test_rev11.Rev11Tests.test_table_and_inspector_errors_follow_selection_and_clear) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.240s
+
+OK

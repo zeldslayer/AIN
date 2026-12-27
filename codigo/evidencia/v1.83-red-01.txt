@@ -1,0 +1,21 @@
+test_ground (unittest.loader._FailedTest.test_ground) ... ERROR
+
+======================================================================
+ERROR: test_ground (unittest.loader._FailedTest.test_ground)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_ground
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/mnt/data/work83/codigo/tests/test_ground.py", line 2, in <module>
+    from ain.ground import Ground, Strip
+ModuleNotFoundError: No module named 'ain.ground'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

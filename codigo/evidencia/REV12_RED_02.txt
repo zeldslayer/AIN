@@ -1,0 +1,22 @@
+test_dimension_vocabulary_in_edit_controls_and_zone_context (test_rev12.Rev12Tests.test_dimension_vocabulary_in_edit_controls_and_zone_context) ... FAIL
+test_native_dimension_names_and_exact_values_update (test_rev12.Rev12Tests.test_native_dimension_names_and_exact_values_update) ... ok
+
+======================================================================
+FAIL: test_dimension_vocabulary_in_edit_controls_and_zone_context (test_rev12.Rev12Tests.test_dimension_vocabulary_in_edit_controls_and_zone_context)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_work/codigo/tests/test_rev12.py", line 39, in test_dimension_vocabulary_in_edit_controls_and_zone_context
+    self.assertEqual([d.table.horizontalHeaderItem(i).text() for i in (1, 2, 3)],
+AssertionError: Lists differ: ['Ancho físico (m)', 'Útil (m)', 'Resguardo (m)'] != ['Physical Width (m)', 'Useful Width (m)', 'Clearance (m)']
+
+First differing element 0:
+'Ancho físico (m)'
+'Physical Width (m)'
+
+- ['Ancho físico (m)', 'Útil (m)', 'Resguardo (m)']
++ ['Physical Width (m)', 'Useful Width (m)', 'Clearance (m)']
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.222s
+
+FAILED (failures=1)

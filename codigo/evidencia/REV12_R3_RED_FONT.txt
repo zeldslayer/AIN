@@ -1,0 +1,32 @@
+test_application_starts_with_proportional_noto_sans (test_00_typography.TypographyTests.test_application_starts_with_proportional_noto_sans) ... This plugin does not support propagateSizeHints()
+FAIL
+
+======================================================================
+FAIL: test_application_starts_with_proportional_noto_sans (test_00_typography.TypographyTests.test_application_starts_with_proportional_noto_sans)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/tests/test_00_typography.py", line 40, in test_application_starts_with_proportional_noto_sans
+    main()
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/ain/__main__.py", line 23, in main
+    raise SystemExit(app.exec())
+                     ^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1204, in _execute_mock_call
+    result = effect(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/tests/test_00_typography.py", line 26, in observe_app
+    self.assertEqual(QFontInfo(font).family(), 'Noto Sans')
+AssertionError: 'OpenAI Sans' != 'Noto Sans'
+- OpenAI Sans
++ Noto Sans
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.117s
+
+FAILED (failures=1)

@@ -1,0 +1,44 @@
+{
+  "base_sha256": "63df2f60e6d1a84f09fdaf73e7148843e00903ac8120bf3dff38d5b2cdbde1d2",
+  "cambios": {
+    "continuidad/fuentes/RI11_G2_01_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar solicitud literal de iniciar G2."
+    },
+    "continuidad/fuentes/RI11_G2_01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Presellar seis preguntas exactas, sin atribuir aprobación."
+    },
+    "continuidad/planes/RI11-G2-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar seis IDs y anclajes verificables antes de preguntar."
+    },
+    "especificacion/ux/RI11_G2_01_ESPERA.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar condiciones y evidencia residual por ID; registrar espera sin aceptación."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador de espera vigente, antecedentes intactos."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G2_01_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registrar salida real del control de entrada."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_G2_01_ESPERA.json": {
+      "accion": "nuevo",
+      "justificacion": "Documentar diff y revisión de dos ejes."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Seis IDs y propietarios por pertenencia exacta, anclas literales, fuente y plan separados, dictamen original y fuente G1 sin cambios; diff por hashes limitado a plan, fuentes, estado y evidencia.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Cotejo individual de condiciones originales con matriz G2 y P101/WF05; propuesta no ratificada, ausencia de datos no convertida en falsedad, ninguna obligación, SPEC, grafo, ticket ni código modificados. Pruebas funcionales conservadas y aún pendientes.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "G4, RI-13 e implementación; RI-11 abierto"
+}

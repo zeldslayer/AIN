@@ -1,0 +1,6 @@
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.008s
+
+OK

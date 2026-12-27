@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "REV-10-F01",
+  "origen": "mensaje_usuario_literal",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN03_REV10_F01_AUTORIZACION.md",
+    "sha256": "241bbfaaffcdc50eeba20469312251b6197ffdb56c10ec6568fcbf95d1b460eb",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ejecuta la corrección REV-10-F01 de AIN sobre el checkpoint AIN_A03_4_1_A_REV10_v1.101.zip. Genera v1.101.1, aplica TDD, corrige la superposición del texto PW izquierdo con la flecha del QComboBox mediante métricas de fuente y estilo, preserva la distribución flexible, ejecuta regresión y PQA-01, registra las ocho validaciones manuales aportadas y genera checkpoint ZIP con SHA-256. No inicies REV-11, REV-12 ni AIN-04. Entrega archivos efectivos.",
+  "resultados": [
+    {
+      "id": "REV-10-F01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_F01_AUTORIZACION.md",
+        "sha256": "241bbfaaffcdc50eeba20469312251b6197ffdb56c10ec6568fcbf95d1b460eb",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

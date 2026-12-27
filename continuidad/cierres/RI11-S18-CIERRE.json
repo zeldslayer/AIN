@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI11-S18-CIERRE",
+  "origen": "mensaje_usuario_literal_sin_ID_tecnico",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_S18_CIERRE_RESPUESTA_DIFERIDA.md",
+    "sha256": "bcfd7fedd30115420b5d30d73e6f1f5bbe24b0e3805be5cec196860c35690ab8",
+    "desde": 3,
+    "hasta": 3
+  },
+  "texto_respuesta": "Mantén RI-11 abierto. Revisemos las reservas antes de ratificar el cierre.",
+  "resultados": [
+    {
+      "id": "RI11-S18-CIERRE",
+      "estado": "diferido",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_S18_CIERRE_RESPUESTA_DIFERIDA.md",
+        "sha256": "bcfd7fedd30115420b5d30d73e6f1f5bbe24b0e3805be5cec196860c35690ab8",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.718s
+
+OK

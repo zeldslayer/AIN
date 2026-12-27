@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "REV-12-REANUDACION",
+  "espacio": "AIN/AIN-03/REV-12/AUTORIZACION",
+  "origen": "Índice retrospectivo de autorización directa, no presellado acreditado",
+  "ids_esperados": [
+    "REV12-AUT01"
+  ],
+  "decisiones": [
+    {
+      "id": "REV12-AUT01",
+      "referencia": "REV-12 / A03.4.1-C",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-REANUDACION_PROPUESTA.md",
+        "sha256": "5f7f850427d1e15ed8b630e3c16e1aa2ea6474d78b85455edc264c1e0dea4806",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "REV12-AUT01"
+    }
+  ]
+}

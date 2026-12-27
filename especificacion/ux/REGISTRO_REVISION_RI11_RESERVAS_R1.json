@@ -1,0 +1,60 @@
+{
+  "base_sha256": "ecccffd9aa9faaefe95a2db1e3969839488177d2be16cfba61b56676846c6993",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Estado operativo único, cierre diferido, conserva histórico."
+    },
+    "continuidad/cierres/RI11-S18-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierra registro C01 de decisión como diferido, no fase RI-11."
+    },
+    "continuidad/fuentes/RI11_RES_01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Pregunta pre-sellada sobre alcance de revisión, opciones y recomendación."
+    },
+    "continuidad/fuentes/RI11_S18_CIERRE_RESPUESTA_DIFERIDA.md": {
+      "accion": "nuevo",
+      "justificacion": "Mensaje literal del propietario de diferimiento."
+    },
+    "continuidad/planes/RI11-RES-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan C01 de próxima decisión, pendiente."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RESERVAS_R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de cambios y revisión."
+    },
+    "especificacion/ux/RI11_REVISION_RESERVAS_R1.md": {
+      "accion": "nuevo",
+      "justificacion": "Agrupación analítica exacta de 33 D y 96 P, sondeo de fuente addons y límites."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Mantener RI-11 abierto, revisión de reservas."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RESERVAS_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Salida PQA-01 real."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RESERVAS_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Regresión real 41 pruebas sin modificar suite."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff exacto: solo dos apuntadores históricos actualizados, nuevos registros C01, informe y evidencias. 139 huellas y 41 regresiones conservadas, SPEC v1.1/v1.0, tracker, grafo, fuentes, C01 previo y producto intactos.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Respuesta literal registrada como diferido; RI-11 abierto. 33 D agrupadas por pertenencia exacta sin solapamiento; 96 P conservadas, 80 obligaciones y R8/R9 sin modificación. Sondeo de archivo de proyecto: cinco prefabs y tres lanes, campos raw sin promover a prueba. Pregunta pre-sellada RI11-RES-01 pendiente, no cierre.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "Agrupación analítica no normativa.",
+    "Sondeo de archivo addons.zip no certifica comportamiento ni modifica fuente.",
+    "No se inicia RI-13 ni implementación; cierre RI-11 diferido."
+  ]
+}

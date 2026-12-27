@@ -1,0 +1,14 @@
+E
+======================================================================
+ERROR: test_complete_component_center_and_integrated_curb (test_ground.GroundTests.test_complete_component_center_and_integrated_curb)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/work87/codigo/tests/test_ground.py", line 61, in test_complete_component_center_and_integrated_curb
+    g = Ground('1.5', (Strip('a','acera','2'), Strip('k','bordillo','0', integrated_curb=True), Strip('b','calzada','4')))
+                                               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Strip.__init__() got an unexpected keyword argument 'integrated_curb'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)

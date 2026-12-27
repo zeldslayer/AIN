@@ -1,0 +1,60 @@
+{
+  "base_sha256": "ed81b13ee3e58b2af10387bd36a3d2c64f0839bd5830f03538e388908f67ba45",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    },
+    "tickets/WF-UX-08.md": {
+      "accion": "modificado",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    },
+    "especificacion/AIN_SPEC_v1.1.md": {
+      "accion": "modificado",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    },
+    "herramientas_documentales/EVIDENCIA_RI13_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI13.json": {
+      "accion": "nuevo",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    },
+    "especificacion/ux/ESTADO_RI.md": {
+      "accion": "modificado",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    },
+    "especificacion/ux/RI13_VALIDACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    },
+    "continuidad/fuentes/RI13_CIERRE_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    },
+    "continuidad/fuentes/RI13_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    },
+    "continuidad/planes/RI13-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": {
+      "accion": "modificado",
+      "justificacion": "Validación RI-13, continuidad, evidencia y propuesta presellada; sin cambio de ejecución"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "73 filas y enlaces exactos; apuntador vigente y plan C01 explícitos; diff revisado.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "P193 validado; grafo, propietarios y estados intactos; publicación definitiva pendiente de ratificación.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "implementación"
+}

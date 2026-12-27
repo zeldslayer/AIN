@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "RI11-S12",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "registro_retrospectivo_no_pre_sellado_del_turno; antecedente en entrega de checkpoint anterior",
+  "ids_esperados": [
+    "RI11-S12"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-S12",
+      "referencia": "RI11-S1; entrega previa de checkpoint",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_S12_AUTORIZACION.md",
+        "sha256": "282e43822cd8b7ef7e8027cfd004bb490892c0e258890dc88ad8c17610fff82b",
+        "desde": 1,
+        "hasta": 2
+      },
+      "ancla": "RI11-S12"
+    }
+  ]
+}

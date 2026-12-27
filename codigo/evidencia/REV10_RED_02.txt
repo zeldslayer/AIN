@@ -1,0 +1,16 @@
+test_position_grows_and_popup_fits_full_label (test_rev10.Rev10Tests.test_position_grows_and_popup_fits_full_label) ... This plugin does not support propagateSizeHints()
+FAIL
+test_positions_are_explicit_and_tooltip_follows_selection (test_rev10.Rev10Tests.test_positions_are_explicit_and_tooltip_follows_selection) ... ok
+
+======================================================================
+FAIL: test_position_grows_and_popup_fits_full_label (test_rev10.Rev10Tests.test_position_grows_and_popup_fits_full_label)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev10/codigo/tests/test_rev10.py", line 48, in test_position_grows_and_popup_fits_full_label
+    self.assertGreater(d.position.width(), old_position)
+AssertionError: 225 not greater than 225
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.264s
+
+FAILED (failures=1)

@@ -1,0 +1,17 @@
+test_positions_are_explicit_and_tooltip_follows_selection (test_rev10.Rev10Tests.test_positions_are_explicit_and_tooltip_follows_selection) ... FAIL
+
+======================================================================
+FAIL: test_positions_are_explicit_and_tooltip_follows_selection (test_rev10.Rev10Tests.test_positions_are_explicit_and_tooltip_follows_selection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev10/codigo/tests/test_rev10.py", line 25, in test_positions_are_explicit_and_tooltip_follows_selection
+    self.assertEqual(d.position.currentText(), 'Antes de la primera franja')
+AssertionError: 'Inicio | 1: A' != 'Antes de la primera franja'
+- Inicio | 1: A
++ Antes de la primera franja
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.160s
+
+FAILED (failures=1)

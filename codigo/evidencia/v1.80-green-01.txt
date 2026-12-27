@@ -1,0 +1,6 @@
+test_nominal_and_derived_at01 (test_evidence.EvidenceTests.test_nominal_and_derived_at01) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK

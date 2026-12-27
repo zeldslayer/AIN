@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "lote": "RI11-G4-01",
+  "espacio": "AIN/WF-UX-08/RI-11/S1/G4",
+  "origen": "Recuperación retrospectiva de enunciados y recomendaciones visibles (tablas transcritas sin formato de columnas); no presellado.",
+  "ids_esperados": [
+    "RI11-G4-01/A",
+    "RI11-G4-01/B",
+    "G4-01",
+    "G4-02",
+    "G4-03",
+    "G4-04"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-G4-01/A",
+      "referencia": "US-038",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_PROPUESTA.md",
+        "sha256": "bbf3d60abde26afa5e1c8ab86471a212125994a68c678f7d7fcfbc59c396538e",
+        "desde": 1,
+        "hasta": 9
+      },
+      "ancla": "RI11-G4-01/A"
+    },
+    {
+      "id": "RI11-G4-01/B",
+      "referencia": "US-043",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_PROPUESTA.md",
+        "sha256": "bbf3d60abde26afa5e1c8ab86471a212125994a68c678f7d7fcfbc59c396538e",
+        "desde": 10,
+        "hasta": 18
+      },
+      "ancla": "RI11-G4-01/B"
+    },
+    {
+      "id": "G4-01",
+      "referencia": "US-038",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_PROPUESTA.md",
+        "sha256": "bbf3d60abde26afa5e1c8ab86471a212125994a68c678f7d7fcfbc59c396538e",
+        "desde": 19,
+        "hasta": 19
+      },
+      "ancla": "G4-01"
+    },
+    {
+      "id": "G4-02",
+      "referencia": "US-038",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_PROPUESTA.md",
+        "sha256": "bbf3d60abde26afa5e1c8ab86471a212125994a68c678f7d7fcfbc59c396538e",
+        "desde": 20,
+        "hasta": 20
+      },
+      "ancla": "G4-02"
+    },
+    {
+      "id": "G4-03",
+      "referencia": "US-043",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_PROPUESTA.md",
+        "sha256": "bbf3d60abde26afa5e1c8ab86471a212125994a68c678f7d7fcfbc59c396538e",
+        "desde": 21,
+        "hasta": 21
+      },
+      "ancla": "G4-03"
+    },
+    {
+      "id": "G4-04",
+      "referencia": "US-043",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_PROPUESTA.md",
+        "sha256": "bbf3d60abde26afa5e1c8ab86471a212125994a68c678f7d7fcfbc59c396538e",
+        "desde": 22,
+        "hasta": 22
+      },
+      "ancla": "G4-04"
+    }
+  ]
+}

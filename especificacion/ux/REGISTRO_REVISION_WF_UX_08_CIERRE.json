@@ -1,0 +1,91 @@
+{
+  "base_sha256": "f8ab614d0c64be8b26d65699c35510dc71ceea2f20af26671c91190e3cca8e80",
+  "cambios": {
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "HANDOFF_AIN_WF_UX_08.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "INICIO_WF_UX_08_CONTINUACION.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "MAP_UX.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "README.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "continuidad/cierres/WF-UX-08-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "continuidad/fuentes/WF_UX_08_CIERRE_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "continuidad/fuentes/WF_UX_08_CIERRE_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "continuidad/planes/WF-UX-08-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "especificacion/AIN_SPEC_v1.1.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "especificacion/PRECEDENCIA_NORMATIVA.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "especificacion/ux/AIN_WF-UX-08_AUDITORIA_FINAL_RI01_RI15.md": {
+      "accion": "nuevo",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "especificacion/ux/ESTADO_RI.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "especificacion/ux/REGISTRO_REVISION_WF_UX_08_CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Formalización documental autorizada; registro de revisión y diff"
+    },
+    "especificacion/ux/WF_UX_08_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "herramientas_documentales/EVIDENCIA_WF_UX_08_CIERRE_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "tickets/SPEC-001.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    },
+    "tickets/WF-UX-08.md": {
+      "accion": "modificado",
+      "justificacion": "Formalización documental autorizada; estado, evidencia o continuidad; sin cambio funcional"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff sin eliminaciones ni cambios de código, grafo, SPEC v1.0 o tickets propietarios; C01 retrospectivo identificado sin atribuir presellado.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Matriz de auditoría incorporada, 12 conformes y tres excepciones preservadas; autorización limitada al cierre; estado único y SPEC definitiva para planificación.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

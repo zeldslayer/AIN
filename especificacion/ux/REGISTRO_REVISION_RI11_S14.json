@@ -1,0 +1,79 @@
+{
+  "base_sha256": "afc94c3d9537d700a4ca6670557006aed04745f39c6586435f9beb4974a974c0",
+  "cambios": {
+    "especificacion/ux/CONTRATO_PRODUCCION_CS1.md": {
+      "accion": "modificado",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12C.md": {
+      "accion": "modificado",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    "especificacion/ux/RI11_S1_4_RESERVAS_TECNICAS.md": {
+      "accion": "nuevo",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    "especificacion/ux/CONTRATO_VISUAL.md": {
+      "accion": "modificado",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    "continuidad/fuentes/RI11_S14_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19D.md": {
+      "accion": "modificado",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S05.md": {
+      "accion": "modificado",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S14_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    "continuidad/planes/RI11-S14.json": {
+      "accion": "nuevo",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-24.md": {
+      "accion": "modificado",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-23.md": {
+      "accion": "modificado",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19E.md": {
+      "accion": "modificado",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    "continuidad/cierres/RI11-S14.json": {
+      "accion": "nuevo",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "S1.4: delimitación técnica, enlaces a criterios existentes o continuidad."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_S14.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión exacta."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Cuatro IDs únicos, enlaces a anclas existentes, fuentes y criterios identificados; diff sin eliminaciones.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Contraste de cuatro enunciados COTEJO y contratos, alcance de seis tickets; evidencia técnica pendiente, no se cambia autorización ni grafo.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

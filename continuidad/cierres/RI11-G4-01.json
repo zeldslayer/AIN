@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "lote": "RI11-G4-01",
+  "origen": "Mensaje íntegro del propietario; ID de mensaje desconocido.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_G4_01_RESPUESTA.md",
+    "sha256": "53e701b77f0eea3b65e813881fc4132faccc198740b9b617214a2a5b4eff110f",
+    "desde": 1,
+    "hasta": 6
+  },
+  "texto_respuesta": "A. Si\nB. Si\nG4-01. Si, en gravel road son de madera, pero estaria gobernado por _d.\nG4-02. Siempre que sean visualmente compatibles.\nG4-03. No\nG4-04. Intervencion manual con mods como precision engineering y network anarchy.",
+  "resultados": [
+    {
+      "id": "RI11-G4-01/A",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_RESPUESTA.md",
+        "sha256": "53e701b77f0eea3b65e813881fc4132faccc198740b9b617214a2a5b4eff110f",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G4-01/B",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_RESPUESTA.md",
+        "sha256": "53e701b77f0eea3b65e813881fc4132faccc198740b9b617214a2a5b4eff110f",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "G4-01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_RESPUESTA.md",
+        "sha256": "53e701b77f0eea3b65e813881fc4132faccc198740b9b617214a2a5b4eff110f",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "G4-02",
+      "estado": "correccion",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_RESPUESTA.md",
+        "sha256": "53e701b77f0eea3b65e813881fc4132faccc198740b9b617214a2a5b4eff110f",
+        "desde": 4,
+        "hasta": 4
+      }
+    },
+    {
+      "id": "G4-03",
+      "estado": "correccion",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_RESPUESTA.md",
+        "sha256": "53e701b77f0eea3b65e813881fc4132faccc198740b9b617214a2a5b4eff110f",
+        "desde": 5,
+        "hasta": 5
+      }
+    },
+    {
+      "id": "G4-04",
+      "estado": "correccion",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_RESPUESTA.md",
+        "sha256": "53e701b77f0eea3b65e813881fc4132faccc198740b9b617214a2a5b4eff110f",
+        "desde": 6,
+        "hasta": 6
+      }
+    }
+  ]
+}

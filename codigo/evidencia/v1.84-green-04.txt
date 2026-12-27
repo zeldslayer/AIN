@@ -1,0 +1,9 @@
+test_catalog_ground_revision_preserves_evidence (test_ground.GroundTests.test_catalog_ground_revision_preserves_evidence) ... ok
+test_crossing_partition_and_invalid_draft (test_ground.GroundTests.test_crossing_partition_and_invalid_draft) ... ok
+test_edit_order_and_roundtrip (test_ground.GroundTests.test_edit_order_and_roundtrip) ... ok
+test_exact_asymmetric_section (test_ground.GroundTests.test_exact_asymmetric_section) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.024s
+
+OK

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI11-M04",
+  "origen": "mensaje_usuario_literal_sin_ID_tecnico",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_M04_RESPUESTA.md",
+    "sha256": "06f961b802bc46ee168555f066d28f4f0e9afdf3f88174c1ee6f9de004fc30a0",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "A",
+  "resultados": [
+    {
+      "id": "RI11-M04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_M04_RESPUESTA.md",
+        "sha256": "06f961b802bc46ee168555f066d28f4f0e9afdf3f88174c1ee6f9de004fc30a0",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

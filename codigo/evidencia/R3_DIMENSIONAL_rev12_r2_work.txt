@@ -1,0 +1,32 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+Fusion 56 140 Noto Sans Nombre 303
+request/actual/viewport/content/content-min/position/physical 950 950 912 1373 1373 798 429
+layout minima [('QLabel', 370), ('QLineEdit', 229), ('QLabel', 370), ('QTableWidget', 70), ('QGridLayout', 1204), ('QHBoxLayout', 1159), ('QHBoxLayout', 1355), ('QLabel', 370), ('QFormLayout', 1128), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+request/actual/viewport/content/content-min/position/physical 1200 1200 1162 1373 1373 798 429
+layout minima [('QLabel', 370), ('QLineEdit', 229), ('QLabel', 370), ('QTableWidget', 70), ('QGridLayout', 1204), ('QHBoxLayout', 1159), ('QHBoxLayout', 1355), ('QLabel', 370), ('QFormLayout', 1128), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+request/actual/viewport/content/content-min/position/physical 950 950 912 1373 1373 798 429
+layout minima [('QLabel', 370), ('QLineEdit', 229), ('QLabel', 370), ('QTableWidget', 70), ('QGridLayout', 1204), ('QHBoxLayout', 1159), ('QHBoxLayout', 1355), ('QLabel', 370), ('QFormLayout', 1128), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+Fusion 60 140 Noto Sans Nombre 325
+request/actual/viewport/content/content-min/position/physical 950 950 912 1467 1467 854 458
+layout minima [('QLabel', 397), ('QLineEdit', 245), ('QLabel', 397), ('QTableWidget', 70), ('QGridLayout', 1287), ('QHBoxLayout', 1233), ('QHBoxLayout', 1449), ('QLabel', 397), ('QFormLayout', 1208), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+request/actual/viewport/content/content-min/position/physical 1200 1200 1162 1467 1467 854 458
+layout minima [('QLabel', 397), ('QLineEdit', 245), ('QLabel', 397), ('QTableWidget', 70), ('QGridLayout', 1287), ('QHBoxLayout', 1233), ('QHBoxLayout', 1449), ('QLabel', 397), ('QFormLayout', 1208), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+request/actual/viewport/content/content-min/position/physical 950 950 912 1467 1467 854 458
+layout minima [('QLabel', 397), ('QLineEdit', 245), ('QLabel', 397), ('QTableWidget', 70), ('QGridLayout', 1287), ('QHBoxLayout', 1233), ('QHBoxLayout', 1449), ('QLabel', 397), ('QFormLayout', 1208), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+Windows 56 140 Noto Sans Nombre 303
+request/actual/viewport/content/content-min/position/physical 950 950 908 1371 1371 799 429
+layout minima [('QLabel', 370), ('QLineEdit', 231), ('QLabel', 370), ('QTableWidget', 61), ('QGridLayout', 1200), ('QHBoxLayout', 1158), ('QHBoxLayout', 1353), ('QLabel', 370), ('QFormLayout', 1130), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+request/actual/viewport/content/content-min/position/physical 1200 1200 1158 1371 1371 799 429
+layout minima [('QLabel', 370), ('QLineEdit', 231), ('QLabel', 370), ('QTableWidget', 61), ('QGridLayout', 1200), ('QHBoxLayout', 1158), ('QHBoxLayout', 1353), ('QLabel', 370), ('QFormLayout', 1130), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+request/actual/viewport/content/content-min/position/physical 950 950 908 1371 1371 799 429
+layout minima [('QLabel', 370), ('QLineEdit', 231), ('QLabel', 370), ('QTableWidget', 61), ('QGridLayout', 1200), ('QHBoxLayout', 1158), ('QHBoxLayout', 1353), ('QLabel', 370), ('QFormLayout', 1130), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+Windows 60 140 Noto Sans Nombre 325
+request/actual/viewport/content/content-min/position/physical 950 950 908 1465 1465 855 458
+layout minima [('QLabel', 397), ('QLineEdit', 247), ('QLabel', 397), ('QTableWidget', 61), ('QGridLayout', 1283), ('QHBoxLayout', 1232), ('QHBoxLayout', 1447), ('QLabel', 397), ('QFormLayout', 1210), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+request/actual/viewport/content/content-min/position/physical 1200 1200 1158 1465 1465 855 458
+layout minima [('QLabel', 397), ('QLineEdit', 247), ('QLabel', 397), ('QTableWidget', 61), ('QGridLayout', 1283), ('QHBoxLayout', 1232), ('QHBoxLayout', 1447), ('QLabel', 397), ('QFormLayout', 1210), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+request/actual/viewport/content/content-min/position/physical 950 950 908 1465 1465 855 458
+layout minima [('QLabel', 397), ('QLineEdit', 247), ('QLabel', 397), ('QTableWidget', 61), ('QGridLayout', 1283), ('QHBoxLayout', 1232), ('QHBoxLayout', 1447), ('QLabel', 397), ('QFormLayout', 1210), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]

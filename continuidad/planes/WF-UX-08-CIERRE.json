@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "WF-UX-08-CIERRE",
+  "espacio": "AIN/WF-UX-08",
+  "origen": "registro retrospectivo de propuesta de auditoría; no presellado acreditado; instrucción directa del propietario",
+  "ids_esperados": [
+    "WF-UX-08-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "WF-UX-08-CIERRE",
+      "referencia": "Dictamen final RI-01–RI-15, sección 9 de respuesta de auditoría",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF_UX_08_CIERRE_PROPUESTA.md",
+        "sha256": "1e59ea2deba3ff7b8f91c253e81c1682fae338c61cb92e8413bd4758d37219cc",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "WF-UX-08-CIERRE"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Incidente C01 — pérdida de evidencia literal DO
+
+Síntoma comprobado: el checkpoint anterior selló 115 correspondencias DO/P, pero reportó 0/115 enunciados y respuestas literales recuperados. El propio PQA-01 de entrada devolvía PASS (31 pruebas), correcto para la integridad del checkpoint parcial, insuficiente para detectar falta de captura previa. Causa demostrada documentalmente: el traspaso no incluía los mensajes de DO, solo referencias derivadas; no se puede determinar por qué el historial remoto no los devolvió. No se imputa corrupción ni borrado al sistema sin evidencia.
+
+Corrección: importar fuente aportada byte a byte, contrastar 115 DO/P frente a matriz previa y preservar literal/alcance por bloques. C01 añade plan persistido previo, cierre posterior con referencias y disposición, comprobación SHA-256 y comparación histórica contra ZIP anterior. Las 30 aprobaciones contextuales se distinguen de 85 expresas. No se cambia autoridad ni cierre de RI-11.
+
+Regresión acumulada: 31 originales intactas + 10 de continuidad = 41. Pruebas de pérdida de literal, lote pendiente visible, cierre sin plan, ID ausente, literal alterado, referencia incorrecta y protección de adiciones históricas. Validación documental, no del producto. Limitación residual: no garantiza captura de mensajes nunca persistidos ni autenticidad de transcripciones; requiere ejecución del protocolo, respaldo y hash externo.

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "lote": "REV-12-F02-VM",
+  "espacio": "AIN/AIN-03/REV-12/F02-VM",
+  "origen": "Plan prospectivo pendiente de ejecución manual en Windows v1.103.4.",
+  "ids_esperados": [
+    "VM-F02.01",
+    "VM-F02.02",
+    "VM-F02.03",
+    "VM-F02.04"
+  ],
+  "decisiones": [
+    {
+      "id": "VM-F02.01",
+      "referencia": "Aceptación visual F02 del propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_PROPUESTA.md",
+        "sha256": "451c049e3e45a5df77a3397b153793ee9ffed795d348a539df03aeba0cae9f52",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "VM-F02.01"
+    },
+    {
+      "id": "VM-F02.02",
+      "referencia": "Aceptación visual F02 del propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_PROPUESTA.md",
+        "sha256": "451c049e3e45a5df77a3397b153793ee9ffed795d348a539df03aeba0cae9f52",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "VM-F02.02"
+    },
+    {
+      "id": "VM-F02.03",
+      "referencia": "Aceptación visual F02 del propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_PROPUESTA.md",
+        "sha256": "451c049e3e45a5df77a3397b153793ee9ffed795d348a539df03aeba0cae9f52",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "VM-F02.03"
+    },
+    {
+      "id": "VM-F02.04",
+      "referencia": "Aceptación visual F02 del propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_PROPUESTA.md",
+        "sha256": "451c049e3e45a5df77a3397b153793ee9ffed795d348a539df03aeba0cae9f52",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "VM-F02.04"
+    }
+  ]
+}

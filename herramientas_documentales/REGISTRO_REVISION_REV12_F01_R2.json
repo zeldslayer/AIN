@@ -1,0 +1,123 @@
+{
+  "base_sha256": "100d2ddc52788826234107fa801975543e2526e0feb5d6bb038358b936be49e1",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Estado operativo vigente, original archivado."
+    },
+    "herramientas_documentales/perfil_ain03_rev12_f01_r2.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_rev12_f01_r2.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/tests/test_rev12_f01_r2.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/REV12_R2_RED2.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/diagnostico_dimensional_r2.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/AIN03-v1103.1-Windows.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/DIMENSIONAL_FINAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/PQA_REV12_R2_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/DIMENSIONAL_PROBE.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/DIMENSIONAL_BASE.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/REV12_R2_RED.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/REV12_R2_GREEN.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/REV12_R2_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/REV12_R2_GREEN2.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/v1.103.2-REV12-F01-R2.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/ain/ground_gui.py": {
+      "accion": "modificado",
+      "justificacion": "Reorganización dimensional exclusivamente visual, dos ciclos TDD."
+    },
+    "codigo/evidencia/archivo_v11031/INICIO_SIGUIENTE_CHAT.md.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "codigo/evidencia/archivo_v11031/ground_gui.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "continuidad/planes/REV-12-F01-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "continuidad/planes/REV-12-F01-VM.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "continuidad/cierres/REV-12-F01-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "continuidad/fuentes/REV-12-F01-R2_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "continuidad/fuentes/REV-12-F01-VM_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "continuidad/fuentes/REV-12-F01-R2_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, fuente literal, archivo histórico, prueba o control acumulativo autorizado por R2."
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV12_F01_R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de diff y revisión en dos ejes."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Dos RED/GREEN; 46/46 producto y 45/45 documental de entrada; 45 tests intactos comprobados por hash, 957 históricos cotejados, cambios funcionales en layout único. Registros literales, sonda externa a producto, no se silencian avisos. Revisión propia separada sin Git.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "R2.1–R2.7: medición anterior al cambio, prueba aislada, corrección visual y estrés, no modifica dominio, conexiones, diagnóstico, selección ni datos. 31 aprobaciones preservadas; Windows v1.103.1 FAIL conservado; 14 VM y Windows v1.103.2 pendientes. No cierre REV-12/AIN-03 ni inicio AIN-04.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "AIN-04"
+  ],
+  "estado": "Candidato v1.103.2 pendiente de aceptación Windows y manual"
+}

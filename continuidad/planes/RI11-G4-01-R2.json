@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "lote": "RI11-G4-01-R2",
+  "espacio": "AIN/WF-UX-08/RI-11/S1/G4",
+  "origen": "Recuperación retrospectiva de las propuestas R2 visibles; no presellado.",
+  "ids_esperados": [
+    "RI11-G4-01/A-R2",
+    "RI11-G4-01/B-R2"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-G4-01/A-R2",
+      "referencia": "US-038",
+      "forma": "correccion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_R2_PROPUESTA.md",
+        "sha256": "6d7f8cb0307dc935c08dc613cd9974dd5479d0998c761a91ba12e4012f423acd",
+        "desde": 1,
+        "hasta": 5
+      },
+      "ancla": "RI11-G4-01/A-R2",
+      "sustituye": {
+        "espacio": "AIN/WF-UX-08/RI-11/S1/G4",
+        "id": "RI11-G4-01/A"
+      }
+    },
+    {
+      "id": "RI11-G4-01/B-R2",
+      "referencia": "US-043",
+      "forma": "correccion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G4_01_R2_PROPUESTA.md",
+        "sha256": "6d7f8cb0307dc935c08dc613cd9974dd5479d0998c761a91ba12e4012f423acd",
+        "desde": 6,
+        "hasta": 14
+      },
+      "ancla": "RI11-G4-01/B-R2",
+      "sustituye": {
+        "espacio": "AIN/WF-UX-08/RI-11/S1/G4",
+        "id": "RI11-G4-01/B"
+      }
+    }
+  ]
+}

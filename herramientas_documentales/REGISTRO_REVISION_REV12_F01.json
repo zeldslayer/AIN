@@ -1,0 +1,91 @@
+{
+  "base_sha256": "3c582fd9f46fed7c54e5c94747f8a69995ad2f97cc447515ea27e3ade5ab98fd",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador actualizado, original archivado."
+    },
+    "herramientas_documentales/perfil_ain03_rev12_f01.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_rev12_f01.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "codigo/tests/test_rev12_f01.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "codigo/evidencia/AIN03-v1103-Windows.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "codigo/evidencia/REV12_F01_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "codigo/evidencia/PQA_REV12_F01_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "codigo/evidencia/v1.103.1-REV12-F01.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "codigo/evidencia/REV12_F01_RED.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "codigo/evidencia/REV12_F01_GREEN.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "codigo/ain/ground_gui.py": {
+      "accion": "modificado",
+      "justificacion": "Separación de grupos de inserción; no altera validaciones."
+    },
+    "codigo/evidencia/archivo_v1103/INICIO_SIGUIENTE_CHAT.md.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "codigo/evidencia/archivo_v1103/ground_gui.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "continuidad/planes/REV-12-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "continuidad/cierres/REV-12-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "continuidad/fuentes/REV-12-F01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "continuidad/fuentes/REV-12-F01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, archivo histórico, prueba adicional o control acumulativo de REV-12-F01."
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV12_F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diff y las dos pasadas de revisión."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff de GUI limitado a separar dos grupos; 44 tests byte idénticos, prueba nueva RED y GREEN en dos estilos, 45/45 producto; archivos protegidos cotejados con hashes del ZIP, C01 fuente literal e índice retrospectivo sin inventar texto original; revisión propia sin Git.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "No cambia motor, persistencia, validación, selección, dimensiones, vistas o históricos; 31 aprobaciones previas intactas, evidencia Windows FAIL conservada en bytes; F03 reserva, Windows y ocho VM pendientes, no cierre AIN-03/REV-12 ni inicio AIN-04. Distribución en dos filas requiere validación visual.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "AIN-04"
+  ],
+  "estado": "Candidato v1.103.1 pendiente de aceptación Windows y manual"
+}

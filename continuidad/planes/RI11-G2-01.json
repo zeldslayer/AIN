@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "lote": "RI11-G2-01",
+  "espacio": "AIN/WF-UX-08/RI-11/S1/G2",
+  "origen": "Autorización literal RI11_G2_01_AUTORIZACION.md; población exacta matriz G2 y G1 vigente; propuesta presellada antes de presentar. Solo planificación, no prueba funcional.",
+  "ids_esperados": [
+    "RI11-G2-01/A",
+    "RI11-G2-01/B",
+    "RI11-G2-01/C",
+    "RI11-G2-01/D",
+    "RI11-G2-01/E",
+    "RI11-G2-01/F"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-G2-01/A",
+      "referencia": "RC-055",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_PROPUESTA.md",
+        "sha256": "a4a6c950c37520586a798eff3b0c06fbcc7ed1ecc7bce35664f4acc455be544a",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI11-G2-01/A"
+    },
+    {
+      "id": "RI11-G2-01/B",
+      "referencia": "US-048",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_PROPUESTA.md",
+        "sha256": "a4a6c950c37520586a798eff3b0c06fbcc7ed1ecc7bce35664f4acc455be544a",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "RI11-G2-01/B"
+    },
+    {
+      "id": "RI11-G2-01/C",
+      "referencia": "P101.02",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_PROPUESTA.md",
+        "sha256": "a4a6c950c37520586a798eff3b0c06fbcc7ed1ecc7bce35664f4acc455be544a",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "RI11-G2-01/C"
+    },
+    {
+      "id": "RI11-G2-01/D",
+      "referencia": "P101.18",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_PROPUESTA.md",
+        "sha256": "a4a6c950c37520586a798eff3b0c06fbcc7ed1ecc7bce35664f4acc455be544a",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "RI11-G2-01/D"
+    },
+    {
+      "id": "RI11-G2-01/E",
+      "referencia": "P101.23",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_PROPUESTA.md",
+        "sha256": "a4a6c950c37520586a798eff3b0c06fbcc7ed1ecc7bce35664f4acc455be544a",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "RI11-G2-01/E"
+    },
+    {
+      "id": "RI11-G2-01/F",
+      "referencia": "P101.26",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_PROPUESTA.md",
+        "sha256": "a4a6c950c37520586a798eff3b0c06fbcc7ed1ecc7bce35664f4acc455be544a",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "RI11-G2-01/F"
+    }
+  ]
+}

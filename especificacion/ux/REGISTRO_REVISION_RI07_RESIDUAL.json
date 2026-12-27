@@ -1,0 +1,40 @@
+{
+  "base_sha256": "b96da390838f4cbaf35139bc0988c27494c586326cecfda3dcc1cd55141ca146",
+  "cambios": {
+    "especificacion/ux/RI07_CONTRASTE_RESIDUAL76.md": {
+      "accion": "nuevo",
+      "justificacion": "Contraste residual con fuentes y tickets"
+    },
+    "especificacion/ux/RI07_DISPOSICION_RC64.md": {
+      "accion": "nuevo",
+      "justificacion": "Disposición conservadora individual RC"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad vigente"
+    },
+    "especificacion/ux/ESTADO_RI.md": {
+      "accion": "modificado",
+      "justificacion": "Estado parcial"
+    },
+    "herramientas_documentales/EVIDENCIA_RI07_RESIDUAL_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de entrada"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI07_RESIDUAL.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Población 14 CV, 18 CP, 36 P101 y 8 capacidades; 32 originales exactos; 64 RC únicos; referencias y estados preservados.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Se conservan dictámenes R3, precedencia R4.5, reservas y casos candidatos; no se declara cierre RI-07 ni se alteran tickets.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "RI-11/13 e implementación"
+}

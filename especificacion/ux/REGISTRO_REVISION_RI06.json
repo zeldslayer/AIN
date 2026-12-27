@@ -1,0 +1,32 @@
+{
+  "base_sha256": "9f8170ad01ba71ca358c23ebc239f7b77cf7d394801278c9bd6ddc914acddcf3",
+  "cambios": {
+    "especificacion/ux/RI06_DICTAMEN_INDIVIDUAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen por arista con contrato y límite R3/R4.4; conserva condiciones vigentes."
+    },
+    "herramientas_documentales/EVIDENCIA_RI06_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Salida de puerta de entrada y regresión."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador y estado residual vigente."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI06.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Identidades únicas: 159 aristas y cinco integraciones coinciden exactamente con JSON; 164 filas de seis columnas en R4.4; referencias R3 existentes. Gate de siete unidades separado.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión documental de límites R3/R4.4 y excepciones R1–R7.1; no se cambia grafo ni se declara suficiencia de candidatos. RI-06 permanece abierto.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "implementación y RI posteriores"
+}

@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "lote": "RI11-G2-01",
+  "origen": "Respuesta literal del propietario; ID de mensaje no disponible.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_G2_01_RESPUESTA.md",
+    "sha256": "26bc380bb754ade245b90ed5c3978ec0add46dd95c3bacb919eee00430bdd32c",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "A-E. Si\nF. No es necesaria la compatibilidad del vehiculo para su funcionamiento, cabe decir que los vehiculos como  tal no tienen puertas.",
+  "resultados": [
+    {
+      "id": "RI11-G2-01/A",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_RESPUESTA.md",
+        "sha256": "26bc380bb754ade245b90ed5c3978ec0add46dd95c3bacb919eee00430bdd32c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G2-01/B",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_RESPUESTA.md",
+        "sha256": "26bc380bb754ade245b90ed5c3978ec0add46dd95c3bacb919eee00430bdd32c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G2-01/C",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_RESPUESTA.md",
+        "sha256": "26bc380bb754ade245b90ed5c3978ec0add46dd95c3bacb919eee00430bdd32c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G2-01/D",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_RESPUESTA.md",
+        "sha256": "26bc380bb754ade245b90ed5c3978ec0add46dd95c3bacb919eee00430bdd32c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G2-01/E",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_RESPUESTA.md",
+        "sha256": "26bc380bb754ade245b90ed5c3978ec0add46dd95c3bacb919eee00430bdd32c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G2-01/F",
+      "estado": "correccion",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G2_01_RESPUESTA.md",
+        "sha256": "26bc380bb754ade245b90ed5c3978ec0add46dd95c3bacb919eee00430bdd32c",
+        "desde": 2,
+        "hasta": 2
+      }
+    }
+  ]
+}

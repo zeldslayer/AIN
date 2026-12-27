@@ -1,0 +1,21 @@
+{
+  "grupo": "G6",
+  "revisadas": 2,
+  "D_mantenidas": 2,
+  "D_levantadas": 0,
+  "acumulado_D_revisadas": 32,
+  "casos": {
+    "CV-11": {
+      "owner": "AIN-23",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia_faltante": "Prototipo real 109×100 identificado; reconocimiento y conflictos"
+    },
+    "CV-12": {
+      "owner": "AIN-24",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia_faltante": "Prototipo real 492×147 identificado; atributos y conflictos en casos densos"
+    }
+  }
+}

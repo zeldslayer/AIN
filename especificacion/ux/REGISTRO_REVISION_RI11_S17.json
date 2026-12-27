@@ -1,0 +1,311 @@
+{
+  "base_sha256": "3abbf106cb4eba9294c63ff8568901af8525d0af095479d76798a6f77298b1ac",
+  "cambios": {
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": {
+      "accion": "modificado",
+      "justificacion": "Índice vigente por propietario, disposiciones, aclaración externa AIN-03 y grafo sin cambios."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-05.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-06.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados. Corrige CA operativo explícitamente según S16; conserva las fuentes y formulación histórica en apartados originales/base."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07A.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07B.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07C.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07D.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07E.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08A.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08B.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08C.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08D.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-09.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados. Corrige CA operativo explícitamente según S16; conserva las fuentes y formulación histórica en apartados originales/base."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-10.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados. Corrige CA operativo explícitamente según S16; conserva las fuentes y formulación histórica en apartados originales/base."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-11.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12A.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12B.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12C.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-13.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-14.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-15.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-16.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-17.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-18.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19A.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19B.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19C.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19D.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19E.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19F.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19G.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21A.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21B.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22A.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22B.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22C.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-23.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-24.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25A.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25B.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25C.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25D.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25E.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-26A.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-26C.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-27.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-30A.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-30B.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-30C.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-31.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-32.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S02.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S03.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S04.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S05.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S06.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora condiciones y disposiciones aplicables al propietario existente, con precedencia S1.6 y estado/CA histórico conservados."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador único S1.7; conserva histórico."
+    },
+    "MAP_UX.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador Wayfinder de continuidad sin alterar hitos históricos."
+    },
+    "continuidad/cierres/RI11-S17.json": {
+      "accion": "nuevo",
+      "justificacion": "Respuesta literal y disposición C01; ejecución documental solamente."
+    },
+    "continuidad/fuentes/RI11_S17_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Captura literal de autorización, no ratificación del resultado."
+    },
+    "continuidad/planes/RI11-S17.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo C01; no se afirma pre-sellado."
+    },
+    "especificacion/AIN_SPEC_v1.1.md": {
+      "accion": "modificado",
+      "justificacion": "Incorpora §16 vigente con 80 condiciones, 129 disposiciones y ocho sustituciones; mantiene texto anterior y vigencia original no sustituida."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_S17.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diff exacto y revisión de dos ejes."
+    },
+    "especificacion/ux/RI11_S1_7_CONSOLIDACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Matriz de incorporación con rutas/identidades, reservas y limitaciones."
+    },
+    "especificacion/ux/RI11_S1_7_TRAZABILIDAD.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro estructurado de 80 obligaciones, 129 reservas y 49 pares de consumidores SPEC/tracker no incluido grafo protegido; grafo externo en índice."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Estado documental S1.7; conserva histórico y límites."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S17_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Salida efectiva PQA-01 entrada, sin modificaciones."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S17_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Resultado real de 41 pruebas existentes, sin reducir cobertura."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S17_REVISION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Resultado efectivo de ambas pasadas; corrección de anclas P101 con punto."
+    },
+    "herramientas_documentales/revisar_s17.py": {
+      "accion": "nuevo",
+      "justificacion": "Control manual reproducible de traslado, propietarios, enlaces, historia y huellas contra base, sin modificar suite ni producto."
+    },
+    "tickets/SPEC-001.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza entregable y estado operativo; conserva ticket v1.0 como antecedente."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Pasada documental separada: comparar diff completo contra ZIP fijado; revisar archivos permitidos, 139 huellas, SPEC original, tabla 73 filas, metadatos exactos, enlaces nuevos y conservación de texto en tickets. Corregidos enlaces a encabezados P101 con punto; revisión posterior PASS. 41 regresiones existentes PASS. Ver EVIDENCIA_RI11_S17_REVISION.txt y revisar_s17.py.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Pasada independiente por fuentes: 80 P (47/29/4) y 156 pares con propietarios, 129 identidades S1.1/R9 (30/53/29/17; 96 P/33 D), 50 pares S16 SPEC/tracker contando grafo protegido externo, ocho reglas en SPEC. Correcciones activas AIN-06/09/10, reserva AIN-03 externa; grafo byte idéntico, 159/5/7. Sin cambio de estados o autoridad, no ejecución de producto. Ver evidencia de revisión. S1.8/RI-13/implementación no iniciadas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "S1.7 verifica traslado documental de obligaciones ratificadas y disposiciones previas; no equivale a auditoría global S1.8 ni prueba funcional.",
+    "33 D y cuatro técnicas S1.4 siguen pendientes; 137 candidatos R8, R7-C1–C5 y control Windows intactos.",
+    "C01 registra autorización retrospectiva literal; no ratificación de resultado.",
+    "Base disponible (3), solicitada (1); SHA obtenido directamente del adjunto y manifiesto verificado, no comparación con un SHA publicado inaccesible.",
+    "Wayfinder y To-Spec no disponibles como skills nominales; se aplica su método documental local; Code Review adaptado a ZIP según CONTROL_CALIDAD.",
+    "Saltos de línea normalizados en documentos no protegidos editados; fuentes históricas protegidas y base original intactas."
+  ]
+}

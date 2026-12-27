@@ -1,0 +1,27 @@
+{
+  "base_sha256": "24629bcf31ac9bc2a5691b335fa00e9eb1c7b649a2030aff8c413047402251b8",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad"
+    },
+    "especificacion/ux/R4_5D_CONTRASTE_LITERAL.md": {
+      "accion": "nuevo",
+      "justificacion": "22 contrastes"
+    },
+    "especificacion/ux/REGISTRO_REVISION_R4_5D.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "22 IDs exactos en orden R3-C, disjuntos de A/B/C; continuidad 74/95.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Cotejo documental de CA, P y RC/B/RAT-03, AT y CP; límites explícitos, sin promoción de casos. Autorrevisión, no revisión independiente externa.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

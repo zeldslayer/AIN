@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "lote": "RI11-DO-10",
+  "espacio": "AIN/WF-UX-08/RI-11/DO",
+  "origen": "importacion_retrospectiva_transcripcion_normalizada",
+  "ids_esperados": [
+    "DO106",
+    "DO107",
+    "DO108",
+    "DO109",
+    "DO110",
+    "DO111",
+    "DO112",
+    "DO113",
+    "DO114",
+    "DO115"
+  ],
+  "decisiones": [
+    {
+      "id": "DO106",
+      "referencia": "P182",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 707,
+        "hasta": 711
+      },
+      "ancla": "DO106"
+    },
+    {
+      "id": "DO107",
+      "referencia": "P185",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 713,
+        "hasta": 717
+      },
+      "ancla": "DO107"
+    },
+    {
+      "id": "DO108",
+      "referencia": "P187",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 719,
+        "hasta": 723
+      },
+      "ancla": "DO108"
+    },
+    {
+      "id": "DO109",
+      "referencia": "P188",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 725,
+        "hasta": 729
+      },
+      "ancla": "DO109"
+    },
+    {
+      "id": "DO110",
+      "referencia": "P190",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 731,
+        "hasta": 735
+      },
+      "ancla": "DO110"
+    },
+    {
+      "id": "DO111",
+      "referencia": "P191",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 737,
+        "hasta": 741
+      },
+      "ancla": "DO111"
+    },
+    {
+      "id": "DO112",
+      "referencia": "P192",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 743,
+        "hasta": 747
+      },
+      "ancla": "DO112"
+    },
+    {
+      "id": "DO113",
+      "referencia": "P193",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 749,
+        "hasta": 753
+      },
+      "ancla": "DO113"
+    },
+    {
+      "id": "DO114",
+      "referencia": "P194",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 755,
+        "hasta": 759
+      },
+      "ancla": "DO114"
+    },
+    {
+      "id": "DO115",
+      "referencia": "P195",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 761,
+        "hasta": 765
+      },
+      "ancla": "DO115"
+    }
+  ]
+}

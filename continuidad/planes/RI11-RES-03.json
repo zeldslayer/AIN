@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "lote": "RI11-RES-03",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "recuperacion retrospectiva literal de propuesta visible; no presellada en C01",
+  "ids_esperados": [
+    "RI11-RES-03/A",
+    "RI11-RES-03/B",
+    "RI11-RES-03/C",
+    "RI11-RES-03/D"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-RES-03/A",
+      "referencia": "RI11_RES_03_G7_PROTOCOLO.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RES_03_PROPUESTA.md",
+        "sha256": "ee744c2d1f7c6bda9329e273df61b258604e43e2c843ae7e0bed5fbf6c1ab4d9",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI11-RES-03/A"
+    },
+    {
+      "id": "RI11-RES-03/B",
+      "referencia": "RI11_RES_03_G7_PROTOCOLO.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RES_03_PROPUESTA.md",
+        "sha256": "ee744c2d1f7c6bda9329e273df61b258604e43e2c843ae7e0bed5fbf6c1ab4d9",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "RI11-RES-03/B"
+    },
+    {
+      "id": "RI11-RES-03/C",
+      "referencia": "RI11_RES_03_G7_PROTOCOLO.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RES_03_PROPUESTA.md",
+        "sha256": "ee744c2d1f7c6bda9329e273df61b258604e43e2c843ae7e0bed5fbf6c1ab4d9",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "RI11-RES-03/C"
+    },
+    {
+      "id": "RI11-RES-03/D",
+      "referencia": "RI11_RES_03_G7_PROTOCOLO.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RES_03_PROPUESTA.md",
+        "sha256": "ee744c2d1f7c6bda9329e273df61b258604e43e2c843ae7e0bed5fbf6c1ab4d9",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "RI11-RES-03/D"
+    }
+  ]
+}

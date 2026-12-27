@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "lote": "RI11-G6-01-R2",
+  "espacio": "AIN/WF-UX-08/RI-11/S1/G6",
+  "origen": "Recuperación retrospectiva de enunciados visibles, sin presellado.",
+  "ids_esperados": [
+    "B05.1",
+    "B05.2",
+    "B05.3",
+    "B05.4",
+    "B05.5",
+    "B05.6"
+  ],
+  "decisiones": [
+    {
+      "id": "B05.1",
+      "referencia": "CV-12",
+      "forma": "correccion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_PROPUESTA.md",
+        "sha256": "96d088b74404eccb445af6aa8a9988932ee9ec194af895d5896bfbf28c207633",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "B05.1",
+      "sustituye": {
+        "espacio": "AIN/WF-UX-08/RI-11/S1/G6",
+        "id": "B05"
+      }
+    },
+    {
+      "id": "B05.2",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_PROPUESTA.md",
+        "sha256": "96d088b74404eccb445af6aa8a9988932ee9ec194af895d5896bfbf28c207633",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "B05.2"
+    },
+    {
+      "id": "B05.3",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_PROPUESTA.md",
+        "sha256": "96d088b74404eccb445af6aa8a9988932ee9ec194af895d5896bfbf28c207633",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "B05.3"
+    },
+    {
+      "id": "B05.4",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_PROPUESTA.md",
+        "sha256": "96d088b74404eccb445af6aa8a9988932ee9ec194af895d5896bfbf28c207633",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "B05.4"
+    },
+    {
+      "id": "B05.5",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_PROPUESTA.md",
+        "sha256": "96d088b74404eccb445af6aa8a9988932ee9ec194af895d5896bfbf28c207633",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "B05.5"
+    },
+    {
+      "id": "B05.6",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_PROPUESTA.md",
+        "sha256": "96d088b74404eccb445af6aa8a9988932ee9ec194af895d5896bfbf28c207633",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "B05.6"
+    }
+  ]
+}

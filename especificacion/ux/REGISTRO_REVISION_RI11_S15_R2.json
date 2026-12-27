@@ -1,0 +1,47 @@
+{
+  "base_sha256": "796084c908cba7b03c4a387b46dc3d6e1dc90a1016ad802f67a482343e77af7c",
+  "cambios": {
+    "especificacion/ux/RI11_S1_5_DISPOSICION_CONSOLIDADA.md": {
+      "accion": "nuevo",
+      "justificacion": "Disposición individual de 129 reservas con 99 suplementos específicos, 30 remisiones conservadas, anclajes R9/R3/R4.5 y límites de evidencia."
+    },
+    "continuidad/fuentes/RI11_S15_CONTINUACION_20261221.md": {
+      "accion": "nuevo",
+      "justificacion": "Conservar solicitud literal de continuación; no declarar ratificación de resultados."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S15_R2_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "PQA-01 entrada ejecutada íntegramente."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S15_R1_REVALIDACION.txt": {
+      "accion": "nuevo",
+      "justificacion": "PQA-01 salida de la base parcial recuperada y ejecutada íntegramente contra S1.4."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Estado documental y próximos pasos con historia preservada."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente único; histórico conservado."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_S15_R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión de los dos ejes, diff exacto y base sellada."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Primera pasada: pertenencia exacta 129 IDs R9 y S1.1, dueño y brecha literal en los 129; anclas R3 y contraste R4.5 localizadas; 80 secciones de anexos indexadas; 99 suplementos específicos y 30 remisiones; 96 P/33 D, cuatro D independientes preservados; una disposición por ID y estado explícito; dos apuntadores de continuidad con historia intacta; diff limitado a siete archivos, cero eliminaciones.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Segunda pasada: cotejo de los 53 residuos y 13 independientes P con límites R4.5, P23–195, P101 catálogo y anexos S1.2–4; los 29 D vinculados y cuatro D independientes contrastados con condiciones R3 y evidencia contextual, sin certificar. Salvaguardas explícitas US-015 (P54 y ticket protegido), RC-095 (R6), RC-026 (R7.1), P122 y 05490 _c/_i. R9 no revocada, casos candidatos no promovidos; no se cambia SPEC, tickets, grafo o código. Sin ejecución de pruebas de producto; aceptación global reservada S1.8.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "33 D conservados sin evidencia técnica ejecutada; las P tienen pruebas funcionales futuras.",
+    "La disposición documental no es autorización de implementación ni cierre RI-11. S1.6–S1.8 pendientes."
+  ]
+}

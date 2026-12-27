@@ -1,0 +1,6 @@
+test_exact_asymmetric_section (test_ground.GroundTests.test_exact_asymmetric_section) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK

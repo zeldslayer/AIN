@@ -1,0 +1,51 @@
+{
+  "base_sha256": "458f1366156de10d47ff9000818bdd69690147e13e314fffb3f5601a72182fe3",
+  "cambios": {
+    "AGENTS.md": {
+      "accion": "nuevo",
+      "justificacion": "Activar reglas obligatorias al trabajar en AIN."
+    },
+    "CONTROL_CALIDAD.md": {
+      "accion": "nuevo",
+      "justificacion": "Definir puerta y procedimiento, con skills y criterios observables."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Indicar estado y ejecutar puerta de entrada."
+    },
+    "PROTOCOLO_CONTINUIDAD.md": {
+      "accion": "modificado",
+      "justificacion": "Integrar regla de bloqueo y control en protocolo."
+    },
+    "especificacion/ux/R4_4c_PUERTA_CALIDAD.md": {
+      "accion": "nuevo",
+      "justificacion": "Documentar instauración, controles, revisión y límites."
+    },
+    "herramientas_documentales/EVIDENCIA_PQA_01_NEGATIVOS.txt": {
+      "accion": "nuevo",
+      "justificacion": "Conservar evidencia de 10 ensayos negativos de aceptación."
+    },
+    "herramientas_documentales/REGISTRO_REVISION_R4_4c.json": {
+      "accion": "nuevo",
+      "justificacion": "Declarar exhaustivamente cambios y revisión de dos ejes."
+    },
+    "herramientas_documentales/base_protegida_r44b.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas independientes de 139 archivos del ZIP base."
+    },
+    "herramientas_documentales/validar_checkpoint.py": {
+      "accion": "nuevo",
+      "justificacion": "Implementar puerta automática de entrada/salida en solo lectura."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión separada del diff completo: apuntadores, criterio de salida, solo lectura, inventario, huellas y controles. 10 ensayos negativos con causa específica; ver EVIDENCIA_PQA_01_NEGATIVOS.txt. Reservas no bloqueantes: revisión declarativa no prueba juicio real, sin CI.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Contraste con la solicitud de prevención antes de R4.5; 9 cambios limitados a gobernanza y evidencia; todos los archivos de producto, tracker, fuentes y ratificaciones previos intactos. R4.5 no iniciado; ver R4_4c_PUERTA_CALIDAD.md.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

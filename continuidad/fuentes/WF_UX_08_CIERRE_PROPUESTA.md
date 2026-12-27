@@ -1,0 +1,1 @@
+WF-UX-08-CIERRE: Formalizar el cierre exclusivamente documental conforme al dictamen final RI-01–RI-15; consolidar SPEC-001 v1.1, matriz RI, tracker, continuidad, C01, revisión de dos ejes, PQA-01 y checkpoint; autorización de AIN-03 por separado.

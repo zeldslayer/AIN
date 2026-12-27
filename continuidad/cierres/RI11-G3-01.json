@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI11-G3-01",
+  "origen": "mensaje literal propietario",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_G3_01_RESPUESTA.md",
+    "sha256": "9e08712422405884b56f2e5c436b0ebf5454c9e4c8e50852a07e0b166a6b2306",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo RI11-G3-01, pero antes de que crees los archivos para modtools crea un punto de control con todo lo avanzado.",
+  "resultados": [
+    {
+      "id": "RI11-G3-01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G3_01_RESPUESTA.md",
+        "sha256": "9e08712422405884b56f2e5c436b0ebf5454c9e4c8e50852a07e0b166a6b2306",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

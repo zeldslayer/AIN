@@ -1,0 +1,86 @@
+{
+  "rows_sha256": "9107cb838c4f9a09a8dd4a179d5b35a09897dcd61f502097b04e02f49aacf60a",
+  "graph_sha256": "51db41ce5e07028b30a4df0334fc846fab9f43c886de31bc938603a1e1335d1f",
+  "capacity_rows": [
+    {
+      "block": "A",
+      "owner": "S01",
+      "id": null,
+      "source": "P54–56,65,67,136,183",
+      "dictamen": "P: caso de selección de familia no demuestra independencia de equipos de cálculo, división/familia/AI/shader.",
+      "caso": "Cambiar familia entre las cinco manteniendo AS; comprobar campos aplicables y lógica por familia; cambiar shader sin reclasificar familia ni AI; no aplicar W/PW/C vial a auxiliares; composición de servicios comunes.",
+      "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+      "line": 11
+    },
+    {
+      "block": "C",
+      "owner": "07C",
+      "id": null,
+      "source": null,
+      "dictamen": "E: P34–37/P39/P43–47/P50: precisión bloque C conservada.",
+      "caso": "Land/Water Side; HW semiancho, PW sin cálculo; cambiar Water Block Offset sin cambiar Min Height o profundidad; Basic referencia; compatibilidad acreditada o pendiente.",
+      "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+      "line": 20
+    },
+    {
+      "block": "C",
+      "owner": "07D",
+      "id": null,
+      "source": null,
+      "dictamen": "E: P39–52: precisión bloque C conservada.",
+      "caso": "Perfil/función/acabado, HW semiancho, PW sin cálculo; valores Min Height y Water Block Offset desiguales admisibles; Medium Canal referencia, Ferry Lane y depresión sin simulación ni permiso inferido.",
+      "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+      "line": 21
+    },
+    {
+      "block": "C",
+      "owner": "07E",
+      "id": null,
+      "source": null,
+      "dictamen": "D: P54–56: dimensiones y AI Fence dependen de evidencia.",
+      "caso": "Campo desconocido no es cero; no extrapolar Quay/Flood Wall; bloquear únicamente salida dependiente de dato obligatorio acreditado.",
+      "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+      "line": 23
+    },
+    {
+      "block": "C",
+      "owner": "19C",
+      "id": null,
+      "source": null,
+      "dictamen": "E: P140–142/P153: no nuevo ID; contribuye a CP-04.",
+      "caso": "Dos Node Definitions, distinta condición native flags y referencias; editar una no cambia segmento ni certifica conexión.",
+      "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+      "line": 51
+    },
+    {
+      "block": "D",
+      "owner": "25B",
+      "id": null,
+      "source": null,
+      "dictamen": "D: P34–37/P45/P50/P118: Flood Wall representación depende de fuente.",
+      "caso": "Pareja nativa con Land/Water Side y silueta funcional acreditada; no W vial, no inferir bloqueo agua por dibujo.",
+      "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+      "line": 51
+    },
+    {
+      "block": "D",
+      "owner": "25C",
+      "id": null,
+      "source": null,
+      "dictamen": "D: P39–52/P118: Canal perfil propio sin agua inventada.",
+      "caso": "Pareja nativa de perfil y extensión longitudinal, referencia Medium Canal si pertinente; Ferry sin permiso inferido.",
+      "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+      "line": 52
+    },
+    {
+      "block": "D",
+      "owner": "25D",
+      "id": null,
+      "source": null,
+      "dictamen": "D: P54–56/P118: apariencia Fence condicionada.",
+      "caso": "Pareja nativa desde referencia comprobable; si faltante mostrar pendiente, no fabricar dimensión/material.",
+      "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+      "line": 53
+    }
+  ]
+}

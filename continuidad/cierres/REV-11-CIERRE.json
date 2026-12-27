@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "REV-11-CIERRE",
+  "origen": "Respuesta literal del propietario; Ratificación explícita cierre REV-11",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/REV-11-CIERRE_RESPUESTA.md",
+    "sha256": "ded6572688b76697919208a66ffc546b07c0a95b563f777808a42745f44c6887",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo REV-11-CIERRE, C01–C07. Ejecuta el cierre formal sobre el checkpoint v1.102.1, incorpora el registro AIN03-v1102.1-Windows.txt y las 31 aprobaciones manuales acumuladas, actualiza F03 como reserva técnica no bloqueante, aplica PQA-01 de entrada y salida, registro C01 y genera checkpoint definitivo ZIP con SHA-256. No modifiques el código funcional ni las pruebas existentes. No inicies REV-12 ni AIN-04. Entrega los archivos efectivos.",
+  "resultados": [
+    {
+      "id": "C01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_RESPUESTA.md",
+        "sha256": "ded6572688b76697919208a66ffc546b07c0a95b563f777808a42745f44c6887",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "C02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_RESPUESTA.md",
+        "sha256": "ded6572688b76697919208a66ffc546b07c0a95b563f777808a42745f44c6887",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "C03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_RESPUESTA.md",
+        "sha256": "ded6572688b76697919208a66ffc546b07c0a95b563f777808a42745f44c6887",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "C04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_RESPUESTA.md",
+        "sha256": "ded6572688b76697919208a66ffc546b07c0a95b563f777808a42745f44c6887",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "C05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_RESPUESTA.md",
+        "sha256": "ded6572688b76697919208a66ffc546b07c0a95b563f777808a42745f44c6887",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "C06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_RESPUESTA.md",
+        "sha256": "ded6572688b76697919208a66ffc546b07c0a95b563f777808a42745f44c6887",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "C07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-CIERRE_RESPUESTA.md",
+        "sha256": "ded6572688b76697919208a66ffc546b07c0a95b563f777808a42745f44c6887",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

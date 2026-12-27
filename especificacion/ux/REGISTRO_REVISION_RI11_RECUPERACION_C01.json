@@ -1,0 +1,156 @@
+{
+  "base_sha256": "b45e865e2418728599a907d8f190e865bec8db62b78f88d2e93657d108cff284",
+  "cambios": {
+    "CONTROL_CALIDAD.md": {
+      "accion": "modificado",
+      "justificacion": "Integrar control C01 y mínimo de regresiones ampliado."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador a estado vigente; conserva historial."
+    },
+    "PROTOCOLO_CONTINUIDAD.md": {
+      "accion": "modificado",
+      "justificacion": "Incorporar referencia C01 sin eliminar reglas anteriores."
+    },
+    "continuidad/PERFIL_V1.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil adicional inmutable, protege génesis y pruebas."
+    },
+    "continuidad/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Procedimiento obligatorio de captura persistente por lote y respaldo."
+    },
+    "continuidad/cierres/RI11-DO-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación aportada con respuesta y disposición por ID; distingue contextual."
+    },
+    "continuidad/cierres/RI11-DO-02.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación aportada con respuesta y disposición por ID; distingue contextual."
+    },
+    "continuidad/cierres/RI11-DO-03.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación aportada con respuesta y disposición por ID; distingue contextual."
+    },
+    "continuidad/cierres/RI11-DO-04.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación aportada con respuesta y disposición por ID; distingue contextual."
+    },
+    "continuidad/cierres/RI11-DO-05.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación aportada con respuesta y disposición por ID; distingue contextual."
+    },
+    "continuidad/cierres/RI11-DO-06.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación aportada con respuesta y disposición por ID; distingue contextual."
+    },
+    "continuidad/cierres/RI11-DO-07.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación aportada con respuesta y disposición por ID; distingue contextual."
+    },
+    "continuidad/cierres/RI11-DO-08.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación aportada con respuesta y disposición por ID; distingue contextual."
+    },
+    "continuidad/cierres/RI11-DO-09.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación aportada con respuesta y disposición por ID; distingue contextual."
+    },
+    "continuidad/cierres/RI11-DO-10.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación aportada con respuesta y disposición por ID; distingue contextual."
+    },
+    "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Copia byte a byte del adjunto original aportado."
+    },
+    "continuidad/planes/RI11-DO-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo y correspondencia P con localizadores exactos."
+    },
+    "continuidad/planes/RI11-DO-02.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo y correspondencia P con localizadores exactos."
+    },
+    "continuidad/planes/RI11-DO-03.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo y correspondencia P con localizadores exactos."
+    },
+    "continuidad/planes/RI11-DO-04.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo y correspondencia P con localizadores exactos."
+    },
+    "continuidad/planes/RI11-DO-05.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo y correspondencia P con localizadores exactos."
+    },
+    "continuidad/planes/RI11-DO-06.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo y correspondencia P con localizadores exactos."
+    },
+    "continuidad/planes/RI11-DO-07.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo y correspondencia P con localizadores exactos."
+    },
+    "continuidad/planes/RI11-DO-08.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo y correspondencia P con localizadores exactos."
+    },
+    "continuidad/planes/RI11-DO-09.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo y correspondencia P con localizadores exactos."
+    },
+    "continuidad/planes/RI11-DO-10.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo y correspondencia P con localizadores exactos."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RECUPERACION_C01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar revisión y diff exacto."
+    },
+    "especificacion/ux/RI11_COTEJO_DO_RECUPERADO.md": {
+      "accion": "nuevo",
+      "justificacion": "Cotejo independiente de 115 correspondencias y 10 respuestas."
+    },
+    "especificacion/ux/RI11_DICTAMEN_RECUPERACION_DO.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen candidato, no autorización de cierre."
+    },
+    "especificacion/ux/RI11_ESTADO_CONSOLIDADO.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar bloqueo de fuente y mantener RI-11 abierto."
+    },
+    "herramientas_documentales/INCIDENTE_C01_RI11.md": {
+      "accion": "nuevo",
+      "justificacion": "Diagnóstico de falta de evidencia y riesgo residual."
+    },
+    "herramientas_documentales/test_continuidad.py": {
+      "accion": "nuevo",
+      "justificacion": "Diez regresiones adicionales del control documental."
+    },
+    "herramientas_documentales/validar_checkpoint.py": {
+      "accion": "modificado",
+      "justificacion": "Extender PQA en entrada/salida con C01; conservar 31 pruebas y subir mínimo 41."
+    },
+    "herramientas_documentales/verificar_continuidad.py": {
+      "accion": "nuevo",
+      "justificacion": "Validación de fuentes, población, referencias y conservación histórica."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Pasada separada: fuente byte a byte, planes/cierres con orden exacto, anclajes a intervalo y hash; verificación del historial por comparación con base, fixture estable de génesis. Perfil adicional y suite protegidos, sin tocar referencia de 139 huellas original. 41 regresiones ejecutadas; limitaciones de captura descritas. Diff sin eliminaciones.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Pasada separada: adjunto original 115 DO coincide en ID/P con matriz previa, 106 preguntas + 9 filas, 8 respuestas explícitas/2 contextuales; 113 residual/2 complementarias. No se certifican mensajes originales autenticados, no se altera SPEC, tracker, grafo, código de producto ni reservas. RI-11 permanece abierto; C01 autorizado como sistema documental, no nueva decisión normativa.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "RI-13",
+    "implementación"
+  ],
+  "estado_RI11": "abierto, dictamen listo para autorización de cierre documental con reservas"
+}

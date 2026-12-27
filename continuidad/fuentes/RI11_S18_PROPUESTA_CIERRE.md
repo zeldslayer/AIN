@@ -1,0 +1,3 @@
+# RI11-S18-CIERRE — resolución propuesta, no aprobada
+¿Apruebas RI11-S18-CIERRE y autorizas cerrar RI-11 exclusivamente en su alcance documental, conforme a la auditoría S1.8, preservando SPEC-001 v1.0, SPEC v1.1 consolidada candidata, fuentes históricas, 159 bloqueos, 5 integraciones, gate de 7, R8/R9 y las 33 reservas D, manteniendo las 80 obligaciones y su evidencia futura, sin declarar aceptación funcional, sin cerrar WF-UX-08 ni iniciar RI-13 o implementación, y condicionado a PQA-01 de salida del checkpoint de cierre?
+Recomendación: aprobar el cierre documental con estas reservas, sin dispensar condiciones ni evidencias de aceptación.

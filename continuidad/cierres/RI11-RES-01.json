@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI11-RES-01",
+  "origen": "mensaje_usuario_literal_sin_ID_tecnico",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_RES_01_RESPUESTA.md",
+    "sha256": "68b30cb1c736bc6a7790f952c230b0415d7ad9453f372e4d1a3ec3d57955c72c",
+    "desde": 3,
+    "hasta": 3
+  },
+  "texto_respuesta": "RI11-RES-01: Apruebo la opción B. Mantén RI-11 abierto y no inicies RI-13 ni implementación.",
+  "resultados": [
+    {
+      "id": "RI11-RES-01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RES_01_RESPUESTA.md",
+        "sha256": "68b30cb1c736bc6a7790f952c230b0415d7ad9453f372e4d1a3ec3d57955c72c",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}

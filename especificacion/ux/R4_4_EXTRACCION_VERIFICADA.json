@@ -1,0 +1,3012 @@
+[
+  {
+    "block": "A",
+    "owner": "S01",
+    "id": null,
+    "source": "P54–56,65,67,136,183",
+    "dictamen": "P: caso de selección de familia no demuestra independencia de equipos de cálculo, división/familia/AI/shader.",
+    "caso": "Cambiar familia entre las cinco manteniendo AS; comprobar campos aplicables y lógica por familia; cambiar shader sin reclasificar familia ni AI; no aplicar W/PW/C vial a auxiliares; composición de servicios comunes.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 11
+  },
+  {
+    "block": "A",
+    "owner": "S02",
+    "id": "RC-001",
+    "source": "P68,85,87",
+    "dictamen": "P: equivalencia de dos propiedades no demuestra identidad por entidad+nombre ni uso por todos los consumidores.",
+    "caso": "Consultar misma entrada en inspector, ayuda, diagnóstico y ficha; dos nombres iguales de entidades diferentes no se fusionan.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 12
+  },
+  {
+    "block": "A",
+    "owner": "S02",
+    "id": "RC-025",
+    "source": "P68,85–86",
+    "dictamen": "P: enlace a definición no demuestra separación literal/traducción/interpretación.",
+    "caso": "Abrir ayuda de propiedad con tooltip inglés y traducción; distinguir ambos de observación; indicar falta de tooltip sin inventarlo.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 13
+  },
+  {
+    "block": "A",
+    "owner": "S02",
+    "id": "RC-038",
+    "source": "P85–97",
+    "dictamen": "P: distinguir unidad y procedencia no exige conservar raw, flags ni opciones ambiguas.",
+    "caso": "Comparar propiedad nativa y derivada; mostrar raw y origen intactos; conservar WaitingPath duplicado como entradas no resueltas hasta evidencia; no fusionar tags de catálogo con nativos.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 14
+  },
+  {
+    "block": "A",
+    "owner": "S02",
+    "id": "RC-062",
+    "source": "P69,93,97",
+    "dictamen": "D: caso presupone dependencia de Map Theme que debe acreditarse.",
+    "caso": "Comparar superficie acreditada y una sin evidencia; mostrar dependencia solo en la primera, sin atribuir efecto ni equivalencia a la segunda.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 15
+  },
+  {
+    "block": "A",
+    "owner": "S02",
+    "id": "RC-096",
+    "source": "P25,68,87; RAT-03",
+    "dictamen": "P: conversión acreditada sin caso de falta de factor ni conservación raw; resolución aprobada dentro de alcance comunicado.",
+    "caso": "Visualizar valor nativo/métrico con unidad, factor y fuente donde exista; mantener raw y desconocido si falta conversión.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 16
+  },
+  {
+    "block": "A",
+    "owner": "S02",
+    "id": "CP-12",
+    "source": "P149,164,92,190",
+    "dictamen": "E: comparación desconocido/cero y ausencia de límite inventado cubre obligación; no valida parámetros reales.",
+    "caso": "Registrar vacío/desconocido, cero explícito y no aplicable como estados distintos sin sustitución automática.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 17
+  },
+  {
+    "block": "A",
+    "owner": "S03",
+    "id": "RC-010",
+    "source": "P72,73,142; RAT-02",
+    "dictamen": "P: duplicar/reflejar seleccionados no comprueba edición múltiple y original intacto en la duplicación.",
+    "caso": "Duplicar, reflejar y editar por lote como acciones separadas; comprobar selección exclusiva, originales conservados al duplicar, dirección funcional no invertida por reflejo.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 18
+  },
+  {
+    "block": "A",
+    "owner": "S03",
+    "id": "RC-011",
+    "source": "P73",
+    "dictamen": "P: deshacer/rehacer valor no distingue historial persistido de edición.",
+    "caso": "Editar, deshacer, rehacer y confirmar; historial confirmado permanece independiente; undo no reescribe revisión publicada.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 19
+  },
+  {
+    "block": "A",
+    "owner": "S03",
+    "id": "RC-045",
+    "source": "P73,74,76; RAT-03",
+    "dictamen": "P: rechazo de reordenamiento incompatible cubre negativo pero no entrega de ajuste explícito.",
+    "caso": "Comparar reordenamiento válido e incompatible; prevalidar y presentar consecuencias; cancelar sin mutar; confirmar solo ajuste autorizado.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 20
+  },
+  {
+    "block": "A",
+    "owner": "S03",
+    "id": "RC-090",
+    "source": "P72,142",
+    "dictamen": "P: preservar dirección tras reflexión física no prueba operación inversa ni diferencia de orientación nativa/mesh.",
+    "caso": "Reflejar geometría y después invertir función separadamente; no inferir mesh u orientación nativa a partir de ambas.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 21
+  },
+  {
+    "block": "A",
+    "owner": "S04",
+    "id": "RC-014",
+    "source": "P76,114",
+    "dictamen": "P: localizar entidad y motivo omite gravedad, revisión y alcance de bloqueo.",
+    "caso": "Navegar advertencia y error desde regla y entidad; identificar nivel/revisión/salida afectada; no bloquear salida independiente.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 22
+  },
+  {
+    "block": "A",
+    "owner": "S04",
+    "id": "RC-041",
+    "source": "P69,92,97",
+    "dictamen": "P: etiquetas no bastan si se confunde dependencia con verificación.",
+    "caso": "Mostrar Vanilla, DLC, Mod y no verificado según evidencia por revisión; no deducir obligación por presencia.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 23
+  },
+  {
+    "block": "A",
+    "owner": "S04",
+    "id": "RC-046",
+    "source": "P74,76; RAT-03",
+    "dictamen": "P: previsualización genérica omite consecuencias desconocidas y cancelación.",
+    "caso": "Mostrar diff de efectos conocidos y diagnósticos y áreas sin evidencia; cancelar sin mutación; confirmar por S03.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 24
+  },
+  {
+    "block": "A",
+    "owner": "S04",
+    "id": "RC-058",
+    "source": "P69,97",
+    "dictamen": "E: distinción nativo/mod acreditada cubre obligación, independiente de uso obligatorio.",
+    "caso": "Consultar dos recursos con fuentes y estado verificado; tercero desconocido no clasificado como vanilla ni mod necesario.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 25
+  },
+  {
+    "block": "A",
+    "owner": "S04",
+    "id": "RC-066",
+    "source": "P69,92,97",
+    "dictamen": "D: no existe lista universal demostrada de exclusiones superficiales.",
+    "caso": "Caso acreditado emite incompatibilidad por regla y contexto; combinación no verificada queda hipótesis, no error vinculante.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 26
+  },
+  {
+    "block": "A",
+    "owner": "S04",
+    "id": "RC-076",
+    "source": "P69,76,92",
+    "dictamen": "D: coincidencia geométrica no demuestra incompatibilidad funcional.",
+    "caso": "Demostrar coincidencia de dos superficies, informar regla acreditada y no corregir automáticamente; sin evidencia, advertencia condicionada.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 27
+  },
+  {
+    "block": "A",
+    "owner": "S04",
+    "id": "RC-104",
+    "source": "P69,97,159; RAT-03",
+    "dictamen": "P: distinguir indicadores sin registrar procedencia y condición de obligatoriedad.",
+    "caso": "Mostrar dependencia detectada, obligatoria acreditada y desconocida por revisión; bloquear exclusivamente salida con obligación incumplida.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 28
+  },
+  {
+    "block": "A",
+    "owner": "S04",
+    "id": "CV-10",
+    "source": "P114,190",
+    "dictamen": "E: caso sin color prueba posibilidad de identificar estado; no certifica toda accesibilidad.",
+    "caso": "Desactivar color y distinguir advertencia/error por texto o símbolo en la navegación diagnóstica.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 29
+  },
+  {
+    "block": "A",
+    "owner": "S05",
+    "id": "RC-004",
+    "source": "P65–67",
+    "dictamen": "P: redimensionamiento no verifica ocultar/restaurar ni contexto permanente.",
+    "caso": "Ocultar, restaurar y redimensionar panel; contexto de candidato y familia permanece visible; modelo no cambia.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 30
+  },
+  {
+    "block": "A",
+    "owner": "S05",
+    "id": "RC-005",
+    "source": "P70,106",
+    "dictamen": "P: alternar una capa no demuestra aplicabilidad a cada familia.",
+    "caso": "Alternar capas aplicables en Roads y auxiliar; mostrar no aplicabilidad sin generar contenido; ninguna capa modifica datos.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 31
+  },
+  {
+    "block": "A",
+    "owner": "S05",
+    "id": "RC-008",
+    "source": "P71,110",
+    "dictamen": "P: zoom+ajuste no cubre desplazamiento, indicador de escala y cuadrícula del contrato visual.",
+    "caso": "Zoom, pan, encuadre de selección, cuadrícula y escala: geometría y selección lógica intactas.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 32
+  },
+  {
+    "block": "A",
+    "owner": "S05",
+    "id": "RC-009",
+    "source": "P71,111",
+    "dictamen": "P: escala visual sin etiqueta de exageración deja ambigua medida.",
+    "caso": "Cambiar exageración vertical, identificar modo explícitamente; volver a proporcional; cotas internas constantes.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 33
+  },
+  {
+    "block": "A",
+    "owner": "S05",
+    "id": "RC-024",
+    "source": "P66,114; RAT-03",
+    "dictamen": "P: DPI usable no equivale a accesibilidad completa; sin umbrales numéricos aprobados.",
+    "caso": "Cambiar DPI, inspeccionar controles/textos y señales no cromáticas; registrar condiciones reales de prueba, sin inventar matriz obligatoria.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 34
+  },
+  {
+    "block": "A",
+    "owner": "S05",
+    "id": "CV-06",
+    "source": "P109,190",
+    "dictamen": "E: selección sucesiva por identidad en vista, tabla e inspector corresponde al criterio.",
+    "caso": "Selección bidireccional y misma identidad; no deducir ID por posición de píxel.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 35
+  },
+  {
+    "block": "A",
+    "owner": "S05",
+    "id": "CV-08",
+    "source": "P108,164,190",
+    "dictamen": "E: distinguir desconocido/cero en vistas e inspector cubre criterio.",
+    "caso": "Mostrar cero explícito, desconocido y no aplicable sin convertirlos a cero gráfico.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 36
+  },
+  {
+    "block": "A",
+    "owner": "S06",
+    "id": "RC-019",
+    "source": "P80; RAT-02",
+    "dictamen": "E: menú y atajo para misma acción autorizada, sin bindings nuevos.",
+    "caso": "Ejecutar acción permitida por ambas vías; no saltar permisos/validación.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 37
+  },
+  {
+    "block": "A",
+    "owner": "S06",
+    "id": "RC-020",
+    "source": "P80,112; RAT-02",
+    "dictamen": "P: legibilidad sin verificar advertencias no cromáticas ni contenido.",
+    "caso": "Cambiar claro/oscuro; mismo candidato y valores; advertencias distinguibles sin depender de color; paleta exacta pendiente.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 38
+  },
+  {
+    "block": "A",
+    "owner": "S06",
+    "id": "RC-021",
+    "source": "P80",
+    "dictamen": "P: recuperar una preferencia no comprueba aislamiento respecto al candidato.",
+    "caso": "Cambiar preferencia, cerrar y reabrir; restaurar ámbito y comprobar revisión intacta.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 39
+  },
+  {
+    "block": "A",
+    "owner": "S06",
+    "id": "RC-026",
+    "source": "P73,79; RAT-03",
+    "dictamen": "P: editar y confirmar omite cancelar y diferencia borrador/revisión.",
+    "caso": "Editar, confirmar y cancelar en casos independientes; indicador refleja estado sin promover revisión por sí mismo.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 40
+  },
+  {
+    "block": "A",
+    "owner": "S06",
+    "id": "RC-027",
+    "source": "P79",
+    "dictamen": "E: ofrece recuperación sin sobrescritura silenciosa; no fija periodicidad ni mecanismo.",
+    "caso": "Simular borrador tras cierre inesperado y recuperar/rechazar; revisión confirmada permanece intacta hasta confirmación expresa.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 41
+  },
+  {
+    "block": "A",
+    "owner": "S06",
+    "id": "RC-093",
+    "source": "P80",
+    "dictamen": "E: cambiar ámbito sin afectar otro corresponde a obligación.",
+    "caso": "Cambiar preferencia en ámbito A; B permanece intacto y ambos se restauran según ámbito.",
+    "file": "AIN_WF-UX-08_R3A_Contraste_Transversal.md",
+    "line": 42
+  },
+  {
+    "block": "B",
+    "owner": "04",
+    "id": "US-017",
+    "source": null,
+    "dictamen": "E: P54 preserva modularidad exclusiva Roads Ground zonable; CA conserva módulos y excepción.",
+    "caso": "W16/40 ordinarios, W8 condicionado, W48/64 justificados; W15 ordinario no admisible; no extrapolar a auxiliar.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 9
+  },
+  {
+    "block": "B",
+    "owner": "04",
+    "id": "US-018",
+    "source": null,
+    "dictamen": "E: P53 conserva W físico 10/HW5 y zoning12, sin extrapolar.",
+    "caso": "Registrar W10 y zoning12 separados; una pareja distinta queda sin acreditar.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 10
+  },
+  {
+    "block": "B",
+    "owner": "04",
+    "id": "US-022",
+    "source": null,
+    "dictamen": "E: P53 parking/arcén íntegros C y TWLTL sin circulación adicional.",
+    "caso": "Comparar límites C y posición/franja parking; no sumar TWLTL como carril vehicular.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 11
+  },
+  {
+    "block": "B",
+    "owner": "04",
+    "id": "US-026",
+    "source": null,
+    "dictamen": "E: P53 W8 excepcional no relaja cabida.",
+    "caso": "Evaluar bici y sentido único con parking unilateral; si no cabe, diagnosticar y sugerir W16 sin ajuste automático.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 12
+  },
+  {
+    "block": "B",
+    "owner": "04",
+    "id": "AT-02",
+    "source": null,
+    "dictamen": "E: P44/54/74 caso exacto W16, PW1.5, C13 y C±6.5.",
+    "caso": "Verificar asimetría de reparto con parking en C y error W15 ordinario.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 13
+  },
+  {
+    "block": "B",
+    "owner": "04",
+    "id": "AT-03",
+    "source": null,
+    "dictamen": "E: P44–54 cubren excepción gravel y ámbito auxiliar.",
+    "caso": "Verificar 10/12, otro caso desconocido y W0.8 auxiliar sin falso error vial.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 14
+  },
+  {
+    "block": "B",
+    "owner": "05",
+    "id": "US-019",
+    "source": null,
+    "dictamen": "P: P74 requiere distinguir modos ancho; CA solo dice ancho libre.",
+    "caso": "Evaluar no zonable W no múltiplo; guardar Free/Fixed explícitos; no duplicar por desactivar zoning; unilateral condicionado.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 15
+  },
+  {
+    "block": "B",
+    "owner": "05",
+    "id": "US-020",
+    "source": null,
+    "dictamen": "E: P74 ajustes explícitos; CA prioriza franjas y nunca lane automático.",
+    "caso": "Proponer reparto de sobrante en orden ratificado; cancelar deja estado intacto, confirmar ajuste elegido.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 16
+  },
+  {
+    "block": "B",
+    "owner": "05",
+    "id": "US-024",
+    "source": null,
+    "dictamen": "E: P53 uniformidad vehicular del candidato, no cambio de fuente.",
+    "caso": "Comparar carril general 3.0 y bus 3.5, diagnosticar incompatibilidad, raw íntegro.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 17
+  },
+  {
+    "block": "B",
+    "owner": "05",
+    "id": "US-025",
+    "source": null,
+    "dictamen": "P: P142 diferencia reflexión geométrica, función, mesh y orientación nativa; CA no distingue.",
+    "caso": "Asimetría por reparto de circulación, rampas con barrera evaluable, invertir función independientemente; 4 habitual/6 especial/>6 justificado, sin ancho automático.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 18
+  },
+  {
+    "block": "B",
+    "owner": "05",
+    "id": "AT-05",
+    "source": null,
+    "dictamen": "E: P74 caso mixto, error sin autocorrección.",
+    "caso": "Preservar dimensiones donante antes/después; no sumar ancho por overlay compartido.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 19
+  },
+  {
+    "block": "B",
+    "owner": "05",
+    "id": "RC-012",
+    "source": null,
+    "dictamen": "E: modos Free/Fixed explícitos conforme P74; fijo no obliga ajuste automático.",
+    "caso": "Editar en ambos modos, cambio total solo Free; Fixed propuesta autorizada o rechazo.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 20
+  },
+  {
+    "block": "B",
+    "owner": "05",
+    "id": "RC-042",
+    "source": null,
+    "dictamen": "P: caso genérico de redistribución omite orden de preferencia y consentimiento.",
+    "caso": "Mostrar diferencia y propuesta priorizada; no redistribuir carriles sin acción; cancelar intacto.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 21
+  },
+  {
+    "block": "B",
+    "owner": "05",
+    "id": "RC-092",
+    "source": null,
+    "dictamen": "P: RAT-03 alcance comunicado; cambiar incremento no es redondear precisión.",
+    "caso": "Cambiar incremento sin alterar dato; una edición posterior explícita usa incremento configurado, no altera otros carriles.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 22
+  },
+  {
+    "block": "B",
+    "owner": "06",
+    "id": "US-027",
+    "source": null,
+    "dictamen": "E: P54 separa tipología, material, familia y zoning; PW autopista solo aplicable.",
+    "caso": "Seleccionar bordillo/gravel/autopista/sin bordillo; material y zoning independientes.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 23
+  },
+  {
+    "block": "B",
+    "owner": "06",
+    "id": "US-028",
+    "source": null,
+    "dictamen": "P: CA Y vertical es histórico, sustituido por P122; altura física no es VerticalOffset nativo.",
+    "caso": "Bordillo ordinario 0.15 m, acera/mediana elevada Z0, calzada/parking/mediana pintada Z−0.15, bici Z0; preservar campo nativo.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 24
+  },
+  {
+    "block": "B",
+    "owner": "06",
+    "id": "US-029",
+    "source": null,
+    "dictamen": "P: mismo conflicto de eje P122.",
+    "caso": "Autopista y sin bordillo Z0, gravel superficie Z0; dos lanes ordinarios, >2 documentado; sin migrar offsets.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 25
+  },
+  {
+    "block": "B",
+    "owner": "06",
+    "id": "US-030",
+    "source": null,
+    "dictamen": "E: P53 separador físico ocupa ancho, pintado/marca no añade lane ni W.",
+    "caso": "Comparar ancho físico y representación de separador pintado sin duplicar W.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 26
+  },
+  {
+    "block": "B",
+    "owner": "08A",
+    "id": "US-047",
+    "source": null,
+    "dictamen": "P: P85–88 exigen literal, interpretación, procedencia y contexto; CA enumera campos sin ese estado.",
+    "caso": "Mostrar tipo/vehículos/dirección/X/width/VerticalOffset/speed y selectores acreditados; distinguir desconocido de no aplicable; no inferir Mixed.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 27
+  },
+  {
+    "block": "B",
+    "owner": "08A",
+    "id": "US-068",
+    "source": null,
+    "dictamen": "E: 50 km/h→1.0 nominal exacto; no límite legal.",
+    "caso": "Conservar unidad original, conversión y fuente; no deducir velocidad real por valor nativo.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 28
+  },
+  {
+    "block": "B",
+    "owner": "08A",
+    "id": "RC-029",
+    "source": null,
+    "dictamen": "P: RAT-03 compositor no implica drag/drop obligatorio; caso no separa geometrías.",
+    "caso": "Componer dos elementos compatibles en modelo; disposición física y funcional distinguibles, otros intactos; S05/22A renderizan.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 29
+  },
+  {
+    "block": "B",
+    "owner": "08A",
+    "id": "RC-036",
+    "source": null,
+    "dictamen": "P: RAT-03 caso dice usuarios permitidos pero requiere respaldo nativo.",
+    "caso": "Identificar modos documentados, dejar otros como desconocidos; no inferir compatibilidad del dibujo.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 30
+  },
+  {
+    "block": "B",
+    "owner": "08A",
+    "id": "RC-050",
+    "source": null,
+    "dictamen": "E: P105 entidades coincidentes identificables sin fusionar.",
+    "caso": "Mantener IDs distintos y ancho físico único; seleccionar cada rol por separado.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 31
+  },
+  {
+    "block": "B",
+    "owner": "08A",
+    "id": "RC-055",
+    "source": null,
+    "dictamen": "D: principal/excepción distingue función, pero soporte nativo por combinación no demostrado.",
+    "caso": "Registrar dirección principal y excepción documentada sin invertir mesh ni inferir permiso.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 32
+  },
+  {
+    "block": "B",
+    "owner": "08B",
+    "id": "US-046",
+    "source": null,
+    "dictamen": "E: P105–106 separa franjas, lanes y overlays; superposición acreditada.",
+    "caso": "Tram+car con misma huella, W constante; separar capas y roles.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 33
+  },
+  {
+    "block": "B",
+    "owner": "08B",
+    "id": "US-073",
+    "source": null,
+    "dictamen": "E: P112–113 símbolos reconocibles, no cajas; no HEX definitivo.",
+    "caso": "Identificar los siete modos/elementos enumerados y apilar tram+vehículo; prueba visual sin colores fijos.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 34
+  },
+  {
+    "block": "B",
+    "owner": "08B",
+    "id": "US-074",
+    "source": null,
+    "dictamen": "P: P105–111 exportación sin contaminación de zoom, precisión/exageración; CA solo capas.",
+    "caso": "Alternar overlays, cotas/personas/zoom; PNG CS1 conserva contrato nativo, props distintivos únicamente.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 35
+  },
+  {
+    "block": "B",
+    "owner": "08B",
+    "id": "AT-08",
+    "source": null,
+    "dictamen": "E: P103/105/122/152 integra 08A/08C; ancho, anfitrión y huérfano explícitos.",
+    "caso": "Overlay tram+car y prop lane no suman W; huérfano guardable bloquea solo ficha afectada.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 36
+  },
+  {
+    "block": "B",
+    "owner": "08C",
+    "id": "US-063",
+    "source": null,
+    "dictamen": "P: P122/P152–153 separan recurso, colocación, preset, condición y referencias; CA X/Y/Z sin marco explícito.",
+    "caso": "Varios props, anclaje/rotación/repetición, flags por dominio, X transversal/Y longitudinal/Z vertical, huella y paso útil; raw intacto.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 37
+  },
+  {
+    "block": "B",
+    "owner": "08C",
+    "id": "RC-031",
+    "source": null,
+    "dictamen": "P: P77/152 recurso y colocación no agotan preset/instancia definida.",
+    "caso": "Aplicar preset a dos instancias; cambiar una colocación sin mutar recurso, preset ni otra instancia.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 38
+  },
+  {
+    "block": "B",
+    "owner": "08C",
+    "id": "RC-040",
+    "source": null,
+    "dictamen": "P: P103/122 coordenadas locales/globales necesitan origen/unidades; no reinterpretar offsets.",
+    "caso": "Consultar ambas referencias y origen; conservar offset nativo literal si no hay transformación acreditada.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 39
+  },
+  {
+    "block": "B",
+    "owner": "08C",
+    "id": "RC-052",
+    "source": null,
+    "dictamen": "E: RAT-03 anclajes coincidentes independientes.",
+    "caso": "Crear dos en misma posición, editar uno y preservar otro; no fusionar por coordenada.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 40
+  },
+  {
+    "block": "B",
+    "owner": "08C",
+    "id": "RC-053",
+    "source": null,
+    "dictamen": "P: RAT-03 presentación por categoría no acredita propiedades nativas.",
+    "caso": "Seleccionar categorías distintas, mostrar aplicables y desconocidas; 08C semántica, 08D inspector.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 41
+  },
+  {
+    "block": "B",
+    "owner": "08D",
+    "id": "RC-007",
+    "source": null,
+    "dictamen": "E: P68–69 inspector contextual cambia campos aplicables por entidad.",
+    "caso": "Seleccionar lane y prop, conservar ID y mostrar estado de valor/aplicabilidad.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 42
+  },
+  {
+    "block": "B",
+    "owner": "08D",
+    "id": "RC-023",
+    "source": null,
+    "dictamen": "P: P69/85–89 procedencia no solo introducido/derivado.",
+    "caso": "Mostrar donante/raw, introducido, derivado y desconocido con referencia; no convertir falta de origen en cero.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 43
+  },
+  {
+    "block": "B",
+    "owner": "08D",
+    "id": "RC-049",
+    "source": null,
+    "dictamen": "P: case distingue campos pero falta efecto de editar uno; P122/RAT-03.",
+    "caso": "Mostrar Z de superficie y VerticalOffset nativo; editar uno no muta el otro.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 44
+  },
+  {
+    "block": "B",
+    "owner": "08D",
+    "id": "RC-051",
+    "source": null,
+    "dictamen": "P: RAT-03 predeterminado no universal; caso carece del desconocido.",
+    "caso": "Mostrar default acreditado y personalizado; default no documentado permanece desconocido.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 45
+  },
+  {
+    "block": "B",
+    "owner": "08D",
+    "id": "RC-054",
+    "source": null,
+    "dictamen": "P: conversión visible bidireccional RAT-03; caso actual solo ida.",
+    "caso": "50 km/h→1.0 y reversa, mostrar fuente/unidad; no interpretar velocidad legal.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 46
+  },
+  {
+    "block": "B",
+    "owner": "08D",
+    "id": "RC-061",
+    "source": null,
+    "dictamen": "D: disponibilidad de propiedad de superficie no demuestra comportamiento.",
+    "caso": "Campo acreditado y desconocido diferenciados por contexto; sin validación inferida.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 47
+  },
+  {
+    "block": "B",
+    "owner": "08D",
+    "id": "RC-065",
+    "source": null,
+    "dictamen": "D: shader cambia campos solo según perfil acreditado.",
+    "caso": "Cambiar shader, conservar familia/AI y raw; desconocidos visibles sin regla inventada.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 48
+  },
+  {
+    "block": "B",
+    "owner": "08D",
+    "id": "RC-071",
+    "source": null,
+    "dictamen": "D: propiedades Wire dependen de evidencia.",
+    "caso": "Seleccionar Wire, mostrar campos y desconocidos; no atribuir comportamiento por nombre.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 49
+  },
+  {
+    "block": "B",
+    "owner": "08D",
+    "id": "RC-078",
+    "source": null,
+    "dictamen": "D: default textura solo si evidencia, no regla universal.",
+    "caso": "Comparar unset con valor explícito; no convertir unset en valor supuesto.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 50
+  },
+  {
+    "block": "B",
+    "owner": "08D",
+    "id": "RC-079",
+    "source": null,
+    "dictamen": "D: significado RGB Wire por canal no acreditado universalmente.",
+    "caso": "Mostrar significado documentado o desconocido por canal, sin inferir efectos de combinación.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 51
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "US-031",
+    "source": null,
+    "dictamen": "E: P54/75 C en Ground solo Roads y niveles existentes.",
+    "caso": "Editar C Ground, proyectar E/B existentes, no crear S/T ni tocar otro AS.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 52
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "US-032",
+    "source": null,
+    "dictamen": "E: P46/54/75 PW local simétrico y W=C+2PW solo Road.",
+    "caso": "G/S mínimo 1.5 y autopista G/S=1.5; E/B/T positivo sin mínimo adicional; diff explícito.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 53
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "US-033",
+    "source": null,
+    "dictamen": "P: P75/115 casos necesitan correspondencia explícita de roles y excepciones, no índices.",
+    "caso": "Reordenar lanes, preservar campos WF-05 compartidos por rol; offsets/AI/speed/flags/props no heredados solo por regla.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 54
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "US-064",
+    "source": null,
+    "dictamen": "E: P75/115 conservar huérfano sin borrar y limitar bloqueo.",
+    "caso": "Retirar anfitrión, mantener huérfano hasta reasignar/eliminar expresamente; impedir ficha afectada.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 55
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "AT-04",
+    "source": null,
+    "dictamen": "E: P46/54/75 PW E/B/T cero error, positivo bajo 1.5 no por ese mínimo.",
+    "caso": "Probar ambos valores y no certificar transición.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 56
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "AT-06",
+    "source": null,
+    "dictamen": "E: P75/115 cambio C y PW local, W recalculado y diff.",
+    "caso": "E/B existentes coherentes; otros AS/S/T intactos; no cambios locales ocultos.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 57
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "RC-013",
+    "source": null,
+    "dictamen": "E: comparación entre elevaciones conserva excepciones P75.",
+    "caso": "Vista de diferencias local/global, sin sobrescribir.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 58
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "RC-032",
+    "source": null,
+    "dictamen": "P: RAT-03 excepción local no concede override global entre familias.",
+    "caso": "Cambiar configuración compartida aplicable, conservar excepción válida y diff; no aplicar a auxiliar.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 59
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "RC-043",
+    "source": null,
+    "dictamen": "E: niveles aplicables no creados automáticamente.",
+    "caso": "Seleccionar conjunto existente, comprobar que nivel no aplicable sigue ausente.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 60
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "RC-056",
+    "source": null,
+    "dictamen": "P: comparar unidades comunes no explicita referencia y cotas locales.",
+    "caso": "Comparar C/PW/W por nivel y referencia, distinguir cambio proyectado de excepción local.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 61
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "RC-084",
+    "source": null,
+    "dictamen": "P: RAT-03 superficie local no equivale independencia universal.",
+    "caso": "Ajustar superficie aplicable y conservar demás salvo proyección explícita; mostrar evidencia/limitación.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 62
+  },
+  {
+    "block": "B",
+    "owner": "10",
+    "id": "US-034",
+    "source": null,
+    "dictamen": "E: P53 árboles/césped fuera de sección derivados, huella y terreno externo preservados.",
+    "caso": "Transformación dura compatible; si no hay, diagnóstico; no modificar terreno externo.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 63
+  },
+  {
+    "block": "B",
+    "owner": "10",
+    "id": "US-035",
+    "source": null,
+    "dictamen": "E: Ground-only stops; huella preservada, sin crear lane en bahía.",
+    "caso": "Retirar stop y props exclusivos en derivados; conservar transporte compatible.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 64
+  },
+  {
+    "block": "B",
+    "owner": "10",
+    "id": "US-036",
+    "source": null,
+    "dictamen": "E: P53 y P101.33/34 admisibilidad según cabida/protección.",
+    "caso": "Parking C y bici/peatón en derivados; diagnóstico sin afirmar compatibilidad universal.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 65
+  },
+  {
+    "block": "B",
+    "owner": "10",
+    "id": "US-037",
+    "source": null,
+    "dictamen": "E: P53 grava Ground; E/B/S pavement predeterminado, T diseño; no hormigón fijo.",
+    "caso": "Comparar superficies por nivel, marcar dependencia Map Theme solo acreditada.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 66
+  },
+  {
+    "block": "B",
+    "owner": "10",
+    "id": "US-038",
+    "source": null,
+    "dictamen": "D: P53 madera E/B candidata, S/T evidencia excepcional.",
+    "caso": "Registrar alternativas como candidatas y separar estructura/rodadura; no aprobar por extrapolación.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 67
+  },
+  {
+    "block": "B",
+    "owner": "10",
+    "id": "US-048",
+    "source": null,
+    "dictamen": "D: ejemplares Medium Road Tram por lane aún no contrastados; P164.",
+    "caso": "Preservar 2/3 0/true y 10 0/false como dato contextual pendiente de cotejo captura/prefab; no universalizar Center Platform ni heredar stops.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 68
+  },
+  {
+    "block": "B",
+    "owner": "10",
+    "id": "AT-07",
+    "source": null,
+    "dictamen": "E: P75/97 preservación huella, adaptación dura, retirada stop, conflicto si falta.",
+    "caso": "Proyectar Ground a E/B/S/T existentes; no crear lane ni borrar circulación compatible.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 69
+  },
+  {
+    "block": "B",
+    "owner": "11",
+    "id": "US-039",
+    "source": null,
+    "dictamen": "E: segmento automático único sin nodos físicos internos; recursos de Node no equivalen geometría.",
+    "caso": "Representar trinchera y portal simple/doble/separado condicionado; conservar recursos donante.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 70
+  },
+  {
+    "block": "B",
+    "owner": "11",
+    "id": "US-040",
+    "source": null,
+    "dictamen": "P: P122 plano perfil longitudinal YZ y orígenes explícitos; CA ejemplo 64×12 no norma.",
+    "caso": "Registrar AAH W8 ejemplo con origen ejes YZ; no inferir pendiente/gálibo/PW universal.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 71
+  },
+  {
+    "block": "B",
+    "owner": "11",
+    "id": "US-044",
+    "source": null,
+    "dictamen": "E: estructura, pasillo técnico y tránsito distintos.",
+    "caso": "Pared/techo/gálibo raw y faltantes; pasillo no se convierte en lane peatonal.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 72
+  },
+  {
+    "block": "B",
+    "owner": "12A",
+    "id": "US-041",
+    "source": null,
+    "dictamen": "P: P150 separar soporte físico y campos nativos Pillar/Middle Pillar.",
+    "caso": "Registrar central/pareado/pórtico/estribo/cabezal y bounds/huella/colisión/gálibo fuentes separadas; no derivar por ancho ni umbral.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 73
+  },
+  {
+    "block": "B",
+    "owner": "12B",
+    "id": "US-042",
+    "source": null,
+    "dictamen": "E: X0, apoyo según cabida, G/E/B sin S/T.",
+    "caso": "Caso central posible, pórtico si no cabe y conflicto si tampoco cabe; continuidad no certificada.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 74
+  },
+  {
+    "block": "B",
+    "owner": "12C",
+    "id": "US-043",
+    "source": null,
+    "dictamen": "D: P151 Doubledecker estructural opcional, dimensiones pendientes.",
+    "caso": "Registrar apoyo candidato, no crear segunda red; distinguir Double Length y dependencia mod.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 75
+  },
+  {
+    "block": "B",
+    "owner": "12C",
+    "id": "AT-10",
+    "source": null,
+    "dictamen": "E: P150/151 ejemplo AAH y soporte, no prueba juego; requiere 11.",
+    "caso": "Conservar 64×12 como referencia; sin nodos físicos internos, Double Length no equivale a dos tableros.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 76
+  },
+  {
+    "block": "B",
+    "owner": "12C",
+    "id": "CP-09",
+    "source": null,
+    "dictamen": "E: P150/151/190 independencia exacta.",
+    "caso": "Cambiar registro Double Length sin alterar Double Decker y viceversa.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 77
+  },
+  {
+    "block": "B",
+    "owner": "13",
+    "id": "US-045",
+    "source": null,
+    "dictamen": "P: P139–141 condiciones Segment/Node no están explícitas en CA.",
+    "caso": "Matriz familia/nivel, W/PW, continuidad, barrera, apoyo y condición Segment/Node documentada; C igual no prueba conexión.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 78
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "US-049",
+    "source": null,
+    "dictamen": "E: P101.01/06 ordinario Car Both excluido, alternancia longitudinal no temporal.",
+    "caso": "Preservar Pit Lane fuente; distinguir 2+1 de reversión temporal.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 79
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "US-050",
+    "source": null,
+    "dictamen": "E: P101.11–14 dos unidireccionales y mediana sin serpenteo recto o curvo.",
+    "caso": "Verificar doble lateral, central y contraflujo segregado; no Bicycle Both.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 80
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "US-051",
+    "source": null,
+    "dictamen": "P: P101.15/16 exige conservar limitación 15 como consideración, fuente/unidad no inventadas.",
+    "caso": "Separar lane bici preferido, mixto condicionado con constancia de riesgo; bus+bici no acreditado por defecto.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 81
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "US-052",
+    "source": null,
+    "dictamen": "E: P101.17/19/20 marca visual no función; clipping explicado.",
+    "caso": "No prioridad por bike box ni Schutzstreifen funcional; parada sobre bici visual y sin promesa de prioridad.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 82
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "US-057",
+    "source": null,
+    "dictamen": "P: P25/142 separan Driving Side, reflexión física, inversión funcional, mesh y orientación nativa.",
+    "caso": "Registrar LHT/RHT por mapa, no por tramo; verificar explícitamente espejo y no garantizar marca/prop.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 83
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "US-011",
+    "source": null,
+    "dictamen": "E: P53 DLC autoría/servicio/recurso/ejecución por asset/edificio, desconocido distinto de ninguno.",
+    "caso": "Registrar requisito y evidencia; filtro base game solo acreditado.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 84
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "US-053",
+    "source": null,
+    "dictamen": "E: P101.25–27 BRT genérico plataforma/puertas/peatón/adelantamiento separado.",
+    "caso": "Bahía y carril adyacente; no adelantamiento dinámico en mismo lane.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 85
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "US-054",
+    "source": null,
+    "dictamen": "E: P101.21/22/28/29 bus-only nativo y exclusividades mod.",
+    "caso": "Distinguir plataforma común bus/tram, taxi-only, bus+taxi exclusivo y trolley-only fuera depósito.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 86
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "US-055",
+    "source": null,
+    "dictamen": "P: P101.02/31 exige variantes concretas Bus Lanes/Tram Tracks y emergencia, no acceso general.",
+    "caso": "Caso calle peatonal simple sin líneas bus; caso variante autorizada, distrito/políticas/DLC; fuera TM:PE.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 87
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "US-056",
+    "source": null,
+    "dictamen": "E: P101.07–10/24 control selectivo TM:PE y nodos, bahía emergencia no admitida.",
+    "caso": "Geometría dibujable no equivale a control de tráfico funcional.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 88
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "US-058",
+    "source": null,
+    "dictamen": "P: P27 independencia Embedded Buildings no explícita en CA red/edificio.",
+    "caso": "Registrar edificio independiente, luego asignación a red; peaje/taxi necesita edificio, DLC exacto desconocido si no acreditado.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 89
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.01",
+    "source": null,
+    "dictamen": "E: exclusión ordinaria Car Both ya refleja US-049.",
+    "caso": "Rechazar candidato ordinario de lane único Both, preservar donante.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 90
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.02",
+    "source": null,
+    "dictamen": "D: Plazas & Promenades emergencia condicionada, no coches generales.",
+    "caso": "Registrar DLC/distrito/variante y distinguir emergencia de circulación general.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 91
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.03",
+    "source": null,
+    "dictamen": "E: restricción fuera zona peatonal especial TM:PE.",
+    "caso": "Marcar dependencia mod y no atribuir al núcleo vanilla.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 92
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.04",
+    "source": null,
+    "dictamen": "E: restricciones por categoría requieren TM:PE.",
+    "caso": "Mostrar requisito por función, no afirmar permiso por forma de lane.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 93
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.05",
+    "source": null,
+    "dictamen": "E: inversión por mapa no por tramo, sin garantía prop/marca.",
+    "caso": "Cambiar contexto Driving Side y registrar componentes que requieren comprobación.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 94
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.06",
+    "source": null,
+    "dictamen": "E: alternancia 2+1/1+2 longitudinal no reversibilidad temporal.",
+    "caso": "Dos secciones longitudinales, no prometer control dinámico de dirección.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 95
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.07",
+    "source": null,
+    "dictamen": "E: incorporación selectiva con barrera requiere TM:PE para control.",
+    "caso": "Geometría admisible; conexión selectiva registrada como dependencia.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 96
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.08",
+    "source": null,
+    "dictamen": "E: conexión funcional de auxiliar en nodo requiere TM:PE.",
+    "caso": "Separar lane auxiliar de control del nodo.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 97
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.09",
+    "source": null,
+    "dictamen": "E: managed lanes y conexiones selectivas TM:PE.",
+    "caso": "Registrar limitación explícita, no clasificar función como nativa.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 98
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.10",
+    "source": null,
+    "dictamen": "E: bahía emergencia funcional excluida.",
+    "caso": "No promover a candidato funcional ni generar por defecto.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 99
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.11",
+    "source": null,
+    "dictamen": "E: dos lanes unidireccionales contiguos en un lateral.",
+    "caso": "Registrar ambos sentidos separados físicamente/funcionalmente.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 100
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.12",
+    "source": null,
+    "dictamen": "E: Bicycle Both excluido por clipping.",
+    "caso": "Proponer dos lanes unidireccionales, no certificar Both.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 101
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.13",
+    "source": null,
+    "dictamen": "E: offset transversal constante sin serpenteo recto o curvo; sustituye solo recta.",
+    "caso": "Comparar trayectoria de mediana en recta y curva sin desvío dentro segmento.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 102
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.14",
+    "source": null,
+    "dictamen": "E: contraflujo segregado.",
+    "caso": "Identificar lane ciclista propio y dirección opuesta.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 103
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.15",
+    "source": null,
+    "dictamen": "E: coche+bici condicionado, preferir lane propio en franja y contraflujo propio.",
+    "caso": "Registrar riesgo atasco por velocidades distintas, no garantizar solución.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 104
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.16",
+    "source": null,
+    "dictamen": "P: considerar limitación 15; US-051 no la menciona; unidad/condición solo si acreditada.",
+    "caso": "Registrar consideración literal y fuente sin convertirla en regla universal.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 105
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.17",
+    "source": null,
+    "dictamen": "P: US-052 excluye Schutzstreifen funcional pero no conserva motos como vehículos.",
+    "caso": "Marcar exclusión y conservar clasificación de motos; marca no habilita prioridad.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 106
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.18",
+    "source": null,
+    "dictamen": "D: bus+bici condiciones exactas no especificadas.",
+    "caso": "Registrar compatibilidad como pendiente por asset, no inferir permisos.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 107
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.19",
+    "source": null,
+    "dictamen": "E: bike box funcional no admitido.",
+    "caso": "Marca opcional visual no prueba prioridad.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 108
+  },
+  {
+    "block": "B",
+    "owner": "14",
+    "id": "P101.20",
+    "source": null,
+    "dictamen": "E: parada sobre ciclovía visual con clipping.",
+    "caso": "Advertir cruce bici/peatón y no anunciar prioridad funcional.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 109
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.21",
+    "source": null,
+    "dictamen": "E: Taxi-only TM:PE.",
+    "caso": "Identificar función y dependencia.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 110
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.22",
+    "source": null,
+    "dictamen": "E: bus+taxi exclusivo TM:PE; bus-only nativo.",
+    "caso": "Comparar ambos candidatos distinguiendo dependencia sin extrapolar.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 111
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.23",
+    "source": null,
+    "dictamen": "D: parada taxi especializada edificio DLC exacto por identificar.",
+    "caso": "Registrar edificio requerido y DLC desconocido hasta selección acreditada.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 112
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.24",
+    "source": null,
+    "dictamen": "E: Bus-priority con giro mod+nodos.",
+    "caso": "Documentar geometría y control por separado.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 113
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.25",
+    "source": null,
+    "dictamen": "E: BRT plataforma central con acceso peatonal.",
+    "caso": "Comprobar representación de plataforma y acceso, no prueba circulación.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 114
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.26",
+    "source": null,
+    "dictamen": "D: puertas lado plataforma, por vehículo concreto.",
+    "caso": "Comparar vehículo documentado con lado de acceso; no inferir todos.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 115
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.27",
+    "source": null,
+    "dictamen": "E: carril/bahía y sobrepaso adyacente, no adelantamiento dinámico.",
+    "caso": "Dos lanes separados y función limitada.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 116
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.28",
+    "source": null,
+    "dictamen": "E: plataforma compartida bus/tram incluida parada.",
+    "caso": "Registrar ambos modos y stop Ground, sin sumar ancho por duplicado.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 117
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.29",
+    "source": null,
+    "dictamen": "E: trolebús exclusivo fuera depósito requiere TM:PE.",
+    "caso": "Distinguir depósito vs red ordinaria.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 118
+  },
+  {
+    "block": "B",
+    "owner": "12B",
+    "id": "P101.30",
+    "source": null,
+    "dictamen": "E: monorraíl integrado E/B y continuidad Ground; sin S/T.",
+    "caso": "Comparar niveles habilitados y soporte; no prometer conexión.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 119
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.31",
+    "source": null,
+    "dictamen": "P: US-055 debe distinguir política de distrito, simple vs Bus Lanes/Tram Tracks, servicio/emergencia/transporte.",
+    "caso": "Registrar variante específica; fuera configuración vanilla no prometer granularidad sin TM:PE.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 120
+  },
+  {
+    "block": "B",
+    "owner": "15",
+    "id": "P101.32",
+    "source": null,
+    "dictamen": "E: peaje funcional requiere edificio; network no cobra sola.",
+    "caso": "Candidato red sin edificio no promocionado como peaje funcional.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 121
+  },
+  {
+    "block": "B",
+    "owner": "10",
+    "id": "P101.33",
+    "source": null,
+    "dictamen": "E: parking paralelo funcional E/B/S/T; no altera stops Ground-only.",
+    "caso": "Parking C derivado, no parada de transporte.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 122
+  },
+  {
+    "block": "B",
+    "owner": "10",
+    "id": "P101.34",
+    "source": null,
+    "dictamen": "E: peatones y bicis funcionales E/B/S/T según diseño.",
+    "caso": "Mostrar cabida/protección y límite del candidato, no prohibición universal ni aceptación automática.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 123
+  },
+  {
+    "block": "B",
+    "owner": "09",
+    "id": "P101.35",
+    "source": null,
+    "dictamen": "E: PW positivo E/B/T, sin mínimo nuevo ni garantía transición W/PW distintos.",
+    "caso": "AT-04 y compatibilidad extremo por candidato; cero error, positivo no certificado.",
+    "file": "AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md",
+    "line": 124
+  },
+  {
+    "block": "C",
+    "owner": "07A",
+    "id": "US-059",
+    "source": null,
+    "dictamen": "E: P31/P101.36: función distinta de física autónoma.",
+    "caso": "Barrera integrada: ruido de network; muro independiente no excava ni cuantifica reducción por mesh.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 9
+  },
+  {
+    "block": "C",
+    "owner": "07A",
+    "id": "US-060",
+    "source": null,
+    "dictamen": "P: P77/P152–156: el CA no enumera condición y preset independientes.",
+    "caso": "Dos instancias de una definición versionada; cambiar colocación o condición de una no cambia recurso, preset ni la otra.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 10
+  },
+  {
+    "block": "C",
+    "owner": "07A",
+    "id": "US-061",
+    "source": null,
+    "dictamen": "E: P53: dimensiones por perfil, sin ancho universal.",
+    "caso": "Colocar perfiles central, lateral y peatonal; huella y resguardo por perfil, faltante explícito.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 11
+  },
+  {
+    "block": "C",
+    "owner": "07A",
+    "id": "RC-015",
+    "source": null,
+    "dictamen": "E: RAT-02: miniatura disponible, generación no obligatoria.",
+    "caso": "Mostrar miniatura asociada a versión correcta o indisponible.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 12
+  },
+  {
+    "block": "C",
+    "owner": "07A",
+    "id": "RC-016",
+    "source": null,
+    "dictamen": "E: RAT-02: favoritos y recientes distintos; retención abierta.",
+    "caso": "Usar componente no favorito; aparece en recientes sin alterar favoritos.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 13
+  },
+  {
+    "block": "C",
+    "owner": "07A",
+    "id": "RC-028",
+    "source": null,
+    "dictamen": "E: P77/P113: paleta identifica antes de insertar.",
+    "caso": "Seleccionar definición y versión; cancelar sin crear instancia.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 14
+  },
+  {
+    "block": "C",
+    "owner": "07A",
+    "id": "RC-035",
+    "source": null,
+    "dictamen": "P: P26 exige función y tipo nativo, incluidos Props/Trees.",
+    "caso": "Clasificar dos funciones y dos tipos nativos sin inferir uno del otro.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 15
+  },
+  {
+    "block": "C",
+    "owner": "07A",
+    "id": "RC-037",
+    "source": null,
+    "dictamen": "E: P69/P77/P89: configuración inicial no es dato verificado.",
+    "caso": "Crear desde preset con origen, versión y estado de evidencia separados.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 16
+  },
+  {
+    "block": "C",
+    "owner": "07A",
+    "id": "RC-091",
+    "source": null,
+    "dictamen": "E: P77/P113: icono y nombre remiten al mismo componente.",
+    "caso": "Seleccionar por nombre/icono; comprobar misma definición, sin imagen fabricada.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 17
+  },
+  {
+    "block": "C",
+    "owner": "07A",
+    "id": "P101.36",
+    "source": null,
+    "dictamen": "E: Resolución P101: No a física autónoma.",
+    "caso": "No inferir excavación ni acústica de malla; editar parámetros de network.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 18
+  },
+  {
+    "block": "C",
+    "owner": "07B",
+    "id": "US-062",
+    "source": null,
+    "dictamen": "P: P29–33/P39/P43–46/P50/P54: CA genérico no sustituye contrato Quay.",
+    "caso": "Separar perfil, función y equipamiento; HW como Corner Radius, PW raw no calculado; circulación peatonal/ciclista condicionada, industrial contemplado; Bridge referencia.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 19
+  },
+  {
+    "block": "C",
+    "owner": "07C",
+    "id": null,
+    "source": null,
+    "dictamen": "E: P34–37/P39/P43–47/P50: precisión bloque C conservada.",
+    "caso": "Land/Water Side; HW semiancho, PW sin cálculo; cambiar Water Block Offset sin cambiar Min Height o profundidad; Basic referencia; compatibilidad acreditada o pendiente.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 20
+  },
+  {
+    "block": "C",
+    "owner": "07D",
+    "id": null,
+    "source": null,
+    "dictamen": "E: P39–52: precisión bloque C conservada.",
+    "caso": "Perfil/función/acabado, HW semiancho, PW sin cálculo; valores Min Height y Water Block Offset desiguales admisibles; Medium Canal referencia, Ferry Lane y depresión sin simulación ni permiso inferido.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 21
+  },
+  {
+    "block": "C",
+    "owner": "07E",
+    "id": "RC-069",
+    "source": null,
+    "dictamen": "E: P55/P56/P105: distinguir barrera integrada de Fence Network.",
+    "caso": "Comparar componente colocado y network independiente, conservar contrato propio; no aplicar fórmula Road.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 22
+  },
+  {
+    "block": "C",
+    "owner": "07E",
+    "id": null,
+    "source": null,
+    "dictamen": "D: P54–56: dimensiones y AI Fence dependen de evidencia.",
+    "caso": "Campo desconocido no es cero; no extrapolar Quay/Flood Wall; bloquear únicamente salida dependiente de dato obligatorio acreditado.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 23
+  },
+  {
+    "block": "C",
+    "owner": "16",
+    "id": "US-010",
+    "source": null,
+    "dictamen": "P: P43/P136: CA no distingue shader de AI/familia.",
+    "caso": "Seleccionar donante exacto por función, AI, nivel y magnitud; shader independiente; None no acredita DLC base.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 24
+  },
+  {
+    "block": "C",
+    "owner": "16",
+    "id": "US-069",
+    "source": null,
+    "dictamen": "E: P53/SPEC: coste, mantenimiento, Noise Accumulation y Radius raw separados.",
+    "caso": "Comparar valores de dos niveles con origen y objetivo; no convertir radius en dB.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 25
+  },
+  {
+    "block": "C",
+    "owner": "16",
+    "id": "US-070",
+    "source": null,
+    "dictamen": "E: P53: interpolación justificada dentro de dominio, no extrapolación arbitraria.",
+    "caso": "Comparar donante equivalente y caso sin evidencia; este último queda pendiente, sin sumar recargos de niveles.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 26
+  },
+  {
+    "block": "C",
+    "owner": "16",
+    "id": "US-071",
+    "source": null,
+    "dictamen": "D: P53: correspondencia raw/UI no verificada.",
+    "caso": "Conservar raw/100 y raw×0.0016 como hipótesis, no aplicar ni presentar equivalencia hasta evidencia.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 27
+  },
+  {
+    "block": "C",
+    "owner": "16",
+    "id": "AT-13",
+    "source": null,
+    "dictamen": "E: P68/P85–99: ausencia, None y cero distintos.",
+    "caso": "Guardar los tres estados; mostrar origen/DLC desconocido y no aplicar escala hipotética.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 28
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "US-001",
+    "source": null,
+    "dictamen": "P: P54–55: filtros de catálogo único y cinco editores distintos.",
+    "caso": "Filtrar cuatro divisiones y cinco familias de editor; dos membresías remiten al mismo AS/revisión.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 29
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "US-004",
+    "source": null,
+    "dictamen": "P: P23–24/P58: gramática WF-04, asimetría de circulación independiente.",
+    "caso": "Editar código/alias; colisión visible sin fusionar AS; estacionamiento asimétrico no convierte Road en Asymmetric.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 30
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "US-005",
+    "source": null,
+    "dictamen": "P: P58/P44: W físico condicional título Road; no extrapolar auxiliar.",
+    "caso": "Generar título/description inglés, regiones ordenadas +, W en código/ficha/imágenes Road; publicación histórica intacta.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 31
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "US-006",
+    "source": null,
+    "dictamen": "P: P25: CA de regiones no comprende cinco dimensiones independientes.",
+    "caso": "Cambiar Design Region y conservar Signage Style, Marking Style, Driving Side y Measurement System; PE+US explícito, EU documentado.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 32
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "AT-12",
+    "source": null,
+    "dictamen": "P: P23–25/P58: caso original cubre AS pero falta independencia semántica.",
+    "caso": "Comprobar alias y colisión, asimetría por sentido, cinco dimensiones y título sin renombrar publicación.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 33
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "RC-002",
+    "source": null,
+    "dictamen": "E: P58: asistente conserva gramática WF-04.",
+    "caso": "Proponer nombre derivado de candidato completo, sin cambiar AS ni publicar.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 34
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "RC-003",
+    "source": null,
+    "dictamen": "E: RAT-02: funciones distinguibles, sin nueva gramática.",
+    "caso": "Nombres de dos funciones distintos, diccionario S02 como fuente.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 35
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "RC-047",
+    "source": null,
+    "dictamen": "P: RAT-03: derivación expresa sin identidad/publicación mutable.",
+    "caso": "Cambiar dato pertinente y etiqueta derivada; ID, revisión publicada y etiquetas ajenas intactas.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 36
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "RC-048",
+    "source": null,
+    "dictamen": "P: RAT-03/P72: posición, dirección y nombre independientes.",
+    "caso": "Mover componente sin cambiar dirección ni nombre semántico; modificación explícita separada.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 37
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "RC-089",
+    "source": null,
+    "dictamen": "E: P25: región normativa y estilos separados.",
+    "caso": "Cambiar Design Region sin mutar Signage/Marking Style.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 38
+  },
+  {
+    "block": "C",
+    "owner": "17",
+    "id": "RC-101",
+    "source": null,
+    "dictamen": "E: RAT-03/P23–24: contar circulación por sentido.",
+    "caso": "1 backward y 2 forward producen 1B2F; acera, parking o mediana no alteran conteo.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 39
+  },
+  {
+    "block": "C",
+    "owner": "18",
+    "id": "US-002",
+    "source": null,
+    "dictamen": "P: P54–56: cuatro divisiones y contrato AI propio.",
+    "caso": "Crear candidato por familia ratificada; no forzar BuildingInfo a PropInfo ni módulos Road a auxiliares.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 40
+  },
+  {
+    "block": "C",
+    "owner": "18",
+    "id": "US-009",
+    "source": null,
+    "dictamen": "E: P53: N/S/W contextual sin tripleta obligatoria.",
+    "caso": "Candidato Standard y alternativa útil con evidencia; descartar variante redundante sin regla de ancho universal.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 41
+  },
+  {
+    "block": "C",
+    "owner": "18",
+    "id": "US-012",
+    "source": null,
+    "dictamen": "E: P53: motivo de descarte/diferimiento, no importar 112 como aprobados.",
+    "caso": "Registrar candidatos y diferimientos JP exacto e IT nuevas corsie sin promoverlos.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 42
+  },
+  {
+    "block": "C",
+    "owner": "18",
+    "id": "US-013",
+    "source": null,
+    "dictamen": "P: P31/P40/P55: jerarquía real, clase y UI no agotan auxiliares.",
+    "caso": "Avenue no implica arterial; gravel no es lane; perfil, función y acabado Canal separados.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 43
+  },
+  {
+    "block": "C",
+    "owner": "18",
+    "id": "AT-09",
+    "source": null,
+    "dictamen": "E: P101: conservar resolución completa, no reabrir filas.",
+    "caso": "Evaluar 36 filas con estado/condición, DLC/mod/visual/exclusión; curva mantiene offset, no serpentear; Bicycle Both excluido.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 44
+  },
+  {
+    "block": "C",
+    "owner": "18",
+    "id": "RC-017",
+    "source": null,
+    "dictamen": "E: RAT-02/P78: búsqueda y filtros aplicables, algoritmo abierto.",
+    "caso": "Buscar propiedad por familia; coincidencias no aplicables no se presentan como aplicables.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 45
+  },
+  {
+    "block": "C",
+    "owner": "19A",
+    "id": "RC-080",
+    "source": null,
+    "dictamen": "P: P26–27/P148/P152: tipo y función más independencia Embedded Building.",
+    "caso": "Clasificar Mesh, Prop y Embedded Building; diseñar edificio independientemente de asignación a Network.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 46
+  },
+  {
+    "block": "C",
+    "owner": "19A",
+    "id": "RC-103",
+    "source": null,
+    "dictamen": "P: P135/P148/P157: inventario esperado por elevación existente y evidencia.",
+    "caso": "Consultar cada variante con recursos Main/LOD y disponibilidad acreditada o desconocida, sin crear elevaciones.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 47
+  },
+  {
+    "block": "C",
+    "owner": "19A",
+    "id": "CP-01",
+    "source": null,
+    "dictamen": "E: P135/P148/P154: identidad de recurso independiente de archivo.",
+    "caso": "Dos revisiones muestran inventario y versiones propios; renombrar archivo no cambia ID.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 48
+  },
+  {
+    "block": "C",
+    "owner": "19A",
+    "id": "CP-10",
+    "source": null,
+    "dictamen": "E: P154–156: versión compartida fija.",
+    "caso": "Publicar B de recurso compartido A; ninguna referencia cambia sin adopción.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 49
+  },
+  {
+    "block": "C",
+    "owner": "19B",
+    "id": "CP-04",
+    "source": null,
+    "dictamen": "P: P139–142/P153: condiciones Segment y Node; propietario 19B con 19C colaborador.",
+    "caso": "Dos Segment Definitions y dos Node Definitions por variante con condiciones raw distintas y orientaciones; no confundir reflexión física, funcional, mesh ni orientación.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 50
+  },
+  {
+    "block": "C",
+    "owner": "19C",
+    "id": null,
+    "source": null,
+    "dictamen": "E: P140–142/P153: no nuevo ID; contribuye a CP-04.",
+    "caso": "Dos Node Definitions, distinta condición native flags y referencias; editar una no cambia segmento ni certifica conexión.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 51
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "RC-063",
+    "source": null,
+    "dictamen": "D: P143–144/P164: compatibilidad por combinación depende de prueba.",
+    "caso": "Mostrar nivel/modelo/textura acreditados o desconocidos; ninguna inferencia automática.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 52
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "RC-064",
+    "source": null,
+    "dictamen": "E: P136/P143: shader por Mesh, no por elevación.",
+    "caso": "Asignar shader al Mesh conservando AI y elevación.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 53
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "RC-067",
+    "source": null,
+    "dictamen": "E: P136/P139/P143: jerarquía y asociación por recurso.",
+    "caso": "Dos Meshes de variante con shaders distintos permanecen independientes.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 54
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "RC-068",
+    "source": null,
+    "dictamen": "D: P144/P157/P164: validación solo acreditada.",
+    "caso": "Distinguir compatible, incompatible acreditado y desconocido; no diagnosticar por hipótesis.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 55
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "RC-070",
+    "source": null,
+    "dictamen": "E: P136/P143: shader y elevación independientes.",
+    "caso": "Cambiar elevación de variante sin alterar shader por inferencia.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 56
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "RC-074",
+    "source": null,
+    "dictamen": "D: P144/P157 y 05490: reglas condicionales; _c/_i no exigibles Networks.",
+    "caso": "Diferenciar obligatorio, opcional y desconocido; ausentes _c/_i Networks sin diagnóstico; no extrapolar a Props/Buildings.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 57
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "RC-075",
+    "source": null,
+    "dictamen": "D: P69/P144/P157: ausencia no es valor explícito ni default probado.",
+    "caso": "Comparar mapa ausente y valor explícito; conservar ambos estados, default solo acreditado.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 58
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "RC-077",
+    "source": null,
+    "dictamen": "E: P136/P139/P143: composición multishader por recursos.",
+    "caso": "Combinar dos Meshes de una variante sin imponer un shader único por elevación.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 59
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "RC-086",
+    "source": null,
+    "dictamen": "D: P144/P149/P164: resolución medida no acredita límite técnico.",
+    "caso": "Mostrar dimensiones; aplicar máximo solo si acreditado para perfil.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 60
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "CP-05",
+    "source": null,
+    "dictamen": "E: P136/P143/P164: shader versionado por recurso.",
+    "caso": "Dos perfiles en misma variante; cambio de uno no altera otro ni AI.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 61
+  },
+  {
+    "block": "C",
+    "owner": "19D",
+    "id": "CP-06",
+    "source": null,
+    "dictamen": "P: P144/157 y 05490: tipo/procedencia, canales y estados; no exigir _c/_i Networks.",
+    "caso": "Inventario con tipo, versión, origen, canales acreditados y ausencia/valor; no aplicar editor UV ni extrapolación.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 62
+  },
+  {
+    "block": "C",
+    "owner": "19E",
+    "id": "RC-072",
+    "source": null,
+    "dictamen": "E: P147/P164: perfil Vertex Paint específico.",
+    "caso": "Mostrar perfil y canales acreditados, no atribuir significado universal.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 63
+  },
+  {
+    "block": "C",
+    "owner": "19E",
+    "id": "RC-081",
+    "source": null,
+    "dictamen": "D: P147/P164: reglas por shader requieren evidencia.",
+    "caso": "Canal acreditado se valida; desconocido no genera falso error.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 64
+  },
+  {
+    "block": "C",
+    "owner": "19E",
+    "id": "RC-082",
+    "source": null,
+    "dictamen": "E: P139–140/P148: configuración independiente.",
+    "caso": "Editar LOD sin modificar Segment/Node; conservar vínculos explícitos.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 65
+  },
+  {
+    "block": "C",
+    "owner": "19E",
+    "id": "RC-085",
+    "source": null,
+    "dictamen": "D: P147/P164: interpretación RGBA contextual.",
+    "caso": "Mostrar cuatro canales y significados solo acreditados por perfil.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 66
+  },
+  {
+    "block": "C",
+    "owner": "19E",
+    "id": "RC-087",
+    "source": null,
+    "dictamen": "P: P149: complejidad informativa, sin presupuesto universal.",
+    "caso": "Mostrar dimensiones y estimación con método, unidad y origen; no declarar presupuesto obligatorio.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 67
+  },
+  {
+    "block": "C",
+    "owner": "19E",
+    "id": "CP-07",
+    "source": null,
+    "dictamen": "E: P147/P164: interpretación por perfil.",
+    "caso": "Comparar dos shaders, marcar canal sin evidencia como desconocido.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 68
+  },
+  {
+    "block": "C",
+    "owner": "19E",
+    "id": "CP-08",
+    "source": null,
+    "dictamen": "E: P148/P154: Main/LOD meshes y texturas relacionados.",
+    "caso": "Consultar vínculo y versiones Main y LOD sin fusionar IDs.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 69
+  },
+  {
+    "block": "C",
+    "owner": "19F",
+    "id": "US-065",
+    "source": null,
+    "dictamen": "E: P53: árbol dinámico nativo distinto de prop fijo.",
+    "caso": "Clasificar árbol y prop fijo; otra sustitución dinámica requiere mod, variante fija justificada.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 70
+  },
+  {
+    "block": "C",
+    "owner": "19F",
+    "id": "US-066",
+    "source": null,
+    "dictamen": "P: P143–148/P164: CA no explicita _d, Main/LOD y Vertex Paint por perfil.",
+    "caso": "Decal puntual y marca longitudinal en _d; IMT opcional; registrar recursos/versiones, máscaras, UV/tiling y flags sin editar UV ni exigir _c/_i Networks.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 71
+  },
+  {
+    "block": "C",
+    "owner": "19F",
+    "id": "RC-030",
+    "source": null,
+    "dictamen": "E: RAT-03/P28/P146: preset distinto de instancia, IMT no requerido.",
+    "caso": "Aplicar preset y conservar parámetros/procedencia; salida longitudinal en _d.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 72
+  },
+  {
+    "block": "C",
+    "owner": "19F",
+    "id": "RC-039",
+    "source": null,
+    "dictamen": "P: RAT-03/P103/P122: referencia y marco explícitos.",
+    "caso": "Cambiar geometría anfitriona: anclaje relativo sigue referencia; absoluto conserva coordenadas en marco declarado.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 73
+  },
+  {
+    "block": "C",
+    "owner": "19G",
+    "id": "RC-088",
+    "source": null,
+    "dictamen": "D: P144/P157/P159: obligatorio, opcional y autogenerado solo acreditados.",
+    "caso": "Consultar inventario con estado desconocido; no asumir autogeneración o exigencia universal.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 74
+  },
+  {
+    "block": "C",
+    "owner": "19G",
+    "id": "CP-11",
+    "source": null,
+    "dictamen": "P: P157/159 y 05490: faltantes obligatorios antes del paquete, sin falsos diagnósticos.",
+    "caso": "Quitar archivo obligatorio o alterar hash; detectar revisión afectada, _c/_i Networks ausentes no son error; borrador consultable.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 75
+  },
+  {
+    "block": "C",
+    "owner": "20",
+    "id": "US-007",
+    "source": null,
+    "dictamen": "E: P53: D/E/G/F/V independiente.",
+    "caso": "Dos W iguales con G diferente; mostrar igual/diferente/no acreditado/no aplica por eje.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 76
+  },
+  {
+    "block": "C",
+    "owner": "20",
+    "id": "US-008",
+    "source": null,
+    "dictamen": "E: P135/P155: adopción expresa de GeometryRevision exacta.",
+    "caso": "G igual permite referencia; F/V diferentes se conservan; editar otro AS no propaga.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 77
+  },
+  {
+    "block": "C",
+    "owner": "20",
+    "id": "AT-11",
+    "source": null,
+    "dictamen": "E: P135/P154–156: equivalencia parcial no fusión.",
+    "caso": "Misma G, distinto prop fijo: dos AS; desconocido no igual; revisión concreta estable.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 78
+  },
+  {
+    "block": "C",
+    "owner": "21A",
+    "id": "US-067",
+    "source": null,
+    "dictamen": "P: P158/P163: separar ficha transversal y panel manual de 21B.",
+    "caso": "Consultar borrador por familia con medidas/niveles, AI/donante, recursos/lanes/props/estructuras y estado; sin fabricar campos desconocidos.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 79
+  },
+  {
+    "block": "C",
+    "owner": "21A",
+    "id": "CP-02",
+    "source": null,
+    "dictamen": "E: P103/P122/P137: origen y sistema de coordenadas explícitos.",
+    "caso": "Exportar X transversal/Y longitudinal/Z vertical, unidad y marco; raw nativo íntegro.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 80
+  },
+  {
+    "block": "C",
+    "owner": "21B",
+    "id": "RC-022",
+    "source": null,
+    "dictamen": "E: P81/P158: copia para acción manual, no automatización.",
+    "caso": "Copiar valor aplicable, unidad y nombre raw con origen y revisión; faltante no sustituido por cero.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 81
+  },
+  {
+    "block": "C",
+    "owner": "21B",
+    "id": "RC-034",
+    "source": null,
+    "dictamen": "E: P81/P158: panel manual con recursos aplicables.",
+    "caso": "Abrir panel por familia/revisión; mostrar campos y archivos acreditados, no importar ni generar CRP.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 82
+  },
+  {
+    "block": "C",
+    "owner": "21B",
+    "id": "CP-13",
+    "source": null,
+    "dictamen": "E: P85/P87/P158: nomenclatura nativa.",
+    "caso": "Nombre raw coincide con diccionario contextual; ayuda traducida no reemplaza identificador.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 83
+  },
+  {
+    "block": "C",
+    "owner": "21B",
+    "id": "CP-17",
+    "source": null,
+    "dictamen": "E: P54/P163: independencia de cinco editores en producción.",
+    "caso": "Preparar cinco fichas sin exigir W/PW/C Road a auxiliares; Fence desconocido permanece pendiente.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 84
+  },
+  {
+    "block": "C",
+    "owner": "21B",
+    "id": "CP-18",
+    "source": null,
+    "dictamen": "E: P134/P138/P145: producción manual, sin CRP automático ni editor UV.",
+    "caso": "Preparar recursos y parámetros manualmente, sin declarar importación o verificación en juego.",
+    "file": "AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md",
+    "line": 85
+  },
+  {
+    "block": "D",
+    "owner": "01",
+    "id": "US-003",
+    "source": null,
+    "dictamen": "E: P53/P154; v1.79 acepta identidad y retiro, no confundir AS con recurso.",
+    "caso": "Conservar AS al editar nombre, W, región o código; identidad de resource independiente; evidencia histórica test_identity_history_and_retirement.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 9
+  },
+  {
+    "block": "D",
+    "owner": "01",
+    "id": "US-084",
+    "source": null,
+    "dictamen": "E: P64/P135; v1.79 reapertura SQLite, no segundo maestro Excel.",
+    "caso": "Conservar AS/revisión, datos y referencias al reabrir; nuevas entidades se integran posteriormente, no reabrir 01.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 10
+  },
+  {
+    "block": "D",
+    "owner": "01",
+    "id": "US-088",
+    "source": null,
+    "dictamen": "E: P64/P79; v1.79 test_migration_explicit_backup_history_and_publication_reference.",
+    "caso": "Copia previa y migración explícita; publicación histórica preservada, sin Git/nube obligatorio.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 11
+  },
+  {
+    "block": "D",
+    "owner": "01",
+    "id": "US-089",
+    "source": null,
+    "dictamen": "E: P64/P85–86; v1.79 test_data_states_original_and_adaptation_survive_reopen.",
+    "caso": "Distinguir cero/false/None conocido de null motivado; original/adaptación independientes; diccionario avanzado S02.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 12
+  },
+  {
+    "block": "D",
+    "owner": "01",
+    "id": "AT-14",
+    "source": null,
+    "dictamen": "E: P73/P79/P167–168; v1.79 núcleo local aceptado, integración pendiente.",
+    "caso": "Transacción fallida no altera maestro, reinicio e historial intactos; integración 27/29/32 no acreditada por cierre 01.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 13
+  },
+  {
+    "block": "D",
+    "owner": "02",
+    "id": "US-016",
+    "source": null,
+    "dictamen": "E: P64; v1.81 demo aceptada y v1.82 Windows 10/10 comunicado.",
+    "caso": "3.75→3.7 m, 2×1.25→2×1.2=2.4 si truncar; conservar X/HW/PW/sumas exactas y no afirmar conformidad.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 14
+  },
+  {
+    "block": "D",
+    "owner": "02",
+    "id": "US-091",
+    "source": null,
+    "dictamen": "E: P64/P25; v1.81 demo y v1.82 reapertura evidencia.",
+    "caso": "Fuente, edición, página/tabla, ámbito/fecha/unidad, original/exacto/AIN y motivo; submínimo no conformidad.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 15
+  },
+  {
+    "block": "D",
+    "owner": "02",
+    "id": "AT-01",
+    "source": null,
+    "dictamen": "E: P108; v1.82 test_nominal_and_derived_at01 comunicado OK.",
+    "caso": "Caso numérico original; incremento visual no altera precisión; integración posterior 03/32 pendiente.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 16
+  },
+  {
+    "block": "D",
+    "owner": "03",
+    "id": "US-014",
+    "source": null,
+    "dictamen": "E: P61/P73/P165; alcance histórico protegido, v1.100 Windows pendiente.",
+    "caso": "Editar franjas desde tabla/vista y sincronizar frontal/planta por modelo; 30/30 sin omisiones y REV-07/08/09 pendientes.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 17
+  },
+  {
+    "block": "D",
+    "owner": "03",
+    "id": "US-015",
+    "source": null,
+    "dictamen": "P: P54 restringe W/HW/PW/C a Roads, sin modificación del ticket protegido.",
+    "caso": "W=2HW=C+2PW y bordes ±HW para Road pertinente; no usar en auxiliares; aclaración externa, no ampliar 03.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 18
+  },
+  {
+    "block": "D",
+    "owner": "03",
+    "id": "US-021",
+    "source": null,
+    "dictamen": "E: P23–24/P142/P165; límites Road conservados, ampliación funcional fuera de 03.",
+    "caso": "PW simétrico de contenido diferente y X0 geométrico distinto de eje de tráfico; no inferir inversión funcional.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 19
+  },
+  {
+    "block": "D",
+    "owner": "03",
+    "id": "US-023",
+    "source": null,
+    "dictamen": "E: P165; partición física y marcación histórica protegidas.",
+    "caso": "Comprobar franjas sin solape, desglose al cruzar zona, bordillo integrado y marcas sin ancho adicional; aceptación v1.100 pendiente.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 20
+  },
+  {
+    "block": "D",
+    "owner": "03",
+    "id": "US-072",
+    "source": null,
+    "dictamen": "E: P61/P109/P165; inspector mínimo y edición ordenada; avanzada 08D/S05.",
+    "caso": "Seleccionar y editar en contexto, cotas y nivel visibles, vistas coherentes; validar inserción y advertencias de REV-07/08/09.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 21
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "RC-006",
+    "source": null,
+    "dictamen": "P: P103/P107/P108/P137: coordenadas requieren marco y cuatro niveles de detalle.",
+    "caso": "Seleccionar vértice/cota en XZ, XY, YZ; mostrar origen, unidad, marco y D1 general/D2 componentes/D3 funcional/D4 producción; dato exacto intacto.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 22
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "RC-059",
+    "source": null,
+    "dictamen": "P: P100/P105/P106: separar representación, no solo alternar apariencia.",
+    "caso": "Alternar físico, funcional, mesh, envolventes y máscaras según aplicabilidad; no crear geometría no definida.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 23
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "RC-060",
+    "source": null,
+    "dictamen": "E: P106/P144: máscara disponible separada de textura/geometría.",
+    "caso": "Activar máscara acreditada sin alterar ambas; ausencia o desconocido explícitos.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 24
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "RC-073",
+    "source": null,
+    "dictamen": "D: P106/P144/P164: Alpha carece de interpretación universal.",
+    "caso": "Comparar dos shaders/contextos, mostrar interpretación acreditada o desconocida sin deducir efecto.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 25
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "RC-083",
+    "source": null,
+    "dictamen": "D: P106/P144/P164: representación de Alpha condicionada por perfil.",
+    "caso": "Mostrar canal acreditado o ausencia de evidencia; no simular efectos no documentados.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 26
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "RC-099",
+    "source": null,
+    "dictamen": "E: P72/P105: simetría física vs funcional.",
+    "caso": "Dos secciones físicas simétricas con carriles asimétricos; estados distintos y geometría intacta.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 27
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "RC-100",
+    "source": null,
+    "dictamen": "E: P105/P106: X0 no equivale al límite sentidos.",
+    "caso": "Mostrar ambos ejes en sección asimétrica, consultar valores sin coincidir por defecto.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 28
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "CV-01",
+    "source": null,
+    "dictamen": "E: P107/P108/P190: precisión visual independiente.",
+    "caso": "Comparar cotas de modelo y vista al cambiar precisión; dato interno idéntico.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 29
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "CV-02",
+    "source": null,
+    "dictamen": "E: P110/P111/P190: proporcionalidad a escala normal.",
+    "caso": "Medir dos distancias conocidas y razón; exageración identificada y reversible.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 30
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "CV-03",
+    "source": null,
+    "dictamen": "E: P103/P122/P190: convención corregida prevalece.",
+    "caso": "Punto XZ/XY/YZ con referencia, origen y unidad; no reinterpretar offsets raw.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 31
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "CV-04",
+    "source": null,
+    "dictamen": "E: P105/P190: límites funcional/físico no coincidentes.",
+    "caso": "Consultar ambos límites de un caso conocido, sin confundir coordenadas.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 32
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "CV-05",
+    "source": null,
+    "dictamen": "E: P105/P190: geometría referencia no equivale a mesh.",
+    "caso": "Candidato sin mesh: no dibujar supuesto; identificar geometría de referencia.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 33
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "CV-07",
+    "source": null,
+    "dictamen": "E: P106/P164/P190: ausencia y no aplicabilidad no generan contenido.",
+    "caso": "Activar capa no aplicable/máscara desconocida: no geometría ficcional.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 34
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "CV-09",
+    "source": null,
+    "dictamen": "E: P111/P190: exageración solo presentación.",
+    "caso": "Cambiar factor, identificarlo, restaurar escala normal; modelo y cotas intactos.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 35
+  },
+  {
+    "block": "D",
+    "owner": "22A",
+    "id": "CP-03",
+    "source": null,
+    "dictamen": "E: P105/P142/P190: física y funcional separadas.",
+    "caso": "Comparar geometrías no coincidentes y preservar registros; no inferir reflexión mesh/orientación.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 36
+  },
+  {
+    "block": "D",
+    "owner": "22B",
+    "id": "CV-14",
+    "source": null,
+    "dictamen": "P: P54/P104/P163: especificidad de cinco familias requiere casos concretos.",
+    "caso": "Comparar Road, Quay (HW Corner Radius), Flood Wall y Canal (HW semiancho), Fence condicionado; sin W/PW/C vial fuera de Road, PW raw no calculado en tres familias, no simular agua.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 37
+  },
+  {
+    "block": "D",
+    "owner": "22C",
+    "id": "US-083",
+    "source": null,
+    "dictamen": "P: P122/P137: orientación histórica corregida; composiciones independientes.",
+    "caso": "PNG/SVG técnico frontal XZ, planta XY y perfil YZ pertinente; origen/revisión/escala, zoom/DPI no afectan semántica; snapshot 1×1 distinto de preview Workshop.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 38
+  },
+  {
+    "block": "D",
+    "owner": "23",
+    "id": "US-075",
+    "source": null,
+    "dictamen": "E: P112/P116–119: 109×100 transparente y composición independiente.",
+    "caso": "Inspeccionar axonometría nativa sin deformación y semántica compartida con tooltip; no copiar vista técnica.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 39
+  },
+  {
+    "block": "D",
+    "owner": "23",
+    "id": "US-077",
+    "source": null,
+    "dictamen": "P: P25/P58/P112: región y estilo independientes.",
+    "caso": "W físico, región/edición y N/S/W ratificada si aplica; preservar sentido, conteo, asimetría y distintivos; sin velocidad/nivel.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 40
+  },
+  {
+    "block": "D",
+    "owner": "23",
+    "id": "RC-033",
+    "source": null,
+    "dictamen": "E: P116/P117/P119: derivar de revisión concreta.",
+    "caso": "Solicitar thumbnail de A tras editar B; identifica modelo/versiones de A, no resultado de revisión activa equivocada.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 41
+  },
+  {
+    "block": "D",
+    "owner": "23",
+    "id": "RC-094",
+    "source": null,
+    "dictamen": "E: RAT-03/P116–118: plantilla/perfil distintos de modelo.",
+    "caso": "Cambiar perfil conservando fuente/revisión, geometría y tamaño nativo; plantilla por familia.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 42
+  },
+  {
+    "block": "D",
+    "owner": "23",
+    "id": "RC-097",
+    "source": null,
+    "dictamen": "P: RAT-03/P123–132: paletas separadas, regionalidad, procedencia; HEX no aprobados.",
+    "caso": "Cambiar identidad gráfica sin cambiar función, geometría ni título; registrar recursos gráficos y licencia/versión.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 43
+  },
+  {
+    "block": "D",
+    "owner": "23",
+    "id": "CV-11",
+    "source": null,
+    "dictamen": "D: P132/P190: reconocimiento exige prototipo real a resolución nativa.",
+    "caso": "Inspeccionar 109×100 a tamaño nativo; documentar elementos reconocibles y conflictos, sin umbral inventado.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 44
+  },
+  {
+    "block": "D",
+    "owner": "24",
+    "id": "US-076",
+    "source": null,
+    "dictamen": "E: P53/P116–117: tooltip 492×147, composiciones distintas.",
+    "caso": "Frontal/planta corta alineadas; orden/anchos relativos, separadores y marcas sin doble ancho.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 45
+  },
+  {
+    "block": "D",
+    "owner": "24",
+    "id": "US-078",
+    "source": null,
+    "dictamen": "E: P53: legibilidad de densidad no autoriza ocultar atributos.",
+    "caso": "6+6 y pares difíciles; agrupar solo contiguos homogéneos con conteo/dirección, diagnosticar si no cabe.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 46
+  },
+  {
+    "block": "D",
+    "owner": "24",
+    "id": "AT-18",
+    "source": null,
+    "dictamen": "P: P106/P116–119: caso integra 23/24/22C, perfiles independientes.",
+    "caso": "Misma revisión con zoom/selección/DPI distintos: 109×100/492×147, transparencia thumbnail, sin overlay/velocidad/nivel; snapshot 1×1 separado.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 47
+  },
+  {
+    "block": "D",
+    "owner": "24",
+    "id": "AT-19",
+    "source": null,
+    "dictamen": "P: P72/P105/P106: simetría y límites físicos/funcionales deben distinguirse.",
+    "caso": "2+3/3+2, césped/árbol, tram compartido/reservado y 6+6 reconocibles; conflicto visible, no cambiar medidas.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 48
+  },
+  {
+    "block": "D",
+    "owner": "24",
+    "id": "CV-12",
+    "source": null,
+    "dictamen": "D: P132/P190: legibilidad requiere prototipo a resolución real.",
+    "caso": "Inspeccionar 492×147 a tamaño nativo; documentar fallos y atributos, sin fijar densidad máxima no ratificada.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 49
+  },
+  {
+    "block": "D",
+    "owner": "25A",
+    "id": "US-079",
+    "source": null,
+    "dictamen": "P: P39/P54/P163: contrato específico y fuente fiable; no extrapolar Road.",
+    "caso": "Quay axonometría y lateral/longitudinal, perfil pertinente; equipamiento acreditado, no PW o lanes ficticios.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 50
+  },
+  {
+    "block": "D",
+    "owner": "25B",
+    "id": null,
+    "source": null,
+    "dictamen": "D: P34–37/P45/P50/P118: Flood Wall representación depende de fuente.",
+    "caso": "Pareja nativa con Land/Water Side y silueta funcional acreditada; no W vial, no inferir bloqueo agua por dibujo.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 51
+  },
+  {
+    "block": "D",
+    "owner": "25C",
+    "id": null,
+    "source": null,
+    "dictamen": "D: P39–52/P118: Canal perfil propio sin agua inventada.",
+    "caso": "Pareja nativa de perfil y extensión longitudinal, referencia Medium Canal si pertinente; Ferry sin permiso inferido.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 52
+  },
+  {
+    "block": "D",
+    "owner": "25D",
+    "id": null,
+    "source": null,
+    "dictamen": "D: P54–56/P118: apariencia Fence condicionada.",
+    "caso": "Pareja nativa desde referencia comprobable; si faltante mostrar pendiente, no fabricar dimensión/material.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 53
+  },
+  {
+    "block": "D",
+    "owner": "25E",
+    "id": "US-080",
+    "source": null,
+    "dictamen": "E: P53: imagen/malla/patrón/silueta fiable o entrada manual.",
+    "caso": "Señal/decal con referencia y versión, desconocido no inventado; pareja de asset publicable.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 54
+  },
+  {
+    "block": "D",
+    "owner": "25E",
+    "id": "US-081",
+    "source": null,
+    "dictamen": "E: P134/P138: preset Blender externo opcional y no modelado automático.",
+    "caso": "Encuadrar extremos proyectados, poste/brazo/cabezales completos; origen, escala y transform intactos.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 55
+  },
+  {
+    "block": "D",
+    "owner": "25E",
+    "id": "AT-20",
+    "source": null,
+    "dictamen": "P: P29–54/P116–119: caso transversal no certifica todos auxiliares.",
+    "caso": "Auxiliar, señal/decal y brazo largo: plantilla pertinente, fuente conocida o pendiente, no recorte/deformación/W vial inventado.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 56
+  },
+  {
+    "block": "D",
+    "owner": "26A",
+    "id": "US-097",
+    "source": null,
+    "dictamen": "P: P119/P135/P160–161: 26A registra dependencia/revisión; 26B evalúa obsolescencia y 26C regenera.",
+    "caso": "Cambiar recurso relacionado y comparar A/B; marcar relación potencial sin invalidar irrelevantes ni copiar certificación.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 57
+  },
+  {
+    "block": "D",
+    "owner": "26A",
+    "id": "RC-018",
+    "source": null,
+    "dictamen": "E: RAT-02/P119/P135: comparación aprobada; layout abierto.",
+    "caso": "Comparar visualmente dos revisiones, identificar cambios; ninguna se modifica.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 58
+  },
+  {
+    "block": "D",
+    "owner": "26A",
+    "id": "RC-095",
+    "source": null,
+    "dictamen": "P: RAT-03/R6: propietario único 26A, 25E integración, S05 soporte de presentación.",
+    "caso": "Mostrar thumbnail y tooltip simultáneos con revisión, plantilla y origen; abrir vista no regenera ni modifica; discrepancia visible.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 59
+  },
+  {
+    "block": "D",
+    "owner": "26A",
+    "id": "RC-102",
+    "source": null,
+    "dictamen": "E: P73/P79/P135: creación vs revisión.",
+    "caso": "Crear AS nuevo; editar existente conserva AS y crea revisión solo al confirmar; cancelación intacta.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 60
+  },
+  {
+    "block": "D",
+    "owner": "26A",
+    "id": "CV-13",
+    "source": null,
+    "dictamen": "E: P119/P190: revisión de origen rastreable.",
+    "caso": "Recurso de A al editar B conserva vínculo A; estado desactualizado si depende del cambio.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 61
+  },
+  {
+    "block": "D",
+    "owner": "26B",
+    "id": "CP-15",
+    "source": null,
+    "dictamen": "E: P160/P161/P190: obsolescencia potencial selectiva.",
+    "caso": "Modificar recurso vinculado; marcar verificación afectada y conservar independientes.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 62
+  },
+  {
+    "block": "D",
+    "owner": "26C",
+    "id": "US-082",
+    "source": null,
+    "dictamen": "P: P119/P161: regeneración individual/lote solo dependientes, override trazable.",
+    "caso": "Preview 109×100/492×147 con revisión de modelo/plantilla/fuente; regenerar obsoleto, conservar override excepcional y registro.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 63
+  },
+  {
+    "block": "D",
+    "owner": "26C",
+    "id": "AT-21",
+    "source": null,
+    "dictamen": "E: P119/P135/P160–161: cambio título vs geometría vs plantilla.",
+    "caso": "Invalidar salidas/criterios dependientes según contenido; publicada intacta y override rastreable.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 64
+  },
+  {
+    "block": "D",
+    "owner": "26C",
+    "id": "RC-098",
+    "source": null,
+    "dictamen": "E: P119/P161: regeneración selectiva y dependencia.",
+    "caso": "Modificar recurso, identificar solo salidas relacionadas; conservar otros archivos/versiones.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 65
+  },
+  {
+    "block": "D",
+    "owner": "27",
+    "id": "US-085",
+    "source": null,
+    "dictamen": "P: P135/P154–156: esquema, catálogo y entidades/versiones separados.",
+    "caso": "JSON de revisión consistente, conservar raw/exactos, relaciones a versiones concretas y faltantes; no alterar maestro por incompatibilidad.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 66
+  },
+  {
+    "block": "D",
+    "owner": "27",
+    "id": "AT-15",
+    "source": null,
+    "dictamen": "E: P135/P154–156: ida/vuelta y rechazo de esquema.",
+    "caso": "Verificar precisión, revisiones, referencias y desconocidos; esquema no soportado diagnosticado sin mutación.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 67
+  },
+  {
+    "block": "D",
+    "owner": "27",
+    "id": "RC-044",
+    "source": null,
+    "dictamen": "E: RAT-03/P135/P156: biblioteca reusable distinta de paquete.",
+    "caso": "Exportar configuración con esquema/identidad/versión origen; recuperar sin sobrescribir maestro silenciosamente.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 68
+  },
+  {
+    "block": "D",
+    "owner": "27",
+    "id": "RC-057",
+    "source": null,
+    "dictamen": "E: P135/P155: serialización versionada.",
+    "caso": "Recuperar valores y versión exacta; faltantes permanecen explícitos.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 69
+  },
+  {
+    "block": "D",
+    "owner": "28",
+    "id": "US-086",
+    "source": null,
+    "dictamen": "E: P53: exportación derivada no autoridad.",
+    "caso": "XLSX/CSV por entidad y vistas aplanadas identificadas, revisión/origen y diagnóstico; no segundo maestro.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 70
+  },
+  {
+    "block": "D",
+    "owner": "29",
+    "id": "US-087",
+    "source": null,
+    "dictamen": "E: P53/P73: plantilla autorizada, diff y atomicidad.",
+    "caso": "Previsualizar altas/cambios/conflictos por ID/revisión y campo autorizado; rechazo de lote fallido, derivados no autoridad.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 71
+  },
+  {
+    "block": "D",
+    "owner": "29",
+    "id": "AT-16",
+    "source": null,
+    "dictamen": "E: P73/P187: lote válido vs obsoleto/prohibido.",
+    "caso": "Confirmar válido atómico; conflicto deja maestro íntegro, no modificación parcial.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 72
+  },
+  {
+    "block": "D",
+    "owner": "30A",
+    "id": "US-090",
+    "source": null,
+    "dictamen": "P: P76/P114/P159: diagnóstico bloquea solo salida afectada, hipótesis no error probado.",
+    "caso": "Borrador inválido guardable/export diagnóstico, mostrar gravedad/regla/alcance sin color exclusivo; no promover automáticamente.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 73
+  },
+  {
+    "block": "D",
+    "owner": "30A",
+    "id": "US-093",
+    "source": null,
+    "dictamen": "P: P159: seis estados históricos distintos de preparación/disponibilidad/verificación.",
+    "caso": "Conservar Propuesto, Diseño transversal definido, Parámetros editor definidos, Asset creado, Validado en juego y Publicado según SPEC §4.8; edición/importación/exportación no asciende; Asset creado requiere archivo real de revisión.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 74
+  },
+  {
+    "block": "D",
+    "owner": "30A",
+    "id": "AT-22",
+    "source": null,
+    "dictamen": "E: P69/P76/P92/P114/P159: errores, economía pendiente, no aplica.",
+    "caso": "Guardar/exportar diagnóstico; bloquear promoción pertinente, no aplica no error; geometría válida no acredita CS1.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 75
+  },
+  {
+    "block": "D",
+    "owner": "30B",
+    "id": "US-094",
+    "source": null,
+    "dictamen": "E: P160/P161: verificación real contextual.",
+    "caso": "Registrar revisión exacta, versión CS1, condiciones, DLC/mods, resultado, evidencia y límites; cálculo/donante/render no sustituyen prueba.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 76
+  },
+  {
+    "block": "D",
+    "owner": "30B",
+    "id": "CP-14",
+    "source": null,
+    "dictamen": "E: P160/P190: revisión verificada explícita.",
+    "caso": "Verificación A no atribuida a B; modificación relevante señala potencial obsolescencia.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 77
+  },
+  {
+    "block": "D",
+    "owner": "30C",
+    "id": "US-092",
+    "source": null,
+    "dictamen": "P: P159/P160: preparación, disponibilidad y verificación separadas.",
+    "caso": "Criterio, fuente, entorno, revisión, resultado y límites; DLC/mod/edificio acreditado o desconocido, diseño válido no validación juego.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 78
+  },
+  {
+    "block": "D",
+    "owner": "30C",
+    "id": "US-095",
+    "source": null,
+    "dictamen": "E: P53: publicación manual y referencia real.",
+    "caso": "Publicado requiere validación real exacta, referencia, fecha, versión y dependencias; no subir automáticamente.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 79
+  },
+  {
+    "block": "D",
+    "owner": "30C",
+    "id": "AT-23",
+    "source": null,
+    "dictamen": "E: P134/P158–161: gates reales por estado.",
+    "caso": "Rechazar promover Asset creado/Validado/Publicado sin evidencia pertinente; registrar manualmente cuando acreditada.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 80
+  },
+  {
+    "block": "D",
+    "owner": "30C",
+    "id": "CP-16",
+    "source": null,
+    "dictamen": "E: P28/P134/P146/P190: Vanilla Edition sin dependencia obligatoria IMT/mod.",
+    "caso": "Distinguir DLC específico y mod opcional, no anunciar función dependiente como nativa; sin CRP automático.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 81
+  },
+  {
+    "block": "D",
+    "owner": "31",
+    "id": "US-096",
+    "source": null,
+    "dictamen": "P: P154–157: paquete distinto de biblioteca y salida por revisión.",
+    "caso": "Manifiesto ID/revisión, fecha, plantilla, salida/estado, advertencias, archivos relativos y versiones/hash; distinguir faltante, no CRP.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 82
+  },
+  {
+    "block": "D",
+    "owner": "31",
+    "id": "AT-17",
+    "source": null,
+    "dictamen": "P: P148/P157–159: lote y formato real, diagnóstico por revisión.",
+    "caso": "Exportar dos revisiones con PNG/SVG técnico, XLSX/CSV/JSON pertinentes; manifiesto coherente, presentes/faltantes y diagnóstico, no CRP.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 83
+  },
+  {
+    "block": "D",
+    "owner": "32",
+    "id": "AT-24",
+    "source": null,
+    "dictamen": "P: P54/P65–81/P163/P184: flujo histórico más cinco editores, gates y aceptación global.",
+    "caso": "Windows local catálogo→edición numérica frontal/planta, flechas/modos/inspector, diff PW/Excel, selección/lote, reapertura; rutas especializadas, verificar AT/CV/CP aplicables y 5 integraciones; no certificar assets.",
+    "file": "AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md",
+    "line": 84
+  }
+]

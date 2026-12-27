@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "REV-11-REANUDACION",
+  "espacio": "AIN/AIN-03",
+  "origen": "índice retrospectivo de alcance operativo y autorización directa; sin presellado acreditado",
+  "ids_esperados": [
+    "REV-11-REANUDACION"
+  ],
+  "decisiones": [
+    {
+      "id": "REV-11-REANUDACION",
+      "referencia": "REV-11 ratificada en SPEC v1.1 y reanudación expresa del propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_REV11_ALCANCE.md",
+        "sha256": "5632016da672ae13d6760a8c7fe8c59a1a858609dbf3e75065fb4c1ea19e9b36",
+        "desde": 1,
+        "hasta": 10
+      },
+      "ancla": "REV-11-REANUDACION"
+    }
+  ]
+}
