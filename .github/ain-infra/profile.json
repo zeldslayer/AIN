@@ -1,0 +1,19 @@
+{
+  "version": "WF-INFRA-01-CI-V1",
+  "base_commit": "58f386cacf07464d3ae6057db85c3256a1298756",
+  "base_tree": "cad784b66cd0f933dd127a47324781cefcb65b93",
+  "zip_sha256": "6ddde47bcfeea12b372d74c038a0ba19ebb70807d3247e3061948848ae1769a9",
+  "manifest_sha256": "5bd83e9ef2f463d374fabcb311756b7c1d3e88fd2c144ef85823f485c8e3ecee",
+  "adiciones": [
+    ".github/ain-infra/README.md",
+    ".github/ain-infra/REGISTRO_REVISION.json",
+    ".github/ain-infra/gate.py",
+    ".github/ain-infra/profile.json",
+    ".github/ain-infra/test_gate.py",
+    ".github/workflows/ain-ci.yml",
+    "continuidad/cierres/WF-INFRA-01-CI.json",
+    "continuidad/fuentes/WF-INFRA-01-CI_PROPUESTA.md",
+    "continuidad/fuentes/WF-INFRA-01-CI_RESPUESTA.md",
+    "continuidad/planes/WF-INFRA-01-CI.json"
+  ]
+}

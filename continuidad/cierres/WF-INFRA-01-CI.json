@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "WF-INFRA-01-CI",
+  "origen": "Ratificación expresa del alcance; CI07 condicionado a aprobación expresa posterior, no equivale a autorización de merge.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/WF-INFRA-01-CI_RESPUESTA.md",
+    "sha256": "45810456b7a6b3861bf132e81c493677cb7dcac46a6432141e4dff684129de9e",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo WF-INFRA-01-CI, CI01–CI07. Ejecuta los controles y preserva el repositorio privado, el código y las pruebas existentes. No integres en main sin mi aprobación expresa ni inicies AIN-04.",
+  "resultados": [
+    {
+      "id": "CI01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_RESPUESTA.md",
+        "sha256": "45810456b7a6b3861bf132e81c493677cb7dcac46a6432141e4dff684129de9e",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "CI02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_RESPUESTA.md",
+        "sha256": "45810456b7a6b3861bf132e81c493677cb7dcac46a6432141e4dff684129de9e",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "CI03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_RESPUESTA.md",
+        "sha256": "45810456b7a6b3861bf132e81c493677cb7dcac46a6432141e4dff684129de9e",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "CI04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_RESPUESTA.md",
+        "sha256": "45810456b7a6b3861bf132e81c493677cb7dcac46a6432141e4dff684129de9e",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "CI05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_RESPUESTA.md",
+        "sha256": "45810456b7a6b3861bf132e81c493677cb7dcac46a6432141e4dff684129de9e",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "CI06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_RESPUESTA.md",
+        "sha256": "45810456b7a6b3861bf132e81c493677cb7dcac46a6432141e4dff684129de9e",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "CI07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_RESPUESTA.md",
+        "sha256": "45810456b7a6b3861bf132e81c493677cb7dcac46a6432141e4dff684129de9e",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lote": "WF-INFRA-01-CI",
+  "espacio": "AIN/WF-INFRA-01/CI",
+  "origen": "Recuperación literal retrospectiva de la propuesta presentada tras la auditoría; sin acreditar presellado C01 individual. Informe previo conservado en Library.",
+  "ids_esperados": [
+    "CI01",
+    "CI02",
+    "CI03",
+    "CI04",
+    "CI05",
+    "CI06",
+    "CI07"
+  ],
+  "decisiones": [
+    {
+      "id": "CI01",
+      "referencia": "Propuesta CI01–CI07 presentada al propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_PROPUESTA.md",
+        "sha256": "f30fbb76683657da4e1ed298d83f775987121dd87d429a72341361f60f46af23",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "CI01"
+    },
+    {
+      "id": "CI02",
+      "referencia": "Propuesta CI01–CI07 presentada al propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_PROPUESTA.md",
+        "sha256": "f30fbb76683657da4e1ed298d83f775987121dd87d429a72341361f60f46af23",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "CI02"
+    },
+    {
+      "id": "CI03",
+      "referencia": "Propuesta CI01–CI07 presentada al propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_PROPUESTA.md",
+        "sha256": "f30fbb76683657da4e1ed298d83f775987121dd87d429a72341361f60f46af23",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "CI03"
+    },
+    {
+      "id": "CI04",
+      "referencia": "Propuesta CI01–CI07 presentada al propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_PROPUESTA.md",
+        "sha256": "f30fbb76683657da4e1ed298d83f775987121dd87d429a72341361f60f46af23",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "CI04"
+    },
+    {
+      "id": "CI05",
+      "referencia": "Propuesta CI01–CI07 presentada al propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_PROPUESTA.md",
+        "sha256": "f30fbb76683657da4e1ed298d83f775987121dd87d429a72341361f60f46af23",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "CI05"
+    },
+    {
+      "id": "CI06",
+      "referencia": "Propuesta CI01–CI07 presentada al propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_PROPUESTA.md",
+        "sha256": "f30fbb76683657da4e1ed298d83f775987121dd87d429a72341361f60f46af23",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "CI06"
+    },
+    {
+      "id": "CI07",
+      "referencia": "Propuesta CI01–CI07 presentada al propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-CI_PROPUESTA.md",
+        "sha256": "f30fbb76683657da4e1ed298d83f775987121dd87d429a72341361f60f46af23",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "CI07"
+    }
+  ]
+}
