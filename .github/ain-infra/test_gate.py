@@ -13,10 +13,10 @@ HEAD = subprocess.check_output(['git', '-C', str(ROOT), 'rev-parse', 'HEAD'], te
 def git(*args, env=None, data=None):
     return subprocess.check_output(['git', '-C', str(ROOT), *args], env=env, input=data).decode().strip()
 
-def run_gate(ref):
+def run_gate(ref, env=None):
     return subprocess.run([sys.executable, '-B', str(GATE), '--repo', str(ROOT),
                            '--ref', ref, '--integrity-only'],
-                          capture_output=True, text=True, encoding='utf-8')
+                          capture_output=True, text=True, encoding='utf-8', env=env)
 
 def altered(*args):
     with tempfile.TemporaryDirectory() as tmp:
@@ -30,6 +30,12 @@ class GateTests(unittest.TestCase):
         result = run_gate(HEAD)
         self.assertEqual(result.returncode, 0, result.stdout+result.stderr)
         self.assertIn('PASS: 1051 archivos sellados intactos', result.stdout)
+
+    def test_archive_preserves_bytes_with_autocrlf_enabled(self):
+        env = dict(os.environ, GIT_CONFIG_COUNT='1', GIT_CONFIG_KEY_0='core.autocrlf',
+                   GIT_CONFIG_VALUE_0='true')
+        result = run_gate(HEAD, env=env)
+        self.assertEqual(result.returncode, 0, result.stdout+result.stderr)
 
     def test_protected_file_change_is_rejected(self):
         blob = git('hash-object', '-w', '--stdin', data=b'alterado\n')

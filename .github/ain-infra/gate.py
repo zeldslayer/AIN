@@ -41,7 +41,7 @@ def require(condition, message):
         raise ValueError(message)
 
 def git(repo, *args):
-    return subprocess.check_output(['git', '-C', str(repo), *args])
+    return subprocess.check_output(['git', '-C', str(repo), '-c', 'core.autocrlf=false', '-c', 'core.eol=lf', *args])
 
 def inventory(repo, ref):
     result = {}

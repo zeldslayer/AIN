@@ -44,7 +44,7 @@
   },
   "revision_estandares": {
     "estado": "PASS",
-    "evidencia": "Revisión local del diff de diez adiciones, CLI con lista exacta y base fija, exportación y hashes, prueba negativa de modificaciones y eliminación; token solo lectura, acciones fijadas; nueva prueba roja por ratificación alterada y corrección; no se atribuye revisión externa.",
+    "evidencia": "Revisión local del diff de diez adiciones, CLI con lista exacta y base fija, exportación y hashes, prueba negativa de modificaciones y eliminación; token solo lectura, acciones fijadas; nueva prueba roja por ratificación alterada y corrección; no se atribuye revisión externa. CI-F01: diagnóstico remoto de libEGL y conversión CRLF, reproducida localmente; se restringe corrección al gate/workflow y nueva prueba de regresión.",
     "hallazgos_materiales_abiertos": []
   },
   "revision_especificacion": {
