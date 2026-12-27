@@ -1,0 +1,103 @@
+{
+  "base_sha256": "902958ed3eafb5d274b7896ec875b99ef3cf5ea279d4da001daa4372baa53dcd",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente REV-11, historial íntegro."
+    },
+    "codigo/ain/ground_gui.py": {
+      "accion": "modificado",
+      "justificacion": "Diagnósticos contextuales en widgets Ground; preservar geometría y lógica de Aplicar/Insertar."
+    },
+    "codigo/evidencia/PQA_REV11_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Informe o evidencia real TDD/PQA/regresión."
+    },
+    "codigo/evidencia/REV11_GREEN_01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Informe o evidencia real TDD/PQA/regresión."
+    },
+    "codigo/evidencia/REV11_GREEN_02.txt": {
+      "accion": "nuevo",
+      "justificacion": "Informe o evidencia real TDD/PQA/regresión."
+    },
+    "codigo/evidencia/REV11_GREEN_03.txt": {
+      "accion": "nuevo",
+      "justificacion": "Informe o evidencia real TDD/PQA/regresión."
+    },
+    "codigo/evidencia/REV11_RED_01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Informe o evidencia real TDD/PQA/regresión."
+    },
+    "codigo/evidencia/REV11_RED_02.txt": {
+      "accion": "nuevo",
+      "justificacion": "Informe o evidencia real TDD/PQA/regresión."
+    },
+    "codigo/evidencia/REV11_RED_03.txt": {
+      "accion": "nuevo",
+      "justificacion": "Informe o evidencia real TDD/PQA/regresión."
+    },
+    "codigo/evidencia/REV11_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Informe o evidencia real TDD/PQA/regresión."
+    },
+    "codigo/evidencia/archivo_v11012/INICIO_SIGUIENTE_CHAT.md.txt": {
+      "accion": "nuevo",
+      "justificacion": "Archivo previo íntegro, verificado byte a byte."
+    },
+    "codigo/evidencia/archivo_v11012/ground_gui.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Archivo previo íntegro, verificado byte a byte."
+    },
+    "codigo/evidencia/v1.102-REV11.md": {
+      "accion": "nuevo",
+      "justificacion": "Informe o evidencia real TDD/PQA/regresión."
+    },
+    "codigo/tests/test_rev11.py": {
+      "accion": "nuevo",
+      "justificacion": "Cuatro nuevas regresiones RED/GREEN de comportamiento observable."
+    },
+    "continuidad/cierres/REV-11-REANUDACION.json": {
+      "accion": "nuevo",
+      "justificacion": "Fuente y C01 retrospectivo de reanudación expresa."
+    },
+    "continuidad/fuentes/AIN03_REV11_ALCANCE.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente y C01 retrospectivo de reanudación expresa."
+    },
+    "continuidad/fuentes/AIN03_REV11_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente y C01 retrospectivo de reanudación expresa."
+    },
+    "continuidad/planes/REV-11-REANUDACION.json": {
+      "accion": "nuevo",
+      "justificacion": "Fuente y C01 retrospectivo de reanudación expresa."
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV11.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil/validador adicional de protección acumulativa o registro de revisión."
+    },
+    "herramientas_documentales/perfil_ain03_rev11.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil/validador adicional de protección acumulativa o registro de revisión."
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_rev11.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil/validador adicional de protección acumulativa o registro de revisión."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Pasada propia estándares: diff exhaustivo; un archivo funcional, sin nuevas dependencias, señales de tabla bloqueadas al cambiar metadatos, misma fuente de decimales y diagnósticos Ground; pruebas observan tooltips, estilos, estados y corrección. 35 pruebas previas byte a byte, cuatro nuevas. Perfil histórico íntegro, nuevo mínimo 39.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Pasada propia intención: bloques 01434–01442, 01483–01486; errores de entrada y advertencias diferenciados; inserción inválida no afecta borrador. Panel y lógica REV-10 preservados; no se cambia Ground, persistencia, nomenclatura REV-12 ni tickets. F03 y 17 PASS históricos intactos; aceptación Windows/manual pendiente, no cierre.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "REV-12",
+    "AIN-04"
+  ]
+}

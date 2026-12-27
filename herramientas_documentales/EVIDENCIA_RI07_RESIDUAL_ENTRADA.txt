@@ -1,0 +1,43 @@
+PASS: inventario exacto y manifiesto (422 archivos)
+PASS: 139 huellas protegidas
+PASS: 293 IDs, 8 capacidades; propietarios, contenido, Markdown y JSON cotejados
+PASS: 64 ejecutables, 9 agregadores, 159 bloqueos, 5 integraciones, gate 32, R7/R7.1 y autorizaciones
+PASS: 95 precisiones P y anclajes únicos; presencia de IDs y casos no protegidos en tickets
+test_authorization (test_extraer_r3.Regression.test_authorization) ... ok
+test_capacity_case (test_extraer_r3.Regression.test_capacity_case) ... ok
+test_capacity_dictamen (test_extraer_r3.Regression.test_capacity_dictamen) ... ok
+test_capacity_identity (test_extraer_r3.Regression.test_capacity_identity) ... ok
+test_cycle (test_extraer_r3.Regression.test_cycle) ... ok
+test_duplicate (test_extraer_r3.Regression.test_duplicate) ... ok
+test_duplicate_table (test_extraer_r3.Regression.test_duplicate_table) ... ok
+test_edge_swap (test_extraer_r3.Regression.test_edge_swap) ... ok
+test_evidence (test_extraer_r3.Regression.test_evidence) ... ok
+test_gate (test_extraer_r3.Regression.test_gate) ... ok
+test_graph_original (test_extraer_r3.Regression.test_graph_original) ... ok
+test_header (test_extraer_r3.Regression.test_header) ... ok
+test_integration (test_extraer_r3.Regression.test_integration) ... ok
+test_interface_disposition (test_extraer_r3.Regression.test_interface_disposition) ... ok
+test_json_corruption (test_extraer_r3.Regression.test_json_corruption) ... ok
+test_md_corruption (test_extraer_r3.Regression.test_md_corruption) ... ok
+test_missing_A (test_extraer_r3.Regression.test_missing_A) ... ok
+test_missing_capacity (test_extraer_r3.Regression.test_missing_capacity) ... ok
+test_missing_table (test_extraer_r3.Regression.test_missing_table) ... ok
+test_original (test_extraer_r3.Regression.test_original) ... ok
+test_orphan (test_extraer_r3.Regression.test_orphan) ... ok
+test_precedence_disposition (test_extraer_r3.Regression.test_precedence_disposition) ... ok
+test_precedence_original (test_extraer_r3.Regression.test_precedence_original) ... ok
+test_precedence_title_anchor (test_extraer_r3.Regression.test_precedence_title_anchor) ... ok
+test_primary_content (test_extraer_r3.Regression.test_primary_content) ... ok
+test_primary_source (test_extraer_r3.Regression.test_primary_source) ... ok
+test_r71 (test_extraer_r3.Regression.test_r71) ... ok
+test_topology (test_extraer_r3.Regression.test_topology) ... ok
+test_unknown_owner (test_extraer_r3.Regression.test_unknown_owner) ... ok
+test_unknown_row (test_extraer_r3.Regression.test_unknown_row) ... ok
+test_wrong_existing_owner (test_extraer_r3.Regression.test_wrong_existing_owner) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.290s
+
+OK
+PASS: controles y regresión
+PQA-01 ENTRADA: PASS

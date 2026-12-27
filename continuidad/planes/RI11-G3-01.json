@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "RI11-G3-01",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "recuperación retrospectiva, no presellada",
+  "ids_esperados": [
+    "RI11-G3-01"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-G3-01",
+      "referencia": "G3 / 14 reservas D",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G3_01_PROPUESTA.md",
+        "sha256": "3f116715de06ca5fcc6a25a336bbac0cb864dcdf54f7991768068f8b36cf1c73",
+        "desde": 1,
+        "hasta": 7
+      },
+      "ancla": "RI11-G3-01"
+    }
+  ]
+}

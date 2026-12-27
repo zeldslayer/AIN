@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "A03.4.1-A",
+  "origen": "mensaje_usuario_literal",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN03_A0341A_AUTORIZACION.md",
+    "sha256": "63575bba83b150019f1113aef73674a389433e56e0dc681719f71dfc3e0ffeba",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "ejecutar A03.4.1-A — REV-10, primera iteración de v1.101",
+  "resultados": [
+    {
+      "id": "A03.4.1-A",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN03_A0341A_AUTORIZACION.md",
+        "sha256": "63575bba83b150019f1113aef73674a389433e56e0dc681719f71dfc3e0ffeba",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

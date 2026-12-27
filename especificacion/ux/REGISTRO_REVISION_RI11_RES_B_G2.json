@@ -1,0 +1,53 @@
+{
+  "base_sha256": "cba86c192a800212546d0da11dc9372f79ff900e17aaf2ecc8a63b560522947d",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza apuntador operativo preservando íntegro el histórico."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RES_B_G2.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diff exacto y revisión de dos ejes."
+    },
+    "especificacion/ux/RI11_RES_B_G2_DICTAMEN.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen individual de seis reservas G2."
+    },
+    "especificacion/ux/RI11_RES_B_G2_EVIDENCIA.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia raw, donantes, paradas por variante y referencias primarias externas."
+    },
+    "especificacion/ux/RI11_RES_B_G2_MATRIZ.json": {
+      "accion": "nuevo",
+      "justificacion": "Resultado individual y condición original por ID."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza estado operativo preservando íntegro el histórico."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G2_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "PQA entrada ejecutado."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G2_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Regresión independiente ejecutada."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff cotejado: dos apuntadores modificados preservando histórico y seis adiciones, sin eliminaciones. Exactitud de seis IDs, propietarios y condiciones; 28 únicos acumulados. Evidencia raw con hash y localizadores; fuentes públicas primarias con URL/fecha y alcance; regresión 41/41. Referencias normativas y C01 selladas intactas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Opción B preaprobada; seis D preservadas. Diferencia entre raw y permiso, evidencia histórica y nuevas fuentes externas; identifica After Dark para Taxi Stand sin certificar asignación final. No se infieren campos ausentes, DLC de None ni acceso universal. No inicia juego, implementación o RI-13. 33 D, 96 P y 80 obligaciones intactas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "6 D G2 y 22 D G3/G1/G5 revisadas y mantenidas.",
+    "5 D y 96 P pendientes de examen B.",
+    "CS07/CS08 fuentes históricas referidas, sin bytes de capturas. Identificación DLC de referencia no sustituye selección/asignación concreta.",
+    "RI-11 abierto; RI-13 e implementación no iniciados."
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lote": "REV-10-CIERRE",
+  "espacio": "AIN/AIN-03/REV-10-CIERRE",
+  "origen": "propuesta literal recuperada retrospectivamente de la conversación; no presellado acreditado",
+  "ids_esperados": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "decisiones": [
+    {
+      "id": "C01",
+      "referencia": "REV-10-CIERRE/C01",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_CIERRE_PROPUESTA.md",
+        "sha256": "95410561219cf7b0aec638ee3079d420135bd58deed3832b58fbdf9d1c7adb5f",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "C01"
+    },
+    {
+      "id": "C02",
+      "referencia": "REV-10-CIERRE/C02",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_CIERRE_PROPUESTA.md",
+        "sha256": "95410561219cf7b0aec638ee3079d420135bd58deed3832b58fbdf9d1c7adb5f",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "C02"
+    },
+    {
+      "id": "C03",
+      "referencia": "REV-10-CIERRE/C03",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_CIERRE_PROPUESTA.md",
+        "sha256": "95410561219cf7b0aec638ee3079d420135bd58deed3832b58fbdf9d1c7adb5f",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "C03"
+    },
+    {
+      "id": "C04",
+      "referencia": "REV-10-CIERRE/C04",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_CIERRE_PROPUESTA.md",
+        "sha256": "95410561219cf7b0aec638ee3079d420135bd58deed3832b58fbdf9d1c7adb5f",
+        "desde": 8,
+        "hasta": 8
+      },
+      "ancla": "C04"
+    },
+    {
+      "id": "C05",
+      "referencia": "REV-10-CIERRE/C05",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_CIERRE_PROPUESTA.md",
+        "sha256": "95410561219cf7b0aec638ee3079d420135bd58deed3832b58fbdf9d1c7adb5f",
+        "desde": 9,
+        "hasta": 9
+      },
+      "ancla": "C05"
+    },
+    {
+      "id": "C06",
+      "referencia": "REV-10-CIERRE/C06",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_CIERRE_PROPUESTA.md",
+        "sha256": "95410561219cf7b0aec638ee3079d420135bd58deed3832b58fbdf9d1c7adb5f",
+        "desde": 10,
+        "hasta": 10
+      },
+      "ancla": "C06"
+    },
+    {
+      "id": "C07",
+      "referencia": "REV-10-CIERRE/C07",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_CIERRE_PROPUESTA.md",
+        "sha256": "95410561219cf7b0aec638ee3079d420135bd58deed3832b58fbdf9d1c7adb5f",
+        "desde": 11,
+        "hasta": 11
+      },
+      "ancla": "C07"
+    }
+  ]
+}

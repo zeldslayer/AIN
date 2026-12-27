@@ -1,0 +1,59 @@
+{
+  "base_sha256": "30d8a1040f914d27d700549d90e56da10eee6de0836927a629ead8bbd21ebc12",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización G2, evidencia literal y continuidad; sin alterar fuentes históricas."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G2_01_RATIFICACION_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Materialización G2, evidencia literal y continuidad; sin alterar fuentes históricas."
+    },
+    "especificacion/ux/RI11_G2_01_VIGENTE.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización G2, evidencia literal y continuidad; sin alterar fuentes históricas."
+    },
+    "especificacion/ux/RI11_G2_01_RESOLUCION.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización G2, evidencia literal y continuidad; sin alterar fuentes históricas."
+    },
+    "continuidad/fuentes/RI11_G2_01_F_R2_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización G2, evidencia literal y continuidad; sin alterar fuentes históricas."
+    },
+    "continuidad/fuentes/RI11_G2_01_F_R2_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización G2, evidencia literal y continuidad; sin alterar fuentes históricas."
+    },
+    "continuidad/fuentes/RI11_G2_01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización G2, evidencia literal y continuidad; sin alterar fuentes históricas."
+    },
+    "continuidad/planes/RI11-G2-01-F-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización G2, evidencia literal y continuidad; sin alterar fuentes históricas."
+    },
+    "continuidad/cierres/RI11-G2-01-F-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización G2, evidencia literal y continuidad; sin alterar fuentes históricas."
+    },
+    "continuidad/cierres/RI11-G2-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización G2, evidencia literal y continuidad; sin alterar fuentes históricas."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_G2_01_RATIFICADA.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff exacto."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Cotejo de seis IDs, 129 filas, ocho reservas y preservación de antecedentes; F-R2 retrospectiva explícita.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "A-E literales y F-R2 sustitución limitada; obligaciones residuales explícitas, ninguna aceptación funcional.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "base_sha256": "0c94135810a63c4e61d1d137711457aab41f7cbf67951d2cfc488455b1b85152",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar estado único sin cerrar fase"
+    },
+    "especificacion/ux/R4_5A_CONTRASTE_LITERAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Registrar ocho contrastes y límites"
+    },
+    "especificacion/ux/REGISTRO_REVISION_R4_5A.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión de los tres cambios: ocho IDs únicos presentes en índice P, referencias a bloques, estado parcial explícito; sin modificación de índices o fuentes.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Contraste de los ocho casos con P65–84, P85–99 y P100–121 y respuestas 04715, 05003, 05166; límites candidatos conservados; alcance parcial, 87 pendientes y RI abiertos.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

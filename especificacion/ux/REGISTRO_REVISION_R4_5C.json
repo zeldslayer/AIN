@@ -1,0 +1,27 @@
+{
+  "base_sha256": "db5b210774d4ffc7a4b13f8b49ee7ac90eed0ed70e89ebfa444cc04f0bbd1e68",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Estado vigente acumulado"
+    },
+    "especificacion/ux/R4_5C_CONTRASTE_LITERAL.md": {
+      "accion": "nuevo",
+      "justificacion": "32 contrastes individuales"
+    },
+    "especificacion/ux/REGISTRO_REVISION_R4_5C.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "32 IDs exactos de R3-B, únicos y disjuntos de A/B; estado vigente actualizado.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Cotejo de CA, enunciados P, RC, B/RAT-03 y catálogo; límites explícitos, sin promoción de casos ni cambios de grafo.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

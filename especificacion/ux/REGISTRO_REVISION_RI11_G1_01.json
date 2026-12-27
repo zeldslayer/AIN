@@ -1,0 +1,106 @@
+{
+  "base_sha256": "85959403d34415d32955773bc6740dbd53323ed13637ca1b959193f8c9498232",
+  "cambios": {
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar continuidad y tracker; no alterar aristas ni estados de ejecución."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08D.md": {
+      "accion": "modificado",
+      "justificacion": "Complemento ratificado solo para RC que son propiedad de AIN-08D; conservar aceptación original."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S02.md": {
+      "accion": "modificado",
+      "justificacion": "Complemento ratificado solo para RC que son propiedad de AIN-S02; conservar aceptación original."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S04.md": {
+      "accion": "modificado",
+      "justificacion": "Complemento ratificado solo para RC que son propiedad de AIN-S04; conservar aceptación original."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Establecer una única entrada vigente con referencias y restricciones; conservar todo el texto previo."
+    },
+    "continuidad/cierres/RI11-G1-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Indexar aprobación explícita de A–D con anclajes y hash."
+    },
+    "continuidad/fuentes/RI11_G1_01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Recuperación declarada de A–D para indexar C01, sin atribuir texto literal no recuperado."
+    },
+    "continuidad/fuentes/RI11_G1_01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Aprobación explícita de las cuatro disposiciones, sin autorización de otras fases."
+    },
+    "continuidad/fuentes/RI11_G1_RESPUESTAS_1.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar literalmente el primer mensaje de respuestas G1, incluidas erratas."
+    },
+    "continuidad/fuentes/RI11_G1_RESPUESTAS_2.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar literalmente segundo mensaje, duplicaciones y aclaraciones."
+    },
+    "continuidad/planes/RI11-G1-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Indexar población explícita de cuatro decisiones; registrar que es retrospectivo."
+    },
+    "especificacion/AIN_SPEC_v1.1.md": {
+      "accion": "modificado",
+      "justificacion": "Propagar complemento normativo exclusivamente sobre los cuatro RC; conservar versión v1.0 y precedentes."
+    },
+    "especificacion/ux/RI11_ESTADO_CONSOLIDADO.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar continuidad y tracker; no alterar aristas ni estados de ejecución."
+    },
+    "especificacion/ux/RI11_G1_01_RESOLUCION.md": {
+      "accion": "nuevo",
+      "justificacion": "Consolidar exclusivamente A–D y condiciones residuales; separar autoría, raw y comportamiento."
+    },
+    "especificacion/ux/RI11_G1_01_VIGENTE.json": {
+      "accion": "nuevo",
+      "justificacion": "Nuevo registro operativo exclusivo; levantar solo cuatro D de G1, conservar historia y obligaciones originales."
+    },
+    "especificacion/ux/RI11_G1_REGISTRO_24.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazar los 24 identificadores de respuestas, incluido duplicado y aclaración, sin reconstruir enunciados."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar continuidad y tracker; no alterar aristas ni estados de ejecución."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G1_01_CONTROL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Conservar resultados efectivos de comparación exacta y limitación C01."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G1_01_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Captura efectiva de PQA-01 entrada previamente ejecutado."
+    },
+    "tickets/SPEC-001.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar apuntador del ticket SPEC-001 sin alterar estado ni alcance histórico."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_G1_01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión de dos ejes con diferencial exacto."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff exacto antes del manifiesto; 139 huellas protegidas, historial byte a byte, IDs y anclajes C01, 24 respuestas indexadas, 125 casos sin diferencia; prueba funcional no ejecutada. Excepción de continuidad preexistente: propuesta G1 no presellada y texto completo no disponible; recuperación retrospectiva explícita, no declarar cumplimiento temporal ni avanzar a G2.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Cotejo separado con ratificación explícita, respuestas literales, síntesis recuperada y matriz G1: cuatro levantamientos exclusivamente para planificación, mismas condiciones y evidencias residuales, 129 obligaciones y cero aceptaciones funcionales; ninguna modificación de otros casos ni código ni grafo.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "G2",
+    "RI-13",
+    "implementación"
+  ],
+  "estado_RI11": "ABIERTO",
+  "limitacion_c01": "Presellado previo no acreditado; checkpoint consolidado de materialización y evidencia recuperada, no certifica continuidad literal completa. Antes de próxima pregunta, presellar C01."
+}

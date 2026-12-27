@@ -1,0 +1,6 @@
+test_exact_bounds_and_semantic_marks (test_ground_view.GroundSceneTests.test_exact_bounds_and_semantic_marks) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

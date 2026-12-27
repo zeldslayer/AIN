@@ -1,0 +1,27 @@
+{
+  "base_sha256": "55c850fdf57993214e825c5c55f9f319d95c1f8198c35a8db60bbe6ece620d32",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Estado parcial acumulado"
+    },
+    "especificacion/ux/R4_5B_CONTRASTE_LITERAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Doce contrastes transversales restantes"
+    },
+    "especificacion/ux/REGISTRO_REVISION_R4_5B.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "IDs A/B disjuntos y unión exacta de 20 filas P de R3-A; referencias y estado parcial revisados.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Cotejo individual de P y respuestas T, B RC y RAT-02/03, R7.1, PropertiesC y criterios originales; límites explícitos, sin promoción de candidatos ni cambios de grafo.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

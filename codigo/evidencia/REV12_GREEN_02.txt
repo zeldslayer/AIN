@@ -1,0 +1,7 @@
+test_dimension_vocabulary_in_edit_controls_and_zone_context (test_rev12.Rev12Tests.test_dimension_vocabulary_in_edit_controls_and_zone_context) ... ok
+test_native_dimension_names_and_exact_values_update (test_rev12.Rev12Tests.test_native_dimension_names_and_exact_values_update) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.195s
+
+OK

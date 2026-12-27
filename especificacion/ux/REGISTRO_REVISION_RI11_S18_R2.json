@@ -1,0 +1,72 @@
+{
+  "base_sha256": "09eaa63afef7d3c5d37c741d600e6bcfdae35b9960b46c4ecaa2d5a53362dd6c",
+  "cambios": {
+    "PROTOCOLO_CONTINUIDAD.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "tickets/SPEC-001.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "especificacion/AIN_SPEC_v1.1.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S18_R2_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "especificacion/ux/RI11_S18_R2_DICTAMEN.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "continuidad/cierres/RI11-M04.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "continuidad/fuentes/RI11_S18_CIERRE_R2_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "continuidad/fuentes/RI11_M04_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "continuidad/fuentes/RI11_M04_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "continuidad/planes/RI11-S18-CIERRE-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "continuidad/planes/RI11-M04.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización M04, evidencia o propuesta de cierre pendiente; sin alterar obligaciones funcionales"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_S18_R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión exacta"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Fuentes C01 nuevas con referencias y hash; apuntador único actualizado; antecedentes intactos.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "A literal y propuesta anterior cotejadas; cierre diferido preservado; nueva propuesta pendiente; ningún cambio funcional.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "RI-13 e implementación"
+}

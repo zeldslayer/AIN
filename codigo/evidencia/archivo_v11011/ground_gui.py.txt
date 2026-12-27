@@ -1,0 +1,365 @@
+"""Numeric Ground draft editor. Geometry is derived by Ground, not widgets."""
+from uuid import uuid4
+from PySide6.QtWidgets import (QDialog, QVBoxLayout, QHBoxLayout, QLabel, QLineEdit,
+    QTableWidget, QTableWidgetItem, QPushButton, QAbstractItemView, QFormLayout, QComboBox, QHeaderView, QSizePolicy,
+    QStyle, QStyleOptionComboBox)
+from PySide6.QtCore import Signal, Qt, QRect
+from PySide6.QtGui import QColor, QPainter, QPen
+from PySide6.QtWidgets import QWidget, QScrollArea
+from .ground import Ground, Strip
+from .ground_view import scene, pick_component, project_positions
+
+
+class GroundView(QWidget):
+    component_selected = Signal(str)
+
+    def __init__(self, title):
+        super().__init__()
+        self.title = title
+        self.bounds = {}
+        self.items = {}
+        self.selected_id = None
+        self.setMinimumHeight(100)
+
+    def set_section(self, ground, selected_id):
+        self.items = {i.id: i for i in scene(ground)} if ground else {}
+        self.bounds = {i.id: (i.left, i.right) for i in self.items.values()}
+        self.selected_id = selected_id if selected_id in self.bounds else None
+        self.update()
+
+    def select_component(self, identity):
+        if identity in self.bounds:
+            self.component_selected.emit(identity)
+
+    def positions(self):
+        return project_positions(self.bounds, self.width())
+
+    def paintEvent(self, event):
+        painter = QPainter(self)
+        painter.drawText(8, 16, self.title + ' · Ground (esquema)')
+        frontal = self.title == 'Frontal'
+        top = self.height() - 30 if frontal else 25
+        bottom = self.height() - 12
+        if frontal:
+            painter.drawText(8, 33, 'Y no determinado · perfil sin escala vertical')
+        for key,a,b in self.positions():
+            item = self.items[key]
+            color = QColor('#3279ad' if key == self.selected_id else '#a9b4bd')
+            painter.setPen(QPen(color, 3))
+            if a == b:
+                painter.setPen(QPen(QColor('#3279ad' if key == self.selected_id else '#303030'), 2,
+                                    Qt.PenStyle.DashLine if item.kind == 'marking' else Qt.PenStyle.SolidLine))
+                painter.drawLine(round(a), top, round(a), bottom)
+            else:
+                painter.fillRect(round(min(a,b)), top, max(1, round(abs(b-a))), bottom-top, color)
+                painter.setPen(QColor('#303030'))
+                painter.drawRect(round(min(a,b)), top, max(1, round(abs(b-a))), bottom-top)
+        painter.end()
+
+    def mousePressEvent(self, event):
+        x = event.position().x()
+        if not (self.height()-30 if self.title == 'Frontal' else 25) <= event.position().y() <= self.height()-12:
+            return
+        identity = pick_component(self.positions(), x, self.selected_id)
+        if identity is not None:
+            self.select_component(identity)
+
+
+
+class _ZoneComboBox(QComboBox):
+    """Reserve room for the longest zone name and the style's arrow."""
+    def sizeHint(self):
+        hint = super().sizeHint()
+        if not self.count():
+            return hint
+        option = QStyleOptionComboBox()
+        self.initStyleOption(option)
+        option.rect = QRect(0, 0, hint.width(), hint.height())
+        style = self.style()
+        field = style.subControlRect(QStyle.ComplexControl.CC_ComboBox, option,
+                                     QStyle.SubControl.SC_ComboBoxEditField, self)
+        arrow = style.subControlRect(QStyle.ComplexControl.CC_ComboBox, option,
+                                     QStyle.SubControl.SC_ComboBoxArrow, self)
+        available = field.width()
+        if arrow.isValid():
+            if option.direction == Qt.LayoutDirection.RightToLeft:
+                available = min(available, field.right() - arrow.right())
+            else:
+                available = min(available, arrow.left() - field.left())
+        needed = max(self.fontMetrics().horizontalAdvance(self.itemText(i) + '  ')
+                     for i in range(self.count()))
+        hint.setWidth(hint.width() + max(0, needed - max(0, available)))
+        return hint
+
+    def minimumSizeHint(self):
+        return self.sizeHint()
+
+
+class GroundDialog(QDialog):
+    def __init__(self, parent, ground):
+        super().__init__(parent)
+        self.setWindowTitle('Ground — edición numérica')
+        self.resize(950, 850)
+        self.ground = ground or Ground('1.5')
+        outer = QVBoxLayout(self)
+        self.scroll = QScrollArea()
+        self.scroll.setWidgetResizable(True)
+        content = QWidget()
+        layout = QVBoxLayout(content)
+        self.scroll.setWidget(content)
+        outer.addWidget(self.scroll)
+        layout.addWidget(QLabel('Ground · PW por lado (m)'))
+        self.pw = QLineEdit(self.ground.pw)
+        layout.addWidget(self.pw)
+        self.table = QTableWidget(0, 6)
+        self.table.setHorizontalHeaderLabels(['Nombre', 'Ancho físico (m)', 'Útil (m)', 'Resguardo (m)', 'Marca (0/1)', 'Bordillo integrado (0/1)'])
+        self.table.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
+        self.table.horizontalHeader().setSectionResizeMode(QHeaderView.ResizeMode.ResizeToContents)
+        self.table.horizontalHeader().setSectionResizeMode(0, QHeaderView.ResizeMode.Stretch)
+        layout.addWidget(self.table)
+        self.ids = []
+        for strip in self.ground.strips:
+            self.append_strip(strip)
+        buttons = QHBoxLayout()
+        self.add_button = QPushButton('Añadir al final')
+        self.add_button.clicked.connect(lambda: self.append_strip(Strip(uuid4().hex, 'Franja', '0')))
+        buttons.addWidget(self.add_button)
+        self.remove_button = QPushButton('Eliminar selección')
+        self.remove_button.clicked.connect(self.remove_selected)
+        buttons.addWidget(self.remove_button)
+        self.up_button = QPushButton('Mover arriba')
+        self.down_button = QPushButton('Mover abajo')
+        self.up_button.clicked.connect(lambda: self.move_selected(-1))
+        self.down_button.clicked.connect(lambda: self.move_selected(1))
+        buttons.addWidget(self.up_button)
+        buttons.addWidget(self.down_button)
+        layout.addLayout(buttons)
+        insertion = QHBoxLayout()
+        self.zone = _ZoneComboBox()
+        self.zone.addItems(['PW izquierdo', 'C', 'PW derecho'])
+        self.zone.setSizeAdjustPolicy(QComboBox.SizeAdjustPolicy.AdjustToContents)
+        self.zone.setSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        self.position = QComboBox()
+        self.position.setSizeAdjustPolicy(QComboBox.SizeAdjustPolicy.AdjustToMinimumContentsLengthWithIcon)
+        self.position.setMinimumContentsLength(12)
+        self.position.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
+        self.position.view().setTextElideMode(Qt.TextElideMode.ElideNone)
+        self.position.view().setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAsNeeded)
+        self.position.currentIndexChanged.connect(
+            lambda _: self.position.setToolTip(self.position.currentText()))
+        self.insert_width = QLineEdit('0')
+        self.insert_width.setFixedWidth(self.insert_width.fontMetrics().horizontalAdvance('-0000.0000') + 24)
+        self.insert_button = QPushButton('Insertar en zona')
+        self.insert_button.setSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        self.insert_button.clicked.connect(self.insert_selected_zone)
+        self.zone.currentTextChanged.connect(self.refresh)
+        for widget in (self.zone, QLabel('Posición válida'), self.position,
+                       QLabel('Ancho físico (m)'), self.insert_width, self.insert_button):
+            insertion.addWidget(widget, 1 if widget is self.position else 0)
+        layout.addLayout(insertion)
+        form = QFormLayout()
+        self.inspector = []
+        for col in range(6):
+            field = QLineEdit()
+            field.textChanged.connect(lambda text, c=col: self.edit_selected(c, text))
+            self.inspector.append(field)
+            form.addRow(self.table.horizontalHeaderItem(col).text(), field)
+        layout.addLayout(form)
+        self.front = GroundView('Frontal')
+        self.plan = GroundView('Planta')
+        for view in (self.front, self.plan):
+            layout.addWidget(view)
+            view.component_selected.connect(self.select_component)
+        self.center = QLabel()
+        layout.addWidget(self.center)
+        self.partition = QLabel()
+        self.partition.setWordWrap(True)
+        self.partition.setTextInteractionFlags(Qt.TextInteractionFlag.TextSelectableByMouse)
+        form.addRow("Desglose físico por zona", self.partition)
+        self.table.currentCellChanged.connect(self.sync_inspector)
+        self.table.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
+        self.detail = QLabel()
+        self.detail.setWordWrap(True)
+        layout.addWidget(self.detail)
+        self.notice = QLabel()
+        self.notice.setWordWrap(True)
+        self.notice.setTextFormat(Qt.TextFormat.PlainText)
+        outer.addWidget(self.notice)
+        self.ok_button = QPushButton('Aplicar al borrador')
+        self.ok_button.clicked.connect(self.apply)
+        outer.addWidget(self.ok_button)
+        cancel = QPushButton('Cancelar')
+        cancel.clicked.connect(self.reject)
+        outer.addWidget(cancel)
+        self.table.itemChanged.connect(self.refresh)
+        self.pw.textChanged.connect(self.refresh)
+        self.insert_width.textChanged.connect(self.refresh)
+        self.refresh()
+
+    def append_strip(self, strip):
+        previous = self.table.blockSignals(True)
+        row = self.table.rowCount()
+        self.table.insertRow(row)
+        self.ids.append(strip.id)
+        for col, value in enumerate((strip.name, strip.width, strip.useful, strip.clearance, int(strip.marking), int(strip.integrated_curb))):
+            self.table.setItem(row, col, QTableWidgetItem(str(value)))
+        self.table.blockSignals(previous)
+        if not previous and hasattr(self, 'detail'):
+            self.refresh()
+
+    def remove_selected(self):
+        row = self.table.currentRow()
+        if row >= 0:
+            previous = self.table.blockSignals(True)
+            self.table.removeRow(row)
+            self.ids.pop(row)
+            self.table.blockSignals(previous)
+            self.refresh()
+
+    def select_component(self, identity):
+        if identity in self.ids:
+            self.table.setCurrentCell(self.ids.index(identity), 0)
+
+    def sync_inspector(self, *_):
+        row = self.table.currentRow()
+        for col, field in enumerate(self.inspector):
+            item = self.table.item(row, col) if row >= 0 else None
+            field.blockSignals(True)
+            field.setText(item.text() if item else '')
+            field.setEnabled(item is not None)
+            field.blockSignals(False)
+        self.up_button.setEnabled(row > 0)
+        self.down_button.setEnabled(0 <= row < self.table.rowCount()-1)
+        self.center.setText('')
+        self.partition.setText('')
+        try:
+            ground = self.read()
+        except (ValueError, ArithmeticError):
+            ground = None
+        identity = self.ids[row] if 0 <= row < len(self.ids) else None
+        for view in (self.front, self.plan):
+            view.set_section(ground, identity)
+        if ground is not None and 0 <= row < len(self.ids):
+            try:
+                component = ground.components()[row]
+                self.partition.setText("\n".join(
+                    f"{p['zone']}: {p['width']} m"
+                    for p in ground.parts() if p['id'] == identity))
+                self.center.setText(f"Ground · X={component['X']} m · límites {component['left']} / {component['right']} m")
+            except (ValueError, ArithmeticError):
+                pass
+
+    def edit_selected(self, col, text):
+        row = self.table.currentRow()
+        item = self.table.item(row, col) if row >= 0 else None
+        if item is not None and item.text() != text:
+            item.setText(text)
+
+    def move_selected(self, delta):
+        row = self.table.currentRow()
+        target = row + delta
+        if row < 0 or not 0 <= target < len(self.ids):
+            return
+        try:
+            edited = self.read().move(self.ids[row], target)
+        except (ValueError, ArithmeticError) as error:
+            self.show_notice("ERROR", str(error))
+            return
+        self.table.blockSignals(True)
+        self.table.setRowCount(0)
+        self.ids.clear()
+        for strip in edited.strips:
+            self.append_strip(strip)
+        self.table.blockSignals(False)
+        self.table.setCurrentCell(target, 0)
+        self.refresh()
+
+    def insert_selected_zone(self):
+        try:
+            strip = Strip(uuid4().hex, 'Franja', self.insert_width.text())
+            ground = self.read()
+            index = self.position.currentData()
+            if index not in ground.valid_insertions(self.zone.currentText(), strip):
+                raise ValueError("Seleccione una posición válida")
+            edited = ground.insert(index, strip)
+        except (ValueError, ArithmeticError, IndexError) as error:
+            self.show_notice("ERROR", str(error))
+            return
+        previous = self.table.blockSignals(True)
+        self.table.setRowCount(0)
+        self.ids.clear()
+        for item in edited.strips:
+            self.append_strip(item)
+        self.table.blockSignals(previous)
+        self.table.setCurrentCell(self.ids.index(strip.id), 0)
+        self.refresh()
+
+    def read(self):
+        strips = []
+        for row, identity in enumerate(self.ids):
+            values = [self.table.item(row, col).text() for col in range(6)]
+            if any(v not in ('0', '1') for v in values[4:]):
+                raise ValueError('Marca y bordillo: use 0 o 1')
+            strips.append(Strip(identity, *values[:4], *(v == '1' for v in values[4:])))
+        return Ground(self.pw.text(), tuple(strips))
+
+    def show_notice(self, severity, message):
+        palette = {'ERROR': ('#fde8e7', '#842029'),
+                   'ADVERTENCIA': ('#fff3cd', '#664d03'),
+                   'INFO': ('#eef2f5', '#243746')}
+        bg, fg = palette[severity]
+        self.notice.setStyleSheet(f'background:{bg}; color:{fg}; padding:6px; border:1px solid {fg};')
+        self.notice.setText(f'{severity}: {message}')
+
+    def refresh(self, *_):
+        previous = self.position.currentData()
+        self.position.clear()
+        self.insert_button.setEnabled(False)
+        try:
+            ground = self.read()
+            self.detail.setText(' · '.join(f'{k}={v} m' for k,v in ground.dimensions().items()))
+            issues = ground.diagnostics()
+            self.ok_button.setEnabled(True)
+            message = '; '.join(issues) if issues else 'Geometría sin diagnósticos.'
+            severity = 'ADVERTENCIA' if issues else 'INFO'
+            try:
+                strip = Strip(uuid4().hex, 'Franja', self.insert_width.text())
+                for index in ground.valid_insertions(self.zone.currentText(), strip):
+                    if not ground.strips:
+                        label = 'Insertar primera franja'
+                    elif index == 0:
+                        label = 'Antes de la primera franja'
+                    elif index == len(ground.strips):
+                        label = 'Después de la última franja'
+                    else:
+                        left = f'{index}: {ground.strips[index-1].name}'
+                        right = f'{index+1}: {ground.strips[index].name}'
+                        label = f'Entre {left} y {right}'
+                    self.position.addItem(label, index)
+                    self.position.setItemData(self.position.count()-1, label, Qt.ItemDataRole.ToolTipRole)
+                if self.position.count():
+                    old = self.position.findData(previous)
+                    self.position.setCurrentIndex(max(0, old))
+                    self.insert_button.setEnabled(True)
+                else:
+                    message += ' Sin posiciones válidas: cambie zona o ancho.'
+                    severity = 'ADVERTENCIA'
+            except (ValueError, ArithmeticError) as error:
+                message += f' Ancho de inserción inválido: {error}'
+                severity = 'ADVERTENCIA'
+            self.show_notice(severity, message)
+        except (ValueError, ArithmeticError) as error:
+            self.detail.clear()
+            self.show_notice('ERROR', str(error))
+            self.ok_button.setEnabled(False)
+        # Keep the popup readable independently of the closed selector width.
+        view = self.position.view()
+        longest = max((self.position.fontMetrics().horizontalAdvance(self.position.itemText(i))
+                       for i in range(self.position.count())), default=0)
+        available = self.position.screen().availableGeometry().width()
+        view.setMinimumWidth(min(longest + 40, max(1, available - 32)) if longest else 0)
+        self.sync_inspector()
+
+    def apply(self):
+        self.ground = self.read()
+        self.accept()

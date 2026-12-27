@@ -1,0 +1,16 @@
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ERROR
+
+======================================================================
+ERROR: test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ain_work/codigo/tests/test_catalog.py", line 26, in test_identity_history_and_retirement
+    b = catalog.confirm(a.as_id, a.revision, replace(a.candidate, name='B', code='DEMO', regions=('PE',), width=Datum('conocido', '8.0')))
+        ^^^^^^^^^^^^^^^
+AttributeError: 'Catalog' object has no attribute 'confirm'
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.013s
+
+FAILED (errors=1)

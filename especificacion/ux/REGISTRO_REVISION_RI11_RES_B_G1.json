@@ -1,0 +1,53 @@
+{
+  "base_sha256": "286ee34ff5d596b3c90b5ba6f1452df4172236e6bc40b13eb26c834e49ed2fab",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza apuntador operativo preservando íntegro el histórico."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RES_B_G1.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diff exacto y revisión de dos ejes."
+    },
+    "especificacion/ux/RI11_RES_B_G1_DICTAMEN.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen individual de G1 y precisión acumulativa de fuente para G3."
+    },
+    "especificacion/ux/RI11_RES_B_G1_EVIDENCIA.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia raw de export, casos multiactivos y donantes."
+    },
+    "especificacion/ux/RI11_RES_B_G1_MATRIZ.json": {
+      "accion": "nuevo",
+      "justificacion": "Resultado individual y condición original por ID."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza estado operativo preservando íntegro el histórico."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G1_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "PQA entrada ejecutado."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G1_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Regresión independiente ejecutada."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff cotejado: dos apuntadores modificados preservando histórico y seis adiciones, sin eliminaciones. Exactitud de 4 IDs, propietarios y condiciones contra trazabilidad; disjuntos de G3. Evidencia raw con hash y localizadores; 41 regresiones aprobadas; todas las referencias normativas y C01 selladas intactas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Opción B preaprobada; no cierre. Se preservan los cuatro D y sus condiciones. 17 filas multiactivas son evidencia raw, no extrapolación de efecto ni cambio de regla. Nota G3 recupera P31/P34 originales sin modificar el dictamen sellado. No hay juego ni implementación. 33 D,96 P y 80 obligaciones intactas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "4 D G1 y 14 D G3 revisadas y mantenidas.",
+    "15 D y 96 P pendientes de examen B.",
+    "Discrepancia selector/flags requiere evidencia contextual, no defecto documental de alcance ni motivo para modificar SPEC.",
+    "RI-11 abierto; RI-13 e implementación no iniciados."
+  ]
+}

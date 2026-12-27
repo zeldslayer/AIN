@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "A03.4.1-A",
+  "espacio": "AIN/AIN-03",
+  "origen": "registro retrospectivo de la propuesta de A03.4; sin presellado acreditado",
+  "ids_esperados": [
+    "A03.4.1-A"
+  ],
+  "decisiones": [
+    {
+      "id": "A03.4.1-A",
+      "referencia": "REV-10; transcripción 01428–01433 y 04664; SPEC v1.1",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_A0341A_PROPUESTA.md",
+        "sha256": "e097b10da53f1bcffd87e36ae7790a1f08b068fc0fa7ce9b9a7b4a6623b71e32",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "A03.4.1-A"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "lote": "RI11-DO-08",
+  "origen": "transcripcion_normalizada_aportada_por_propietario",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+    "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+    "desde": 647,
+    "hasta": 647
+  },
+  "texto_respuesta": "> Apruebo DO081–DO092",
+  "confirmacion_asistente": {
+    "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+    "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+    "desde": 651,
+    "hasta": 651
+  },
+  "resultados": [
+    {
+      "id": "DO081",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO082",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO083",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO084",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO085",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO086",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO087",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO088",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO089",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO090",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO091",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    },
+    {
+      "id": "DO092",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md",
+        "sha256": "81b3e3113422b2b7b6254e4079549d748518152e9cad20923ab828c7c54e477a",
+        "desde": 647,
+        "hasta": 647
+      }
+    }
+  ]
+}

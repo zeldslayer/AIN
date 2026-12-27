@@ -1,0 +1,16 @@
+{
+  "version": "AIN03-V1101-REV10",
+  "base_protegida_sha256": "3babeddf6e2d99d4066a52f0c97cdb4ab3e5df8567aa95eefac30e94729b034f",
+  "autorizacion": "continuidad/fuentes/AIN03_A0341A_AUTORIZACION.md",
+  "cambio": {
+    "ruta": "codigo/ain/ground_gui.py",
+    "anterior": "3a0806cd0f4fae2ee267c0b86957ba7a38aace151d3bf26d84350b06df21ddf2",
+    "archivo_historico": "codigo/evidencia/archivo_v1100/ground_gui.py.txt",
+    "vigente": "371f2fc0f2c3d41b2bee1bc5acfff27db454034fe85422b100188e9949573fd6"
+  },
+  "regresion": {
+    "ruta": "codigo/tests/test_rev10.py",
+    "sha256": "10541620fc505a2ca2ec4f236c7f23aa0ef779c5d26c30e79c085f427a94659a",
+    "minimo_producto": 32
+  }
+}

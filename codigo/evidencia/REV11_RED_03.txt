@@ -1,0 +1,17 @@
+test_dimensional_warnings_do_not_block_apply (test_rev11.Rev11Tests.test_dimensional_warnings_do_not_block_apply) ... ok
+test_insertion_error_and_incompatible_zone_do_not_block_draft (test_rev11.Rev11Tests.test_insertion_error_and_incompatible_zone_do_not_block_draft) ... FAIL
+test_pw_error_warning_and_recovery (test_rev11.Rev11Tests.test_pw_error_warning_and_recovery) ... ok
+test_table_and_inspector_errors_follow_selection_and_clear (test_rev11.Rev11Tests.test_table_and_inspector_errors_follow_selection_and_clear) ... ok
+
+======================================================================
+FAIL: test_insertion_error_and_incompatible_zone_do_not_block_draft (test_rev11.Rev11Tests.test_insertion_error_and_incompatible_zone_do_not_block_draft)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev11_work/codigo/tests/test_rev11.py", line 86, in test_insertion_error_and_incompatible_zone_do_not_block_draft
+    self.assertIn('ERROR', d.insert_width.toolTip())
+AssertionError: 'ERROR' not found in ''
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.302s
+
+FAILED (failures=1)

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "lote": "RI11-G1-01",
+  "origen": "Mensaje literal del propietario en el turno actual; ID de mensaje no disponible.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_G1_01_RESPUESTA.md",
+    "sha256": "6621c7ef1c2b8608da74ede300f982497f2b9365d758d746baefc4c73b91ca7e",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo RI11-G1-01: A, B, C, D. Materializa exclusivamente las disposiciones aprobadas, levanta las reservas correspondientes para planificación, ejecuta PQA-01 de entrada y salida y genera el checkpoint consolidado. Preserva las obligaciones funcionales, RI-11 abierto y no inicies RI-13 ni implementación.",
+  "resultados": [
+    {
+      "id": "RI11-G1-01/A",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G1_01_RESPUESTA.md",
+        "sha256": "6621c7ef1c2b8608da74ede300f982497f2b9365d758d746baefc4c73b91ca7e",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G1-01/B",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G1_01_RESPUESTA.md",
+        "sha256": "6621c7ef1c2b8608da74ede300f982497f2b9365d758d746baefc4c73b91ca7e",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G1-01/C",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G1_01_RESPUESTA.md",
+        "sha256": "6621c7ef1c2b8608da74ede300f982497f2b9365d758d746baefc4c73b91ca7e",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-G1-01/D",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_G1_01_RESPUESTA.md",
+        "sha256": "6621c7ef1c2b8608da74ede300f982497f2b9365d758d746baefc4c73b91ca7e",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

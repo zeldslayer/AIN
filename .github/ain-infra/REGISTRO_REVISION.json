@@ -1,0 +1,56 @@
+{
+  "base_sha256": "6ddde47bcfeea12b372d74c038a0ba19ebb70807d3247e3061948848ae1769a9",
+  "cambios": {
+    ".github/ain-infra/README.md": {
+      "accion": "nuevo",
+      "justificacion": "CI01–CI07: infraestructura separada y trazabilidad de ratificación; preservar íntegra la base."
+    },
+    ".github/ain-infra/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "CI01–CI07: infraestructura separada y trazabilidad de ratificación; preservar íntegra la base."
+    },
+    ".github/ain-infra/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "CI01–CI07: infraestructura separada y trazabilidad de ratificación; preservar íntegra la base."
+    },
+    ".github/ain-infra/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "CI01–CI07: infraestructura separada y trazabilidad de ratificación; preservar íntegra la base."
+    },
+    ".github/ain-infra/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "CI01–CI07: infraestructura separada y trazabilidad de ratificación; preservar íntegra la base."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "nuevo",
+      "justificacion": "CI01–CI07: infraestructura separada y trazabilidad de ratificación; preservar íntegra la base."
+    },
+    "continuidad/cierres/WF-INFRA-01-CI.json": {
+      "accion": "nuevo",
+      "justificacion": "CI01–CI07: infraestructura separada y trazabilidad de ratificación; preservar íntegra la base."
+    },
+    "continuidad/fuentes/WF-INFRA-01-CI_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "CI01–CI07: infraestructura separada y trazabilidad de ratificación; preservar íntegra la base."
+    },
+    "continuidad/fuentes/WF-INFRA-01-CI_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "CI01–CI07: infraestructura separada y trazabilidad de ratificación; preservar íntegra la base."
+    },
+    "continuidad/planes/WF-INFRA-01-CI.json": {
+      "accion": "nuevo",
+      "justificacion": "CI01–CI07: infraestructura separada y trazabilidad de ratificación; preservar íntegra la base."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión local del diff de diez adiciones, CLI con lista exacta y base fija, exportación y hashes, prueba negativa de modificaciones y eliminación; token solo lectura, acciones fijadas; nueva prueba roja por ratificación alterada y corrección; no se atribuye revisión externa. CI-F01: diagnóstico remoto de libEGL y conversión CRLF, reproducida localmente; se restringe corrección al gate/workflow y nueva prueba de regresión.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Se cotejó CI01–CI07 con la ratificación literal, preservación de los 1051 archivos originales, modo, SHA y C01; CI07 requiere autorización posterior. Este PASS de revisión no equivale a CI remoto ejecutado, ni protección de rama ni merge.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "AIN-04; main sin integrar"
+}

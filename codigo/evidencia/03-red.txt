@@ -1,0 +1,33 @@
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... FAIL
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ERROR
+
+======================================================================
+ERROR: test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ain_work/codigo/tests/test_catalog.py", line 76, in test_migration_explicit_backup_history_and_publication_reference
+    from ain.catalog import migrate, MigrationRequired
+ImportError: cannot import name 'migrate' from 'ain.catalog' (/mnt/data/ain_work/codigo/ain/catalog.py)
+
+======================================================================
+FAIL: test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ain_work/codigo/tests/test_catalog.py", line 50, in test_data_states_original_and_adaptation_survive_reopen
+    self.assertEqual(c.adaptation.to_dict(), datum.to_dict())
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'state': 'conocido', 'value': None, 'reason': '', 'candidate': None} != {'state': 'conocido', 'value': False, 'reason': '', 'candidate': None}
+- {'candidate': None, 'reason': '', 'state': 'conocido', 'value': None}
+?                                                                 ^^^
+
++ {'candidate': None, 'reason': '', 'state': 'conocido', 'value': False}
+?                                                                 ^^^^
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.027s
+
+FAILED (failures=1, errors=1)

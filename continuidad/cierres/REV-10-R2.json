@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "REV-10-R2",
+  "origen": "mensaje_usuario_literal",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN03_REV10_R2_AUTORIZACION.md",
+    "sha256": "b68cd8c978fbe03a767c13dbb8bce088f6be50325f3f5b6e43072bc0f68a7c05",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ejecuta AIN v1.101.2 sobre AIN_REV10_F01_v1.101.1.zip. Utiliza el registro Windows Texto pegado(2).txt. Aplica las skills pertinentes de Matt Pocock, TDD, diagnóstico de REV-10-F01-R2 y REV-10-F02, revisión de advertencias F03, regresión integral, PQA-01 de entrada y salida, registro C01 y checkpoint ZIP con SHA-256. No debilites las pruebas para obtener PASS. Preserva las once aprobaciones manuales, los archivos históricos y los tickets protegidos. No inicies REV-11, REV-12 ni AIN-04. Entrega archivos efectivos y distingue pruebas ejecutadas de pendientes Windows.",
+  "resultados": [
+    {
+      "id": "REV-10-R2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_R2_AUTORIZACION.md",
+        "sha256": "b68cd8c978fbe03a767c13dbb8bce088f6be50325f3f5b6e43072bc0f68a7c05",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

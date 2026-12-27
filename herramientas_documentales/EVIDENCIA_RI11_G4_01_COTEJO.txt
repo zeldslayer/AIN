@@ -1,0 +1,5 @@
+PASS: 129 filas idénticas salvo US-038 y US-043.
+PASS: propietarios, condiciones originales, fuentes y obligaciones de aceptación preservados; cero aceptación funcional.
+PASS: 6 D vigentes (4 G5, 2 G6), 96 P y 27 D levantadas.
+PASS: B02 sustituida por B02-R2; 10 disposiciones A, 12 B vigentes.
+Limitación: C01 G4 retrospectivo; no se acredita presellado. Sin prueba de juego.

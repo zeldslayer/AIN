@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "REV-12-F02",
+  "origen": "Aprobación de ejecución por rango; no aprobación funcional.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/REV-12-F02_RESPUESTA.md",
+    "sha256": "c7e87cfa99c0298d7764594dc36df135679eb7790162874263a796688abfc7c7",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Recomiendo aprobar REV-12-F02.1–F02.7",
+  "resultados": [
+    {
+      "id": "F02.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02_RESPUESTA.md",
+        "sha256": "c7e87cfa99c0298d7764594dc36df135679eb7790162874263a796688abfc7c7",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02_RESPUESTA.md",
+        "sha256": "c7e87cfa99c0298d7764594dc36df135679eb7790162874263a796688abfc7c7",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02_RESPUESTA.md",
+        "sha256": "c7e87cfa99c0298d7764594dc36df135679eb7790162874263a796688abfc7c7",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02_RESPUESTA.md",
+        "sha256": "c7e87cfa99c0298d7764594dc36df135679eb7790162874263a796688abfc7c7",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.5",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02_RESPUESTA.md",
+        "sha256": "c7e87cfa99c0298d7764594dc36df135679eb7790162874263a796688abfc7c7",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.6",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02_RESPUESTA.md",
+        "sha256": "c7e87cfa99c0298d7764594dc36df135679eb7790162874263a796688abfc7c7",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.7",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02_RESPUESTA.md",
+        "sha256": "c7e87cfa99c0298d7764594dc36df135679eb7790162874263a796688abfc7c7",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "base_sha256": "a030fa0ff004472469d34c56d342072594a3da82693790317b7d04de2bf1cc1d",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador único nuevo, conserva inicio histórico."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_DICTAMEN.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de diff, dos pasadas de revisión y limitaciones."
+    },
+    "especificacion/ux/RI11_DICTAMEN_CIERRE_CONDICIONADO.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen candidato no autorizado, bloqueo de evidencia y siguiente paso."
+    },
+    "especificacion/ux/RI11_DISPOSICION_80.md": {
+      "accion": "nuevo",
+      "justificacion": "Disposición individual conservadora 47/29/4 con anclaje contractual, propietarios de criterios y ámbitos de contraste no vinculantes."
+    },
+    "especificacion/ux/RI11_ESTADO_CONSOLIDADO.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar estado vigente abierto y pendientes sin modificar tracker."
+    },
+    "especificacion/ux/RI11_EVIDENCIA_DO.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro individual de fuente P y falta de texto/ratificación DO, búsqueda infructuosa y tratamiento."
+    },
+    "especificacion/ux/RI11_INDICE_PROPAGACION.json": {
+      "accion": "nuevo",
+      "justificacion": "Localizadores de búsqueda sobre los 311 Markdown originales; no certifica semántica."
+    },
+    "especificacion/ux/RI11_PROPAGACION_NORMATIVA.md": {
+      "accion": "nuevo",
+      "justificacion": "Contraste y disposición de 8 sustituciones con precedencia y excepciones históricas."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_DICTAMEN_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Salida de PQA-01 entrada reejecutada desde ZIP intacto."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Pasada 1: todos los cambios clasificados por ruta y comparados con base. 115 DO únicos consecutivos, referencias de P cotejadas; 80 IDs únicos y 47/29/4; localizadores de índice de 311 Markdown comprobados sobre bytes originales. Las rutas de contraste están marcadas no vinculantes. Se preservan fuentes, autoridad, tracker y grafo; los apuntadores históricos quedan subordinados al estado vigente. Hallazgos históricos no se presentan como resueltos físicamente. No se afirma auditoría semántica exhaustiva.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Pasada 2: entrega parcial conforme al handoff: 0/115 evidencia DO literal recuperada (bloqueo explícito), 8 disposiciones de precedencia, 80 disposiciones individualizadas no cerradas, 129 reservas RI07 y R8 preservadas. Se comprobó pertenencia exacta de 135 P mediante marcas de P195; no nuevas decisiones, no edición de SPEC, tracker, grafo ni código. PASS limitado a integridad del checkpoint parcial, no cumplimiento íntegro de RI11. Hallazgo material conocido de fase: falta original DO; no habilita cierre ni fase posterior.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "RI-13",
+    "implementación"
+  ],
+  "estado_RI11": "abierto; dictamen condicionado, checkpoint parcial",
+  "bloqueos_fase": [
+    "115 pares literales DO/ratificación no recuperados",
+    "76 brechas y 4 reservas sin aceptación acreditada; requiere disposición de cierre del propietario",
+    "propagación física fuera de alcance; autoridad posterior preservada"
+  ]
+}

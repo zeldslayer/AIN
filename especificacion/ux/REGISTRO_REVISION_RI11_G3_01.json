@@ -1,0 +1,63 @@
+{
+  "base_sha256": "67bc9e462aee8dcef17be2052d8dada448c0ac7fb4cba2d7ce329d33f53462ea",
+  "cambios": {
+    "herramientas_documentales/EVIDENCIA_RI11_G3_01_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "especificacion/ux/RI11_G3_REGISTRO_60.md": {
+      "accion": "nuevo",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "continuidad/fuentes/RI11_G3_01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "continuidad/cierres/RI11-G3-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_G3_01.json": {
+      "accion": "nuevo",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "especificacion/ux/RI11_G3_CHECKPOINT.md": {
+      "accion": "nuevo",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "continuidad/planes/RI11-G3-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "especificacion/ux/RI11_ESTADO_CONSOLIDADO.md": {
+      "accion": "modificado",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "continuidad/fuentes/RI11_G3_01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    },
+    "continuidad/fuentes/RI11_G3_RESPUESTAS_RECUPERADAS.md": {
+      "accion": "nuevo",
+      "justificacion": "Checkpoint previo a ModTools; preservación de respuestas y ratificación"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Preservación retrospectiva declarada; fuentes previas intactas; no se certifica presellado histórico.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Checkpoint de espera, sin cambio normativo de SPEC ni levantamiento de reservas.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI14-CIERRE",
+  "origen": "mensaje_usuario_literal",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI14_CIERRE_RESPUESTA.md",
+    "sha256": "cb5416cb76d4c8a0f54a18335dd913d6f8eb5f4d1355cde8b26bf9a3e077939e",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ratifico RI14-CIERRE. Materializa el cierre documental de RI-14, ejecuta PQA-01 y genera el checkpoint definitivo. No cierres WF-UX-08 ni inicies implementación.",
+  "resultados": [
+    {
+      "id": "RI14-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI14_CIERRE_RESPUESTA.md",
+        "sha256": "cb5416cb76d4c8a0f54a18335dd913d6f8eb5f4d1355cde8b26bf9a3e077939e",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

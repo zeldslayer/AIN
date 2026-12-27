@@ -1,0 +1,2108 @@
+{
+  "base_sha256": "3abbf106cb4eba9294c63ff8568901af8525d0af095479d76798a6f77298b1ac",
+  "obligaciones": {
+    "P058": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 63,
+      "condition": "Asistir nombre y título a partir del candidato conforme a la gramática vigente WF-04; comprobar un nombre conforme y una propuesta incompatible, que no puede modificar gramática, identidad AS, alias histórico ni publicación. Distinguir funciones según WF-04, no imponer gramática propia.",
+      "owners": {
+        "AIN-17": "RC-002 (R4_4_INDICE_COMPLETO.md:176), RC-003 (R4_4_INDICE_COMPLETO.md:177)."
+      }
+    },
+    "P065": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 73,
+      "condition": "Desde una única ventana principal navegar Roads, Quays, Flood Walls, Canals y Fences y acceder al editor especializado correspondiente; cambiar familia no uniformiza cálculos ni obliga a abrir otra ventana principal.",
+      "owners": {
+        "AIN-S05": "RC-004 (R4_4_INDICE_COMPLETO.md:25)."
+      }
+    },
+    "P066": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 83,
+      "condition": "Redimensionar, ocultar y restaurar paneles dentro del workspace; en cada transición mantener visible contexto del candidato activo y familia, sin mutar candidato ni revisión.",
+      "owners": {
+        "AIN-S05": "RC-004 (R4_4_INDICE_COMPLETO.md:25)."
+      }
+    },
+    "P067": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 93,
+      "condition": "Comparar dos familias con el mismo control/servicio compuesto: reutilizar infraestructura, mantener reglas y resultados de cálculo propios del editor; no aplicar fórmulas W/HW/PW/C de Roads a auxiliares. Verificar el contrato de cinco familias sin imponer motor único.",
+      "owners": {
+        "AIN-22B": "CV-14 (R4_4_INDICE_COMPLETO.md:255).",
+        "AIN-21B": "CP-17 (R4_4_INDICE_COMPLETO.md:225).",
+        "AIN-S01": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-S05": "Scope existente (L9–10; colaboración de alcance)."
+      }
+    },
+    "P068": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 106,
+      "condition": "Consultar la misma propiedad contextual desde inspector, diagnóstico, ayuda y ficha; las cuatro superficies consumen el diccionario central con la misma definición y procedencia, sin duplicar o contradecir registros.",
+      "owners": {
+        "AIN-S02": "RC-001 (R4_4_INDICE_COMPLETO.md:7), RC-025 (R4_4_INDICE_COMPLETO.md:8)."
+      }
+    },
+    "P069": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 116,
+      "condition": "Para una propiedad, comprobar separadamente estado del valor (incluido cero explícito/desconocido), aplicabilidad y evidencia; ninguno implica otro. Inspector, vistas y diagnóstico conservan los tres significados sin convertir desconocido o no aplicable en cero, ni presencia en verificación.",
+      "owners": {
+        "AIN-S02": "CP-12 (R4_4_INDICE_COMPLETO.md:12).",
+        "AIN-S04": "RC-041 (R4_4_INDICE_COMPLETO.md:18).",
+        "AIN-S05": "CV-08 (R4_4_INDICE_COMPLETO.md:31)."
+      }
+    },
+    "P070": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 128,
+      "condition": "En cada familia y contexto aplicable activar, ocultar y combinar capas configurables; las no aplicables no crean gráficos y las desconocidas no simulan datos; ninguna operación modifica datos.",
+      "owners": {
+        "AIN-S05": "RC-005 (R4_4_INDICE_COMPLETO.md:26).",
+        "AIN-22A": "CV-07 (R4_4_INDICE_COMPLETO.md:252)."
+      }
+    },
+    "P071": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 139,
+      "condition": "Ejecutar zoom, pan, encuadre y exageración vertical y regresar a escala normal; dimensiones, coordenadas, identidad y geometría almacenadas permanecen idénticas antes/después. Transformaciones exclusivamente visuales.",
+      "owners": {
+        "AIN-S05": "RC-008 (R4_4_INDICE_COMPLETO.md:27), RC-009 (R4_4_INDICE_COMPLETO.md:28).",
+        "AIN-22A": "CV-09 (R4_4_INDICE_COMPLETO.md:253)."
+      }
+    },
+    "P072": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 150,
+      "condition": "Reflejar físicamente sin invertir función; en caso independiente invertir función sin reflejar físicamente. Mostrar estados distintos para simetría física y funcional; ninguna operación deduce reflexión mesh u orientación nativa.",
+      "owners": {
+        "AIN-S03": "RC-090 (R4_4_INDICE_COMPLETO.md:16).",
+        "AIN-22A": "RC-099 (R4_4_INDICE_COMPLETO.md:245)."
+      }
+    },
+    "P073": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 161,
+      "condition": "Editar un borrador, Undo y Redo, confirmar según contrato; historial de edición y revisiones persistidas son independientes; Undo/Redo no reescribe automáticamente una revisión confirmada/publicada ni promueve un borrador.",
+      "owners": {
+        "AIN-S03": "RC-011 (R4_4_INDICE_COMPLETO.md:14).",
+        "AIN-26A": "Scope existente (L9–10; colaboración de alcance)."
+      }
+    },
+    "P074": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 172,
+      "condition": "Editar dimensiones en Free Width y Fixed Width distinguiendo variación de ancho total y restricción fija; ante incompatibilidad en Fixed mostrar propuesta de ajustes con prioridad vigente US-020 (aceras/mobiliario/arbolado/parking/mediana preferidos, arcén último, sin ordenar estrictamente los preferidos) o rechazar, y aplicar solo tras autorización expresa; cancelar conserva dimensiones. Sin redistribución automática.",
+      "owners": {
+        "AIN-05": "RC-012 (R4_4_INDICE_COMPLETO.md:49), RC-042 (R4_4_INDICE_COMPLETO.md:50), US-019 (R4_4_INDICE_COMPLETO.md:44), US-020 (R4_4_INDICE_COMPLETO.md:45)."
+      }
+    },
+    "P075": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 182,
+      "condition": "Comparar Ground, Elevated, Bridge, Slope y Tunnel existentes con C compartido cuando corresponde, PW local, referencias, correspondencia explícita de roles (no por índices) y excepciones explícitas; diferenciar cambios proyectados y locales. La comparación no edita, elimina huérfanos ni sobrescribe excepciones; toda adaptación sigue reglas de proyección y confirmación vigentes, sin extender excepciones a otra familia.",
+      "owners": {
+        "AIN-09": "RC-013 (R4_4_INDICE_COMPLETO.md:87), RC-056 (R4_4_INDICE_COMPLETO.md:90), US-033 (R4_4_INDICE_COMPLETO.md:83), RC-032 (R4_4_INDICE_COMPLETO.md:88)."
+      }
+    },
+    "P076": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 192,
+      "condition": "Navegar desde diagnóstico hasta entidad/regla/revisión afectada, distinguiendo gravedad y alcance exacto de bloqueo; un error impide únicamente la salida afectada y la advertencia/hipótesis sin evidencia no bloquea por sí sola.",
+      "owners": {
+        "AIN-S04": "RC-014 (R4_4_INDICE_COMPLETO.md:17)."
+      }
+    },
+    "P077": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 202,
+      "condition": "Consultar definición versionada y procedencia; crear dos instancias desde un preset y editar una colocación: definición, preset, instancia y procedencia permanecen distinguibles y la otra instancia intacta. No convertir preset en dato verificado ni inventar miniatura.",
+      "owners": {
+        "AIN-07A": "RC-015 (R4_4_INDICE_COMPLETO.md:157), RC-037 (R4_4_INDICE_COMPLETO.md:161).",
+        "AIN-08C": "RC-031 (R4_4_INDICE_COMPLETO.md:67).",
+        "AIN-19A": "Scope existente (L9–10; colaboración de alcance)."
+      }
+    },
+    "P079": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 214,
+      "condition": "Aplicar los cinco casos completos R7-C1–C5 (R7.1): borrador distinguible, recuperación ofrecida sin sustituir A, identidad y revisión base conservadas, confirmar/cancelar sin alterar historial y ausencia de borrador sin inventarlo. El contrato mínimo S06→26A y el gate completo S06→32 no cambian.",
+      "owners": {
+        "AIN-S06": "RC-026 (R4_4_INDICE_COMPLETO.md:35), RC-027 (R4_4_INDICE_COMPLETO.md:36)."
+      }
+    },
+    "P080": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 224,
+      "condition": "Cambiar preferencia en ámbito A, cerrar/reabrir; A restaura su valor, B conserva el suyo y las revisiones del candidato quedan intactas. Sin propagación automática entre ámbitos.",
+      "owners": {
+        "AIN-S06": "RC-021 (R4_4_INDICE_COMPLETO.md:34), RC-093 (R4_4_INDICE_COMPLETO.md:37)."
+      }
+    },
+    "P081": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 234,
+      "condition": "Desde panel manual de familia y revisión, consultar y copiar parámetros aplicables con nombre nativo, valor/unidad y origen; falta de dato diferenciada de cero; operación no crea/importa assets, CRP ni declara verificación.",
+      "owners": {
+        "AIN-21B": "RC-022 (R4_4_INDICE_COMPLETO.md:222), RC-034 (R4_4_INDICE_COMPLETO.md:223), CP-13 (R4_4_INDICE_COMPLETO.md:224)."
+      }
+    },
+    "P085": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 244,
+      "condition": "Comparar descripción inglesa mostrada con fuente nativa y conservarla literalmente, incluidas grafías; traducción/interpretación separadas. Si no existe tooltip, indicarlo sin reconstruirlo; panel manual conserva nombre nativo.",
+      "owners": {
+        "AIN-S02": "RC-025 (R4_4_INDICE_COMPLETO.md:8).",
+        "AIN-21B": "CP-13 (R4_4_INDICE_COMPLETO.md:224)."
+      }
+    },
+    "P086": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 255,
+      "condition": "Consultar propiedad con descripción nativa, traducción, interpretación técnica y comportamiento observado como cuatro campos distinguibles y con evidencia correspondiente; una hipótesis o descripción no se presenta como observación; ausencia no se rellena.",
+      "owners": {
+        "AIN-S02": "RC-025 (R4_4_INDICE_COMPLETO.md:8)."
+      }
+    },
+    "P087": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 265,
+      "condition": "Consultar propiedades homónimas de dos entidades; identificarlas por entidad y nombre nativo, conservar registros independientes, y resolver la misma entrada contextual en los consumidores.",
+      "owners": {
+        "AIN-S02": "RC-001 (R4_4_INDICE_COMPLETO.md:7)."
+      }
+    },
+    "P092": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 275,
+      "condition": "Registrar hipótesis no verificada como tal; consultar diagnóstico e intentar salida: la hipótesis por sí sola no la bloquea. Impedir únicamente salidas con incumplimiento acreditado de regla aplicable, sin inventar umbrales ni validar comportamiento por presencia.",
+      "owners": {
+        "AIN-S02": "CP-12 (R4_4_INDICE_COMPLETO.md:12).",
+        "AIN-S04": "RC-014 (R4_4_INDICE_COMPLETO.md:17)."
+      }
+    },
+    "P097": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 286,
+      "condition": "Comparar propiedad disponible pero no aplicable, disponible aplicable con efecto desconocido y efecto observado contextualizado; registrar disponibilidad, aplicabilidad y comportamiento efectivo independientemente. No generalizar por AI, familia, elevación ni dependencia.",
+      "owners": {
+        "AIN-S02": "CP-12 (R4_4_INDICE_COMPLETO.md:12).",
+        "AIN-S04": "RC-041 (R4_4_INDICE_COMPLETO.md:18)."
+      }
+    },
+    "P100": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 297,
+      "condition": "Consultar desde el mismo candidato representaciones técnica, funcional, de producción y de presentación como modos distinguibles; compartir datos no implica equivalencia de geometría ni composición gráfica. Ningún modo altera los datos ni fabrica mesh.",
+      "owners": {
+        "AIN-22A": "CV-04 (R4_4_INDICE_COMPLETO.md:250), CP-03 (R4_4_INDICE_COMPLETO.md:254), RC-059 (R4_4_INDICE_COMPLETO.md:241)."
+      }
+    },
+    "P101": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 307,
+      "condition": "Reutilizar componentes gráficos comunes entre las cinco familias donde proceda, comprobando que cada una mantiene su motor/reglas geométricas específicos y no se exige un motor común; un cambio de vista de familia no traslada fórmulas viales.",
+      "owners": {
+        "AIN-22B": "CV-14 (R4_4_INDICE_COMPLETO.md:255).",
+        "AIN-21B": "CP-17 (R4_4_INDICE_COMPLETO.md:225).",
+        "AIN-S01": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-S05": "Scope existente (L9–10; colaboración de alcance)."
+      }
+    },
+    "P103": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 320,
+      "condition": "En tablas, vistas y referencias aplicables declarar marco, origen y unidad explícitos; distinguir convención AIN de parámetros raw CS1, referencias locales/globales y transformaciones acreditadas. No reinterpretar offsets sin fuente.",
+      "owners": {
+        "AIN-22A": "CV-03 (R4_4_INDICE_COMPLETO.md:249).",
+        "AIN-21A": "CP-02 (R4_4_INDICE_COMPLETO.md:221).",
+        "AIN-22B": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-08C": "RC-040 (R4_4_INDICE_COMPLETO.md:68).",
+        "AIN-19F": "RC-039 (R4_4_INDICE_COMPLETO.md:214)."
+      }
+    },
+    "P104": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 334,
+      "condition": "Comparar vistas especializadas Roads, Quays, Flood Walls, Canals y Fences según contrato de familia; sólo representar parámetros y capas aplicables. Fence y otros datos sin evidencia permanecen desconocidos, no se extrapolan vistas viales.",
+      "owners": {
+        "AIN-22B": "CV-14 (R4_4_INDICE_COMPLETO.md:255).",
+        "AIN-22A": "Scope existente (L9–10; colaboración de alcance)."
+      }
+    },
+    "P105": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 345,
+      "condition": "En un candidato con límites no coincidentes, distinguir geometría física, funcional, mesh y envolventes de comportamiento, cada una con significado y evidencia propios; ausencia de mesh/envolvente acreditada no produce geometría ficticia ni inferencia de efecto.",
+      "owners": {
+        "AIN-22A": "CV-04 (R4_4_INDICE_COMPLETO.md:250), CV-05 (R4_4_INDICE_COMPLETO.md:251), CP-03 (R4_4_INDICE_COMPLETO.md:254), RC-059 (R4_4_INDICE_COMPLETO.md:241)."
+      }
+    },
+    "P106": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 355,
+      "condition": "Contrastar las 16 capas aprobadas: Physical Geometry, Functional Geometry, Mesh Geometry, Dimensions, Coordinates, Direction, Props & Trees, Markings, Terrain, Water, Collision Envelope, Water Blocking, Structures, Reference, Diagnostics, Selection. Cada una tiene aplicabilidad por familia/contexto; ausencia o desconocido no genera datos, ni activa regla técnica sin evidencia.",
+      "owners": {
+        "AIN-S05": "RC-005 (R4_4_INDICE_COMPLETO.md:26).",
+        "AIN-22A": "CV-07 (R4_4_INDICE_COMPLETO.md:252), RC-059 (R4_4_INDICE_COMPLETO.md:241)."
+      }
+    },
+    "P107": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 366,
+      "condition": "Cambiar entre D1 general, D2 componentes, D3 funcional y D4 producción; verificar nivel de detalle y cotas conforme al contrato visual, sin alterar valores del modelo ni forzar datos no aplicables.",
+      "owners": {
+        "AIN-22A": "CV-01 (R4_4_INDICE_COMPLETO.md:247), RC-006 (R4_4_INDICE_COMPLETO.md:240)."
+      }
+    },
+    "P108": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 376,
+      "condition": "Cambiar precisión visual de cotas y comparar datos almacenados y resultados internos antes/después: idénticos; redondeo de presentación no cambia incremento ni precisión del cálculo.",
+      "owners": {
+        "AIN-22A": "CV-01 (R4_4_INDICE_COMPLETO.md:247), RC-006 (R4_4_INDICE_COMPLETO.md:240)."
+      }
+    },
+    "P109": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 386,
+      "condition": "Seleccionar recíprocamente elemento en cada vista gráfica, tabla e inspector aplicables: misma identidad activa en todas; cambio de selección no modifica datos y no se deduce identidad de píxeles.",
+      "owners": {
+        "AIN-S05": "CV-06 (R4_4_INDICE_COMPLETO.md:30)."
+      }
+    },
+    "P110": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 396,
+      "condition": "Ejecutar zoom, pan, encuadre, mostrar cuadrícula e indicador de escala; a escala normal comprobar proporcionalidad y relación indicada con distancias conocidas, operaciones sin mutación geométrica ni cambio de identidad.",
+      "owners": {
+        "AIN-S05": "RC-008 (R4_4_INDICE_COMPLETO.md:27).",
+        "AIN-22A": "CV-02 (R4_4_INDICE_COMPLETO.md:248)."
+      }
+    },
+    "P111": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 407,
+      "condition": "Activar exageración vertical, identificar explícitamente que está activa (factor cuando corresponda), restaurar proporcionalidad; cotas, geometría interna y referencias permanecen sin cambio.",
+      "owners": {
+        "AIN-S05": "RC-009 (R4_4_INDICE_COMPLETO.md:28).",
+        "AIN-22A": "CV-09 (R4_4_INDICE_COMPLETO.md:253), CV-02 (R4_4_INDICE_COMPLETO.md:248)."
+      }
+    },
+    "P113": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 418,
+      "condition": "En representaciones físicas y funcionales aplicables usar símbolos vectoriales reconocibles en vez de cajas genéricas; selección por símbolo y nombre remite a misma definición. No presentar una silueta desconocida como acreditada ni fijar paleta o biblioteca nueva.",
+      "owners": {
+        "AIN-07A": "RC-091 (R4_4_INDICE_COMPLETO.md:162).",
+        "AIN-S05": "Scope existente (L9–10; colaboración de alcance)."
+      }
+    },
+    "P114": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 429,
+      "condition": "Sin distinguir colores, comprobar que estados, advertencias y diferencias funcionales se reconocen mediante texto, símbolo u otra señal no cromática, tanto en diagnóstico como en vistas aplicables; no certificar accesibilidad integral ni imponer umbrales no aprobados.",
+      "owners": {
+        "AIN-S04": "CV-10 (R4_4_INDICE_COMPLETO.md:24).",
+        "AIN-S05": "RC-024 (R4_4_INDICE_COMPLETO.md:29)."
+      }
+    },
+    "P116": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 440,
+      "condition": "Conservar composiciones y tamaños nativos 109×100 thumbnail y 492×147 tooltip; variar zoom/ajustes de vista técnica sin alterar formato/composición propia. La legibilidad a resolución nativa sigue exigiendo prototipo y no se declara probada.",
+      "owners": {
+        "AIN-23": "CV-11 (R4_4_INDICE_COMPLETO.md:262).",
+        "AIN-24": "CV-12 (R4_4_INDICE_COMPLETO.md:267)."
+      }
+    },
+    "P118": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 451,
+      "condition": "Comprobar plantillas específicas Roads, Quays, Flood Walls, Canals y Fences, incluidas composiciones pertinentes de thumbnail/tooltip según contratos respectivos; no aplicar W/PW/C Roads a auxiliares ni inventar agua/aspecto Fence. Verificación de representación y evidencia nativa pendientes.",
+      "owners": {
+        "AIN-22B": "CV-14 (R4_4_INDICE_COMPLETO.md:255).",
+        "AIN-23": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-24": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-25A": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-25B": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-25C": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-25D": "Scope existente (L9–10; colaboración de alcance)."
+      }
+    },
+    "P122": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 467,
+      "condition": "Aplicar X transversal, Y longitudinal, Z vertical en referencias AIN; sección XZ, planta XY, perfil YZ. En consumidores de geometría, ficha, exportación y props cotejar marco/origen y separar raw nativo (incluido VerticalOffset); en 08D editar elevación de superficie no muta VerticalOffset nativo ni viceversa; no renombrar/migrar código o payload ni inferir transformación sin evidencia. La versión Y vertical anterior no rige.",
+      "owners": {
+        "AIN-22A": "CV-03 (R4_4_INDICE_COMPLETO.md:249).",
+        "AIN-21A": "CP-02 (R4_4_INDICE_COMPLETO.md:221).",
+        "AIN-06": "US-028 (R4_4_INDICE_COMPLETO.md:53), US-029 (R4_4_INDICE_COMPLETO.md:54).",
+        "AIN-08C": "RC-040 (R4_4_INDICE_COMPLETO.md:68).",
+        "AIN-08D": "RC-049 (R4_4_INDICE_COMPLETO.md:73).",
+        "AIN-11": "US-040 (R4_4_INDICE_COMPLETO.md:100).",
+        "AIN-22C": "US-083 (R4_4_INDICE_COMPLETO.md:256).",
+        "AIN-19F": "RC-039 (R4_4_INDICE_COMPLETO.md:214)."
+      }
+    },
+    "P137": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 484,
+      "condition": "Con la revisión de origen, entregar tabla de coordenadas y geometría de referencia para producción, con marco, origen, unidades y ejes P122. Conservar parámetros raw CS1 separados; no equiparar referencia a mesh ni generar mesh automático.",
+      "owners": {
+        "AIN-21A": "CP-02 (R4_4_INDICE_COMPLETO.md:221).",
+        "AIN-22A": "Scope existente (L9–10; colaboración de alcance)."
+      }
+    },
+    "P139": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 495,
+      "condition": "Registrar al menos dos Segment Definitions de una misma Network Variant sin fusionarlas: condiciones nativas y orientación distinguibles; editar una no altera la otra ni Node/LOD por implicación; sin simular conexión.",
+      "owners": {
+        "AIN-19B": "CP-04 (R4_4_INDICE_COMPLETO.md:192).",
+        "AIN-19E": "RC-082 (R4_4_INDICE_COMPLETO.md:206)."
+      }
+    },
+    "P140": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 506,
+      "condition": "Registrar al menos dos Node Definitions de una misma Network Variant con identidad y condiciones nativas diferenciadas; edición de una no modifica otra ni Segment/LOD por implicación; no inferir conexión real del dibujo. 19B conserva CP-04 y 19C su colaboración.",
+      "owners": {
+        "AIN-19B": "CP-04 (R4_4_INDICE_COMPLETO.md:192).",
+        "AIN-19C": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-19E": "RC-082 (R4_4_INDICE_COMPLETO.md:206)."
+      }
+    },
+    "P142": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 518,
+      "condition": "Ejercitar por separado reflexión física, inversión funcional, reflexión de mesh y orientación nativa: una no desencadena implícitamente las demás. Registrar valores/condiciones nativas acreditadas, no inferirlas por geometría ni efecto de mesh.",
+      "owners": {
+        "AIN-S03": "RC-090 (R4_4_INDICE_COMPLETO.md:16).",
+        "AIN-05": "US-025 (R4_4_INDICE_COMPLETO.md:47).",
+        "AIN-19B": "CP-04 (R4_4_INDICE_COMPLETO.md:192).",
+        "AIN-19C": "Scope existente (L9–10; colaboración de alcance)."
+      }
+    },
+    "P143": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 531,
+      "condition": "Asociar Shader Profiles versionados a recursos; consultar dos perfiles/revisiones distintas, conservar referencia a versión concreta y separar propiedades verificadas de pendientes. Cambiar un perfil no modifica otro ni AI/familia/elevación automáticamente.",
+      "owners": {
+        "AIN-19D": "CP-05 (R4_4_INDICE_COMPLETO.md:202), RC-064 (R4_4_INDICE_COMPLETO.md:194)."
+      }
+    },
+    "P148": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 541,
+      "condition": "Registrar y consultar Main Mesh, LOD Mesh y sus texturas relacionadas con identidad y versión individuales; modificar relación de uno sin fusionar IDs ni atribuir a otro. Registrar origen y disponibilidad, mapas/canales sólo acreditados; ausencia _c/_i en Networks no es diagnóstico.",
+      "owners": {
+        "AIN-19E": "CP-08 (R4_4_INDICE_COMPLETO.md:210).",
+        "AIN-19D": "CP-06 (R4_4_INDICE_COMPLETO.md:203).",
+        "AIN-19A": "RC-103 (R4_4_INDICE_COMPLETO.md:189)."
+      }
+    },
+    "P158": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 553,
+      "condition": "Abrir panel manual para Asset Editor por familia/revisión y consultar valores, nombres nativos y recursos aplicables, con copia conforme P081 y estados de evidencia; sin automatizar importación, creación CRP o verificación real.",
+      "owners": {
+        "AIN-21B": "RC-034 (R4_4_INDICE_COMPLETO.md:223), CP-13 (R4_4_INDICE_COMPLETO.md:224), RC-022 (R4_4_INDICE_COMPLETO.md:222)."
+      }
+    },
+    "P159": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 563,
+      "condition": "Registrar preparación del diseño/documental, disponibilidad de recursos y verificación efectiva como dimensiones independientes; comparar diseño preparado con archivo faltante y archivo disponible sin prueba real. Conservar seis estados SPEC §4.8, revisión de evidencia y bloqueo solo de salida afectada; no promover a verificado por preparar/exportar.",
+      "owners": {
+        "AIN-19G": "CP-11 (R4_4_INDICE_COMPLETO.md:216).",
+        "AIN-30B": "CP-14 (R4_4_INDICE_COMPLETO.md:292).",
+        "AIN-30A": "US-090 (R4_4_INDICE_COMPLETO.md:288), US-093 (R4_4_INDICE_COMPLETO.md:289).",
+        "AIN-30C": "US-092 (R4_4_INDICE_COMPLETO.md:293)."
+      }
+    },
+    "P163": {
+      "stage": "S1.2",
+      "file": "especificacion/ux/RI11_S1_2_CRITERIOS.md",
+      "line": 576,
+      "condition": "Recorrer producción de las cinco familias (Roads, Quays, Flood Walls, Canals, Fences) con contratos, lógica y parámetros propios en cada etapa aplicable; componentes/servicios comunes no imponen reglas incompatibles ni fórmulas Road a auxiliares. Preservar datos desconocidos, gates de familia/AI y producción manual.",
+      "owners": {
+        "AIN-21B": "CP-17 (R4_4_INDICE_COMPLETO.md:225).",
+        "AIN-S01": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-07B": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-07C": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-07D": "Scope existente (L9–10; colaboración de alcance).",
+        "AIN-07E": "Scope existente (L9–10; colaboración de alcance)."
+      }
+    },
+    "P078": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 5,
+      "condition": "Consultar catálogo común de las cinco familias con filtros específicos de propiedades aplicables; no imponer parámetros Roads a auxiliares.",
+      "owners": {
+        "AIN-17": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P088": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 14,
+      "condition": "Consultar tres casos: tooltip ausente, comportamiento desconocido y ausencia de efecto observado; distinguirlos sin inferir falta de función.",
+      "owners": {
+        "AIN-S02": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P089": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 23,
+      "condition": "Ante propiedad insuficientemente verificada, conservar valor original del donante y su procedencia; no sustituirlo por valor arbitrario.",
+      "owners": {
+        "AIN-S02": "Scope/Acceptance Tests existentes",
+        "AIN-16": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P090": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 32,
+      "condition": "Agrupar visualmente opciones sin alterar enumeración nativa, valores ni significado.",
+      "owners": {
+        "AIN-S02": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P091": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 41,
+      "condition": "Consultar Native Network Tags y Catalog Tags como clasificaciones independientes, sin fusionarlas.",
+      "owners": {
+        "AIN-S02": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P093": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 50,
+      "condition": "Consultar una propiedad desde diccionario común y ficha contextual; distinguir interpretación según AI, familia y elevación sin atribuir efectos no acreditados.",
+      "owners": {
+        "AIN-S02": "Scope/Acceptance Tests existentes",
+        "AIN-21A": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P094": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 59,
+      "condition": "Corregir una entrada conservando fuente original e historial de correcciones, sin sobrescribir evidencia histórica.",
+      "owners": {
+        "AIN-S02": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P095": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 68,
+      "condition": "Consultar registro independiente Native Flags con descripción y evidencia disponible; no inventar valores binarios.",
+      "owners": {
+        "AIN-S02": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P096": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 77,
+      "condition": "Conservar opciones duplicadas o ambiguas como entradas diferenciadas hasta verificar identidad interna; no fusionar por nombre.",
+      "owners": {
+        "AIN-S02": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P115": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 86,
+      "condition": "Comparar elevaciones mostrando diferencias mediante estados visuales según aplicabilidad; conservar proyección y datos originales.",
+      "owners": {
+        "AIN-22A": "Scope/Acceptance Tests existentes",
+        "AIN-09": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P117": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 95,
+      "condition": "Verificar composiciones independientes de vista técnica, thumbnail y tooltip; preservar formatos y contratos respectivos, sin derivar obligatoriamente una composición de otra.",
+      "owners": {
+        "AIN-22A": "Scope/Acceptance Tests existentes",
+        "AIN-22C": "Scope/Acceptance Tests existentes",
+        "AIN-23": "Scope/Acceptance Tests existentes",
+        "AIN-24": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P123": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 104,
+      "condition": "Distinguir paletas de materiales, funciones, representación técnica e interfaz; cambiar tema sin alterar significado de material o función.",
+      "owners": {
+        "AIN-S05": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P124": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 113,
+      "condition": "Usar referencias de materiales reales y superficies Vanilla para colores representativos; no exigir equivalencia fotométrica ni HEX definitivos.",
+      "owners": {
+        "AIN-S05": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P125": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 122,
+      "condition": "Aplicar variación cromática regional sin modificar geometría ni propiedades funcionales.",
+      "owners": {
+        "AIN-S05": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P126": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 131,
+      "condition": "Usar Material Symbols como preferencia para iconos generales, no como exclusividad.",
+      "owners": {
+        "AIN-S05": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P127": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 140,
+      "condition": "Admitir bibliotecas complementarias si aportan símbolos adecuados y cumplen licencia y procedencia P131.",
+      "owners": {
+        "AIN-S05": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P128": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 149,
+      "condition": "Cuando no exista símbolo adecuado para elemento especializado, utilizar símbolo propio de AIN.",
+      "owners": {
+        "AIN-S05": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P129": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 158,
+      "condition": "Distinguir iconos UI, símbolos técnicos, siluetas físicas y símbolos de presentación.",
+      "owners": {
+        "AIN-S05": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P130": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 167,
+      "condition": "Preferir SVG para recursos vectoriales y distribuirlos localmente; preservar PNG nativo de thumbnail y tooltip.",
+      "owners": {
+        "AIN-S05": "Scope/Acceptance Tests existentes",
+        "AIN-22C": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P135": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 176,
+      "condition": "Distinguir Network Candidate, Candidate Revision, Network Variant y Production Record, preservando relaciones y trazabilidad.",
+      "owners": {
+        "AIN-26A": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P136": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 185,
+      "condition": "Registrar Family, AI y Shader independientemente; no deducir automáticamente una propiedad de otra.",
+      "owners": {
+        "AIN-S01": "Scope/Acceptance Tests existentes",
+        "AIN-19D": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P146": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 194,
+      "condition": "Registrar marcas longitudinales integradas en _d sin exigir IMT; conservar IMT opcional.",
+      "owners": {
+        "AIN-19F": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P149": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 203,
+      "condition": "Mostrar indicadores de complejidad sin imponer límites universales bloqueantes carentes de evidencia.",
+      "owners": {
+        "AIN-19E": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P150": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 212,
+      "condition": "Distinguir estructuras físicas de soporte y referencias nativas Pillar/Middle Pillar; no asumir equivalencia automática.",
+      "owners": {
+        "AIN-12A": "Scope/Acceptance Tests existentes",
+        "AIN-12B": "Scope/Acceptance Tests existentes",
+        "AIN-12C": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P152": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 221,
+      "condition": "Distinguir Prop Resource, Prop Placement, Prop Condition y Prop Preset, sin confundir recursos, definiciones y colocaciones.",
+      "owners": {
+        "AIN-08C": "Scope/Acceptance Tests existentes",
+        "AIN-19F": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P153": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 230,
+      "condition": "Consultar condiciones de producción mediante el diccionario central Native Flags; no mantener definiciones paralelas contradictorias.",
+      "owners": {
+        "AIN-08C": "Scope/Acceptance Tests existentes",
+        "AIN-S02": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P154": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 239,
+      "condition": "Cambiar nombre de archivo sin implicar necesariamente cambio de identidad del recurso; conservar ID y referencias según versión.",
+      "owners": {
+        "AIN-19A": "Scope/Acceptance Tests existentes",
+        "AIN-19G": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P156": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 248,
+      "condition": "Distinguir biblioteca reutilizable y conjunto seleccionado para producción concreta; no confundir disponibilidad en biblioteca con inclusión en paquete.",
+      "owners": {
+        "AIN-19A": "Scope/Acceptance Tests existentes",
+        "AIN-19G": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P184": {
+      "stage": "S1.3",
+      "file": "especificacion/ux/RI11_S1_3_CRITERIOS.md",
+      "line": 257,
+      "condition": "Mantener catálogo común accesible para los cinco editores, conservando filtros y aplicabilidad por familia conforme a P078.",
+      "owners": {
+        "AIN-17": "Scope/Acceptance Tests existentes"
+      }
+    },
+    "P132": {
+      "stage": "S1.4",
+      "file": "especificacion/ux/RI11_S1_4_RESERVAS_TECNICAS.md",
+      "line": 5,
+      "condition": "Evaluar prototipos reales de interfaz y representación según contexto; comprobar pareja gráfica a tamaño nativo 109×100/492×147, semántica y casos densos según AT existentes. No fijar paleta definitiva sin evaluación. **Evidencia pendiente / fallo:** Prototipos identificados por revisión y contexto, resultados de legibilidad y conflictos documentados; no declarar validación visual sin evidencia.",
+      "owners": {
+        "AIN-S05": "Scope",
+        "AIN-23": "CV-11",
+        "AIN-24": "CV-12, AT-18/19."
+      }
+    },
+    "P147": {
+      "stage": "S1.4",
+      "file": "especificacion/ux/RI11_S1_4_RESERVAS_TECNICAS.md",
+      "line": 14,
+      "condition": "Asociar perfil al shader aplicable; separar comportamiento acreditado de desconocido. No extrapolar canales o valores entre shaders. **Evidencia pendiente / fallo:** Donante o ensayo contextual identificado, shader, Main/LOD cuando aplique, valores observados y resultado; sin evidencia mantener desconocido y no certificar perfil técnico.",
+      "owners": {
+        "AIN-19E": "CP-07, RC-072, RC-081",
+        "AIN-19D": "Scope proveedor."
+      }
+    },
+    "P151": {
+      "stage": "S1.4",
+      "file": "especificacion/ux/RI11_S1_4_RESERVAS_TECNICAS.md",
+      "line": 23,
+      "condition": "Distinguir Double Length nativo de soporte Double Decker básico opcional; no generar segunda red automática ni exigir mods. Mantener dimensiones pendientes hasta evidencia aplicable. **Evidencia pendiente / fallo:** Documentación/observación de donante y configuración, dimensiones aplicables y contraste AT-10; no presentar prueba de juego como ejecutada ni certificar configuración sin evidencia.",
+      "owners": {
+        "AIN-12C": "CP-09, US-043, AT-10."
+      }
+    },
+    "P164": {
+      "stage": "S1.4",
+      "file": "especificacion/ux/RI11_S1_4_RESERVAS_TECNICAS.md",
+      "line": 32,
+      "condition": "Registrar reglas por shader/canal/Vertex Paint solo con evidencia contextual; conservar desconocidos y diferir reglas no acreditadas. Corrección 05490: no exigir _c/_i ni diagnosticar su ausencia en meshes Networks; no extrapolar a Props/Buildings. **Evidencia pendiente / fallo:** Matriz contextual con fuente, aplicabilidad, resultado y desconocidos; verificar que reglas no acreditadas no se convierten en validaciones bloqueantes. Evidencia compartible con P147 sin fusionar obligaciones.",
+      "owners": {
+        "AIN-19D": "Scope existente",
+        "AIN-19E": "Scope existente"
+      }
+    }
+  },
+  "reservas": {
+    "Capacidad sin ID S01": {
+      "owner": "AIN-S01",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 19,
+      "condition": "P54–56/P136: conservar cuatro divisiones y cinco editores, contratos familia/AI antes de geometría auxiliar; mantener AI y shader independientes. Comprobar que seleccionar otra familia no reutiliza sus cálculos ni modifica recursos ajenos.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-001": {
+      "owner": "AIN-S02",
+      "cat": "Total",
+      "type": "P",
+      "line": 27,
+      "condition": "Consumidores y clave entidad+nombre son justamente las dos carencias; ambas condiciones incorporadas. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-025": {
+      "owner": "AIN-S02",
+      "cat": "Total",
+      "type": "P",
+      "line": 35,
+      "condition": "Literal inglés y separación de cuatro clases cubren la carencia. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-038": {
+      "owner": "AIN-S02",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 43,
+      "condition": "P85–96: conservar raw del donante, literal y procedencia; consultar flags y opciones duplicadas conservando ambas hasta acreditar identidad. No inferir distintos valores internos por duplicación del nombre.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-062": {
+      "owner": "AIN-S02",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 51,
+      "condition": "Donante/prefab, Map Theme identificado y superficie, configuración comparable con/sin tema, resultado observado; dependencia solo si acreditada, no equiparar disponibilidad con efecto.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-096": {
+      "owner": "AIN-S02",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 59,
+      "condition": "RAT-03: mostrar valor y unidades duales con factor y fuente acreditados; sin factor, conversión desconocida y raw intacto. No confundir incremento/precisión ni imponer redondeo.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-010": {
+      "owner": "AIN-S03",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 67,
+      "condition": "RAT-02: duplicación conserva original; edición múltiple afecta solo selección; reflexión e inversión son operaciones distintas. Comprobar original y elementos no seleccionados intactos; no imponer gesto o transacción interna.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-011": {
+      "owner": "AIN-S03",
+      "cat": "Total",
+      "type": "P",
+      "line": 75,
+      "condition": "Separación de historial confirmado y edición. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-045": {
+      "owner": "AIN-S03",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 83,
+      "condition": "RAT-03: prevalidar incompatibilidad de reordenamiento, informar efecto y ajuste antes de confirmar; sin autorización o al cancelar, conservar original. No imponer algoritmo.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-090": {
+      "owner": "AIN-S03",
+      "cat": "Total",
+      "type": "P",
+      "line": 91,
+      "condition": "Ambas operaciones y distinción mesh/orientación cubiertas conjuntamente. No exigir todas las operaciones en todas las familias.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-014": {
+      "owner": "AIN-S04",
+      "cat": "Total",
+      "type": "P",
+      "line": 99,
+      "condition": "Regla, gravedad, revisión y alcance más hipótesis no bloqueantes. R4.5-B: revisión/nivel universal por diagnóstico son detalles candidatos; no imponerlos. P160 rige verificación por revisión.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-041": {
+      "owner": "AIN-S04",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 107,
+      "condition": "Clasificar Vanilla/DLC/Mod independientemente de evidencia; registrar desconocido/no verificado, sin deducir dependencia obligatoria por mera presencia. P160 aplica a verificaciones de revisión concreta.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-046": {
+      "owner": "AIN-S04",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 115,
+      "condition": "RAT-03: antes de confirmar mostrar consecuencias conocidas (dimensiones, diagnósticos) y las desconocidas; cancelar sin mutación. Diff es candidato, no formato obligatorio.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-066": {
+      "owner": "AIN-S04",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 123,
+      "condition": "Par de superficies y combinación concreta, regla/fuente nativa, entorno y resultado compatible/incompatible; caso no probado permanece hipótesis, no lista universal.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-076": {
+      "owner": "AIN-S04",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 131,
+      "condition": "Mismas geometrías coincidentes, dos superficies con función y regla identificadas, evidencia del efecto funcional; coincidencia sola no prueba incompatibilidad ni autoriza autocorrección.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-104": {
+      "owner": "AIN-S04",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 139,
+      "condition": "RAT-03: indicar procedencia y distinguir detectado, obligatorio acreditado y desconocido; falta solo bloquea salida afectada si requisito acreditado. No deducir DLC/mod.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-004": {
+      "owner": "AIN-S05",
+      "cat": "Total",
+      "type": "P",
+      "line": 147,
+      "condition": "Ventana y paneles con contexto, ocultar/restaurar. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-005": {
+      "owner": "AIN-S05",
+      "cat": "Total",
+      "type": "P",
+      "line": 155,
+      "condition": "Aplicabilidad de capas y ausencia de contenido ficticio. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-008": {
+      "owner": "AIN-S05",
+      "cat": "Total",
+      "type": "P",
+      "line": 163,
+      "condition": "Desplazamiento, cuadrícula, escala y ausencia de mutación. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-009": {
+      "owner": "AIN-S05",
+      "cat": "Total",
+      "type": "P",
+      "line": 171,
+      "condition": "Exageración explícita y no modifica dimensiones. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-024": {
+      "owner": "AIN-S05",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 179,
+      "condition": "RAT-03: comprobar cambio DPI con controles/textos utilizables y señales no solo cromáticas; no fijar matriz DPI, umbral ni certificar accesibilidad integral.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-020": {
+      "owner": "AIN-S06",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 187,
+      "condition": "RAT-02: alternar claro/oscuro sin cambiar candidato; comprobar texto y advertencias distinguibles; no fijar HEX ni diseño de paleta.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-021": {
+      "owner": "AIN-S06",
+      "cat": "Total",
+      "type": "P",
+      "line": 195,
+      "condition": "Aislamiento por ámbito respecto al candidato/restauración. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-026": {
+      "owner": "AIN-S06",
+      "cat": "Total",
+      "type": "P",
+      "line": 203,
+      "condition": "R7-C1–C5 explícitos; ejecución de gate no acreditada. R7.1 vinculante solo C1–C5; gate no ejecutado. No promover otros detalles del caso.",
+      "state": "Remisión documental; prueba futura del criterio existente. R7.1 vinculante solo C1–C5; resto candidato."
+    },
+    "US-019": {
+      "owner": "AIN-05",
+      "cat": "Total",
+      "type": "P",
+      "line": 211,
+      "condition": "Conservar Free/Fixed diferenciados y ajustes autorizados; no cambia reglas históricas de zoning. Conservar restricciones históricas zoning y alcance Road.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "US-025": {
+      "owner": "AIN-05",
+      "cat": "Total",
+      "type": "P",
+      "line": 219,
+      "condition": "Las cuatro operaciones quedan diferenciadas; las condiciones históricas de asimetría siguen. No garantizar espejo nativo, barrera universal ni ancho automático.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-042": {
+      "owner": "AIN-05",
+      "cat": "Total",
+      "type": "P",
+      "line": 227,
+      "condition": "Consentimiento y orden de preferencia US-020 quedan explícitos, sin imponer orden entre preferidos. No imponer orden estricto entre elementos preferidos ni ajuste automático de carril.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-092": {
+      "owner": "AIN-05",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 235,
+      "condition": "RAT-03: cambiar incremento de edición configurable sin alterar dimensiones hasta edición efectiva; separar redondeo de visualización; no fijar incremento ni fórmula.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-028": {
+      "owner": "AIN-06",
+      "cat": "Total",
+      "type": "P",
+      "line": 243,
+      "condition": "Ejes sustituidos y altura física distinta de VerticalOffset. P122 prevalece; no migrar raw ni reinterpretar VerticalOffset.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "US-029": {
+      "owner": "AIN-06",
+      "cat": "Total",
+      "type": "P",
+      "line": 251,
+      "condition": "Ejes y plano vigente, sin migrar raw. P122 prevalece; no universalizar número de lanes.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "US-047": {
+      "owner": "AIN-08A",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 259,
+      "condition": "En inspector lane conservar campos y selectores documentados con literal, interpretación, traducción, evidencia contextual y desconocidos diferenciados; P088 cubre ausencia de tooltip. No inferir Mixed ni campos no acreditados.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-029": {
+      "owner": "AIN-08A",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 267,
+      "condition": "RAT-03: compositor admite composición compatible preservando elementos ajenos; distinguir geometrías física/funcional; no imponer drag/drop ni equiparar geometría y render.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-036": {
+      "owner": "AIN-08A",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 275,
+      "condition": "RAT-03/R4.5-C: etiquetar usuarios acreditados y distinguir permitido, prohibido y desconocido; evidencia contextual por combinación, no deducir acceso de geometría.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-055": {
+      "owner": "AIN-08A",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 283,
+      "condition": "Combinación de lane, sentido principal/excepción y usuarios, prefab/AI y observación de soporte nativo; distinguir permiso documentado de representación, no invertir mesh.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "US-074": {
+      "owner": "AIN-08B",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 291,
+      "condition": "Exportar PNG CS1 sin overlays ni efectos de zoom/exageración/precisión; conservar distintivos y exclusión de props ordinarios según CA. Comparar misma revisión con ajustes visuales distintos sin exigir píxel idéntico.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-063": {
+      "owner": "AIN-08C",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 299,
+      "condition": "P152/153 y P122: diferenciar recurso, colocación, condición, preset, marco y referencia. Conservar lane auxiliar sin sumar ancho y reglas históricas de giro/repetición/flags/paso útil; no inferir huella ni compatibilidad.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-031": {
+      "owner": "AIN-08C",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 307,
+      "condition": "P77/P152: consultar definición de preset, recurso, colocación, condición e instancia por separado, conservando procedencia; edición no fusiona entidades. No imponer cardinalidad ni almacenamiento.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-040": {
+      "owner": "AIN-08C",
+      "cat": "Total",
+      "type": "P",
+      "line": 315,
+      "condition": "Marco local/global, origen, unidades y offset literal. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-053": {
+      "owner": "AIN-08C",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 323,
+      "condition": "RAT-03/P87/P152: mostrar campos aplicables por categoría y contexto; correspondencia nativa exige fuente, desconocido explícito. No certificar propiedad por categoría.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-023": {
+      "owner": "AIN-08D",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 331,
+      "condition": "Inspector distingue valor introducido, derivado y donante con origen; preservar raw y desconocido por P89; no cerrar taxonomía ni transformar falta en cero.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-049": {
+      "owner": "AIN-08D",
+      "cat": "Total",
+      "type": "P",
+      "line": 339,
+      "condition": "Eje vigente, diferencia Surface Elevation/VerticalOffset y edición independiente explícitas. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-051": {
+      "owner": "AIN-08D",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 347,
+      "condition": "RAT-03: distinguir default acreditado contextual, personalizado y desconocido; conservar raw y fuente; no asignar predeterminado universal.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-054": {
+      "owner": "AIN-08D",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 355,
+      "condition": "RAT-03/R4.5-C y US-068: conversión visible bidireccional, 1.0 nominal = 50 km/h; conservar nombre/unidad; no deducir velocidad legal ni imponer precisión.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-061": {
+      "owner": "AIN-08D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 363,
+      "condition": "Propiedad de superficie, valor raw, AI/elevación, captura o fuente y efecto observado; acreditar campo separadamente del comportamiento; desconocido explícito.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-065": {
+      "owner": "AIN-08D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 371,
+      "condition": "Comparar dos perfiles de shader versionados manteniendo familia/AI y raw, registrar campos efectivamente disponibles y cambios observados; no inferir efecto de nombre.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-071": {
+      "owner": "AIN-08D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 379,
+      "condition": "Donante Wire, shader/versión, campos y valores raw, captura y observación contextual; campos no confirmados se muestran desconocidos.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-078": {
+      "owner": "AIN-08D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 387,
+      "condition": "Mapa de textura ausente frente a explícito, shader/perfil y evidencia de valor efectivo/default; no convertir unset en supuesto ni universalizar default.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-079": {
+      "owner": "AIN-08D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 395,
+      "condition": "Wire: mapa/canal R,G,B, shader y variación controlada por canal, evidencia de interpretación y efecto; no extrapolar a otro perfil ni combinación.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "US-033": {
+      "owner": "AIN-09",
+      "cat": "Total",
+      "type": "P",
+      "line": 403,
+      "condition": "Roles, excepciones y comparación sin edición explícitos en P075; P115 conserva obligación visual adicional. P115 complementa visualización; preservar excepciones y roles; no algoritmo obligatorio.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-032": {
+      "owner": "AIN-09",
+      "cat": "Total",
+      "type": "P",
+      "line": 411,
+      "condition": "Excepciones locales y reglas de proyección, sin trasladar a otra familia. Excepción aplicable, no override universal.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-056": {
+      "owner": "AIN-09",
+      "cat": "Total",
+      "type": "P",
+      "line": 419,
+      "condition": "C/PW/referencia local y comparación no mutante. No extender C/PW/W a auxiliares.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-084": {
+      "owner": "AIN-09",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 427,
+      "condition": "RAT-03: editar superficie local aplicable preservando otros niveles salvo proyección exigida; mostrar referencia/exceptuación por rol; no garantizar independencia universal.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-038": {
+      "owner": "AIN-10",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 435,
+      "condition": "Donante por elevación E/B o excepcional S/T, material, estructura y superficie de rodadura, fuente y resultado; madera candidata sin extrapolar autorización por aspecto.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "US-048": {
+      "owner": "AIN-10",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 443,
+      "condition": "Medium Road Tram: identificar prefab y lane, captura de Stop Offset/Center Platform y raw si disponible; cotejar 2/3 0/true y 10 0/false como antecedentes candidatos, no generalizar ni heredar paradas.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "US-040": {
+      "owner": "AIN-11",
+      "cat": "Total",
+      "type": "P",
+      "line": 451,
+      "condition": "YZ y orígenes explícitos; ejemplo 64×12 histórico no norma. 64×12 ejemplo, no regla universal de pendiente/longitud/gálibo.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "US-041": {
+      "owner": "AIN-12A",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 459,
+      "condition": "P150 incorporada: separar geometría de soporte físico y Pillar/Middle Pillar nativos; conservar configuraciones CA; bounds no certifican huella/colisión/gálibo.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-043": {
+      "owner": "AIN-12C",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 467,
+      "condition": "P151: donante/configuración de apoyo Double Decker, dimensiones y dependencia mod acreditadas, contraste AT-10; distinguir Double Length; sin crear segunda red automáticamente.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "US-045": {
+      "owner": "AIN-13",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 475,
+      "condition": "P139–141/P153: relacionar Segment/Node Definitions múltiples y condiciones Native Flags con familia/nivel y matriz de transición; comparar W/PW/continuidad/barrera/apoyo; C igual no demuestra conexión.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-051": {
+      "owner": "AIN-14",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 483,
+      "condition": "P101.15/16/18: preferir lane ciclista propio, riesgo de atasco mixto; conservar referencia literal a limitación del caso 15 sin inventar magnitud ni unidad; bus+bici condicionado.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-057": {
+      "owner": "AIN-14",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 491,
+      "condition": "P25/P101.05: Driving Side del mapa independiente de las cuatro operaciones P142; conservar espejo explícito; no afirmar inversión de props/marcas ni selección por tramo.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-055": {
+      "owner": "AIN-15",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 499,
+      "condition": "P101.02/31: separar política distrital, calle simple y variantes Bus Lanes/Tram Tracks; servicio/emergencia/transporte distintos; no generalizar acceso ni control granular vanilla.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-058": {
+      "owner": "AIN-15",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 507,
+      "condition": "P27/P101.23/32: edificio requerido para peaje funcional y parada taxi especializada; diseño/producción del Embedded Building independiente de asignación a red; DLC específico solo acreditado.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "P101.02": {
+      "owner": "AIN-15",
+      "cat": "Independiente",
+      "type": "D",
+      "line": 515,
+      "condition": "Regla condicionada Plazas & Promenades; evidencia futura identificar DLC, política de distrito/variante y observar permiso emergencia frente a coche general; sin prueba no certificar caso concreto.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "P101.16": {
+      "owner": "AIN-14",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 523,
+      "condition": "Conservar literalmente «considerar limitación de 15» y remitir a caso 15 coche+bici; riesgo atasco y preferencia lane propio; no convertir 15 en umbral ni inventar unidad.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "P101.17": {
+      "owner": "AIN-14",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 531,
+      "condition": "Schutzstreifen funcional excluido; motos consideradas vehículos. No atribuir prioridad a una marca ni deducir función nativa de representación.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "P101.18": {
+      "owner": "AIN-14",
+      "cat": "Independiente",
+      "type": "D",
+      "line": 539,
+      "condition": "Bus+bici condicionado; evidencia por prefab/lane, categoría de usuarios, entorno y comportamiento observado; condiciones exactas desconocidas, no prometer permiso.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "P101.23": {
+      "owner": "AIN-15",
+      "cat": "Independiente",
+      "type": "D",
+      "line": 547,
+      "condition": "Parada taxi especializada es edificio DLC, no carretera; evidencia de edificio identificado, DLC y asignación correspondiente antes de declarar dependencia; DLC exacto pendiente.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "P101.26": {
+      "owner": "AIN-15",
+      "cat": "Independiente",
+      "type": "D",
+      "line": 555,
+      "condition": "Acceso por puertas al lado de plataforma BRT; acreditar modelo concreto de vehículo, orientación y lado de puerta/acceso; no inferir compatibilidad de todos.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "P101.31": {
+      "owner": "AIN-15",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 563,
+      "condition": "Reglas fijas de distrito y variantes Bus Lanes/Tram Tracks; sin bus en calle peatonal simple; Workshop + TM:PE solo control granular según configuración, no vanilla; separar servicio/emergencia/transporte.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-060": {
+      "owner": "AIN-07A",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 571,
+      "condition": "P152/154/156: distinguir recurso/colocación/condición/preset, identidad y revisión, definición/instancia y anfitrión; no confundir disponibilidad de biblioteca con inclusión en paquete.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-035": {
+      "owner": "AIN-07A",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 579,
+      "condition": "P26: función y tipo nativo en clasificación dual, incluidos Props/Trees; comprobar ambos ejes y no forzar taxonomía exhaustiva ni deducir tipo del símbolo.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-062": {
+      "owner": "AIN-07B",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 587,
+      "condition": "P29–33/P39/P43–46/P50/P54: Quay independiente; perfil/función/equipamiento (industrial incluido), peatón/bici condicionado; HW Corner Radius, PW raw sin cálculo salvo evidencia, Bridge referencia no exclusiva. No universalizar restricción W o nivel.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "Capacidad sin ID 07E": {
+      "owner": "AIN-07E",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 595,
+      "condition": "Donante Fence identificado, AI y clase, dimensiones y unidades de fuente, propiedades/efectos observados; sin extrapolar Road/Quay/Flood Wall, desconocido no cero.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "US-010": {
+      "owner": "AIN-16",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 603,
+      "condition": "P43/P136: elegir donante por función, AI, nivel y magnitud con nombre exacto y evidencia; shader/familia independientes; None no acredita juego base ni shader determina donante.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-071": {
+      "owner": "AIN-16",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 611,
+      "condition": "Propiedad exacta, prefab, raw, captura UI y unidades en pares de datos comparables; raw/100 y raw×0.0016 hipótesis hasta cotejo; no aplicar conversiones no probadas.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "US-001": {
+      "owner": "AIN-17",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 619,
+      "condition": "P078/P184/P54–55: filtro específico por familia en catálogo único mantiene AS y revisión con dos membresías según CA; cuatro divisiones, cinco editores, no duplicar catálogo.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-004": {
+      "owner": "AIN-17",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 627,
+      "condition": "P23–24/P58: gramática WF-04; Asymmetric Road solo circulación desigual, otras asimetrías con descriptores; alias/colisión no fusionan AS.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-005": {
+      "owner": "AIN-17",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 635,
+      "condition": "P44/P58/WF-04: título en inglés y regiones ordenadas +; W físico condicional en título Road, obligatorio código/ficha/imágenes pertinentes; evitar renombre automático de publicación o extrapolación a auxiliares.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-006": {
+      "owner": "AIN-17",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 643,
+      "condition": "P25: Design Region, Signage Style, Marking Style, Driving Side y Measurement System independientes; cambiar uno no implica los demás; PE+US y EU según CA, SHARED ambiguo no permitido.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "AT-12": {
+      "owner": "AIN-17",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 651,
+      "condition": "Conservar AT original AS inmutable, alias/colisión, PE+US y publicación; P23–25: contrastar circulación desigual frente a otras asimetrías y cinco dimensiones independientes sin sustituir AT.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-047": {
+      "owner": "AIN-17",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 659,
+      "condition": "RAT-03: derivación explícita de etiqueta conforme WF-04 sin mutar AS ni publicación; conservar alias; no fijar algoritmo o momento de actualización.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-048": {
+      "owner": "AIN-17",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 667,
+      "condition": "RAT-03/P72: mover elemento sin modificar nombre ni dirección semántica; reflexión e inversión no son movimiento; permitir edición explícita independiente.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-002": {
+      "owner": "AIN-18",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 675,
+      "condition": "P54–56: conservar cuatro divisiones, 36 filas WF-10 y contrato familia/AI previo a implementación; BuildingInfo no forzado a PropInfo; no exigir módulos Road a auxiliares.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-013": {
+      "owner": "AIN-18",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 683,
+      "condition": "P31/P40/P55: mantener jerarquía nativa clase/AI/UI; separar perfil, función y equipamiento Quay, perfil, función y acabado Canal; Avenue no implica arterial, gravel no es lane.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-080": {
+      "owner": "AIN-19A",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 691,
+      "condition": "P26–27: clasificación de recurso por tipo nativo y función, incluidos Props/Trees; Embedded Building se diseña/produce independientemente de asignación a Network; no inferir formato.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-103": {
+      "owner": "AIN-19A",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 699,
+      "condition": "P135/P148/P157: inventario esperado por elevación/variante existente con Main/LOD relacionados, fuente y disponibilidad; desconocido no equivale a faltante obligatorio; no crear elevaciones ni exigir LOD universal.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "CP-04": {
+      "owner": "AIN-19B",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 707,
+      "condition": "P139–142/P153: registrar condiciones nativas por Segment/Node Definition con diccionario Native Flags; multiplicidad permitida no cardinalidad obligatoria; 19B propietario, 19C colaborador; no inferir compatibilidad.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-063": {
+      "owner": "AIN-19D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 715,
+      "condition": "Combinación nivel/modelo/textura, shader/perfil concreto y evidencia reproducible de compatibilidad; identificar casos sin evidencia y no extrapolar.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-068": {
+      "owner": "AIN-19D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 723,
+      "condition": "Regla de validación por shader/canal y recurso, fuente y prueba contextual positiva/negativa; distinguir compatible, incompatible acreditado y desconocido, no bloquear hipótesis.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-074": {
+      "owner": "AIN-19D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 731,
+      "condition": "Tipo Networks frente a Props/Buildings, shader y mapa/canal con obligación acreditada; ausencia _c/_i Networks sin diagnóstico; no inferir obligatoriedad en otros tipos.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-075": {
+      "owner": "AIN-19D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 739,
+      "condition": "Mapa ausente, valor explícito y supuesto default por shader, raw y efecto observado; mantener estados distintos y default únicamente acreditado.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-086": {
+      "owner": "AIN-19D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 747,
+      "condition": "Textura identificada, resolución medida y shader/perfil; fuente o ensayo de límite aplicable antes de aplicar máximo; medir no demuestra umbral.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "CP-06": {
+      "owner": "AIN-19D",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 755,
+      "condition": "P144/P157/05490: mapas por tipo y procedencia, estado y canales por shader acreditado; _c/_i ausentes en Networks sin diagnóstico, no extrapolar Props/Buildings ni exigir editor UV. Inventario técnico pendiente de evidencia.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-081": {
+      "owner": "AIN-19E",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 763,
+      "condition": "P147: shader/version, Main/LOD aplicable, datos Vertex Paint y prueba/contexto de canal; validar reglas acreditadas, no convertir desconocidos en error.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-085": {
+      "owner": "AIN-19E",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 771,
+      "condition": "P147: interpretación por canal RGBA y perfil, variaciones documentadas y efecto; no inferir semántica universal ni intercambiar canales.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-087": {
+      "owner": "AIN-19E",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 779,
+      "condition": "P149 incorporada: informar complejidad como estimación; origen/método/unidad cuando existan, no hacer obligatoria fórmula, presupuesto o límite universal.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-066": {
+      "owner": "AIN-19F",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 787,
+      "condition": "P146/P147/P148/P164: longitudinales en _d, IMT no dependencia, Main/LOD y material/UV/tiling/máscaras/flags según perfil; Vertex Paint contextual, registrar UV sin editar; reglas no acreditadas diferidas.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-039": {
+      "owner": "AIN-19F",
+      "cat": "Total",
+      "type": "P",
+      "line": 795,
+      "condition": "Marco y origen relativos/absolutos explícitos, sin reinterpretar raw. No inventar API o transformación nativa.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-088": {
+      "owner": "AIN-19G",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 803,
+      "condition": "Inventario por variante y salida/revisión, fuente que acredita obligatorio/opcional/autogenerado, presencia real y resultado; desconocido no prueba obligación ni autogeneración.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "CP-11": {
+      "owner": "AIN-19G",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 811,
+      "condition": "P157/P159/05490: comprobar integridad y disponibilidad de archivos obligatorios acreditados antes de paquete completo; distinguir borrador, ausencia y desconocido; no diagnosticar _c/_i Networks ni imponer hash como algoritmo.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-067": {
+      "owner": "AIN-21A",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 819,
+      "condition": "Ficha 21A por tipo/revisión con medidas, AI/donante, lanes, props, estructuras y evidencia aplicables; distinguir panel manual 21B P158; desconocidos explícitos, no importación automática ni certificación.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-015": {
+      "owner": "AIN-03",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 827,
+      "condition": "P54: aclaración externa W/HW/PW/C solo Roads correspondiente; AIN-03 inalterado, v1.100 Windows 30/30 y control manual pendientes; no añadir CA ni extender fórmulas.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Aclaración externa; AIN-03 protegido."
+    },
+    "RC-006": {
+      "owner": "AIN-22A",
+      "cat": "Total",
+      "type": "P",
+      "line": 835,
+      "condition": "Origen, marco, cuatro niveles y precisión incorporados; referencia de producción P137. D1–D4 y ejes según pertinencia; no imponer exportación universal.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-059": {
+      "owner": "AIN-22A",
+      "cat": "Total",
+      "type": "P",
+      "line": 843,
+      "condition": "Tipos y capas según aplicabilidad en lugar de alternar apariencia. Conservar condiciones originales y límites del contraste R4.5.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "RC-073": {
+      "owner": "AIN-22A",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 851,
+      "condition": "Alpha en dos perfiles concretos, mapa y contexto, interpretación/efecto documentados o desconocidos; no interpretar universalmente por disponibilidad de capa.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "RC-083": {
+      "owner": "AIN-22A",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 859,
+      "condition": "Perfil/canal Alpha, recurso y evidencia de significado; representación gráfica comparada con fuente acreditada, sin simular efectos desconocidos.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "CV-14": {
+      "owner": "AIN-22B",
+      "cat": "Total",
+      "type": "P",
+      "line": 867,
+      "condition": "Cinco familias identificadas con casos y contratantes; evidencia nativa sigue exigida. No extrapolar fórmulas Roads; evidencia nativa sigue pendiente.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "US-083": {
+      "owner": "AIN-22C",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 875,
+      "condition": "P117/P122/P137: frontal XZ y planta XY PNG/SVG independientes del zoom/DPI, composición técnica independiente de thumbnail/tooltip; snapshot mínimo 1×1 distinto de preview Workshop; perfil YZ solo pertinente.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-077": {
+      "owner": "AIN-23",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 883,
+      "condition": "P25/P58/P112/P125: imágenes con W físico aplicable, región/edición, N/S/W solo ratificada y aplicable, función/cantidad/dirección/asimetría/distintivos; sin velocidad/nivel; variar región y estilo cromático independientemente.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-097": {
+      "owner": "AIN-23",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 891,
+      "condition": "P123–132/RAT-03: paletas material/función/técnica/interfaz, variación regional y referencia de materiales con licencia/procedencia/versión; no cambiar geometría, función o título al variar color; HEX definitivos y prototipo pendientes.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "CV-11": {
+      "owner": "AIN-23",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 899,
+      "condition": "P132: thumbnail real 109×100 a tamaño nativo de revisión identificada; inspeccionar reconocimiento de elementos/distintivos y registrar conflictos, sin umbral nuevo.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "AT-18": {
+      "owner": "AIN-24",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 907,
+      "condition": "P116–119/P132: misma revisión con zoom/selección distintos, semántica igual; 109×100 transparente y 492×147 sin overlay/velocidad/nivel; snapshot 1×1 válido, composiciones independientes. Prototipo real y legibilidad no ejecutados.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "AT-19": {
+      "owner": "AIN-24",
+      "cat": "Total",
+      "type": "P",
+      "line": 915,
+      "condition": "Simetría física/funcional, límites y capas distinguibles; conservar test original. Conservar parejas originales y prueba real pendiente.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "CV-12": {
+      "owner": "AIN-24",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 923,
+      "condition": "P132: tooltip real 492×147 a tamaño nativo de revisión identificada, casos densos; registrar atributos legibles y fallos, sin densidad máxima inventada.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "US-079": {
+      "owner": "AIN-25A",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 931,
+      "condition": "P39/P45/46/P54/P118/P163: plantilla Quay independiente (axonometría, lateral/longitudinal y perfil pertinente), equipamiento acreditado; HW Corner Radius, PW raw sin cálculo; sin carriles ni cotas ficticias; agua/terreno no acreditados por aspecto.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "Capacidad sin ID 25B": {
+      "owner": "AIN-25B",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 939,
+      "condition": "P34–37/P45/P50/P118: donante Flood Wall, Land/Water Side, perfil propio y pareja gráfica nativa; fuente de representación/colisión/bloqueo agua separada, no inferir efecto por dibujo.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "Capacidad sin ID 25C": {
+      "owner": "AIN-25C",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 947,
+      "condition": "P39–52/P118: donante Canal (Medium Canal si pertinente), perfil y extensión longitudinal, pareja nativa; fuente de agua/depresión/bloqueo y Ferry, sin inventar envolventes o permisos.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "Capacidad sin ID 25D": {
+      "owner": "AIN-25D",
+      "cat": "Técnica",
+      "type": "D",
+      "line": 955,
+      "condition": "P54–56/P118: referencia Fence acreditada, dimensiones/material y apariencia, pareja nativa; si falta fuente mostrar pendiente, no fabricar datos.",
+      "state": "Evidencia técnica delimitada, pendiente de ejecución; preservar desconocidos. Conservar obligación aplicable; no afirmar comportamiento sin evidencia."
+    },
+    "AT-20": {
+      "owner": "AIN-25E",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 963,
+      "condition": "Conservar AT original auxiliar, señal/decal y brazo largo; plantilla aplicable, fuente conocida/pendiente y encuadre sin recorte/deformación/origen alterado; no inventar W vial ni convertir integración en certificación de familias.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-097": {
+      "owner": "AIN-26A",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 971,
+      "condition": "P119/P135/P160–161: registrar revisión y dependencias conservando publicación anterior; 26A registra, 26B evalúa obsolescencia selectiva, 26C regenera; nueva revisión no hereda certificación ni invalida recursos ajenos.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "RC-095": {
+      "owner": "AIN-26A",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 979,
+      "condition": "R6: dueño único 26A contrato común de preview simultánea, fuentes/revisiones; S05 presentación, 25E integración Props/Decals, 23/auxiliares proveedores; no nuevas aristas ni regeneración automática al abrir.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. R6 dueño 26A; resto candidato."
+    },
+    "US-082": {
+      "owner": "AIN-26C",
+      "cat": "Independiente",
+      "type": "P",
+      "line": 987,
+      "condition": "P119/P161: regeneración individual/lote de dependientes exclusivamente; preservar referencias no afectadas y override excepcional versionado/trazable; preview no es regeneración y no imponer algoritmo.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-085": {
+      "owner": "AIN-27",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 995,
+      "condition": "P135/P154–156: JSON intercambio/respaldo con versiones esquema/catálogo/entidad separadas y referencias a versiones concretas (P155); preservar faltantes/raw, biblioteca no paquete; no fijar serializador ni restauración automática.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "US-090": {
+      "owner": "AIN-30A",
+      "cat": "Total",
+      "type": "P",
+      "line": 1003,
+      "condition": "Bloqueo concreto, no hipótesis, señales no cromáticas y dimensiones independientes. No bloquear guardado/exportación de borrador identificado por hipótesis.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "US-093": {
+      "owner": "AIN-30A",
+      "cat": "Total",
+      "type": "P",
+      "line": 1011,
+      "condition": "Seis estados preservados y tres dimensiones separadas. Seis estados originales; no crear nuevos ni promover automáticamente.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "US-092": {
+      "owner": "AIN-30C",
+      "cat": "Total",
+      "type": "P",
+      "line": 1019,
+      "condition": "Preparación, recurso y verificación independientes; P160 conserva revisión concreta. P160 conserva revisión concreta; no transferir verificación.",
+      "state": "Remisión documental; prueba futura del criterio existente. Obligación original vigente; caso no autónomo."
+    },
+    "US-096": {
+      "owner": "AIN-31",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 1027,
+      "condition": "P154–157: exportar asset/selección/colección con manifiesto ID/revisión, fecha, plantilla, salida/estado, advertencias y archivos relativos; integridad/disponibilidad y biblioteca separada; no CRP ni hash obligatorio.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "AT-17": {
+      "owner": "AIN-31",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 1035,
+      "condition": "Conservar lote de dos revisiones con manifiesto coherente, archivos relativos, formatos reales PNG/SVG técnico y XLSX/CSV/JSON, diagnóstico por revisión; no CRP ni exigir todos los formatos en cada exportación ordinaria.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    },
+    "AT-24": {
+      "owner": "AIN-32",
+      "cat": "Parcial",
+      "type": "P",
+      "line": 1043,
+      "condition": "Conservar flujo GUI Windows local catálogo→exportación y reapertura sin servidor; edición numérica, frontal/planta sincronizadas, flechas/modos/inspector, diff PW/Excel y selección/lote; P54/P163/P184 cinco editores y catálogo común; gates globales intactos, no certificar sin prueba.",
+      "state": "Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo."
+    }
+  },
+  "sustituciones": {
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-06.md": [
+      "S16-01"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08C.md": [
+      "S16-01"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08D.md": [
+      "S16-01"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-11.md": [
+      "S16-01"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21A.md": [
+      "S16-01"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22A.md": [
+      "S16-01"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22C.md": [
+      "S16-01"
+    ],
+    "especificacion/AIN_SPEC_v1.1.md": [
+      "S16-01",
+      "S16-02",
+      "S16-03",
+      "S16-04",
+      "S16-05",
+      "S16-06",
+      "S16-07",
+      "S16-08"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07A.md": [
+      "S16-02"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07B.md": [
+      "S16-02",
+      "S16-03",
+      "S16-04"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07C.md": [
+      "S16-02",
+      "S16-03",
+      "S16-04"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07D.md": [
+      "S16-02",
+      "S16-03",
+      "S16-04"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22B.md": [
+      "S16-02",
+      "S16-03"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25A.md": [
+      "S16-02"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25B.md": [
+      "S16-02"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25C.md": [
+      "S16-02"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md": [
+      "S16-02",
+      "S16-03",
+      "S16-04"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-03.md": [
+      "S16-03"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07E.md": [
+      "S16-03",
+      "S16-04"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-09.md": [
+      "S16-03"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21B.md": [
+      "S16-03"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": [
+      "S16-04",
+      "S16-07"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-18.md": [
+      "S16-04",
+      "S16-06"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S02.md": [
+      "S16-04"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S05.md": [
+      "S16-04"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19D.md": [
+      "S16-05"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19F.md": [
+      "S16-05"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19G.md": [
+      "S16-05"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-14.md": [
+      "S16-06"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-10.md": [
+      "S16-08"
+    ],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-01.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-02.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-04.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-05.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-13.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-15.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-16.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-17.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-20.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-23.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-24.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-26.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-27.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-28.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-29.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-30.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-31.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-32.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S03.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S04.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S06.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08A.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08B.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12A.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12B.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12C.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19A.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19B.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19C.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19E.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25D.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25E.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-26A.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-26B.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-26C.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-30A.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-30B.md": [],
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-30C.md": []
+  },
+  "tickets_afectados": [
+    "AIN-03",
+    "AIN-05",
+    "AIN-06",
+    "AIN-07A",
+    "AIN-07B",
+    "AIN-07C",
+    "AIN-07D",
+    "AIN-07E",
+    "AIN-08A",
+    "AIN-08B",
+    "AIN-08C",
+    "AIN-08D",
+    "AIN-09",
+    "AIN-10",
+    "AIN-11",
+    "AIN-12A",
+    "AIN-12B",
+    "AIN-12C",
+    "AIN-13",
+    "AIN-14",
+    "AIN-15",
+    "AIN-16",
+    "AIN-17",
+    "AIN-18",
+    "AIN-19A",
+    "AIN-19B",
+    "AIN-19C",
+    "AIN-19D",
+    "AIN-19E",
+    "AIN-19F",
+    "AIN-19G",
+    "AIN-21A",
+    "AIN-21B",
+    "AIN-22A",
+    "AIN-22B",
+    "AIN-22C",
+    "AIN-23",
+    "AIN-24",
+    "AIN-25A",
+    "AIN-25B",
+    "AIN-25C",
+    "AIN-25D",
+    "AIN-25E",
+    "AIN-26A",
+    "AIN-26C",
+    "AIN-27",
+    "AIN-30A",
+    "AIN-30B",
+    "AIN-30C",
+    "AIN-31",
+    "AIN-32",
+    "AIN-S01",
+    "AIN-S02",
+    "AIN-S03",
+    "AIN-S04",
+    "AIN-S05",
+    "AIN-S06"
+  ],
+  "tickets_modificados": [
+    "AIN-05",
+    "AIN-06",
+    "AIN-07A",
+    "AIN-07B",
+    "AIN-07C",
+    "AIN-07D",
+    "AIN-07E",
+    "AIN-08A",
+    "AIN-08B",
+    "AIN-08C",
+    "AIN-08D",
+    "AIN-09",
+    "AIN-10",
+    "AIN-11",
+    "AIN-12A",
+    "AIN-12B",
+    "AIN-12C",
+    "AIN-13",
+    "AIN-14",
+    "AIN-15",
+    "AIN-16",
+    "AIN-17",
+    "AIN-18",
+    "AIN-19A",
+    "AIN-19B",
+    "AIN-19C",
+    "AIN-19D",
+    "AIN-19E",
+    "AIN-19F",
+    "AIN-19G",
+    "AIN-21A",
+    "AIN-21B",
+    "AIN-22A",
+    "AIN-22B",
+    "AIN-22C",
+    "AIN-23",
+    "AIN-24",
+    "AIN-25A",
+    "AIN-25B",
+    "AIN-25C",
+    "AIN-25D",
+    "AIN-25E",
+    "AIN-26A",
+    "AIN-26C",
+    "AIN-27",
+    "AIN-30A",
+    "AIN-30B",
+    "AIN-30C",
+    "AIN-31",
+    "AIN-32",
+    "AIN-S01",
+    "AIN-S02",
+    "AIN-S03",
+    "AIN-S04",
+    "AIN-S05",
+    "AIN-S06"
+  ]
+}

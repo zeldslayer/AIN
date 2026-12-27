@@ -1,0 +1,108 @@
+{
+  "base_sha256": "45f4b4dd0efba2cf9386eb1a6af7ca5292cb19c9a78163b2a5d91266b1d40c49",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente R2; conservar texto histórico."
+    },
+    "codigo/ain/ground_gui.py": {
+      "accion": "modificado",
+      "justificacion": "Propagar mínimos de layout y alinear extremos dibujados con píxel clicable."
+    },
+    "codigo/ain/ground_view.py": {
+      "accion": "modificado",
+      "justificacion": "Selección cíclica de todas las superficies de borde redondeado."
+    },
+    "codigo/evidencia/F01_R2_GREEN.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diagnóstico, resultado reproducible o prueba ejecutada de R2."
+    },
+    "codigo/evidencia/F01_R2_RED.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diagnóstico, resultado reproducible o prueba ejecutada de R2."
+    },
+    "codigo/evidencia/F02_GREEN.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diagnóstico, resultado reproducible o prueba ejecutada de R2."
+    },
+    "codigo/evidencia/F02_RED.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diagnóstico, resultado reproducible o prueba ejecutada de R2."
+    },
+    "codigo/evidencia/PQA_REV10_R2_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diagnóstico, resultado reproducible o prueba ejecutada de R2."
+    },
+    "codigo/evidencia/REV10_R2_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diagnóstico, resultado reproducible o prueba ejecutada de R2."
+    },
+    "codigo/evidencia/archivo_v11011/ground_gui.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Archivar byte a byte código previo autorizado para modificación."
+    },
+    "codigo/evidencia/archivo_v11011/ground_view.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Archivar byte a byte código previo autorizado para modificación."
+    },
+    "codigo/evidencia/v1.101.2-REV10-R2.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diagnóstico, resultado reproducible o prueba ejecutada de R2."
+    },
+    "codigo/tests/test_rev10_r2.py": {
+      "accion": "nuevo",
+      "justificacion": "Dos nuevas regresiones RED/GREEN en frontera pública Qt; no se altera ninguna anterior."
+    },
+    "continuidad/cierres/REV-10-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia literal y C01 acumulativo; sin modificar fuentes anteriores."
+    },
+    "continuidad/fuentes/AIN03_REV10_R2_ALCANCE.md": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia literal y C01 acumulativo; sin modificar fuentes anteriores."
+    },
+    "continuidad/fuentes/AIN03_REV10_R2_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia literal y C01 acumulativo; sin modificar fuentes anteriores."
+    },
+    "continuidad/fuentes/AIN03_V11011_MANUAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia literal y C01 acumulativo; sin modificar fuentes anteriores."
+    },
+    "continuidad/fuentes/AIN03_V11011_WINDOWS.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia literal y C01 acumulativo; sin modificar fuentes anteriores."
+    },
+    "continuidad/planes/REV-10-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia literal y C01 acumulativo; sin modificar fuentes anteriores."
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV10_R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario de diff y revisión de ambos ejes."
+    },
+    "herramientas_documentales/perfil_ain03_v11012.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil/validador adicional estricto: preservar referencias y suite previa; elevar cardinalidad."
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_v11012.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil/validador adicional estricto: preservar referencias y suite previa; elevar cardinalidad."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Pasada 1: diff íntegro frente a ZIP sellado, modificación mínima en dos fronteras Qt; sin nueva dependencia ni supresión de advertencias. Suite previa intacta byte a byte, nuevas pruebas públicas diferenciadas; perfil antiguo no mutado; mínimos elevados a 45/35 y exclusión de skips producto. C01 y archivos previos conservados; sin archivos inesperados. Revisión propia separada, no externa.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Pasada 2: contrastado alcance literal con F01-R2/F02, red/green y fuentes manuales 8+3; F03 revisado sin afirmar causa nativa. Solo REV-10-R2; no aceptación Windows, no cierre AIN-03, no REV-11/12 ni AIN-04. Limitaciones: pendiente ejecución Windows y confirmación visual, advertencias nativas pendientes; no bloquean entregar candidato, sí su aceptación.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "REV-11",
+    "REV-12",
+    "AIN-04"
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "lote": "REV-12-VM-V11033",
+  "espacio": "AIN/AIN-03/REV-12/VM-V11033",
+  "origen": "Registro retrospectivo de IDs reportados por el propietario. Enunciados previos de esta serie no disponibles; no se inventan. La fuente es el reporte literal, no una propuesta presellada.",
+  "ids_esperados": [
+    "VM12-01",
+    "VM12-02",
+    "VM12-03",
+    "VM12-04",
+    "VM12-05",
+    "VM12-06",
+    "VM12-07",
+    "VM12-08",
+    "VM12-09",
+    "VM12-10",
+    "VM12-11",
+    "VM12-12",
+    "VM12-13",
+    "VM12-14",
+    "VM12-15",
+    "VM12-16",
+    "VM12-17",
+    "VM12-18",
+    "VM12-19",
+    "VM12-20"
+  ],
+  "decisiones": [
+    {
+      "id": "VM12-01",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "VM12-01"
+    },
+    {
+      "id": "VM12-02",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "VM12-02"
+    },
+    {
+      "id": "VM12-03",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "VM12-03"
+    },
+    {
+      "id": "VM12-04",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "VM12-04"
+    },
+    {
+      "id": "VM12-05",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "VM12-05"
+    },
+    {
+      "id": "VM12-06",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "VM12-06"
+    },
+    {
+      "id": "VM12-07",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 8,
+        "hasta": 8
+      },
+      "ancla": "VM12-07"
+    },
+    {
+      "id": "VM12-08",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 9,
+        "hasta": 9
+      },
+      "ancla": "VM12-08"
+    },
+    {
+      "id": "VM12-09",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 10,
+        "hasta": 10
+      },
+      "ancla": "VM12-09"
+    },
+    {
+      "id": "VM12-10",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 11,
+        "hasta": 11
+      },
+      "ancla": "VM12-10"
+    },
+    {
+      "id": "VM12-11",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 12,
+        "hasta": 12
+      },
+      "ancla": "VM12-11"
+    },
+    {
+      "id": "VM12-12",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 13,
+        "hasta": 13
+      },
+      "ancla": "VM12-12"
+    },
+    {
+      "id": "VM12-13",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 14,
+        "hasta": 14
+      },
+      "ancla": "VM12-13"
+    },
+    {
+      "id": "VM12-14",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 15,
+        "hasta": 15
+      },
+      "ancla": "VM12-14"
+    },
+    {
+      "id": "VM12-15",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 16,
+        "hasta": 16
+      },
+      "ancla": "VM12-15"
+    },
+    {
+      "id": "VM12-16",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 17,
+        "hasta": 17
+      },
+      "ancla": "VM12-16"
+    },
+    {
+      "id": "VM12-17",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 18,
+        "hasta": 18
+      },
+      "ancla": "VM12-17"
+    },
+    {
+      "id": "VM12-18",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 19,
+        "hasta": 19
+      },
+      "ancla": "VM12-18"
+    },
+    {
+      "id": "VM12-19",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 20,
+        "hasta": 20
+      },
+      "ancla": "VM12-19"
+    },
+    {
+      "id": "VM12-20",
+      "referencia": "Reporte manual v1.103.3, sin equivalencia acreditada con los 14 IDs anteriores",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 21,
+        "hasta": 21
+      },
+      "ancla": "VM12-20"
+    }
+  ]
+}

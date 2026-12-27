@@ -1,0 +1,73 @@
+{
+  "base_sha256": "2dc3bce1c8cc72a150eae048154232242a2f456fce9de3de1f0888bcab7ba268",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "continuidad/cierres/RI11-G4-01-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "continuidad/cierres/RI11-G4-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "continuidad/fuentes/RI11_G4_01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "continuidad/fuentes/RI11_G4_01_R2_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "continuidad/fuentes/RI11_G4_01_R2_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "continuidad/fuentes/RI11_G4_01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "continuidad/planes/RI11-G4-01-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "continuidad/planes/RI11-G4-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "especificacion/ux/RI11_G4_01_RESOLUCION.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "especificacion/ux/RI11_G4_01_VIGENTE.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G4_01_COTEJO.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G4_01_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro G4 ratificado, fuente literal y continuidad documental; conserva historia y aceptación pendiente."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_G4_01_RATIFICADA.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro del diff exacto y revisión de dos ejes."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Comparación de identidad y contenido de 129 filas; solo dos modificadas; única modificación de archivo previo es apuntador; fuentes y cierres C01 nuevos, retrospectivos y anclados; evidencia de entrada preservada.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "A01–A10 y B01–B12 con sustitución B02-R2, cotejadas con respuestas y aprobación final; no se exige dependencia externa obligatoria ni se automatiza segunda red; obligaciones de AIN-10/AIN-12C preservadas. No pruebas funcionales.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "limitacion": "C01 no presellado: recuperación retrospectiva sin declarar cumplimiento previo; aplicar presellado antes de G5.",
+  "fase_no_iniciada": "G5, RI-13 e implementación; RI-11 abierto"
+}

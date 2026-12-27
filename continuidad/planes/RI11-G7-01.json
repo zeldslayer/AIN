@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "RI11-G7-01",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "recuperación retrospectiva literal, no presellada",
+  "ids_esperados": [
+    "RI11-G7-01"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-G7-01",
+      "referencia": "US-071 / AIN-16",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G7_01_PROPUESTA.md",
+        "sha256": "9a390b4fe37141c4e31408e241794ff39f4925a1096be96d13971626b24211ae",
+        "desde": 1,
+        "hasta": 7
+      },
+      "ancla": "RI11-G7-01"
+    }
+  ]
+}

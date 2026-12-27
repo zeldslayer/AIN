@@ -1,0 +1,134 @@
+{
+  "grupo": "G3",
+  "revisadas": 14,
+  "D_mantenidas": 14,
+  "D_levantadas": 0,
+  "casos": {
+    "RC-065": {
+      "owner": "AIN-08D",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Comparar dos perfiles de shader versionados manteniendo familia/AI y raw, registrar campos efectivamente disponibles y cambios observados; no inferir efecto de nombre.",
+      "evidencia": "addons, segmentos 519–521 y 528–531; nodos 628,632,653,665,677,690: varios shaders por prefab y diferencias Main/LOD.",
+      "limite": "Perfiles Road y RoadBridge de familia Tram identificados, pero no propiedades/efectos comparados ni build de extracción.",
+      "evidencia_faltante": "Exportar dos perfiles versionados con campos raw y comparación de efecto, controlar AI/level y Main/LOD."
+    },
+    "RC-071": {
+      "owner": "AIN-08D",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Donante Wire, shader/versión, campos y valores raw, captura y observación contextual; campos no confirmados se muestran desconocidos.",
+      "evidencia": "addons, segmento 520 y 531, nodos 553–554 y 569–570: TramWire, Custom/Net/Electricity. Referencia de tercero AssetModelUtil 20–31 coincide en nombre.",
+      "limite": "Donantes concretos identificados; no captura, versión de origen ni propiedades de material/efectos.",
+      "evidencia_faltante": "Registrar build, prefab, índice, material, valores efectivos, captura contextual y fuente de cada campo."
+    },
+    "RC-078": {
+      "owner": "AIN-08D",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Mapa de textura ausente frente a explícito, shader/perfil y evidencia de valor efectivo/default; no convertir unset en supuesto ni universalizar default.",
+      "evidencia": "AssetTextureUtil 25–62 y 84–94 distingue archivo existente/ausente y genera recursos; addons no exporta mapas.",
+      "limite": "Comportamiento del cargador de tercero únicamente; no defecto/default efectivo del shader nativo.",
+      "evidencia_faltante": "Cotejar material nativo con mapa ausente frente a explícito, valor efectivo y resultado en mismo perfil."
+    },
+    "RC-079": {
+      "owner": "AIN-08D",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Wire: mapa/canal R,G,B, shader y variación controlada por canal, evidencia de interpretación y efecto; no extrapolar a otro perfil ni combinación.",
+      "evidencia": "Donante Wire segmento 520 y nodos 553–554 identificado; no hay R/G/B de mapa en TSV.",
+      "limite": "No acreditado el significado de ningún canal RGB de Wire.",
+      "evidencia_faltante": "Comparar R, G y B individualmente en mismo recurso/perfil con registro raw y observación; no extrapolar."
+    },
+    "RC-063": {
+      "owner": "AIN-19D",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Combinación nivel/modelo/textura, shader/perfil concreto y evidencia reproducible de compatibilidad; identificar casos sin evidencia y no extrapolar.",
+      "evidencia": "Segmentos 519–521 y 528–531 identifican mesh y shader en Ground/Bridge; datos Main/LOD separados.",
+      "limite": "Asociación observada no equivale a compatibilidad de combinación con texturas ni prueba positiva.",
+      "evidencia_faltante": "Inventariar mapas y formatos asociados a cada mesh/level y aportar evidencia contextual de compatibilidad."
+    },
+    "RC-068": {
+      "owner": "AIN-19D",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Regla de validación por shader/canal y recurso, fuente y prueba contextual positiva/negativa; distinguir compatible, incompatible acreditado y desconocido, no bloquear hipótesis.",
+      "evidencia": "Diferencias Main/LOD (4 segmentos, 12 nodos); P164 conserva desconocidos; no hay resultados positivo/negativo en fuentes.",
+      "limite": "Suficiencia de una regla de validación por shader/canal no acreditada.",
+      "evidencia_faltante": "Para cada regla, fuente explícita y casos positivo y negativo; no bloquear hipótesis ni convertir desconocido en error."
+    },
+    "RC-074": {
+      "owner": "AIN-19D",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Tipo Networks frente a Props/Buildings, shader y mapa/canal con obligación acreditada; ausencia _c/_i Networks sin diagnóstico; no inferir obligatoriedad en otros tipos.",
+      "evidencia": "Ratificación original AIN_transcripcion_bloques.txt líneas 9791–9815, bloques 05490–05502: _c/_i excluidos en meshes Networks.",
+      "limite": "Regla normativa de alcance ya acreditada; no matriz de otros mapas/canales ni de Props/Buildings. D se conserva.",
+      "evidencia_faltante": "Separar inventario por tipo y shader; no pedir ni diagnosticar ausencia de _c/_i en Networks; comprobar otros tipos por separado."
+    },
+    "RC-075": {
+      "owner": "AIN-19D",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Mapa ausente, valor explícito y supuesto default por shader, raw y efecto observado; mantener estados distintos y default únicamente acreditado.",
+      "evidencia": "AssetTextureUtil 50–61,84–94 y AssetModelUtil 164–187 muestran tratamiento de null en tercero; addons no contiene mapa ni default.",
+      "limite": "No se acredita valor efectivo ni equivalencia ausente/explícito/default nativo.",
+      "evidencia_faltante": "Registrar los tres estados por shader/mapa y resultado contextual sin rellenar valores ausentes."
+    },
+    "RC-086": {
+      "owner": "AIN-19D",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Textura identificada, resolución medida y shader/perfil; fuente o ensayo de límite aplicable antes de aplicar máximo; medir no demuestra umbral.",
+      "evidencia": "AssetTextureUtil 65–81 obtiene tamaño de primera imagen válida; no umbral por shader. TSV solo tiene extents de mesh.",
+      "limite": "No hay resolución de textura nativa medida ni límite acreditado.",
+      "evidencia_faltante": "Extraer ancho/alto de mapa identificado, contrastar límite contextual mediante fuente/ensayo autorizado."
+    },
+    "RC-081": {
+      "owner": "AIN-19E",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "P147: shader/version, Main/LOD aplicable, datos Vertex Paint y prueba/contexto de canal; validar reglas acreditadas, no convertir desconocidos en error.",
+      "evidencia": "P147 (transcripción línea 9747); addons lista mesh/shader Main/LOD, no colores de vértices.",
+      "limite": "Contrato de perfil específico ratificado, valores e interpretación Vertex Paint desconocidos.",
+      "evidencia_faltante": "Extraer atributos Vertex Paint por mesh, rol y build; documentar interpretación de cada canal con evidencia."
+    },
+    "RC-085": {
+      "owner": "AIN-19E",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "P147: interpretación por canal RGBA y perfil, variaciones documentadas y efecto; no inferir semántica universal ni intercambiar canales.",
+      "evidencia": "P147 y P164 (9747,9764); exportación sin RGBA de vértices. AssetTextureUtil 55 se refiere a textura, no Vertex Paint.",
+      "limite": "No se acredita semántica R/G/B/A por perfil.",
+      "evidencia_faltante": "Evidencia de variación individual RGBA por shader y rol, sin mezclar textura y color de vértice."
+    },
+    "RC-088": {
+      "owner": "AIN-19G",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Inventario por variante y salida/revisión, fuente que acredita obligatorio/opcional/autogenerado, presencia real y resultado; desconocido no prueba obligación ni autogeneración.",
+      "evidencia": "addons inventaría asociaciones mesh/material por variante, no paquetes de salida. AssetModelUtil 30 omite importación LOD para Wire en tercero; registros nativos sí enumeran LODMeshName/LODShader.",
+      "limite": "Inventario parcial; omisión de importación de tercero no prueba autogeneración ni obligación nativa.",
+      "evidencia_faltante": "Manifiesto de recursos por variante/revisión con procedencia, obligatoriedad, presencia y salida real."
+    },
+    "RC-073": {
+      "owner": "AIN-22A",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Alpha en dos perfiles concretos, mapa y contexto, interpretación/efecto documentados o desconocidos; no interpretar universalmente por disponibilidad de capa.",
+      "evidencia": "AssetTextureUtil 12–17,50–61 muestra formatos de textura en tercero; perfiles Road y Electricity identificados en segmento 519–520.",
+      "limite": "No consta mapa Alpha, interpretación o efecto de dos perfiles nativos.",
+      "evidencia_faltante": "Aportar dos perfiles versionados y mapa/canal Alpha concreto, comparativas y resultado."
+    },
+    "RC-083": {
+      "owner": "AIN-22A",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "condicion_original": "Perfil/canal Alpha, recurso y evidencia de significado; representación gráfica comparada con fuente acreditada, sin simular efectos desconocidos.",
+      "evidencia": "No hay imágenes de canal Alpha nativo ni comparación gráfica en el export; P164 exige diferir las reglas sin evidencia.",
+      "limite": "No se autoriza representar como efecto demostrado lo que solo es un canal conocido por nombre.",
+      "evidencia_faltante": "Vincular mapa/canal a perfil y muestra visual contrastada; representar desconocido sin simulación engañosa."
+    }
+  }
+}

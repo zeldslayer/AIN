@@ -1,0 +1,1 @@
+Apruebo RI11-G3-03: A, B, C, D. Materializa las disposiciones aprobadas, levanta exclusivamente las reservas correspondientes para planificación, ejecuta PQA-01 de entrada y salida y genera el checkpoint consolidado. Preserva las obligaciones funcionales, RI-11 abierto y no inicies RI-13 ni implementación.

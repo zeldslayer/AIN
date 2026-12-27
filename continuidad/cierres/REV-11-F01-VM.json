@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "lote": "REV-11-F01-VM",
+  "origen": "Respuesta literal del propietario; Validación manual específica v1.102.1",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/REV-11-F01-VM_RESPUESTA.md",
+    "sha256": "52d99eed30a3f1e01962aad3d69d067005c89dbb1a530d9f68dd3c21ba55a24c",
+    "desde": 1,
+    "hasta": 7
+  },
+  "texto_respuesta": "Validación manual REV-11-F01 v1.102.1:\nPASS — VM-F01.01: Los diagnósticos de W y PW son comprensibles.\nPASS — VM-F01.02: Las advertencias de franjas muestran nombre y posición, sin identificadores internos.\nPASS — VM-F01.03: Cada diagnóstico aparece en una línea independiente y el tooltip conserva los códigos técnicos.\nPASS — VM-F01.04: Con numerosos diagnósticos y ventana reducida, el desplazamiento funciona y Aplicar permanece visible.\nPASS — VM-F01.05: Se preserva el comportamiento bloqueante de los errores y no bloqueante de las advertencias.\nPASS — VM-F01.06: Al corregir, renombrar o reordenar una franja, los diagnósticos se actualizan correctamente.",
+  "resultados": [
+    {
+      "id": "VM-F01.01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_RESPUESTA.md",
+        "sha256": "52d99eed30a3f1e01962aad3d69d067005c89dbb1a530d9f68dd3c21ba55a24c",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "VM-F01.02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_RESPUESTA.md",
+        "sha256": "52d99eed30a3f1e01962aad3d69d067005c89dbb1a530d9f68dd3c21ba55a24c",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "VM-F01.03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_RESPUESTA.md",
+        "sha256": "52d99eed30a3f1e01962aad3d69d067005c89dbb1a530d9f68dd3c21ba55a24c",
+        "desde": 4,
+        "hasta": 4
+      }
+    },
+    {
+      "id": "VM-F01.04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_RESPUESTA.md",
+        "sha256": "52d99eed30a3f1e01962aad3d69d067005c89dbb1a530d9f68dd3c21ba55a24c",
+        "desde": 5,
+        "hasta": 5
+      }
+    },
+    {
+      "id": "VM-F01.05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_RESPUESTA.md",
+        "sha256": "52d99eed30a3f1e01962aad3d69d067005c89dbb1a530d9f68dd3c21ba55a24c",
+        "desde": 6,
+        "hasta": 6
+      }
+    },
+    {
+      "id": "VM-F01.06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01-VM_RESPUESTA.md",
+        "sha256": "52d99eed30a3f1e01962aad3d69d067005c89dbb1a530d9f68dd3c21ba55a24c",
+        "desde": 7,
+        "hasta": 7
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "base_sha256": "2469250652b0e0d1680193afe6960c46d1f600d108038d0b81665602c472d884",
+  "cambios": {
+    "especificacion/ux/RI11_S1_6_PROPAGACION_VIGENTE.md": {
+      "accion": "nuevo",
+      "justificacion": "Aplicación obligatoria de ocho reglas con localizadores y delimitación individual."
+    },
+    "especificacion/ux/RI11_S1_6_VERIFICACION_INDIVIDUAL.json": {
+      "accion": "nuevo",
+      "justificacion": "Anclas literales, huellas base, disposiciones por consumidor y búsqueda reproducible."
+    },
+    "especificacion/ux/CONTRATO_VISUAL.md": {
+      "accion": "modificado",
+      "justificacion": "Apéndice vigente sobre ejes y ciclovía central."
+    },
+    "especificacion/ux/CONTRATO_MODELO_DOMINIO.md": {
+      "accion": "modificado",
+      "justificacion": "Apéndice vigente sobre familias, Roads y contrato temprano."
+    },
+    "especificacion/ux/CONTRATO_PRODUCCION_CS1.md": {
+      "accion": "modificado",
+      "justificacion": "Apéndice vigente sobre texturas y evidencia contextual de plataforma."
+    },
+    "especificacion/ux/PLAN_IMPLEMENTACION.md": {
+      "accion": "modificado",
+      "justificacion": "Apéndice vigente sobre distribución temprana y grafo ratificado."
+    },
+    "CONTEXTO.md": {
+      "accion": "modificado",
+      "justificacion": "Aplicación explícita de las ocho sustituciones con historia intacta."
+    },
+    "especificacion/PRECEDENCIA_NORMATIVA.md": {
+      "accion": "modificado",
+      "justificacion": "Precedencia vigente de las ocho reglas en todo consumidor."
+    },
+    "continuidad/fuentes/RI11_S16_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Mensaje literal de autorización de ejecución, no ratificación de resultados."
+    },
+    "continuidad/planes/RI11-S16.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 retrospectivo del alcance."
+    },
+    "continuidad/cierres/RI11-S16.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 evidencia literal de autorización de ejecución."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_S16_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Salida real de PQA-01 entrada íntegra."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Estado S1.6; conserva histórico y reservas."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente S1.6 y límites de continuación."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_S16.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de los dos ejes y diff exacto."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Primera pasada: 8 reglas, 120 pares únicos, 67 consumidores, 227 localizadores literales contrastados byte por byte con ZIP base; nueva búsqueda de 335 documentos Markdown reproducida independientemente; 139 huellas protegidas idénticas; seis apéndices vigentes y dos apuntadores con historia intacta; cero eliminaciones. C01 literal registrado. Diff exacto de 15 archivos, excluido manifiesto.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Segunda pasada: revisadas las ocho autoridades y líneas individuales; P122 no migra raw/OBJ; P30 no fusiona familias; US-015/031/032 solo Roads y AIN-03 intacto; P183 preserva dependencias y curaduría; 05490 no extrapola fuera de Networks; P101.13 sustituye solo recta sin acreditar nodos; RAT-01/R8/R7.1 conservan reservas; CS08 textual y CS07 captura no universalizan Center Platform. Precedencia externa explícita para históricos y SPEC/tracker intactos, no se inicia S1.7. No se infiere equivalencia de coincidencias textuales.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "S1.6 documental; coincidencias textuales no equivalen a auditoría semántica exhaustiva de cada mención del corpus.",
+    "33 D R9 y evidencia técnica no ejecutada; sin aceptación funcional.",
+    "S1.7 y S1.8 no iniciadas; RI-11 abierto."
+  ]
+}

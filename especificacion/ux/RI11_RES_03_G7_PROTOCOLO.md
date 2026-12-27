@@ -1,0 +1,12 @@
+# G7 — US-071: protocolo de acreditación R1
+
+Autorización RI11-RES-03/A–D. Estado: adquisición iniciada, evidencia local pendiente; 33 D vigentes. No implementación ni RI-13. Fuente: nativo/COTEJO_AI_WF18.md §§2,5,7 y dictamen G7. Build histórico declarado 1.21.2-f5; confirmar actual. No repetir volcado masivo.
+
+1. Abrir una partida nueva de prueba o copia independiente, sin guardar sobre originales. Registrar versión visible, DLC, mods activos que alteren economía/redes/ruido, idioma, moneda, presupuesto vial día/noche y contexto. No cambiar configuración original.
+2. En menú de carreteras, capturar tooltip completo de Basic Road, Medium Road y Highway (Ground), incluyendo nombre, coste, mantenimiento y unidades. Si un campo no aparece, registrar NO_VISIBLE; no introducir cero. Conservar PNG originales, sin recortar unidades. Registrar nombre interno mediante exportador anterior si disponible; no deducirlo únicamente del nombre traducido.
+3. En Asset Editor, abrir cada donante como plantilla sin guardar; capturar controles de construcción, mantenimiento, acumulación y radio que estén expuestos, incluyendo etiquetas y valores. Si no existen o no se muestran, registrar NO_VISIBLE. No confundir radio con dB ni ruido simulado con parámetro raw.
+4. Recuperar NetInfo_AI.tsv y NetInfo_AI_metadata.txt originales (hashes históricos en COTEJO_AI_WF18.md). Si no están disponibles o el build/entorno cambió, usar el exportador anterior en solo lectura si sigue disponible; no instalar un mod nuevo para esta fase. Registrar procedencia y hash. No asumir que los datos históricos son una nueva medición.
+5. Completar G7_OBSERVACIONES.csv: una fila por prefab y magnitud, valor raw actual si disponible, valor UI tal como se muestra, unidad literal, contexto, presupuesto, nombre PNG, fuente raw. Separar tooltip y editor en filas distintas. Adjuntar CSV, capturas y metadata. No calcular conversiones en la captura.
+6. Evaluación posterior: contrastar raw/100 y raw×0.0016 únicamente como hipótesis; comprobar unidades, redondeo, presupuesto, contexto y al menos dos donantes comparables; tercer donante como contraste. Si falta evidencia, mantener desconocido. No extrapolar a niveles ni familias distintas. Si controles del editor no son visibles, documentar y evaluar código de la versión como alternativa autorizada de solo lectura.
+
+No se exige construir tramos en esta primera adquisición. Si las unidades no se resuelven con tooltip/editor, diseñar prueba controlada adicional. No se ha ejecutado el juego desde este entorno.

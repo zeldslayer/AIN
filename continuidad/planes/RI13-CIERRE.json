@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "RI13-CIERRE",
+  "espacio": "AIN/WF-UX-08/RI-13",
+  "origen": "propuesta_pre_sellada_antes_de_preguntar",
+  "ids_esperados": [
+    "RI13-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "RI13-CIERRE",
+      "referencia": "P193/P194 y criterio RI-13",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI13_CIERRE_PROPUESTA.md",
+        "sha256": "dc5f461e78b5d27c7bd91d535300160af09e5f370f1d10c33a0f4a9d0ef8215f",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI13-CIERRE"
+    }
+  ]
+}

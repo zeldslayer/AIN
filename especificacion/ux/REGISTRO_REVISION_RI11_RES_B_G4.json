@@ -1,0 +1,51 @@
+{
+  "base_sha256": "bc6fb536f138390ad3799d0099390a2eb2d1e704a5a294c951ec76050317af9d",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador actualizado"
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Estado acumulado"
+    },
+    "especificacion/ux/RI11_RES_B_G4_DICTAMEN.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictámenes individuales"
+    },
+    "especificacion/ux/RI11_RES_B_G4_EVIDENCIA.json": {
+      "accion": "nuevo",
+      "justificacion": "Filas raw y ancla histórica"
+    },
+    "especificacion/ux/RI11_RES_B_G4_MATRIZ.json": {
+      "accion": "nuevo",
+      "justificacion": "Condiciones y resultado por ID"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G4_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "PQA ejecutado"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G4_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Regresión ejecutada"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RES_B_G4.json": {
+      "accion": "nuevo",
+      "justificacion": "Revisión por dos ejes"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff exacto, 2 apuntadores con histórico íntegro, 6 adiciones, 41 regresiones. Fuentes y registros C01 preservados.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "US-038 y US-043 cotejadas con propietarios y condiciones vigentes. 30 únicas revisadas. Datos raw y fuente histórica delimitados. Ambas D mantenidas y RI-11 abierto.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "Falta geometría, superficie efectiva y configuración Double Decker acreditada.",
+    "E38-07 se cita por informe histórico."
+  ]
+}

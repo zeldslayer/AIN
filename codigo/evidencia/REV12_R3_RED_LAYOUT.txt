@@ -1,0 +1,46 @@
+test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) ... This plugin does not support propagateSizeHints()
+
+  test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Fusion', pixels=56, stretch=140) ... FAIL
+This plugin does not support propagateSizeHints()
+  test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Fusion', pixels=60, stretch=140) ... FAIL
+This plugin does not support propagateSizeHints()
+  test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Windows', pixels=56, stretch=140) ... FAIL
+This plugin does not support propagateSizeHints()
+  test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Windows', pixels=60, stretch=140) ... FAIL
+
+======================================================================
+FAIL: test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Fusion', pixels=56, stretch=140)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/tests/test_rev12_f01_r3.py", line 47, in test_wide_metrics_do_not_lock_position_or_clip_operations
+    self.assertGreater(sizes[1][0], sizes[0][0], str(sizes))
+AssertionError: 798 not greater than 798 : [(798, 429), (798, 429), (798, 429)]
+
+======================================================================
+FAIL: test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Fusion', pixels=60, stretch=140)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/tests/test_rev12_f01_r3.py", line 47, in test_wide_metrics_do_not_lock_position_or_clip_operations
+    self.assertGreater(sizes[1][0], sizes[0][0], str(sizes))
+AssertionError: 854 not greater than 854 : [(854, 458), (854, 458), (854, 458)]
+
+======================================================================
+FAIL: test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Windows', pixels=56, stretch=140)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/tests/test_rev12_f01_r3.py", line 47, in test_wide_metrics_do_not_lock_position_or_clip_operations
+    self.assertGreater(sizes[1][0], sizes[0][0], str(sizes))
+AssertionError: 799 not greater than 799 : [(799, 429), (799, 429), (799, 429)]
+
+======================================================================
+FAIL: test_wide_metrics_do_not_lock_position_or_clip_operations (test_rev12_f01_r3.Rev12F01R3Tests.test_wide_metrics_do_not_lock_position_or_clip_operations) (style='Windows', pixels=60, stretch=140)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_r3_work/codigo/tests/test_rev12_f01_r3.py", line 47, in test_wide_metrics_do_not_lock_position_or_clip_operations
+    self.assertGreater(sizes[1][0], sizes[0][0], str(sizes))
+AssertionError: 855 not greater than 855 : [(855, 458), (855, 458), (855, 458)]
+
+----------------------------------------------------------------------
+Ran 1 test in 0.238s
+
+FAILED (failures=4)

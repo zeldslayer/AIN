@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "lote": "RI11-G6-01",
+  "espacio": "AIN/WF-UX-08/RI-11/S1/G6",
+  "origen": "Recuperación retrospectiva de enunciados visibles, sin presellado.",
+  "ids_esperados": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B09",
+    "B10",
+    "B11",
+    "B12"
+  ],
+  "decisiones": [
+    {
+      "id": "A01",
+      "referencia": "CV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "A01"
+    },
+    {
+      "id": "A02",
+      "referencia": "CV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "A02"
+    },
+    {
+      "id": "A03",
+      "referencia": "CV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "A03"
+    },
+    {
+      "id": "A04",
+      "referencia": "CV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "A04"
+    },
+    {
+      "id": "A05",
+      "referencia": "CV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "A05"
+    },
+    {
+      "id": "A06",
+      "referencia": "CV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "A06"
+    },
+    {
+      "id": "A07",
+      "referencia": "CV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "A07"
+    },
+    {
+      "id": "A08",
+      "referencia": "CV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 8,
+        "hasta": 8
+      },
+      "ancla": "A08"
+    },
+    {
+      "id": "A09",
+      "referencia": "CV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 9,
+        "hasta": 9
+      },
+      "ancla": "A09"
+    },
+    {
+      "id": "A10",
+      "referencia": "CV-11",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 10,
+        "hasta": 10
+      },
+      "ancla": "A10"
+    },
+    {
+      "id": "B01",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 11,
+        "hasta": 11
+      },
+      "ancla": "B01"
+    },
+    {
+      "id": "B02",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 12,
+        "hasta": 12
+      },
+      "ancla": "B02"
+    },
+    {
+      "id": "B03",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 13,
+        "hasta": 13
+      },
+      "ancla": "B03"
+    },
+    {
+      "id": "B04",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 14,
+        "hasta": 14
+      },
+      "ancla": "B04"
+    },
+    {
+      "id": "B05",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 15,
+        "hasta": 15
+      },
+      "ancla": "B05"
+    },
+    {
+      "id": "B06",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 16,
+        "hasta": 16
+      },
+      "ancla": "B06"
+    },
+    {
+      "id": "B07",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 17,
+        "hasta": 17
+      },
+      "ancla": "B07"
+    },
+    {
+      "id": "B08",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 18,
+        "hasta": 18
+      },
+      "ancla": "B08"
+    },
+    {
+      "id": "B09",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 19,
+        "hasta": 19
+      },
+      "ancla": "B09"
+    },
+    {
+      "id": "B10",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 20,
+        "hasta": 20
+      },
+      "ancla": "B10"
+    },
+    {
+      "id": "B11",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 21,
+        "hasta": 21
+      },
+      "ancla": "B11"
+    },
+    {
+      "id": "B12",
+      "referencia": "CV-12",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11-G6-01_PROPUESTA.md",
+        "sha256": "0ff310c5fa3aba3519bacdbd876829d7be013f7c167d131ecb2e737dbfd1930d",
+        "desde": 22,
+        "hasta": 22
+      },
+      "ancla": "B12"
+    }
+  ]
+}

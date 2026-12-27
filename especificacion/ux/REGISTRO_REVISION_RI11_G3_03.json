@@ -1,0 +1,83 @@
+{
+  "base_sha256": "a13a70063b1fb17d710480216050bd3e39107b422be2db442536005682cf0241",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "tickets/SPEC-001.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "especificacion/AIN_SPEC_v1.1.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G3_03_CONTROL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G3_03_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "especificacion/ux/RI11_G3_03_VIGENTE.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "especificacion/ux/RI11_ESTADO_CONSOLIDADO.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "especificacion/ux/RI11_G3_03_RESOLUCION.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "continuidad/planes/RI11-G3-03.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "continuidad/cierres/RI11-G3-03.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "continuidad/fuentes/RI11_G3_03_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "continuidad/fuentes/RI11_G3_03_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08D.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19D.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-G3-03 A–D, continuidad o evidencia"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_G3_03.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro diferencial"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "C01 literal retrospectivo; 125 casos intactos; sin código ni grafo.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Cuatro levantamientos exclusivamente planificación; condiciones originales conservadas; matriz literal cotejada.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

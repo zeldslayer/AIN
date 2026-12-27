@@ -1,0 +1,87 @@
+{
+  "base_sha256": "05da49054e831f8fa3d10dd5e536592ee80e1fa0a59ff19d9db095b617f73fca",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/AIN_SPEC_v1.1.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G7_01_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-16.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "continuidad/planes/RI11-G7-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "continuidad/fuentes/RI11_G7_01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "continuidad/fuentes/RI11_G7_01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "continuidad/cierres/RI11-G7-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/ux/RI11_G7_01_RESOLUCION.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/ux/RI11_ESTADO_CONSOLIDADO.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/ux/RI11_G7_01_VIGENTE.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/ux/G7_EVIDENCIA_R3/NetInfo_AI_current.tsv": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/ux/G7_EVIDENCIA_R3/NetInfo_AI_metadata.txt": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/ux/G7_EVIDENCIA_R3/metadata.txt": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/ux/G7_EVIDENCIA_R3/COTEJO.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/ux/G7_EVIDENCIA_R3/NetInfo_AI.tsv": {
+      "accion": "nuevo",
+      "justificacion": "Materialización acotada RI11-G7-01 y evidencia reproducible"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_G7_01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Fuentes originales conservadas; cambios acotados, cotejo exacto por nombre.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Cinco condiciones ratificadas; no aceptación funcional ni cambio de grafo.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

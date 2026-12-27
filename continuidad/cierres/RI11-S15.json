@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI11-S15",
+  "origen": "mensaje_usuario_literal_sin_ID_tecnico",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_S15_AUTORIZACION.md",
+    "sha256": "2bb8599f39793c4ec74d38c204c5e9028bdabf056a0d6857c26cd5cbe35fd184",
+    "desde": 4,
+    "hasta": 4
+  },
+  "texto_respuesta": "Continua con S1.5",
+  "resultados": [
+    {
+      "id": "RI11-S15",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_S15_AUTORIZACION.md",
+        "sha256": "2bb8599f39793c4ec74d38c204c5e9028bdabf056a0d6857c26cd5cbe35fd184",
+        "desde": 4,
+        "hasta": 4
+      }
+    }
+  ]
+}

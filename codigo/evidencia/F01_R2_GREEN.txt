@@ -1,0 +1,8 @@
+test_zone_clearance_survives_font_growth_in_scroll_area (test_rev10_r2.Rev10R2Tests.test_zone_clearance_survives_font_growth_in_scroll_area) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.433s
+
+OK

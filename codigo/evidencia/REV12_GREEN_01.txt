@@ -1,0 +1,6 @@
+test_native_dimension_names_and_exact_values_update (test_rev12.Rev12Tests.test_native_dimension_names_and_exact_values_update) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.206s
+
+OK

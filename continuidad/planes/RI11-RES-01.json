@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "RI11-RES-01",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "propuesta_pre_sellada_antes_de_preguntar",
+  "ids_esperados": [
+    "RI11-RES-01"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-RES-01",
+      "referencia": "RI11-S18-CIERRE diferido; RI11_REVISION_RESERVAS_R1.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RES_01_PROPUESTA.md",
+        "sha256": "bddcaf90ebd722b5ae39fc24f69cb7a649d7d274034936c8056edb3ae82465b1",
+        "desde": 1,
+        "hasta": 6
+      },
+      "ancla": "RI11-RES-01"
+    }
+  ]
+}

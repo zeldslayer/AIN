@@ -1,0 +1,20 @@
+E
+======================================================================
+ERROR: test_ground_view (unittest.loader._FailedTest.test_ground_view)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_ground_view
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/mnt/data/ain94/codigo/tests/test_ground_view.py", line 3, in <module>
+    from ain.ground_view import scene
+ModuleNotFoundError: No module named 'ain.ground_view'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

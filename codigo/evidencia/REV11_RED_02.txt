@@ -1,0 +1,24 @@
+test_dimensional_warnings_do_not_block_apply (test_rev11.Rev11Tests.test_dimensional_warnings_do_not_block_apply) ... FAIL
+test_pw_error_warning_and_recovery (test_rev11.Rev11Tests.test_pw_error_warning_and_recovery) ... ok
+test_table_and_inspector_errors_follow_selection_and_clear (test_rev11.Rev11Tests.test_table_and_inspector_errors_follow_selection_and_clear) ... FAIL
+
+======================================================================
+FAIL: test_dimensional_warnings_do_not_block_apply (test_rev11.Rev11Tests.test_dimensional_warnings_do_not_block_apply)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev11_work/codigo/tests/test_rev11.py", line 65, in test_dimensional_warnings_do_not_block_apply
+    self.assertIn('ADVERTENCIA', d.inspector[1].toolTip())
+AssertionError: 'ADVERTENCIA' not found in ''
+
+======================================================================
+FAIL: test_table_and_inspector_errors_follow_selection_and_clear (test_rev11.Rev11Tests.test_table_and_inspector_errors_follow_selection_and_clear)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev11_work/codigo/tests/test_rev11.py", line 44, in test_table_and_inspector_errors_follow_selection_and_clear
+    self.assertIn('ERROR', d.table.item(0, 1).toolTip())
+AssertionError: 'ERROR' not found in ''
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.209s
+
+FAILED (failures=2)

@@ -1,0 +1,68 @@
+{
+  "base_sha256": "692d7b26b6a40d356bf9d5d696b2a87c8d4fb3745b53392a7e134872f29db0ef",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente de continuidad"
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_rev12_cierre.py": {
+      "accion": "nuevo",
+      "justificacion": "Validador nuevo que encadena perfil previo y comprueba 49 pruebas"
+    },
+    "herramientas_documentales/perfil_ain03_rev12_cierre.json": {
+      "accion": "nuevo",
+      "justificacion": "Nuevo perfil versionado, hashes acumulativos de base y vigentes"
+    },
+    "codigo/evidencia/REV12_CIERRE_v1.103.4.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución o dictamen de revisión F02"
+    },
+    "codigo/evidencia/PQA_REV12_CIERRE_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución o dictamen de revisión F02"
+    },
+    "codigo/evidencia/archivo_v11034/INICIO_SIGUIENTE_CHAT.md.txt": {
+      "accion": "nuevo",
+      "justificacion": "Bytes históricos intactos del archivo sustituido"
+    },
+    "continuidad/cierres/REV-12-VM.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/cierres/REV-12-F02-VM.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/cierres/REV-12-F01-VM.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/fuentes/AIN03-v1103.4-Windows.txt": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV12_CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de diff y doble eje PQA"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Comparación SHA-256 completa con ZIP base. Única excepción: apuntador, bytes originales archivados. Identidades Windows contrastadas con suite; C01 preserva 31+20+4 aprobaciones y confirma cobertura de 14 sin doble conteo. Sin cambios a pruebas, motor o reglas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Cierre REV-12 autorizado literalmente; 49 Windows y Linux, 45 documental y aprobación manual recibida. F03 reserva no bloqueante, no cierre AIN-03 ni inicio AIN-04; WF-INFRA-01 siguiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "WF-INFRA-01",
+    "AIN-03-ACEPTACION",
+    "AIN-04"
+  ]
+}

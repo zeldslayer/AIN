@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "lote": "RI11-G3-02",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "Propuesta presentada en respuesta anterior; registro C01 retrospectivo de sus cuatro disposiciones, no presellado como plan independiente. Dictamen previo sellado en checkpoint R5.",
+  "ids_esperados": [
+    "RI11-G3-02/A",
+    "RI11-G3-02/B",
+    "RI11-G3-02/C",
+    "RI11-G3-02/D"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-G3-02/A",
+      "referencia": "RI11-G3-01 / G3_COTEJO_R5 / A",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G3_02_PROPUESTA.md",
+        "sha256": "f2a9bc39d8e383a6185d5b80b0bdb6924a14018c00c1dc8b14f41e4801307ec0",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI11-G3-02/A"
+    },
+    {
+      "id": "RI11-G3-02/B",
+      "referencia": "RI11-G3-01 / G3_COTEJO_R5 / B",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G3_02_PROPUESTA.md",
+        "sha256": "f2a9bc39d8e383a6185d5b80b0bdb6924a14018c00c1dc8b14f41e4801307ec0",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "RI11-G3-02/B"
+    },
+    {
+      "id": "RI11-G3-02/C",
+      "referencia": "RI11-G3-01 / G3_COTEJO_R5 / C",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G3_02_PROPUESTA.md",
+        "sha256": "f2a9bc39d8e383a6185d5b80b0bdb6924a14018c00c1dc8b14f41e4801307ec0",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "RI11-G3-02/C"
+    },
+    {
+      "id": "RI11-G3-02/D",
+      "referencia": "RI11-G3-01 / G3_COTEJO_R5 / D",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G3_02_PROPUESTA.md",
+        "sha256": "f2a9bc39d8e383a6185d5b80b0bdb6924a14018c00c1dc8b14f41e4801307ec0",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "RI11-G3-02/D"
+    }
+  ]
+}

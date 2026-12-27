@@ -1,0 +1,84 @@
+PASS: inventario exacto y manifiesto (1038 archivos)
+PASS: 139 huellas históricas (137 activas, 2 archivadas), REV-10, F01, R2, archivos históricos y pruebas adicionales
+PASS: cierre REV-10 — 846 archivos previos intactos más historial del apuntador; 17 manuales, Windows 35/35 x2 (evidencia transcrita), C01–C07 ratificados
+PASS: 858 archivos históricos preservados, dos excepciones autorizadas archivadas; R2 y REV-10-CIERRE intactos
+PASS: C01 — 45 lotes, 226 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)
+PASS: 877 archivos históricos preservados; dos versiones archivadas; reglas de Ground intactas
+PASS: C01 — 47 lotes, 241 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)
+PASS: 902 archivos de base preservados, único apuntador archivado; código y pruebas idénticos
+PASS: C01 — 49 lotes, 254 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)
+PASS: 41/41 identidades Windows únicas e iguales a suite; 1.290 s; 0 ResourceWarning; 888 avisos Qt preservados
+PASS: 31/31 aprobaciones manuales acumuladas (8+3+6+8+6), observaciones originales intactas
+PASS: 919 archivos de base preservados; 2 versiones archivadas; motor, persistencia y 41 pruebas intactos
+PASS: C01 — 51 lotes, 263 registros, 8 pendientes; DO 115/115 (85 explícitos, 30 contextuales)
+PASS: 941 archivos de base preservados; 2 versiones archivadas; motor, persistencia y 44 pruebas intactos
+PASS: C01 — 52 lotes, 270 registros, 8 pendientes; DO 115/115 (85 explícitos, 30 contextuales)
+PASS: 957 archivos de base preservados; 2 versiones archivadas; motor, persistencia y 45 pruebas intactos
+PASS: C01 — 54 lotes, 283 registros, 14 pendientes; DO 115/115 (85 explícitos, 30 contextuales)
+PASS: 981 archivos de base preservados; 3 versiones archivadas; motor, persistencia y 46 pruebas intactos
+PASS: C01 — 55 lotes, 290 registros, 14 pendientes; DO 115/115 (85 explícitos, 30 contextuales)
+PASS: 1014 archivos de base preservados; 2 versiones archivadas; motor, persistencia y 48 pruebas intactos
+PASS: C01 — 58 lotes, 321 registros, 18 pendientes; DO 115/115 (85 explícitos, 30 contextuales)
+PASS: 26 cambios declarados; diff, CRC, historial y contenido del ZIP
+PASS: 293 IDs, 8 capacidades; propietarios, contenido, Markdown y JSON cotejados
+PASS: 64 ejecutables, 9 agregadores, 159 bloqueos, 5 integraciones, gate 32, R7/R7.1 y autorizaciones
+PASS: 95 precisiones P y anclajes únicos; presencia de IDs y casos no protegidos en tickets
+test_closure_without_plan (test_continuidad.Continuidad.test_closure_without_plan) ... ok
+test_loss_literal (test_continuidad.Continuidad.test_loss_literal) ... ok
+test_lost_id (test_continuidad.Continuidad.test_lost_id) ... ok
+test_original_115 (test_continuidad.Continuidad.test_original_115) ... ok
+test_pending_plan_is_visible (test_continuidad.Continuidad.test_pending_plan_is_visible) ... ok
+test_previous_checkpoint_can_append (test_continuidad.Continuidad.test_previous_checkpoint_can_append) ... ok
+test_previous_checkpoint_cannot_edit_source (test_continuidad.Continuidad.test_previous_checkpoint_cannot_edit_source) ... ok
+test_previous_checkpoint_cannot_lose_plan (test_continuidad.Continuidad.test_previous_checkpoint_cannot_lose_plan) ... ok
+test_wrong_answer (test_continuidad.Continuidad.test_wrong_answer) ... ok
+test_wrong_reference (test_continuidad.Continuidad.test_wrong_reference) ... ok
+test_authorization (test_extraer_r3.Regression.test_authorization) ... ok
+test_capacity_case (test_extraer_r3.Regression.test_capacity_case) ... ok
+test_capacity_dictamen (test_extraer_r3.Regression.test_capacity_dictamen) ... ok
+test_capacity_identity (test_extraer_r3.Regression.test_capacity_identity) ... ok
+test_cycle (test_extraer_r3.Regression.test_cycle) ... ok
+test_duplicate (test_extraer_r3.Regression.test_duplicate) ... ok
+test_duplicate_table (test_extraer_r3.Regression.test_duplicate_table) ... ok
+test_edge_swap (test_extraer_r3.Regression.test_edge_swap) ... ok
+test_evidence (test_extraer_r3.Regression.test_evidence) ... ok
+test_gate (test_extraer_r3.Regression.test_gate) ... ok
+test_graph_original (test_extraer_r3.Regression.test_graph_original) ... ok
+test_header (test_extraer_r3.Regression.test_header) ... ok
+test_integration (test_extraer_r3.Regression.test_integration) ... ok
+test_interface_disposition (test_extraer_r3.Regression.test_interface_disposition) ... ok
+test_json_corruption (test_extraer_r3.Regression.test_json_corruption) ... ok
+test_md_corruption (test_extraer_r3.Regression.test_md_corruption) ... ok
+test_missing_A (test_extraer_r3.Regression.test_missing_A) ... ok
+test_missing_capacity (test_extraer_r3.Regression.test_missing_capacity) ... ok
+test_missing_table (test_extraer_r3.Regression.test_missing_table) ... ok
+test_original (test_extraer_r3.Regression.test_original) ... ok
+test_orphan (test_extraer_r3.Regression.test_orphan) ... ok
+test_precedence_disposition (test_extraer_r3.Regression.test_precedence_disposition) ... ok
+test_precedence_original (test_extraer_r3.Regression.test_precedence_original) ... ok
+test_precedence_title_anchor (test_extraer_r3.Regression.test_precedence_title_anchor) ... ok
+test_primary_content (test_extraer_r3.Regression.test_primary_content) ... ok
+test_primary_source (test_extraer_r3.Regression.test_primary_source) ... ok
+test_r71 (test_extraer_r3.Regression.test_r71) ... ok
+test_topology (test_extraer_r3.Regression.test_topology) ... ok
+test_unknown_owner (test_extraer_r3.Regression.test_unknown_owner) ... ok
+test_unknown_row (test_extraer_r3.Regression.test_unknown_row) ... ok
+test_wrong_existing_owner (test_extraer_r3.Regression.test_wrong_existing_owner) ... ok
+test_m01 (test_ri11_integral.Integral.test_m01) ... FAIL
+test_m02 (test_ri11_integral.Integral.test_m02) ... ok
+test_m03_brt (test_ri11_integral.Integral.test_m03_brt) ... ok
+test_m03_tooltip (test_ri11_integral.Integral.test_m03_tooltip) ... ok
+
+======================================================================
+FAIL: test_m01 (test_ri11_integral.Integral.test_m01)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f02_work/herramientas_documentales/test_ri11_integral.py", line 12, in test_m01
+    self.assertTrue(s.startswith('# RI-11 — estado operativo único'))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.232s
+
+FAILED (failures=1)
+PQA-01 SALIDA: FAIL — Control fallido: -m

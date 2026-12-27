@@ -1,0 +1,104 @@
+{
+  "base_sha256": "9914d4c7bb51aa1971ed7f664bacccf5a465a53a1da7258887a5ed6ab242feaf",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Estado de reanudación; historia preservada"
+    },
+    "codigo/ain/ground_gui.py": {
+      "accion": "modificado",
+      "justificacion": "Único cambio de código: presentación REV-10"
+    },
+    "codigo/evidencia/BASE_V1100_QT.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "codigo/evidencia/REV10_GREEN_01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "codigo/evidencia/REV10_GREEN_02.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "codigo/evidencia/REV10_RED_01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "codigo/evidencia/REV10_RED_02.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "codigo/evidencia/REV10_REGRESION_QT.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "codigo/evidencia/archivo_v1100/ground_gui.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "codigo/evidencia/v1.101-REV10.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "codigo/tests/test_rev10.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "continuidad/cierres/A03.4.1-A.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "continuidad/fuentes/AIN03_A0341A_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "continuidad/fuentes/AIN03_A0341A_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "continuidad/fuentes/AIN03_REANUDACION_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "continuidad/fuentes/AIN03_V1100_MANUAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "continuidad/fuentes/AIN03_V1100_WINDOWS_RESUMEN.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "continuidad/planes/A03.4.1-A.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "herramientas_documentales/PQA_A03_4_1_A_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "herramientas_documentales/REGISTRO_REVISION_A03_4_1_A.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "herramientas_documentales/perfil_ain03_v1101.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_v1101.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, prueba, archivo histórico, perfil adicional o registro de REV-10"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión sobre ZIP fijo: cambio local en widget existente, sin nuevo seam ni métodos de dominio; dos RED/GREEN, 32/32 Qt, 45/45 documental de entrada; perfil histórico y suite sin cambios; extremo y popup con medidas de fuente. Ver v1.101-REV10.md. Validación Windows pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Contraste 01428–01433 y 04664: selector flexible, ancho compacto, zona/botón ajustados, etiquetas completas y tooltips, scroll para textos que excedan pantalla. Mismo valor itemData, valid_insertions y persistencia. Solo REV-10; Windows manual pendiente; revisión propia separada, no revisores independientes.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "estado": "candidato v1.101; REV-10 pendiente de aceptación Windows"
+}

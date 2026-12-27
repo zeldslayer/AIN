@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "lote": "RI11-G5-01-R2",
+  "espacio": "AIN/WF-UX-08/RI-11/S1/G5",
+  "origen": "Recuperación retrospectiva de propuestas visibles; tablas normalizadas, sin presellado.",
+  "ids_esperados": [
+    "RI11-G5-01/A-R2",
+    "RI11-G5-01/B-R2",
+    "RI11-G5-01/C-R2",
+    "RI11-G5-01/D-R2"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-G5-01/A-R2",
+      "referencia": "Capacidad sin ID 07E",
+      "forma": "correccion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_R2_PROPUESTA.md",
+        "sha256": "8f164e2e74e6840be6a2a141685bee24580f2edcdd03036fda3de71c12d2ed52",
+        "desde": 1,
+        "hasta": 7
+      },
+      "ancla": "RI11-G5-01/A-R2",
+      "sustituye": {
+        "espacio": "AIN/WF-UX-08/RI-11/S1/G5",
+        "id": "RI11-G5-01/A"
+      }
+    },
+    {
+      "id": "RI11-G5-01/B-R2",
+      "referencia": "Capacidad sin ID 25B",
+      "forma": "correccion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_R2_PROPUESTA.md",
+        "sha256": "8f164e2e74e6840be6a2a141685bee24580f2edcdd03036fda3de71c12d2ed52",
+        "desde": 8,
+        "hasta": 13
+      },
+      "ancla": "RI11-G5-01/B-R2",
+      "sustituye": {
+        "espacio": "AIN/WF-UX-08/RI-11/S1/G5",
+        "id": "RI11-G5-01/B"
+      }
+    },
+    {
+      "id": "RI11-G5-01/C-R2",
+      "referencia": "Capacidad sin ID 25C",
+      "forma": "correccion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_R2_PROPUESTA.md",
+        "sha256": "8f164e2e74e6840be6a2a141685bee24580f2edcdd03036fda3de71c12d2ed52",
+        "desde": 14,
+        "hasta": 23
+      },
+      "ancla": "RI11-G5-01/C-R2",
+      "sustituye": {
+        "espacio": "AIN/WF-UX-08/RI-11/S1/G5",
+        "id": "RI11-G5-01/C"
+      }
+    },
+    {
+      "id": "RI11-G5-01/D-R2",
+      "referencia": "Capacidad sin ID 25D",
+      "forma": "correccion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G5_01_R2_PROPUESTA.md",
+        "sha256": "8f164e2e74e6840be6a2a141685bee24580f2edcdd03036fda3de71c12d2ed52",
+        "desde": 24,
+        "hasta": 30
+      },
+      "ancla": "RI11-G5-01/D-R2",
+      "sustituye": {
+        "espacio": "AIN/WF-UX-08/RI-11/S1/G5",
+        "id": "RI11-G5-01/D"
+      }
+    }
+  ]
+}

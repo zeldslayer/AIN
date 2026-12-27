@@ -1,0 +1,15 @@
+{
+  "grupo": "G7",
+  "revisadas": 1,
+  "D_mantenidas": 1,
+  "D_levantadas": 0,
+  "acumulado_D_revisadas": 33,
+  "casos": {
+    "US-071": {
+      "owner": "AIN-16",
+      "tipo": "D",
+      "estado": "revisada_con_reserva_mantenida",
+      "evidencia_faltante": "Pares raw/UI con propiedad, prefab, contexto y unidades"
+    }
+  }
+}

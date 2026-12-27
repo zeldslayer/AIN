@@ -1,0 +1,80 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+Fusion 56 140 Noto Sans Nombre 303
+request/actual/viewport/content/content-min/position/physical 950 950 912 912 427 894 429
+layout minima [('QLabel', 370), ('QLineEdit', 229), ('QLabel', 370), ('QTableWidget', 70), ('_HorizontalSection', 0), ('QVBoxLayout', 307), ('_HorizontalSection', 0), ('QLabel', 370), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+local scroll viewport/content/maxH/height/child-height 894 1204 310 176 176
+local scroll viewport/content/maxH/height/child-height 894 894 0 99 99
+local scroll viewport/content/maxH/height/child-height 894 1734 840 85 85
+local scroll viewport/content/maxH/height/child-height 894 1128 234 617 617
+request/actual/viewport/content/content-min/position/physical 1200 1200 1162 1162 427 1144 429
+layout minima [('QLabel', 370), ('QLineEdit', 229), ('QLabel', 370), ('QTableWidget', 70), ('_HorizontalSection', 0), ('QVBoxLayout', 307), ('_HorizontalSection', 0), ('QLabel', 370), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+local scroll viewport/content/maxH/height/child-height 1144 1204 60 176 176
+local scroll viewport/content/maxH/height/child-height 1144 1144 0 99 99
+local scroll viewport/content/maxH/height/child-height 1144 1734 590 85 85
+local scroll viewport/content/maxH/height/child-height 1144 1144 0 631 631
+request/actual/viewport/content/content-min/position/physical 950 950 912 912 427 894 429
+layout minima [('QLabel', 370), ('QLineEdit', 229), ('QLabel', 370), ('QTableWidget', 70), ('_HorizontalSection', 0), ('QVBoxLayout', 307), ('_HorizontalSection', 0), ('QLabel', 370), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+local scroll viewport/content/maxH/height/child-height 894 1204 310 176 176
+local scroll viewport/content/maxH/height/child-height 894 894 0 99 99
+local scroll viewport/content/maxH/height/child-height 894 1734 840 85 85
+local scroll viewport/content/maxH/height/child-height 894 1128 234 617 617
+Fusion 60 140 Noto Sans Nombre 325
+request/actual/viewport/content/content-min/position/physical 950 950 912 912 456 894 458
+layout minima [('QLabel', 397), ('QLineEdit', 245), ('QLabel', 397), ('QTableWidget', 70), ('_HorizontalSection', 0), ('QVBoxLayout', 329), ('_HorizontalSection', 0), ('QLabel', 397), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+local scroll viewport/content/maxH/height/child-height 894 1287 393 186 186
+local scroll viewport/content/maxH/height/child-height 894 894 0 104 104
+local scroll viewport/content/maxH/height/child-height 894 1855 961 90 90
+local scroll viewport/content/maxH/height/child-height 894 1208 314 658 658
+request/actual/viewport/content/content-min/position/physical 1200 1200 1162 1162 456 1144 458
+layout minima [('QLabel', 397), ('QLineEdit', 245), ('QLabel', 397), ('QTableWidget', 70), ('_HorizontalSection', 0), ('QVBoxLayout', 329), ('_HorizontalSection', 0), ('QLabel', 397), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+local scroll viewport/content/maxH/height/child-height 1144 1287 143 186 186
+local scroll viewport/content/maxH/height/child-height 1144 1144 0 104 104
+local scroll viewport/content/maxH/height/child-height 1144 1855 711 90 90
+local scroll viewport/content/maxH/height/child-height 1144 1208 64 658 658
+request/actual/viewport/content/content-min/position/physical 950 950 912 912 456 894 458
+layout minima [('QLabel', 397), ('QLineEdit', 245), ('QLabel', 397), ('QTableWidget', 70), ('_HorizontalSection', 0), ('QVBoxLayout', 329), ('_HorizontalSection', 0), ('QLabel', 397), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+local scroll viewport/content/maxH/height/child-height 894 1287 393 186 186
+local scroll viewport/content/maxH/height/child-height 894 894 0 104 104
+local scroll viewport/content/maxH/height/child-height 894 1855 961 90 90
+local scroll viewport/content/maxH/height/child-height 894 1208 314 658 658
+Windows 56 140 Noto Sans Nombre 303
+request/actual/viewport/content/content-min/position/physical 950 950 908 908 427 890 429
+layout minima [('QLabel', 370), ('QLineEdit', 231), ('QLabel', 370), ('QTableWidget', 61), ('_HorizontalSection', 0), ('QVBoxLayout', 307), ('_HorizontalSection', 0), ('QLabel', 370), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+local scroll viewport/content/maxH/height/child-height 890 1196 306 180 180
+local scroll viewport/content/maxH/height/child-height 890 890 0 99 99
+local scroll viewport/content/maxH/height/child-height 890 1730 840 87 87
+local scroll viewport/content/maxH/height/child-height 890 1130 240 605 605
+request/actual/viewport/content/content-min/position/physical 1200 1200 1158 1158 427 1140 429
+layout minima [('QLabel', 370), ('QLineEdit', 231), ('QLabel', 370), ('QTableWidget', 61), ('_HorizontalSection', 0), ('QVBoxLayout', 307), ('_HorizontalSection', 0), ('QLabel', 370), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+local scroll viewport/content/maxH/height/child-height 1140 1196 56 180 180
+local scroll viewport/content/maxH/height/child-height 1140 1140 0 99 99
+local scroll viewport/content/maxH/height/child-height 1140 1730 590 87 87
+local scroll viewport/content/maxH/height/child-height 1140 1140 0 621 621
+request/actual/viewport/content/content-min/position/physical 950 950 908 908 427 890 429
+layout minima [('QLabel', 370), ('QLineEdit', 231), ('QLabel', 370), ('QTableWidget', 61), ('_HorizontalSection', 0), ('QVBoxLayout', 307), ('_HorizontalSection', 0), ('QLabel', 370), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 409), ('GroundView', 0), ('QLabel', 409), ('QLabel', 45)]
+local scroll viewport/content/maxH/height/child-height 890 1196 306 180 180
+local scroll viewport/content/maxH/height/child-height 890 890 0 99 99
+local scroll viewport/content/maxH/height/child-height 890 1730 840 87 87
+local scroll viewport/content/maxH/height/child-height 890 1130 240 605 605
+Windows 60 140 Noto Sans Nombre 325
+request/actual/viewport/content/content-min/position/physical 950 950 908 908 456 890 458
+layout minima [('QLabel', 397), ('QLineEdit', 247), ('QLabel', 397), ('QTableWidget', 61), ('_HorizontalSection', 0), ('QVBoxLayout', 329), ('_HorizontalSection', 0), ('QLabel', 397), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+local scroll viewport/content/maxH/height/child-height 890 1279 389 190 190
+local scroll viewport/content/maxH/height/child-height 890 890 0 104 104
+local scroll viewport/content/maxH/height/child-height 890 1851 961 92 92
+local scroll viewport/content/maxH/height/child-height 890 1210 320 646 646
+request/actual/viewport/content/content-min/position/physical 1200 1200 1158 1158 456 1140 458
+layout minima [('QLabel', 397), ('QLineEdit', 247), ('QLabel', 397), ('QTableWidget', 61), ('_HorizontalSection', 0), ('QVBoxLayout', 329), ('_HorizontalSection', 0), ('QLabel', 397), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+local scroll viewport/content/maxH/height/child-height 1140 1279 139 190 190
+local scroll viewport/content/maxH/height/child-height 1140 1140 0 104 104
+local scroll viewport/content/maxH/height/child-height 1140 1851 711 92 92
+local scroll viewport/content/maxH/height/child-height 1140 1210 70 646 646
+request/actual/viewport/content/content-min/position/physical 950 950 908 908 456 890 458
+layout minima [('QLabel', 397), ('QLineEdit', 247), ('QLabel', 397), ('QTableWidget', 61), ('_HorizontalSection', 0), ('QVBoxLayout', 329), ('_HorizontalSection', 0), ('QLabel', 397), ('_HorizontalSection', 0), ('GroundView', 0), ('QLabel', 438), ('GroundView', 0), ('QLabel', 438), ('QLabel', 48)]
+local scroll viewport/content/maxH/height/child-height 890 1279 389 190 190
+local scroll viewport/content/maxH/height/child-height 890 890 0 104 104
+local scroll viewport/content/maxH/height/child-height 890 1851 961 92 92
+local scroll viewport/content/maxH/height/child-height 890 1210 320 646 646

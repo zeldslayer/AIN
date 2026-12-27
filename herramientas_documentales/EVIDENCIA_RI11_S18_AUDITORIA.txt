@@ -1,0 +1,9 @@
+PASS estándares: corpus normativo S1.7, tracker completo, código y C01 histórico intactos; SPEC v1.0 idéntica S1.6.
+PASS P195: 22 bloques literales completos, 171 enunciados exactos y 2 correcciones expresas P30/P102.
+PASS 135: 49 gobernanza/alcance; 6 directas; 47 precisiones; 29 condiciones; 4 reservas técnicas. Partición exacta y fuente/contrato por cada ID.
+Correspondencias directas: P098→CP-09/AIN-12C, P119→CV-13/AIN-26A, P141→CP-04/AIN-19B, P155→CP-10/AIN-19A, P160→CP-14/AIN-30B, P161→CP-15/AIN-26B
+PASS S1.6: 120 pares únicos, 227 anclas; 224 literales y 3 sustituciones activas comprobadas, ocho reglas en SPEC.
+PASS reservas: 96 P + 33 D, cuatro P técnicas delimitadas, sin sumarlas como D adicionales ni certificarlas.
+D por identidad: RC-062/AIN-S02, RC-066/AIN-S04, RC-076/AIN-S04, RC-055/AIN-08A, RC-061/AIN-08D, RC-065/AIN-08D, RC-071/AIN-08D, RC-078/AIN-08D, RC-079/AIN-08D, US-038/AIN-10, US-048/AIN-10, US-043/AIN-12C, P101.02/AIN-15, P101.18/AIN-14, P101.23/AIN-15, P101.26/AIN-15, Capacidad sin ID 07E/AIN-07E, US-071/AIN-16, RC-063/AIN-19D, RC-068/AIN-19D, RC-074/AIN-19D, RC-075/AIN-19D, RC-086/AIN-19D, RC-081/AIN-19E, RC-085/AIN-19E, RC-088/AIN-19G, RC-073/AIN-22A, RC-083/AIN-22A, CV-11/AIN-23, CV-12/AIN-24, Capacidad sin ID 25B/AIN-25B, Capacidad sin ID 25C/AIN-25C, Capacidad sin ID 25D/AIN-25D
+PASS grafo: 159 bloqueos, 5 integraciones y gate de 7; 73 registros/64 ejecutables. Sin nueva autorización.
+Límite: comprobación documental y de anclajes; no autenticación de transcripción ni pruebas de producto.

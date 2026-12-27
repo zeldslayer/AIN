@@ -1,0 +1,10 @@
+archivo extra | 1 | PQA-01 ENTRADA: FAIL — Árbol/manifiesto: ausentes=[]; extras=['extra.md']; distintos=[]
+archivo ausente | 1 | PQA-01 ENTRADA: FAIL — Árbol/manifiesto: ausentes=['MAP_UX.md']; extras=[]; distintos=[]
+hash incorrecto | 1 | PQA-01 ENTRADA: FAIL — Árbol/manifiesto: ausentes=[]; extras=[]; distintos=['MAP_UX.md']
+fuente protegida modificada y manifiesto regenerado | 1 | PQA-01 ENTRADA: FAIL — Archivo protegido alterado: especificacion/ux/CRITERIOS_ORIGINALES.md
+suite de regresión sustituida y manifiesto regenerado | 1 | PQA-01 ENTRADA: FAIL — Archivo protegido alterado: herramientas_documentales/test_extraer_r3.py
+grafo alterado y manifiesto regenerado | 1 | PQA-01 ENTRADA: FAIL — Archivo protegido alterado: .scratch/ain-vanilla-edition/revision_ux/DEPENDENCIAS.json
+SHA de base incorrecto | 1 | PQA-01 SALIDA: FAIL — SHA-256 externo de la base no coincide
+cambio sin declarar | 1 | PQA-01 SALIDA: FAIL — Diff no declarado: ['registro_sintetico.json']; declaración sin diff: []
+hallazgo material abierto | 1 | PQA-01 SALIDA: FAIL — Revisión no conforme: revision_especificacion
+ZIP distinto del árbol | 1 | PQA-01 SALIDA: FAIL — ZIP final/árbol: ausentes=['AGENTS.md', 'CONTROL_CALIDAD.md', 'herramientas_documentales/base_protegida_r44b.json', 'herramientas_documentales/validar_checkpoint.py', 'registro_sintetico.json']; extras=[]; distintos=['INICIO_SIGUIENTE_CHAT.md', 'PROTOCOLO_CONTINUIDAD.md']

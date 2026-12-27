@@ -1,0 +1,28 @@
+{
+  "base_sha256": "bf038dd979a82e8730513fe3e60ea02bb6f0089e8999dda578fb0dd3544f0c0c",
+  "cambios": {
+    "especificacion/ux/RI11_ADENDA_CONSOLIDADA.md": {
+      "accion": "nuevo",
+      "justificacion": "Consolidación por reproducción literal y referencias"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_ADENDA.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "195 anclajes consecutivos comprobados; reproducciones exactas verificadas; encabezados históricos delimitados.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Adenda parcial sin alterar fuentes, SPEC, tickets ni grafo; 135 detalles y propagación exhaustiva siguen abiertos. No cierre RI-11.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "RI-13 e implementación"
+}

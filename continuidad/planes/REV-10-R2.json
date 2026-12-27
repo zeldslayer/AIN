@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "REV-10-R2",
+  "espacio": "AIN/AIN-03",
+  "origen": "indexación retrospectiva de la instrucción literal del propietario; sin presellado acreditado",
+  "ids_esperados": [
+    "REV-10-R2"
+  ],
+  "decisiones": [
+    {
+      "id": "REV-10-R2",
+      "referencia": "REV-10-F01-R2, REV-10-F02 y revisión F03",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_R2_ALCANCE.md",
+        "sha256": "bd91816d80ea1b78b824cc0e9aaf7086d1d1ff1ed0bab3f8b33beeb2fadef489",
+        "desde": 1,
+        "hasta": 2
+      },
+      "ancla": "REV-10-R2"
+    }
+  ]
+}

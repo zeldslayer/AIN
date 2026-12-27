@@ -1,0 +1,26 @@
+test_position_grows_with_large_font_and_keeps_full_controls (test_rev12_f01.Rev12F01Tests.test_position_grows_with_large_font_and_keeps_full_controls) ... This plugin does not support propagateSizeHints()
+
+  test_position_grows_with_large_font_and_keeps_full_controls (test_rev12_f01.Rev12F01Tests.test_position_grows_with_large_font_and_keeps_full_controls) (style='Fusion') ... FAIL
+This plugin does not support propagateSizeHints()
+  test_position_grows_with_large_font_and_keeps_full_controls (test_rev12_f01.Rev12F01Tests.test_position_grows_with_large_font_and_keeps_full_controls) (style='Windows') ... FAIL
+
+======================================================================
+FAIL: test_position_grows_with_large_font_and_keeps_full_controls (test_rev12_f01.Rev12F01Tests.test_position_grows_with_large_font_and_keeps_full_controls) (style='Fusion')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_f01_work/codigo/tests/test_rev12_f01.py", line 39, in test_position_grows_with_large_font_and_keeps_full_controls
+    self.assertGreater(d.position.width(), first,
+AssertionError: 230 not greater than 230 : position 230 -> 230
+
+======================================================================
+FAIL: test_position_grows_with_large_font_and_keeps_full_controls (test_rev12_f01.Rev12F01Tests.test_position_grows_with_large_font_and_keeps_full_controls) (style='Windows')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_f01_work/codigo/tests/test_rev12_f01.py", line 39, in test_position_grows_with_large_font_and_keeps_full_controls
+    self.assertGreater(d.position.width(), first,
+AssertionError: 232 not greater than 232 : position 232 -> 232
+
+----------------------------------------------------------------------
+Ran 1 test in 0.169s
+
+FAILED (failures=2)

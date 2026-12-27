@@ -1,0 +1,5498 @@
+{
+  "base_sha256": "2469250652b0e0d1680193afe6960c46d1f600d108038d0b81665602c472d884",
+  "reglas": [
+    {
+      "id": "S16-01",
+      "autoridad": "P12/P102 → P122, 05166",
+      "disposicion": "X transversal, Y longitudinal, Z vertical; XZ sección, XY planta, YZ perfil. En referencias geométricas históricas Y0 significa Z0; conservar magnitudes, no convertir offsets nativos, raw XYZ, ejes OBJ ni código. No acreditar aceptación geométrica."
+    },
+    {
+      "id": "S16-02",
+      "autoridad": "P30 → 03599 y P34–39",
+      "disposicion": "Flood Walls y Canals son familias independientes de Quays, no Quays terrestres. HW conserva semántica P45 donde aplique; no inferir PW ni evidencia AI. Fences sigue quinto editor por P54."
+    },
+    {
+      "id": "S16-03",
+      "autoridad": "US-015/031/032 → P54, P35–46",
+      "disposicion": "W/HW/PW/C, W=2HW=C+2PW y proyección vial se aplican solo a Roads donde corresponda. Los auxiliares tienen contratos propios; preservar CA histórico, AIN-03 protegido y referencias sin extender alcance."
+    },
+    {
+      "id": "S16-04",
+      "autoridad": "P38 → P183 y RAT-01",
+      "disposicion": "Contrato temprano de familia/AI en S01; curaduría posterior en AIN-18. S02/S05 dependen de S01; 07B/C/D/E de S02/S05. No reasignar CA, no agregar aristas ni ejecutar."
+    },
+    {
+      "id": "S16-05",
+      "autoridad": "P144/P157 → 05490",
+      "disposicion": "En meshes Networks no exigir _c ni _i ni emitir diagnóstico por su ausencia. No extrapolar a Props/Buildings; conservar inventarios contextuales y reservas P164 por shader/canales y Vertex Paint."
+    },
+    {
+      "id": "S16-06",
+      "autoridad": "P101.13 histórica",
+      "disposicion": "Ciclovía central en mediana: segmento recto o curvo sin serpenteo, conservando offset. La antigua limitación solo rectas no es gate; no acreditar nodos, conexiones ni motor."
+    },
+    {
+      "id": "S16-07",
+      "autoridad": "164 → RAT-01 R1–R5, R7/R7.1 y R8",
+      "disposicion": "Grafo vigente: 159 bloqueos, cinco integraciones obligatorias y siete unidades gate. 164 es histórico. Preservar 137 candidatos R8, evidencia de suficiencia y C1–C5 pendientes; no cambiar grafo ni iniciar ejecución."
+    },
+    {
+      "id": "S16-08",
+      "autoridad": "US-048 → P164 y cotejo contextual",
+      "disposicion": "Center Platform: lanes 2/3 0/true (confirmación textual CS08) y lane 10 0/false (captura CS07) son observaciones contextuales; no nueva captura ni prueba. Export WF05 sin campo; ausencia ≠ false. Sin universalizar soporte, sin heredar paradas; Ground activo según regla previa y cotejo por prefab/lane pendiente."
+    }
+  ],
+  "verificaciones": [
+    {
+      "id": "S16-01",
+      "ruta": ".scratch/ain-vanilla-edition/TRAZABILIDAD_TICKETS.md",
+      "sha256_base": "53dc31314297e0121d9d88893865592c7931ec4636973057314cc3a32438a324",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 36,
+          "texto": "| US-028 | [AIN-06](issues/06-superficies-y.md) | h ordinaria fija 0.15; acera/mediana elevada Y0, calzada/parking/mediana pintada −0.15; bici Y0; no convertir a VerticalOffset nativo. |"
+        },
+        {
+          "linea": 37,
+          "texto": "| US-029 | [AIN-06](issues/06-superficies-y.md) | Autopista y pavimentada sin bordillo base Y0; gravel superficie completa Y0, dos carriles ordinarios; >2 documentado. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": ".scratch/ain-vanilla-edition/issues/06-superficies-y.md",
+      "sha256_base": "f3dd0b7c639591bc5bf36e08b3e6a70f328e0730f5d4360d047bec690f960d3d",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 15,
+          "texto": "- [ ] **US-028** — Como autor, quiero ver bordillos y alturas físicas, para entender el desnivel real. **CA:** h ordinaria fija 0.15; acera/mediana elevada Y0, calzada/parking/mediana pintada −0.15; bici Y0; no convertir a VerticalOffset nativo."
+        },
+        {
+          "linea": 16,
+          "texto": "- [ ] **US-029** — Como autor, quiero distinguir superficie sin bordillo y gravel, para mantener representación correcta. **CA:** Autopista y pavimentada sin bordillo base Y0; gravel superficie completa Y0, dos carriles ordinarios; >2 documentado."
+        },
+        {
+          "linea": 21,
+          "texto": "- [ ] Demostrar Y0/−0.15 y h=0.15 de bordillo ordinario, sin convertirlo en VerticalOffset nativo; perfil especial documentado."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-06.md",
+      "sha256_base": "457bf5968d244de284ad2adf82a52ca182ad6509291a69fecd7be9ff05d32464",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 16,
+          "texto": "P102 P122; Z vertical; no cambiar código ahora. Contratos UX sintetizados, pendientes de cotejo literal. [Contrato histórico](../../issues/06-superficies-y.md)"
+        },
+        {
+          "linea": 49,
+          "texto": "- CA original: h ordinaria fija 0.15; acera/mediana elevada Y0, calzada/parking/mediana pintada −0.15; bici Y0; no convertir a VerticalOffset nativo."
+        },
+        {
+          "linea": 60,
+          "texto": "- CA original: Autopista y pavimentada sin bordillo base Y0; gravel superficie completa Y0, dos carriles ordinarios; >2 documentado."
+        },
+        {
+          "linea": 63,
+          "texto": "- Disposición y criterio propuesto: Sustituir Y0 por Z0 en CA; conservar superficies y excepciones."
+        },
+        {
+          "linea": 87,
+          "texto": "- **US-028 — P**. CA Y vertical es histórico, sustituido por P122; altura física no es VerticalOffset nativo. Caso propuesto: Bordillo ordinario 0.15 m, acera/mediana elevada Z0, calzada/parking/mediana pintada Z−0.15, bici Z0; preservar campo nativo."
+        },
+        {
+          "linea": 88,
+          "texto": "- **US-029 — P**. mismo conflicto de eje P122. Caso propuesto: Autopista y sin bordillo Z0, gravel superficie Z0; dos lanes ordinarios, >2 documentado; sin migrar offsets."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08C.md",
+      "sha256_base": "b238682ef9fbc636d335ece09b4b7bd4e10e5b39169fb455a223c99fd57fa423",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 39,
+          "texto": "- Disposición y criterio propuesto: Usar ejes X transversal Y longitudinal Z vertical; distinguir recurso, colocación, condición y preset y flags nativos."
+        },
+        {
+          "linea": 93,
+          "texto": "- **US-063 — P**. P122/P152–153 separan recurso, colocación, preset, condición y referencias; CA X/Y/Z sin marco explícito. Caso propuesto: Varios props, anclaje/rotación/repetición, flags por dominio, X transversal/Y longitudinal/Z vertical, huella y paso útil; raw intacto."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08D.md",
+      "sha256_base": "5100ce0d74bae01c279c5ed2f9e83282854935a2303f41c6d554e831da6467ee",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 146,
+          "texto": "- **RC-049 — P**. case distingue campos pero falta efecto de editar uno; P122/RAT-03. Caso propuesto: Mostrar Z de superficie y VerticalOffset nativo; editar uno no muta el otro."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-11.md",
+      "sha256_base": "29c20cfbef83a0b6f6e379596235fb1b107fe2721843ea588a0b420284e76423",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 52,
+          "texto": "- Disposición y criterio propuesto: Perfil longitudinal YZ; ejemplo AAH sigue siendo referencia no universal."
+        },
+        {
+          "linea": 72,
+          "texto": "- **US-040 — P**. P122 plano perfil longitudinal YZ y orígenes explícitos; CA ejemplo 64×12 no norma. Caso propuesto: Registrar AAH W8 ejemplo con origen ejes YZ; no inferir pendiente/gálibo/PW universal."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21A.md",
+      "sha256_base": "b78baa0af3e3760e44a3d2c55075a971124ef250b249f3f200c0fbc403dd5468",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 58,
+          "texto": "- **CP-02 (E)** — P103/P122/P137: origen y sistema de coordenadas explícitos. Comprobación propuesta: Exportar X transversal/Y longitudinal/Z vertical, unidad y marco; raw nativo íntegro."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22A.md",
+      "sha256_base": "22421c07011c5cb71f4d26b3734d8b99043583eebd3f33e58e236dee0dc1c6ff",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Sección XZ/planta XY/perfil YZ pertinente con cotas y capas; no mesh ficticio."
+        },
+        {
+          "linea": 130,
+          "texto": "- Caso verificable: Consultar un punto conocido en sección XZ, planta XY y perfil YZ; mostrar origen, referencia y unidades sin reinterpretar offsets nativos."
+        },
+        {
+          "linea": 206,
+          "texto": "- **CV-03 (E)** — P103/P122/P190: convención corregida prevalece. Comprobación propuesta: Punto XZ/XY/YZ con referencia, origen y unidad; no reinterpretar offsets raw."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22C.md",
+      "sha256_base": "5bb289209bfb5f28f6e3be27cef0243bcf284a08361412a2c1c045c7b0486902",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 39,
+          "texto": "- Disposición y criterio propuesto: Frontal XZ, planta XY, perfil YZ cuando corresponda; preservar snapshot y exportación independiente de DPI."
+        },
+        {
+          "linea": 47,
+          "texto": "- **US-083 (P)** — P122/P137: orientación histórica corregida; composiciones independientes. Comprobación propuesta: PNG/SVG técnico frontal XZ, planta XY y perfil YZ pertinente; origen/revisión/escala, zoom/DPI no afectan semántica; snapshot 1×1 distinto de preview Workshop."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "CONTEXTO.md",
+      "sha256_base": "ce1dc43922e59acfcab808d66fc8d00aedb67c0c192655c5e6b6f2ed37197163",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": [
+        {
+          "linea": 390,
+          "texto": "La corrección UX de ejes es X transversal, Y longitudinal, Z vertical; referencias Y vertical históricas se interpretan como Z en el nuevo contrato, sin migrar código/datos. _c/_i no existen en texturas de meshes Networks según ratificación del usuario; no exigirlas. Cinco editores especializados, catálogo común de cuatro divisiones. [Contratos y reservas](especificacion/ux/AUDITORIA_WF_UX_08.md). No sustituir WF-04 ni otras reglas ratificadas por hipótesis. No iniciar nueva implementación."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "componentes/BIBLIOTECA_WF08.md",
+      "sha256_base": "9a5acbd727fa4a6d23a1c04496f0a941b1eb3eab46e2bab0e9cc951c474fb6b5",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; coordenadas raw de props intactas; no renombrar eje",
+      "anclas": [
+        {
+          "linea": 50,
+          "texto": "| Basic Road, 4 | Road Arrow F | X0 Y0 Z−4, Angle180, SegmentOffset0.8, Repeat0, MinLength8, Required Forward, Forbidden LeftRight |"
+        },
+        {
+          "linea": 52,
+          "texto": "| Small 4 Lane Road with Bus Lanes, 4 | Bus Lane | X0 Y0 Z4, Angle180, Offset−0.9, Repeat0, MinLength8, StartFlagsForbidden Middle |"
+        },
+        {
+          "linea": 56,
+          "texto": "| Highway, 4 | Motorway Overroad Signs | X/Y0, Z−5/+5, Angle0/180, Offset+1/−1, MinLength10, flags Inverted alternos y Junction/OneWayOutTrafficLights en extremo correspondiente |"
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "especificacion/AIN_SPEC_v1.0.md",
+      "sha256_base": "24e7a130897b364b0e023a2f1bc0d6f9367ab2dcd2c989315e6ce02e868341a2",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 55,
+          "texto": "28. **US-028.** Como autor, quiero ver bordillos y alturas físicas, para entender el desnivel real. **CA:** h ordinaria fija 0.15; acera/mediana elevada Y0, calzada/parking/mediana pintada −0.15; bici Y0; no convertir a VerticalOffset nativo."
+        },
+        {
+          "linea": 56,
+          "texto": "29. **US-029.** Como autor, quiero distinguir superficie sin bordillo y gravel, para mantener representación correcta. **CA:** Autopista y pavimentada sin bordillo base Y0; gravel superficie completa Y0, dos carriles ordinarios; >2 documentado."
+        },
+        {
+          "linea": 172,
+          "texto": "- Y local: bordillo ordinario h=0.15 m fijo, acera y mediana elevada Y0, calzada urbana con bordillo, parking integrado y mediana pintada Y−0.15. Ciclovía Y0 en C o PW. Autopista sin bordillo Y0 en niveles aplicables, gravel superficie completa Y0; pavimentada sin bordillo no autopista Y0. Andén/bordillo especial con perfil documentado. Cota física, desnivel, elevación global y VerticalOffset nativo separados; no copiar offset vanilla −0.3 como regla física."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "especificacion/AIN_SPEC_v1.1.md",
+      "sha256_base": "99adbf1517c14a3f2697af5c54dfec4f31de42082559025e854d66dd3ce4d980",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 68,
+          "texto": "28. **US-028.** Como autor, quiero ver bordillos y alturas físicas, para entender el desnivel real. **CA:** h ordinaria fija 0.15; acera/mediana elevada Z0, calzada/parking/mediana pintada −0.15; bici Z0; no convertir a VerticalOffset nativo."
+        },
+        {
+          "linea": 84,
+          "texto": "40. **US-040.** Como autor, quiero referenciar perfiles longitudinales y ejemplos Slope, para no universalizar un modelo. **CA:** Perfil longitudinal YZ; AAH W8, Bézier 64×12 m como referencia, no regla de pendiente/longitud/gálibo ni PW deducido."
+        },
+        {
+          "linea": 185,
+          "texto": "- Z local: bordillo ordinario h=0.15 m fijo, acera y mediana elevada Z0, calzada urbana con bordillo, parking integrado y mediana pintada Z−0.15. Ciclovía Z0 en C o PW. Autopista sin bordillo Z0 en niveles aplicables, gravel superficie completa Z0; pavimentada sin bordillo no autopista Z0. Andén/bordillo especial con perfil documentado. Cota física, desnivel, elevación global y VerticalOffset nativo separados; no copiar offset vanilla −0.3 como regla física."
+        },
+        {
+          "linea": 345,
+          "texto": "- P102: Propuesta original sustituida por respuesta 05166 y P122: X transversal, Y longitudinal, Z vertical."
+        },
+        {
+          "linea": 365,
+          "texto": "- P122: Adoptar definitivamente X transversal, Y longitudinal y Z vertical."
+        },
+        {
+          "linea": 1312,
+          "texto": "- Caso verificable: Consultar un punto conocido en sección XZ, planta XY y perfil YZ; mostrar origen, referencia y unidades sin reinterpretar offsets nativos."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "especificacion/AIN_SPEC_v1.1_PARCIAL.md",
+      "sha256_base": "bf56ebe501e40c88cf8e4e607932597d4818a3d45eca36b5ea71a9a7ddb425e7",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 174,
+          "texto": "- Z local: bordillo ordinario h=0.15 m fijo, acera y mediana elevada Z0, calzada urbana con bordillo, parking integrado y mediana pintada Z−0.15. Ciclovía Z0 en C o PW. Autopista sin bordillo Z0 en niveles aplicables, gravel superficie completa Z0; pavimentada sin bordillo no autopista Z0. Andén/bordillo especial con perfil documentado. Cota física, desnivel, elevación global y VerticalOffset nativo separados; no copiar offset vanilla −0.3 como regla física."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "especificacion/BLOQUE_A_US_AT.md",
+      "sha256_base": "435602ea27bd41103a451ca13b8d2a2d9a85b607dc42056af1836f3adc2742f2",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 196,
+          "texto": "- Histórico: 28. **US-028.** Como autor, quiero ver bordillos y alturas físicas, para entender el desnivel real. **CA:** h ordinaria fija 0.15; acera/mediana elevada Y0, calzada/parking/mediana pintada −0.15; bici Y0; no convertir a VerticalOffset nativo."
+        },
+        {
+          "linea": 198,
+          "texto": "- Cotejo separado (no obligación adicional automática): Sustituir Y vertical por Z vertical en CA; conservar alturas y VerticalOffset separado."
+        },
+        {
+          "linea": 203,
+          "texto": "- Histórico: 29. **US-029.** Como autor, quiero distinguir superficie sin bordillo y gravel, para mantener representación correcta. **CA:** Autopista y pavimentada sin bordillo base Y0; gravel superficie completa Y0, dos carriles ordinarios; >2 documentado."
+        },
+        {
+          "linea": 205,
+          "texto": "- Cotejo separado (no obligación adicional automática): Sustituir Y0 por Z0 en CA; conservar superficies y excepciones."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "especificacion/PRECEDENCIA_NORMATIVA.md",
+      "sha256_base": "af4e8d1763761c3f2baf91ade65ac3f808f1961c3143d6d20aa703f6df26355d",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-01",
+      "ruta": "especificacion/ux/CONTRATO_VISUAL.md",
+      "sha256_base": "d2674382231fe97736734038721c0b62ac90c8631330357e64dabd377226b779",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": [
+        {
+          "linea": 5,
+          "texto": "X transversal, Y longitudinal, Z vertical; sección XZ, planta XY y perfil YZ. El cambio es documental: no se renombra código, payload ni fixtures. Referencias verticales nativas de props se mapean explícitamente y no se reinterpretan por mera sustitución de caracteres. No hay HEX aprobados, orientación de signos completa ni prototipo nuevo. CV son identificadores recuperados como síntesis, pendientes de cotejo literal."
+        },
+        {
+          "linea": 18,
+          "texto": "- P102: Utilizar X transversal, Y vertical y Z longitudinal como convención interna. **Precisión:** Propuesta original sustituida por respuesta 05166 y P122: X transversal, Y longitudinal, Z vertical."
+        },
+        {
+          "linea": 38,
+          "texto": "- P122: Adoptar definitivamente X transversal, Y longitudinal y Z vertical."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "especificacion/ux/COTEJO_P23_P195.md",
+      "sha256_base": "784f9694ae5d501d717de0a1e4f5d637f10908b8be440e0526beeb8199033dfa",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 147,
+          "texto": "| P102 | Utilizar X transversal, Y vertical y Z longitudinal como convención interna. | Propuesta original sustituida por respuesta 05166 y P122: X transversal, Y longitudinal, Z vertical. |"
+        },
+        {
+          "linea": 175,
+          "texto": "| P122 | Adoptar definitivamente X transversal, Y longitudinal y Z vertical. | Correspondencia temática con la síntesis del contrato; conservar el enunciado literal como complemento normativo. Verificación de cobertura detallada pendiente. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "especificacion/ux/TRAZABILIDAD_IMPLEMENTACION.md",
+      "sha256_base": "e032a67ae6a354db657ddee1654a985a53abdea5aaf34974e0e253cb48e564ad",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 36,
+          "texto": "| US-028 | AIN-06 | — | Y vertical histórico → Z; conservar referencias físicas y offset nativo distinto. | h ordinaria fija 0.15; acera/mediana elevada Y0, calzada/parking/mediana pintada −0.15; bici Y0; no convertir a VerticalOffset nativo. |"
+        },
+        {
+          "linea": 37,
+          "texto": "| US-029 | AIN-06 | — | Y vertical histórico → Z; no migrar datos todavía. | Autopista y pavimentada sin bordillo base Y0; gravel superficie completa Y0, dos carriles ordinarios; >2 documentado. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "nativo/ANEXO_SLOPE_MODELO.md",
+      "sha256_base": "a410db6480353b4c7fd39f5fa08c4140da9ba70e4213e5a675ceb514275ed333",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; ejes OBJ son datos fuente; no convertir",
+      "anclas": [
+        {
+          "linea": 8,
+          "texto": "- Ejes OBJ: X transversal, Y vertical, Z longitudinal. Extremos X ±3.3, Y≈0–11.271328, Z ±32; unidades OBJ, equivalencia a m supuesta. Simetría transversal. No equiparar ancho de malla 6.6 a W/HW/PW de red."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "nativo/INVESTIGACION_WF05.md",
+      "sha256_base": "d1d7eb12995ace2180ed3abce8e052cb8b07110987a13ef78c0dbebd8147042d",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; Y nativo/VerticalOffset conservado; no confundir con altura física",
+      "anclas": [
+        {
+          "linea": 109,
+          "texto": "Captura 6 de Medium Road Tram Basic muestra seleccionado LaneIndex 10, Vehicle/Tram, X+3.1, Width 3, Y -0.3, Forward, SpeedLimit 1, StopType None, Stop Offset 0, categorías Mixed/Mixed, Allow Connect marcado; Use Terrain Height, Center Platform y Elevated no marcados. Center Platform sí figura como casilla, no campo numérico. No se puede inferir su valor en los lanes de andén. Usuario indica que solo existe Stop Offset; la captura muestra la casilla desactivada en el lane de vía. CSL Modding (CS06, revisitado 04/12/2026, https://cslmodding.info/asset/network/#center-platform ) describe Center Platform para lanes peatonales de paradas centrales y Stop Offset como desplazamiento de parada, fuente comunitaria no prueba nativa."
+        },
+        {
+          "linea": 115,
+          "texto": "Solo falta seleccionar los dos Pedestrian,None,±0.8 y leer Stop Offset y la casilla Center Platform; no ejecutar prueba. Alternativamente acordar diferir este dato específico, manteniendo donantes y valores desconocidos. No asignar 0/false por defecto a 2/3."
+        }
+      ]
+    },
+    {
+      "id": "S16-01",
+      "ruta": "prototipo/FLUJO_WF20.md",
+      "sha256_base": "d448777f5aff6ab165e147298cb2697f75d201bf91c3f2c1542dc7c9ca48dd49",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 91,
+          "texto": "Regla vigente (sustituye P45 de §§7–9): h=0.15 m fijo ordinario, no default editable. Acera y mediana elevada con bordillo ordinario Y=0.00 m; calzada urbana con bordillo, parking integrado en calzada y mediana pintada Y=−0.15 m; autopista sin bordillo con superficies base Y=0.00 m en todos los niveles aplicables. Altura no sujeta al truncamiento de anchos P13. Bordillo integrado sin ancho adicional. Andenes, ciclovías segregadas y otros perfiles especiales dependen de evidencia específica; datum de otras vías sin acera/bordillo no inferido. Distinguir cota física local, desnivel entre superficies, elevación global y VerticalOffset nativo; no derivar este último automáticamente. Incompatibilidad con vanilla de 0.30 m deliberada, no validación en juego."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07A.md",
+      "sha256_base": "58b642c0e3b08d515365b3c245b2ed8d32dc85cf2f1adcc71e6fdb46362363af",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 43,
+          "texto": "- Disposición y criterio propuesto: Conservar función de barreras y ausencia de física autónoma; no confundir con Quays/Flood Walls."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07B.md",
+      "sha256_base": "396c98ecdf5a98df7f3392eaaf26cced2c2575f44df2a5ce8abf2a619a2e1b6b",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Crear sección Quay con contrato propio; Half Width/Corner Radius según observación, no PW ni fórmula vial; validar AI y Bridge shader antes de inferencias."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07C.md",
+      "sha256_base": "07f1b438d93ccc501d0b270069a24d04212a0dfaec61af82ad406e0514e1f6b4",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Crear Flood Wall con límites propios; distinguir colisión y bloqueo de agua; Basic según observación no generalizable."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07D.md",
+      "sha256_base": "d8d5b086eecc4b0c7da965dedb49ed76d9d1b2b38f24ce8012bc77d34ce2a030",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Representar Canal, terreno deprimido y agua sin inventar envolventes; Bridge según observación; verificar AI y donante."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22B.md",
+      "sha256_base": "84638bc53ed17f5b7743a0eaf7d52a95e75ce998b9395037c8830a123c095fc9",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Vistas propias por auxiliar; no representar lanes/PW inexistentes; datos no aplicables explícitos."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25A.md",
+      "sha256_base": "09cc9d3169e47f7c4fb20090105b90f90e3b91b82ba463e05ef5cafd2722ff7b",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Pareja nativa Quays desde composición pertinente y referencia fiable; perfil propio."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25B.md",
+      "sha256_base": "f67a8e89199ac4e33e26ac266c4aec884fff8db997271312f680c8c2cc0a32d1",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Pareja nativa Flood Walls con silueta funcional y referencias; sin W vial."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25C.md",
+      "sha256_base": "f9f4a644acf69e77dcdcbf58fc577afe8d4596a0c847aceb8510bc76fae8a463",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Pareja nativa Canals con perfil y extensión longitudinal pertinentes; sin agua inventada."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md",
+      "sha256_base": "02283a6cbe1c178fc188958b259c2a26e9edbe087c630cde3bb653a48c237d98",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Discriminar las cinco familias sin obligar parámetros viales a auxiliares; una identidad AS común. Gate: contratos familia/AI con evidencia."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": "CONTEXTO.md",
+      "sha256_base": "ce1dc43922e59acfcab808d66fc8d00aedb67c0c192655c5e6b6f2ed37197163",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-02",
+      "ruta": "especificacion/AIN_SPEC_v1.1.md",
+      "sha256_base": "99adbf1517c14a3f2697af5c54dfec4f31de42082559025e854d66dd3ce4d980",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 273,
+          "texto": "- P30: Corrección expresa 03599: Flood Walls AI propia y Canals; no Quays terrestres como categoría equivalente."
+        },
+        {
+          "linea": 277,
+          "texto": "- P34: ¿Mantener Flood Walls como familia diferenciada de Quays? **Precisión:** Conforme: Flood Walls independiente."
+        },
+        {
+          "linea": 282,
+          "texto": "- P39: Mantener Quays, Flood Walls y Canals como familias con contratos geométricos específicos. **Precisión:** Conforme: contratos geométricos específicos."
+        },
+        {
+          "linea": 288,
+          "texto": "- P45: Interpretar Half Width como Corner Radius en Quays y como semiancho en Flood Walls y Canals. **Precisión:** Precisar Half Width: Corner Radius Quays; semiancho Flood Walls y Canals según decisión ratificada, sin generalizar W/HW/PW/C."
+        },
+        {
+          "linea": 298,
+          "texto": "- P55: Mantener las cuatro divisiones existentes e incorporar Quays, Flood Walls y Canals como familias de Auxiliary Networks. **Precisión:** Conservar cuatro divisiones; Quays/Flood Walls/Canals en Auxiliary Networks; Fences según P54."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": "especificacion/PRECEDENCIA_NORMATIVA.md",
+      "sha256_base": "af4e8d1763761c3f2baf91ade65ac3f808f1961c3143d6d20aa703f6df26355d",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-02",
+      "ruta": "especificacion/ux/CONTRATO_MODELO_DOMINIO.md",
+      "sha256_base": "083b8e601769c6e07a3946ce5950d6254759383e4c91cf5a0e37db63444a7a1a",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": [
+        {
+          "linea": 5,
+          "texto": "Cinco editores especializados, no cinco catálogos. Las cuatro divisiones originales se conservan. Family, AI y Shader son dimensiones independientes; Candidate, Revision, Variant y Production Record no sustituyen AS ni GeometryRevision. Aplicar W/HW/PW/C exclusivamente a Roads donde corresponda. Para Quays, Canals, Flood Walls y Fences definir magnitudes propias con evidencia; Half Width nativo no autoriza interpretar PW. WF-04 sigue autoridad de identidad. Los contratos se añaden al MODELO_DATOS histórico, no imponen DDL. No inventar valores de familia ni fórmulas."
+        },
+        {
+          "linea": 25,
+          "texto": "- P30: ¿Contemplar también Quays utilizadas como muros de contención en tierra, sin contacto con agua? **Precisión:** Corrección expresa 03599: Flood Walls AI propia y Canals; no Quays terrestres como categoría equivalente."
+        },
+        {
+          "linea": 29,
+          "texto": "- P34: ¿Mantener Flood Walls como familia diferenciada de Quays? **Precisión:** Conforme: Flood Walls independiente."
+        },
+        {
+          "linea": 34,
+          "texto": "- P39: Mantener Quays, Flood Walls y Canals como familias con contratos geométricos específicos. **Precisión:** Conforme: contratos geométricos específicos."
+        }
+      ]
+    },
+    {
+      "id": "S16-02",
+      "ruta": "especificacion/ux/COTEJO_P23_P195.md",
+      "sha256_base": "784f9694ae5d501d717de0a1e4f5d637f10908b8be440e0526beeb8199033dfa",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 22,
+          "texto": "P29. si P30. Si, pero esto se llama Floodwalls en el juego y tienen sus propia AI. También contemplar crear los canals. P31. Si P32. Si P33. Si P34. Si P35. Si P36. Si P37. Si P38. Si"
+        },
+        {
+          "linea": 27,
+          "texto": "| P30 | ¿Contemplar también Quays utilizadas como muros de contención en tierra, sin contacto con agua? | Corrección expresa 03599: Flood Walls AI propia y Canals; no Quays terrestres como categoría equivalente. |"
+        },
+        {
+          "linea": 31,
+          "texto": "| P34 | ¿Mantener Flood Walls como familia diferenciada de Quays? | Conforme: Flood Walls independiente. |"
+        },
+        {
+          "linea": 36,
+          "texto": ""
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-03.md",
+      "sha256_base": "94f3e93e1b69e02d32ad8df841966de566767e1a106f05fc0a1e8c68e3deb92b",
+      "tratamiento": "precedencia externa obligatoria; bytes protegidos; CA histórico intocable; únicamente alcance Roads por P54",
+      "anclas": [
+        {
+          "linea": 20,
+          "texto": "- US-015: Como autor, quiero consultar W/HW/PW/C y X exactos, para obtener medidas para Asset Editor. **CA:** W=2HW=C+2PW; bordes ±HW; límites PW simétricos; centro de cada componente derivado de orden y ancho."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07B.md",
+      "sha256_base": "396c98ecdf5a98df7f3392eaaf26cced2c2575f44df2a5ce8abf2a619a2e1b6b",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Crear sección Quay con contrato propio; Half Width/Corner Radius según observación, no PW ni fórmula vial; validar AI y Bridge shader antes de inferencias."
+        },
+        {
+          "linea": 19,
+          "texto": "- US-062: Como autor, quiero diseñar redes auxiliares de barreras, vallas, muros o pantallas, para publicar complementos independientes. **CA:** Un nivel, W<8 admisible, PW y modularidad vial no aplican; sin rangos nuevos inventados."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07C.md",
+      "sha256_base": "07f1b438d93ccc501d0b270069a24d04212a0dfaec61af82ad406e0514e1f6b4",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Crear Flood Wall con límites propios; distinguir colisión y bloqueo de agua; Basic según observación no generalizable."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07D.md",
+      "sha256_base": "d8d5b086eecc4b0c7da965dedb49ed76d9d1b2b38f24ce8012bc77d34ce2a030",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Representar Canal, terreno deprimido y agua sin inventar envolventes; Bridge según observación; verificar AI y donante."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07E.md",
+      "sha256_base": "5008a97ed6560898a87b3188fc4ee4cb277965e9232b57ce544c063fe816d1f9",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Representar Fence solo con dimensiones y condiciones acreditadas; gate específico de evidencia nativa."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-09.md",
+      "sha256_base": "840321591831064bc9173bfb04e8577bce48ba09a405489b3d6b14fab363ec2b",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 19,
+          "texto": "- US-031: Como autor, quiero editar C exclusivamente en Ground, para mantener coherencia por elevación. **CA:** Cambio de C se proyecta automáticamente a niveles existentes del mismo asset; C bloqueada allí; no crear niveles nuevos."
+        },
+        {
+          "linea": 20,
+          "texto": "- US-032: Como autor, quiero ajustar PW local simétrico y previsualizar adaptación, para preservar diferencias por nivel. **CA:** PW>0 en todos; G/S≥1.5, autopista G/S=1.5; E/B/T sin mínimo numérico adicional; W=C+2PW recalculado."
+        },
+        {
+          "linea": 186,
+          "texto": "- **US-031 — E**. P54/75 C en Ground solo Roads y niveles existentes. Caso propuesto: Editar C Ground, proyectar E/B existentes, no crear S/T ni tocar otro AS."
+        },
+        {
+          "linea": 187,
+          "texto": "- **US-032 — E**. P46/54/75 PW local simétrico y W=C+2PW solo Road. Caso propuesto: G/S mínimo 1.5 y autopista G/S=1.5; E/B/T positivo sin mínimo adicional; diff explícito."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21B.md",
+      "sha256_base": "84b4af9ee438456a29b6e1c27916eb7d79b8c58e680a8f2f6732d74c4f6eb1ac",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 69,
+          "texto": "- RC explícitos: sin enlace explícito; US/AT candidatos por decisión: US-001, US-002, US-015, US-017, US-027, US-031, US-032, US-062, US-067, US-079, AT-02, AT-03, AT-04, AT-20, AT-24."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22B.md",
+      "sha256_base": "84638bc53ed17f5b7743a0eaf7d52a95e75ce998b9395037c8830a123c095fc9",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Vistas propias por auxiliar; no representar lanes/PW inexistentes; datos no aplicables explícitos."
+        },
+        {
+          "linea": 37,
+          "texto": "- RC explícitos: RC-013, RC-032, RC-043, RC-069, RC-084; US/AT candidatos por decisión: US-001, US-002, US-015, US-017, US-027, US-031, US-032, US-062, US-079, AT-02, AT-03, AT-04, AT-20, AT-24."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md",
+      "sha256_base": "02283a6cbe1c178fc188958b259c2a26e9edbe087c630cde3bb653a48c237d98",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Discriminar las cinco familias sin obligar parámetros viales a auxiliares; una identidad AS común. Gate: contratos familia/AI con evidencia."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": "CONTEXTO.md",
+      "sha256_base": "ce1dc43922e59acfcab808d66fc8d00aedb67c0c192655c5e6b6f2ed37197163",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-03",
+      "ruta": "especificacion/AIN_SPEC_v1.0.md",
+      "sha256_base": "24e7a130897b364b0e023a2f1bc0d6f9367ab2dcd2c989315e6ce02e868341a2",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 42,
+          "texto": "15. **US-015.** Como autor, quiero consultar W/HW/PW/C y X exactos, para obtener medidas para Asset Editor. **CA:** W=2HW=C+2PW; bordes ±HW; límites PW simétricos; centro de cada componente derivado de orden y ancho."
+        },
+        {
+          "linea": 62,
+          "texto": "31. **US-031.** Como autor, quiero editar C exclusivamente en Ground, para mantener coherencia por elevación. **CA:** Cambio de C se proyecta automáticamente a niveles existentes del mismo asset; C bloqueada allí; no crear niveles nuevos."
+        },
+        {
+          "linea": 63,
+          "texto": "32. **US-032.** Como autor, quiero ajustar PW local simétrico y previsualizar adaptación, para preservar diferencias por nivel. **CA:** PW>0 en todos; G/S≥1.5, autopista G/S=1.5; E/B/T sin mínimo numérico adicional; W=C+2PW recalculado."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": "especificacion/AIN_SPEC_v1.1.md",
+      "sha256_base": "99adbf1517c14a3f2697af5c54dfec4f31de42082559025e854d66dd3ce4d980",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 55,
+          "texto": "15. **US-015.** Como autor, quiero consultar W/HW/PW/C y X exactos, para obtener medidas para Asset Editor. **CA:** En Roads donde corresponda: W=2HW=C+2PW; bordes ±HW; límites PW simétricos; centro de cada componente derivado de orden y ancho."
+        },
+        {
+          "linea": 75,
+          "texto": "31. **US-031.** Como autor, quiero editar C exclusivamente en Ground, para mantener coherencia por elevación. **CA:** En Roads aplicables, cambio de C se proyecta automáticamente a niveles existentes del mismo asset; C bloqueada allí; no crear niveles nuevos."
+        },
+        {
+          "linea": 76,
+          "texto": "32. **US-032.** Como autor, quiero ajustar PW local simétrico y previsualizar adaptación, para preservar diferencias por nivel. **CA:** En Roads aplicables, PW>0 en todos; G/S≥1.5, autopista G/S=1.5; E/B/T sin mínimo numérico adicional; W=C+2PW recalculado."
+        },
+        {
+          "linea": 297,
+          "texto": "- P54: Restringir las fórmulas W/HW/PW/C de US-015 al dominio vial correspondiente. **Precisión:** Conservar restricción W/HW/PW/C original además de corrección expresa: cinco editores con cálculos/lógica propios, evitar condicionales dispersos."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": "especificacion/AIN_SPEC_v1.1_PARCIAL.md",
+      "sha256_base": "bf56ebe501e40c88cf8e4e607932597d4818a3d45eca36b5ea71a9a7ddb425e7",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; US-031/032 conservan formulación amplia histórica; restringir a Roads",
+      "anclas": [
+        {
+          "linea": 44,
+          "texto": "15. **US-015.** Como autor, quiero consultar W/HW/PW/C y X exactos, para obtener medidas para Asset Editor. **CA:** En Roads donde corresponda: W=2HW=C+2PW; bordes ±HW; límites PW simétricos; centro de cada componente derivado de orden y ancho."
+        },
+        {
+          "linea": 64,
+          "texto": "31. **US-031.** Como autor, quiero editar C exclusivamente en Ground, para mantener coherencia por elevación. **CA:** Cambio de C se proyecta automáticamente a niveles existentes del mismo asset; C bloqueada allí; no crear niveles nuevos."
+        },
+        {
+          "linea": 65,
+          "texto": "32. **US-032.** Como autor, quiero ajustar PW local simétrico y previsualizar adaptación, para preservar diferencias por nivel. **CA:** PW>0 en todos; G/S≥1.5, autopista G/S=1.5; E/B/T sin mínimo numérico adicional; W=C+2PW recalculado."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": "especificacion/BLOQUE_A_US_AT.md",
+      "sha256_base": "435602ea27bd41103a451ca13b8d2a2d9a85b607dc42056af1836f3adc2742f2",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 105,
+          "texto": "- Histórico: 15. **US-015.** Como autor, quiero consultar W/HW/PW/C y X exactos, para obtener medidas para Asset Editor. **CA:** W=2HW=C+2PW; bordes ±HW; límites PW simétricos; centro de cada componente derivado de orden y ancho."
+        },
+        {
+          "linea": 106,
+          "texto": "- Disposición vigente candidata: 15. **US-015.** Como autor, quiero consultar W/HW/PW/C y X exactos, para obtener medidas para Asset Editor. **CA:** En Roads donde corresponda: W=2HW=C+2PW; bordes ±HW; límites PW simétricos; centro de cada componente derivado de orden y ancho."
+        },
+        {
+          "linea": 217,
+          "texto": "- Histórico: 31. **US-031.** Como autor, quiero editar C exclusivamente en Ground, para mantener coherencia por elevación. **CA:** Cambio de C se proyecta automáticamente a niveles existentes del mismo asset; C bloqueada allí; no crear niveles nuevos."
+        },
+        {
+          "linea": 218,
+          "texto": "- Disposición vigente candidata: 31. **US-031.** Como autor, quiero editar C exclusivamente en Ground, para mantener coherencia por elevación. **CA:** En Roads aplicables, cambio de C se proyecta automáticamente a niveles existentes del mismo asset; C bloqueada allí; no crear niveles nuevos."
+        },
+        {
+          "linea": 224,
+          "texto": "- Histórico: 32. **US-032.** Como autor, quiero ajustar PW local simétrico y previsualizar adaptación, para preservar diferencias por nivel. **CA:** PW>0 en todos; G/S≥1.5, autopista G/S=1.5; E/B/T sin mínimo numérico adicional; W=C+2PW recalculado."
+        },
+        {
+          "linea": 225,
+          "texto": "- Disposición vigente candidata: 32. **US-032.** Como autor, quiero ajustar PW local simétrico y previsualizar adaptación, para preservar diferencias por nivel. **CA:** En Roads aplicables, PW>0 en todos; G/S≥1.5, autopista G/S=1.5; E/B/T sin mínimo numérico adicional; W=C+2PW recalculado."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": "especificacion/PRECEDENCIA_NORMATIVA.md",
+      "sha256_base": "af4e8d1763761c3f2baf91ade65ac3f808f1961c3143d6d20aa703f6df26355d",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-03",
+      "ruta": "especificacion/ux/CONTRATO_MODELO_DOMINIO.md",
+      "sha256_base": "083b8e601769c6e07a3946ce5950d6254759383e4c91cf5a0e37db63444a7a1a",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": [
+        {
+          "linea": 5,
+          "texto": "Cinco editores especializados, no cinco catálogos. Las cuatro divisiones originales se conservan. Family, AI y Shader son dimensiones independientes; Candidate, Revision, Variant y Production Record no sustituyen AS ni GeometryRevision. Aplicar W/HW/PW/C exclusivamente a Roads donde corresponda. Para Quays, Canals, Flood Walls y Fences definir magnitudes propias con evidencia; Half Width nativo no autoriza interpretar PW. WF-04 sigue autoridad de identidad. Los contratos se añaden al MODELO_DATOS histórico, no imponen DDL. No inventar valores de familia ni fórmulas."
+        },
+        {
+          "linea": 11,
+          "texto": "53 conservar SPEC como base; 54 cinco editores especializados Roads, Quays, Flood Walls, Canals, Fences con modelos/cálculos/validadores propios, evitar condicionales dispersos; 55 cuatro divisiones del catálogo, auxiliares como familias; 56 contratos familia/AI antes de geometría no vial; 57 conservar 104 propuestas sin duplicidades; 58 WF-04 autoridad identidad/nombres, asistencia sin sustituir gramática; 59 conservar 32 tickets base y subdividir justificadamente; 60 propietarios transversales; 61 proteger AIN-03; 62 producción manual sin CRP/modelador/editor texturas; 63 conservar 97 US y 24 AT; 64 no reabrir 01/02 sin incompatibilidad."
+        }
+      ]
+    },
+    {
+      "id": "S16-03",
+      "ruta": "especificacion/ux/TRAZABILIDAD_IMPLEMENTACION.md",
+      "sha256_base": "e032a67ae6a354db657ddee1654a985a53abdea5aaf34974e0e253cb48e564ad",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; US-031 también limitado a Roads pese a síntesis histórica sin modificación",
+      "anclas": [
+        {
+          "linea": 23,
+          "texto": "| US-015 | AIN-03 | — | Roads pertinente solamente; no aplicar a Quays/Canals/Flood Walls/Fences. | W=2HW=C+2PW; bordes ±HW; límites PW simétricos; centro de cada componente derivado de orden y ancho. |"
+        },
+        {
+          "linea": 39,
+          "texto": "| US-031 | AIN-09 | — | Conservar CA; sin modificación identificada en síntesis disponible | Cambio de C se proyecta automáticamente a niveles existentes del mismo asset; C bloqueada allí; no crear niveles nuevos. |"
+        },
+        {
+          "linea": 40,
+          "texto": "| US-032 | AIN-09 | — | Fórmula y mínimo propios de Roads; no aplicar a auxiliares. | PW>0 en todos; G/S≥1.5, autopista G/S=1.5; E/B/T sin mínimo numérico adicional; W=C+2PW recalculado. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/INDICE.md",
+      "sha256_base": "e6df9764aa8cbbb273546ed716fcf63a74baf778c90afacdd7808efdb5825f2e",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 24,
+          "texto": "| [AIN-18](issues/AIN-18.md) | Matriz de familias y curaduría N/S/W | AIN-17, AIN-07B, AIN-07C, AIN-07D, AIN-07E | not-started |"
+        },
+        {
+          "linea": 39,
+          "texto": "| [AIN-S01](issues/AIN-S01.md) | Familias, AI y variantes | AIN-03 | not-started |"
+        },
+        {
+          "linea": 40,
+          "texto": "| [AIN-S02](issues/AIN-S02.md) | Diccionario nativo y flags | AIN-S01 | not-started |"
+        },
+        {
+          "linea": 43,
+          "texto": "| [AIN-S05](issues/AIN-S05.md) | Workspace y componentes visuales | AIN-S01, AIN-S03, AIN-S04 | not-started |"
+        },
+        {
+          "linea": 92,
+          "texto": "RI-06: registro de 159 bloqueos y cinco integraciones en `especificacion/ux/RI06_REGISTRO_RESIDUAL.md`; 47 contratos transitivos particularizados. Necesidad de bloqueo completo aún no demostrada; R3 se conserva. RI-07: 293/293 IDs presentes en propietario, rutas de matriz corregidas, equivalencia semántica aún parcial. RI-11: precedencia y R1–R6 conservadas; SPEC candidata. RI-05: cinco editores separados documentalmente, sin certificación integral de fronteras. RI-13: tracker publicado y ratificado, cierre integral pendiente. No nueva decisión material identificada que requiera ratificación inmediata. No implementación."
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07B.md",
+      "sha256_base": "396c98ecdf5a98df7f3392eaaf26cced2c2575f44df2a5ce8abf2a619a2e1b6b",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 7,
+          "texto": "Dependencies: AIN-S02, AIN-S05, AIN-07A"
+        },
+        {
+          "linea": 10,
+          "texto": "Crear sección Quay con contrato propio; Half Width/Corner Radius según observación, no PW ni fórmula vial; validar AI y Bridge shader antes de inferencias."
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07C.md",
+      "sha256_base": "07f1b438d93ccc501d0b270069a24d04212a0dfaec61af82ad406e0514e1f6b4",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 7,
+          "texto": "Dependencies: AIN-S02, AIN-S05, AIN-07A"
+        },
+        {
+          "linea": 10,
+          "texto": "Crear Flood Wall con límites propios; distinguir colisión y bloqueo de agua; Basic según observación no generalizable."
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07D.md",
+      "sha256_base": "d8d5b086eecc4b0c7da965dedb49ed76d9d1b2b38f24ce8012bc77d34ce2a030",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 7,
+          "texto": "Dependencies: AIN-S02, AIN-S05, AIN-07A"
+        },
+        {
+          "linea": 10,
+          "texto": "Representar Canal, terreno deprimido y agua sin inventar envolventes; Bridge según observación; verificar AI y donante."
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07E.md",
+      "sha256_base": "5008a97ed6560898a87b3188fc4ee4cb277965e9232b57ce544c063fe816d1f9",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 7,
+          "texto": "Dependencies: AIN-S02, AIN-S05, AIN-07A"
+        },
+        {
+          "linea": 10,
+          "texto": "Representar Fence solo con dimensiones y condiciones acreditadas; gate específico de evidencia nativa."
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-18.md",
+      "sha256_base": "396a69a23aa7430cf11b33a9c734a275593443c0e2b2382424d912febe9dd14f",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7; curaduría posterior, no contrato temprano",
+      "anclas": [
+        {
+          "linea": 7,
+          "texto": "Dependencies: AIN-17, AIN-07B, AIN-07C, AIN-07D, AIN-07E"
+        },
+        {
+          "linea": 10,
+          "texto": "Crear candidatos en cuatro divisiones, evaluar las 36 filas WF-10 y clasificar familias y variantes útiles, con motivo de descarte/diferimiento."
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md",
+      "sha256_base": "02283a6cbe1c178fc188958b259c2a26e9edbe087c630cde3bb653a48c237d98",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Discriminar las cinco familias sin obligar parámetros viales a auxiliares; una identidad AS común. Gate: contratos familia/AI con evidencia."
+        },
+        {
+          "linea": 16,
+          "texto": "P54–56 P67 P136 P183. Contratos UX sintetizados, pendientes de cotejo literal. Unidad transversal nueva; no altera 01/02."
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S02.md",
+      "sha256_base": "75c34aa09bbe7c05fc98882899baf72b9dec49ad5ae3dce28561def91af56c1d",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 7,
+          "texto": "Dependencies: AIN-S01"
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S05.md",
+      "sha256_base": "a365d9b3aa27340f030c4c92abb45845fa4ea23b40296fd491395b3b24fa07e1",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 7,
+          "texto": "Dependencies: AIN-S01, AIN-S03, AIN-S04"
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": "CONTEXTO.md",
+      "sha256_base": "ce1dc43922e59acfcab808d66fc8d00aedb67c0c192655c5e6b6f2ed37197163",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-04",
+      "ruta": "especificacion/AIN_SPEC_v1.1.md",
+      "sha256_base": "99adbf1517c14a3f2697af5c54dfec4f31de42082559025e854d66dd3ce4d980",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 281,
+          "texto": "- P38: ¿Asignar provisionalmente la familia a AIN-18, sin modificar AIN-03? **Precisión:** Asignación histórica provisional AIN-18; P183 separa contrato temprano y curaduría; no ampliar AIN-03."
+        },
+        {
+          "linea": 426,
+          "texto": "- P183: Separar el contrato temprano de familias de la curaduría de AIN-18."
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": "especificacion/PRECEDENCIA_NORMATIVA.md",
+      "sha256_base": "af4e8d1763761c3f2baf91ade65ac3f808f1961c3143d6d20aa703f6df26355d",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-04",
+      "ruta": "especificacion/ux/CONTRATO_MODELO_DOMINIO.md",
+      "sha256_base": "083b8e601769c6e07a3946ce5950d6254759383e4c91cf5a0e37db63444a7a1a",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-04",
+      "ruta": "especificacion/ux/COTEJO_P23_P195.md",
+      "sha256_base": "784f9694ae5d501d717de0a1e4f5d637f10908b8be440e0526beeb8199033dfa",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 35,
+          "texto": "| P38 | ¿Asignar provisionalmente la familia a AIN-18, sin modificar AIN-03? | Asignación histórica provisional AIN-18; P183 separa contrato temprano y curaduría; no ampliar AIN-03. |"
+        },
+        {
+          "linea": 252,
+          "texto": "| P183 | Separar el contrato temprano de familias de la curaduría de AIN-18. | Correspondencia temática con la síntesis del contrato; conservar el enunciado literal como complemento normativo. Verificación de cobertura detallada pendiente. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-04",
+      "ruta": "especificacion/ux/PLAN_IMPLEMENTACION.md",
+      "sha256_base": "47e33a233ebaec9b900cfb8733ee261a851b0af3e493ea26f2a2fa3568ba14a7",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": [
+        {
+          "linea": 32,
+          "texto": "- P183: Separar el contrato temprano de familias de la curaduría de AIN-18."
+        }
+      ]
+    },
+    {
+      "id": "S16-05",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19D.md",
+      "sha256_base": "98b68529e6bfe3630b0ed2e5ad36546ca181458525253f0f1ae558ebbf1144bd",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 10,
+          "texto": "Shader por recurso, mapas/canales acreditados; _c/_i nunca requeridos en Networks. Gate: evidencia por shader; no editor UV."
+        },
+        {
+          "linea": 86,
+          "texto": "- Aceptación propuesta: Dado un candidato o recurso de contexto aplicable con estado inicial registrado, cuando se realiza la acción «consultar texturas de perfil», entonces se distinguen obligatorias y opcionales acreditadas, sin exigir _c ni _i en Networks."
+        },
+        {
+          "linea": 139,
+          "texto": "- Caso verificable: Consultar mapas con tipo y procedencia; distinguir ausencia y valor explícito. No exigir _c ni _i para meshes Networks; compatibilidad solo acreditada."
+        },
+        {
+          "linea": 152,
+          "texto": "- **RC-074 (D)** — P144/P157 y 05490: reglas condicionales; _c/_i no exigibles Networks. Comprobación propuesta: Diferenciar obligatorio, opcional y desconocido; ausentes _c/_i Networks sin diagnóstico; no extrapolar a Props/Buildings."
+        },
+        {
+          "linea": 157,
+          "texto": "- **CP-06 (P)** — P144/157 y 05490: tipo/procedencia, canales y estados; no exigir _c/_i Networks. Comprobación propuesta: Inventario con tipo, versión, origen, canales acreditados y ausencia/valor; no aplicar editor UV ni extrapolación."
+        }
+      ]
+    },
+    {
+      "id": "S16-05",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19F.md",
+      "sha256_base": "e5f9327bc80b8819bcb6415201c2fda4a98cfd139680078d0396fc4ed2abd805",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 50,
+          "texto": "- Disposición y criterio propuesto: Registrar perfiles shader/versiones, canales, Main/LOD y Vertex Paint; marcas longitudinales _d; no exigir _c/_i en meshes Networks ni editar UV/texturas; reglas no acreditadas pendientes."
+        },
+        {
+          "linea": 85,
+          "texto": "- **US-066 (P)** — P143–148/P164: CA no explicita _d, Main/LOD y Vertex Paint por perfil. Comprobación propuesta: Decal puntual y marca longitudinal en _d; IMT opcional; registrar recursos/versiones, máscaras, UV/tiling y flags sin editar UV ni exigir _c/_i Networks."
+        }
+      ]
+    },
+    {
+      "id": "S16-05",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19G.md",
+      "sha256_base": "58c0795187a17752944d30b74b043ee5350304f923163ba6387d2a3f967e3a7a",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 48,
+          "texto": "- Caso verificable: Retirar archivo obligatorio acreditado; detectar faltante antes de paquete completo. Ausencia _c/_i en Networks no genera diagnóstico."
+        },
+        {
+          "linea": 57,
+          "texto": "- **CP-11 (P)** — P157/159 y 05490: faltantes obligatorios antes del paquete, sin falsos diagnósticos. Comprobación propuesta: Quitar archivo obligatorio o alterar hash; detectar revisión afectada, _c/_i Networks ausentes no son error; borrador consultable."
+        }
+      ]
+    },
+    {
+      "id": "S16-05",
+      "ruta": "CONTEXTO.md",
+      "sha256_base": "ce1dc43922e59acfcab808d66fc8d00aedb67c0c192655c5e6b6f2ed37197163",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-05",
+      "ruta": "especificacion/AIN_SPEC_v1.1.md",
+      "sha256_base": "99adbf1517c14a3f2697af5c54dfec4f31de42082559025e854d66dd3ce4d980",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 387,
+          "texto": "- P144: Registrar mapas de textura y sus canales según el shader aplicable. **Precisión:** Corrección 05490: no exigir _c/_i para meshes Networks; no extrapolar a otros recursos."
+        },
+        {
+          "linea": 400,
+          "texto": "- P157: Incorporar comprobaciones de integridad y disponibilidad de archivos. **Precisión:** Corrección 05490: ausencia _c/_i no es diagnóstico para meshes Networks."
+        },
+        {
+          "linea": 1038,
+          "texto": "- Aceptación propuesta: Dado un candidato o recurso de contexto aplicable con estado inicial registrado, cuando se realiza la acción «consultar texturas de perfil», entonces se distinguen obligatorias y opcionales acreditadas, sin exigir _c ni _i en Networks."
+        },
+        {
+          "linea": 1465,
+          "texto": "- Caso verificable: Consultar mapas con tipo y procedencia; distinguir ausencia y valor explícito. No exigir _c ni _i para meshes Networks; compatibilidad solo acreditada."
+        },
+        {
+          "linea": 1510,
+          "texto": "- Caso verificable: Retirar archivo obligatorio acreditado; detectar faltante antes de paquete completo. Ausencia _c/_i en Networks no genera diagnóstico."
+        }
+      ]
+    },
+    {
+      "id": "S16-05",
+      "ruta": "especificacion/PRECEDENCIA_NORMATIVA.md",
+      "sha256_base": "af4e8d1763761c3f2baf91ade65ac3f808f1961c3143d6d20aa703f6df26355d",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-05",
+      "ruta": "especificacion/ux/CONTRATO_PRODUCCION_CS1.md",
+      "sha256_base": "151c3c9c4e8fb19baa7429864013f63768e69255c49ba49e4ea6adab49034904",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": [
+        {
+          "linea": 27,
+          "texto": "- P144: Registrar mapas de textura y sus canales según el shader aplicable. **Precisión:** Corrección 05490: no exigir _c/_i para meshes Networks; no extrapolar a otros recursos."
+        },
+        {
+          "linea": 40,
+          "texto": "- P157: Incorporar comprobaciones de integridad y disponibilidad de archivos. **Precisión:** Corrección 05490: ausencia _c/_i no es diagnóstico para meshes Networks."
+        }
+      ]
+    },
+    {
+      "id": "S16-05",
+      "ruta": "especificacion/ux/COTEJO_P23_P195.md",
+      "sha256_base": "784f9694ae5d501d717de0a1e4f5d637f10908b8be440e0526beeb8199033dfa",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 205,
+          "texto": "| P144 | Registrar mapas de textura y sus canales según el shader aplicable. | Corrección 05490: no exigir _c/_i para meshes Networks; no extrapolar a otros recursos. |"
+        },
+        {
+          "linea": 218,
+          "texto": "| P157 | Incorporar comprobaciones de integridad y disponibilidad de archivos. | Corrección 05490: ausencia _c/_i no es diagnóstico para meshes Networks. |"
+        },
+        {
+          "linea": 225,
+          "texto": "| P164 | Diferir las reglas técnicas de shaders, canales y Vertex Paint que carezcan de evidencia suficiente. | Correspondencia temática con la síntesis del contrato; conservar el enunciado literal como complemento normativo. Verificación de cobertura detallada pendiente. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-06",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-14.md",
+      "sha256_base": "062522f8fb8486326a8ca4216115e19b05dd2a889a67d2adc73c3b485719ff86",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 20,
+          "texto": "- US-050: Como autor, quiero diseñar ciclovías bilaterales/centrales/contraflujo, para cubrir configuraciones admisibles. **CA:** Dos lanes unidireccionales para doble sentido; Bicycle Both excluido; mediana sin serpentear dentro del segmento recto o curvo."
+        },
+        {
+          "linea": 53,
+          "texto": "- CA original: Dos lanes unidireccionales para doble sentido; Bicycle Both excluido; mediana sin serpentear dentro del segmento recto o curvo."
+        },
+        {
+          "linea": 120,
+          "texto": "Aplicar literalmente fila P101.13 del anexo; conservar condición, exclusión y evidencia."
+        },
+        {
+          "linea": 163,
+          "texto": "- **US-050 — E**. P101.11–14 dos unidireccionales y mediana sin serpenteo recto o curvo. Caso propuesto: Verificar doble lateral, central y contraflujo segregado; no Bicycle Both."
+        },
+        {
+          "linea": 172,
+          "texto": "- **P101.13 — E**. offset transversal constante sin serpenteo recto o curvo; sustituye solo recta. Caso propuesto: Comparar trayectoria de mediana en recta y curva sin desvío dentro segmento."
+        }
+      ]
+    },
+    {
+      "id": "S16-06",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-18.md",
+      "sha256_base": "396a69a23aa7430cf11b33a9c734a275593443c0e2b2382424d912febe9dd14f",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 25,
+          "texto": "- AT-09: Tabla P101 parametrizada (36 filas) | Estado/condición exactos, exclusiones y mod no nativo; caso ciclovía curva sin serpentear permitido y Bicycle Both excluido."
+        },
+        {
+          "linea": 82,
+          "texto": "- Resultado original: Estado/condición exactos, exclusiones y mod no nativo; caso ciclovía curva sin serpentear permitido y Bicycle Both excluido."
+        },
+        {
+          "linea": 123,
+          "texto": "- **AT-09 (E)** — P101: conservar resolución completa, no reabrir filas. Comprobación propuesta: Evaluar 36 filas con estado/condición, DLC/mod/visual/exclusión; curva mantiene offset, no serpentear; Bicycle Both excluido."
+        }
+      ]
+    },
+    {
+      "id": "S16-06",
+      "ruta": "CONTEXTO.md",
+      "sha256_base": "ce1dc43922e59acfcab808d66fc8d00aedb67c0c192655c5e6b6f2ed37197163",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": [
+        {
+          "linea": 267,
+          "texto": "P95–P102 ratificadas, [P101.01–36](catalogo/RESOLUCION_P101.md) vinculante para alcance funcional. Núcleo Vanilla Edition sin mod obligatorio; comportamiento especializado TM:PE identificado explícitamente, no clasificar como nativo. DLC específicos por asset. Ciclovía central en segmento recto o curvo sin serpentear internamente; reemplaza la lectura anterior de solo rectas. No Bicycle Both por clipping; preferir lanes bici separados en carriles mixtos. BRT central y sobrepaso con carriles separados, plataforma bus/tram admitida; monorraíl E/B, parking y peatón/bici E/B/S/T admitidos; paradas solo G. PW positivo E/B/T sin mínimo nuevo; no revocar variación de PW por elevación ni acreditar nodos por ello. Ruido de noise barrier parametrizado en network; no función física autónoma atribuida a barreras/muros. Peaje y parada taxi especializada requieren edificio. Leer resolución completa para restricciones y condiciones. 38/40 cerrados; WF-03 y WF-11 disponibles. No catálogo final ni implementación."
+        }
+      ]
+    },
+    {
+      "id": "S16-06",
+      "ruta": "catalogo/PENDIENTES_P101.md",
+      "sha256_base": "9ab44f08a3b7cbb0f97a32f46373a068b2b30e15c72acdebadace45a6c482810",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; recta no es gate; conexión de nodos no acreditada",
+      "anclas": [
+        {
+          "linea": 23,
+          "texto": "| 13 | Ciclovía en mediana recta con acceso/conexión funcional desde otras ciclovías en nodos. | WF-05 §7; CONTEXTO (solo rectas). |"
+        }
+      ]
+    },
+    {
+      "id": "S16-06",
+      "ruta": "catalogo/RESOLUCION_P101.md",
+      "sha256_base": "4fb1535cbb5b1e5627fef321c5d380280d7f39b68cab0199ff1136421eb53722",
+      "tratamiento": "precedencia externa obligatoria; bytes protegidos",
+      "anclas": [
+        {
+          "linea": 19,
+          "texto": "| P101.13 | Sí | Ciclovía en mediana: sin serpenteo dentro de un segmento, sea recto o curvo. Sustituye interpretación anterior de solo segmentos rectos. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-06",
+      "ruta": "componentes/BIBLIOTECA_WF08.md",
+      "sha256_base": "9a5acbd727fa4a6d23a1c04496f0a941b1eb3eab46e2bab0e9cc951c474fb6b5",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; solo rectas sustituido por recta/curva sin serpenteo; demás propiedades intactas",
+      "anclas": [
+        {
+          "linea": 19,
+          "texto": "| Bicicleta | lane pintado, pista protegida uni/bidir, compartida solo con evidencia; tradicional IT, genérica JP | C/PW; mediana solo rectas; paradas según evidencia | ancho útil, banda y huella; suma única; no inferir Mixed, carriles bidir ni contraflujo de marcas |"
+        }
+      ]
+    },
+    {
+      "id": "S16-06",
+      "ruta": "especificacion/AIN_SPEC_v1.1.md",
+      "sha256_base": "99adbf1517c14a3f2697af5c54dfec4f31de42082559025e854d66dd3ce4d980",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 98,
+          "texto": "50. **US-050.** Como autor, quiero diseñar ciclovías bilaterales/centrales/contraflujo, para cubrir configuraciones admisibles. **CA:** Dos lanes unidireccionales para doble sentido; Bicycle Both excluido; mediana sin serpentear dentro del segmento recto o curvo."
+        },
+        {
+          "linea": 195,
+          "texto": "P101.01–36 completo es contrato de alcance en el anexo RESOLUCION_P101.md; se incorpora íntegro, no una muestra. Reglas posteriores prevalecen: ciclovía central en segmento recto o curvo sin serpenteo; PW positivo todos niveles. Para lanes, conservar ambos selectores, enums y máscaras verificadas, parámetros consultados compartidos por rol WF-05 salvo stops; geometría/flags/props/speed/AI independientes por evidencia. Registro nativo por PrefabName/nivel/LaneIndex; no asumir capacidad por etiqueta. Los resultados de P101 son decisiones de alcance, no verificaciones de assets. La tabla se aplicará a cada candidato pertinente. La semántica nativo/DLC/condicionado/visual/mod/edificio/no admitido debe quedar disponible para consulta y exportación."
+        },
+        {
+          "linea": 232,
+          "texto": "| AT-09 | Tabla P101 parametrizada (36 filas) | Estado/condición exactos, exclusiones y mod no nativo; caso ciclovía curva sin serpentear permitido y Bicycle Both excluido. |"
+        },
+        {
+          "linea": 1701,
+          "texto": "| P101.13 | Sí | Ciclovía en mediana: sin serpenteo dentro de un segmento, sea recto o curvo. Sustituye interpretación anterior de solo segmentos rectos. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-06",
+      "ruta": "especificacion/PRECEDENCIA_NORMATIVA.md",
+      "sha256_base": "af4e8d1763761c3f2baf91ade65ac3f808f1961c3143d6d20aa703f6df26355d",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-06",
+      "ruta": "especificacion/ux/CONTRATO_VISUAL.md",
+      "sha256_base": "d2674382231fe97736734038721c0b62ac90c8631330357e64dabd377226b779",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-06",
+      "ruta": "perfiles/US/INVESTIGACION_US.md",
+      "sha256_base": "9fe158fe8c9560345cf3b58a5f47b7268e78926e74e14a399adfe106d3c39a0c",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; solo recta sustituido; conservar geometría y anchos del perfil",
+      "anclas": [
+        {
+          "linea": 125,
+          "texto": "Regla: zona C o PW o mediana C (esta última solo recta). Ancho de carril físico = ancho Lane Width; ancho rideable puede ser distinto por holgura no transitable. No sumar buffer utilizable y rideable dos veces. Preferir diseño protegido con mayor velocidad o tráfico; los rangos de velocidad son contextos orientativos, no habilitación automática."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/DEPENDENCIAS.json",
+      "sha256_base": "ae3d41e4cb749870b645c47bf502257c4694bbea64541ebcc62c2725b0b28afe",
+      "tratamiento": "grafo ratificado protegido; no modificar; grafo ratificado, 159 bloqueos; preservar hash y C1–C5 no ejecutados",
+      "anclas": []
+    },
+    {
+      "id": "S16-07",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/INDICE.md",
+      "sha256_base": "e6df9764aa8cbbb273546ed716fcf63a74baf778c90afacdd7808efdb5825f2e",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 92,
+          "texto": "RI-06: registro de 159 bloqueos y cinco integraciones en `especificacion/ux/RI06_REGISTRO_RESIDUAL.md`; 47 contratos transitivos particularizados. Necesidad de bloqueo completo aún no demostrada; R3 se conserva. RI-07: 293/293 IDs presentes en propietario, rutas de matriz corregidas, equivalencia semántica aún parcial. RI-11: precedencia y R1–R6 conservadas; SPEC candidata. RI-05: cinco editores separados documentalmente, sin certificación integral de fronteras. RI-13: tracker publicado y ratificado, cierre integral pendiente. No nueva decisión material identificada que requiera ratificación inmediata. No implementación."
+        },
+        {
+          "linea": 97,
+          "texto": "R2 local comprobado: 368 hashes y CRC. R3-A compatible con R2 (tickets y grafo idénticos al consolidado utilizado en R3-A). Se incorporan los informes `especificacion/ux/AIN_WF-UX-08_R3A_Contraste_Transversal.md` y `especificacion/ux/AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md` y precisiones en 22 tickets no protegidos. R3-A: 31 primarios (8 E, 20 P, 3 D) y capacidad S01; R3-B: 116 primarios (71 E, 32 P, 13 D). Total 147/293 criterios primarios; 79 E, 52 P, 16 D. Los P tienen casos precisados candidatos; D requiere evidencia por contexto. No se certifica producto. RI-06: 84/159 bloqueos con entrega mínima contrastada, cinco de cinco integraciones analizadas. No se demuestra cierre íntegro de proveedores; R7 candidata S06→26A sin ratificación ni cambio de grafo. RI-05/07/11/13 siguen parciales. P122 eje Z vertical prevalece sin migración de código; P101 rutas corrigidas en núcleo vial. US-048 evidencia contextual pendiente. RI-15 sin nueva autorización."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "CONTEXTO.md",
+      "sha256_base": "ce1dc43922e59acfcab808d66fc8d00aedb67c0c192655c5e6b6f2ed37197163",
+      "tratamiento": "apéndice vigente en contrato/contexto; 164 es antecedente no operativo",
+      "anclas": [
+        {
+          "linea": 412,
+          "texto": "47 criterios cotejados en `especificacion/ux/COTEJO_CV_CP_RI_047.md`; 32 casos de producto propuestos y 15 controles documentales evaluados. Contratos visual y producción incorporan el registro por referencia. RI-08/09 incorporación documental, no aceptación de producto. Grafo: 73 registros, 64 ejecutables, 164 aristas, sin ciclos; 97 US, 24 AT y 36 P101 con propietario único."
+        },
+        {
+          "linea": 416,
+          "texto": "73 registros indexados, obligaciones incorporadas en tickets no protegidos, 164 aristas clasificadas preliminarmente; revisar necesidad individual de D1/D3 y propuestas D2 antes de ratificar. Consultar AUDITORIA_SEMANTICA_TRACKER_073.md, AUDITORIA_DEPENDENCIAS_164.md, MATRIZ_COBERTURA_SEMANTICA.md y DISCREPANCIAS_PENDIENTES_RATIFICACION.md en especificacion/ux. Grafo intacto; no cerrar RI-06/07/11/13 ni iniciar implementación."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "MAP_UX.md",
+      "sha256_base": "bd6d585b18d2f5cfe88090e02daac0d4f9ae0d3318ab9343aff6aa022ca49bee",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; 164 es antecedente no operativo",
+      "anclas": [
+        {
+          "linea": 44,
+          "texto": "47 criterios cotejados en `especificacion/ux/COTEJO_CV_CP_RI_047.md`; 32 casos de producto propuestos y 15 controles documentales evaluados. Contratos visual y producción incorporan el registro por referencia. RI-08/09 incorporación documental, no aceptación de producto. Grafo: 73 registros, 64 ejecutables, 164 aristas, sin ciclos; 97 US, 24 AT y 36 P101 con propietario único."
+        },
+        {
+          "linea": 48,
+          "texto": "73 registros indexados, obligaciones incorporadas en tickets no protegidos, 164 aristas clasificadas preliminarmente; revisar necesidad individual de D1/D3 y propuestas D2 antes de ratificar. Consultar AUDITORIA_SEMANTICA_TRACKER_073.md, AUDITORIA_DEPENDENCIAS_164.md, MATRIZ_COBERTURA_SEMANTICA.md y DISCREPANCIAS_PENDIENTES_RATIFICACION.md en especificacion/ux. Grafo intacto; no cerrar RI-06/07/11/13 ni iniciar implementación."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "README.md",
+      "sha256_base": "e7e797e39b666ba90505140626e83f082576950577554e93f0394e35a956e844",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; 164 es antecedente no operativo",
+      "anclas": [
+        {
+          "linea": 285,
+          "texto": "47 criterios cotejados en `especificacion/ux/COTEJO_CV_CP_RI_047.md`; 32 casos de producto propuestos y 15 controles documentales evaluados. Contratos visual y producción incorporan el registro por referencia. RI-08/09 incorporación documental, no aceptación de producto. Grafo: 73 registros, 64 ejecutables, 164 aristas, sin ciclos; 97 US, 24 AT y 36 P101 con propietario único."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "especificacion/AIN_SPEC_v1.1.md",
+      "sha256_base": "99adbf1517c14a3f2697af5c54dfec4f31de42082559025e854d66dd3ce4d980",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 1745,
+          "texto": "159 bloqueos de inicio, cinco relaciones de integración, 64 ejecutables, nueve agregadores. Se conservan las 47 aristas transitivas revisadas. Ratificación del grafo no certifica equivalencia semántica de requisitos ni aceptación del producto."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "especificacion/PRECEDENCIA_NORMATIVA.md",
+      "sha256_base": "af4e8d1763761c3f2baf91ade65ac3f808f1961c3143d6d20aa703f6df26355d",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-07",
+      "ruta": "especificacion/ux/AUDITORIA_INCREMENTAL.md",
+      "sha256_base": "a32b5ebf425a4c2defcd9d13b3a2957962b133f457908a373f0c17629800ba01",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; 164 es antecedente no operativo",
+      "anclas": [
+        {
+          "linea": 6,
+          "texto": "- Grafo: 73 registros, 164 aristas, sin ciclos ni dependencias inexistentes."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "especificacion/ux/AUDITORIA_WF_UX_08.md",
+      "sha256_base": "49c9534bbdae0fd1fa9f19a6daf6e3662eea918f75178aca361e840d47202e82",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; 164 es antecedente no operativo",
+      "anclas": [
+        {
+          "linea": 7,
+          "texto": "- 164 aristas propuestas, referencias existentes, sin ciclos; 63 ancestros de AIN-32. El orden topológico se generó con graphlib."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "especificacion/ux/ESTADO_RI.md",
+      "sha256_base": "77aa5c4cd4021c8917faf825b3c2818a5c522c6dd5989e342f01a24e1ca7fbd1",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; 164 es antecedente no operativo",
+      "anclas": [
+        {
+          "linea": 24,
+          "texto": "73 registros indexados, obligaciones incorporadas en tickets no protegidos, 164 aristas clasificadas preliminarmente; revisar necesidad individual de D1/D3 y propuestas D2 antes de ratificar. Consultar AUDITORIA_SEMANTICA_TRACKER_073.md, AUDITORIA_DEPENDENCIAS_164.md, MATRIZ_COBERTURA_SEMANTICA.md y DISCREPANCIAS_PENDIENTES_RATIFICACION.md en especificacion/ux. Grafo intacto; no cerrar RI-06/07/11/13 ni iniciar implementación."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "especificacion/ux/PLAN_IMPLEMENTACION.md",
+      "sha256_base": "47e33a233ebaec9b900cfb8733ee261a851b0af3e493ea26f2a2fa3568ba14a7",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": [
+        {
+          "linea": 32,
+          "texto": "- P183: Separar el contrato temprano de familias de la curaduría de AIN-18."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "especificacion/ux/RATIFICACION_GRAFO_R1_R5.md",
+      "sha256_base": "aa08d94618abcdc8c10780b64f8ecc42f794445157e1d92e9b455fe98c2d42aa",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 11,
+          "texto": "R5: aceptación AIN-32 exige evidencia de las siete unidades del gate y de las cinco integraciones diferidas. No se modifica autorización de ninguna unidad."
+        },
+        {
+          "linea": 13,
+          "texto": "159 bloqueos de inicio, cinco relaciones de integración, 64 ejecutables, nueve agregadores. Se conservan las 47 aristas transitivas revisadas. Ratificación del grafo no certifica equivalencia semántica de requisitos ni aceptación del producto."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "especificacion/ux/RATIFICACION_R7_R7_1.md",
+      "sha256_base": "720c18d076ea8142cd4beaef09e9ab83a82b1307a60c76e7f81ab3899270f809",
+      "tratamiento": "precedencia externa obligatoria; bytes protegidos",
+      "anclas": [
+        {
+          "linea": 15,
+          "texto": "| R7-C1 | Revisión confirmada A; editar sin confirmar | Borrador distinguible de A; indicador de cambios pendientes; A intacta |"
+        },
+        {
+          "linea": 19,
+          "texto": "| R7-C5 | No existe borrador recuperable | No se inventa borrador ni se altera revisión confirmada |"
+        },
+        {
+          "linea": 27,
+          "texto": "Fuente: mensaje del propietario «R7.1 Si lo apruebo.» en respuesta a R7-C1–C5. Los cinco casos quedan ratificados. La reserva anterior es histórica: base actual R3ABC verificada; R3-D no incorporado."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "especificacion/ux/RATIFICACION_R8.md",
+      "sha256_base": "c85ca0a67e0c15803be265f947b79cd2b24fd6b68abecc4e7cb0cea05a4e4029",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 5,
+          "texto": "- R8.2: conservar los 137 contratos candidatos como oportunidades de optimización futura."
+        },
+        {
+          "linea": 6,
+          "texto": "- R8.3: exigir evidencia de suficiencia y autorización antes de flexibilizar cualquier bloqueo."
+        },
+        {
+          "linea": 9,
+          "texto": "Base: RI06_DICTAMEN_INDIVIDUAL.md y RI06_SUFICIENCIA.md. No se demuestra necesidad de todos los bloqueos completos ni suficiencia de contratos mínimos. Se acepta riesgo residual de secuenciación restrictiva. R1–R7.1, cinco integraciones diferidas y gate R5 intactos. Cierre condicionado a PQA-01 salida PASS. No implementación."
+        }
+      ]
+    },
+    {
+      "id": "S16-07",
+      "ruta": "tickets/WF-UX-08.md",
+      "sha256_base": "33d59e615c24ce1079b9aa5d7b1579d49b9538912445b186793097136e66a52c",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; 164 es antecedente no operativo",
+      "anclas": [
+        {
+          "linea": 41,
+          "texto": "47 criterios cotejados en `especificacion/ux/COTEJO_CV_CP_RI_047.md`; 32 casos de producto propuestos y 15 controles documentales evaluados. Contratos visual y producción incorporan el registro por referencia. RI-08/09 incorporación documental, no aceptación de producto. Grafo: 73 registros, 64 ejecutables, 164 aristas, sin ciclos; 97 US, 24 AT y 36 P101 con propietario único."
+        },
+        {
+          "linea": 45,
+          "texto": "73 registros indexados, obligaciones incorporadas en tickets no protegidos, 164 aristas clasificadas preliminarmente; revisar necesidad individual de D1/D3 y propuestas D2 antes de ratificar. Consultar AUDITORIA_SEMANTICA_TRACKER_073.md, AUDITORIA_DEPENDENCIAS_164.md, MATRIZ_COBERTURA_SEMANTICA.md y DISCREPANCIAS_PENDIENTES_RATIFICACION.md en especificacion/ux. Grafo intacto; no cerrar RI-06/07/11/13 ni iniciar implementación."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": ".scratch/ain-vanilla-edition/TRAZABILIDAD_TICKETS.md",
+      "sha256_base": "53dc31314297e0121d9d88893865592c7931ec4636973057314cc3a32438a324",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 56,
+          "texto": "| US-048 | [AIN-10](issues/10-adaptaciones.md) | Medium Road Tram peatones 2/3: 0/true; lane 10: 0/false; no inferir por otros assets ni heredar stops a derivados. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-10.md",
+      "sha256_base": "6da61fb8578711b043aeb8316b13fd2acb44fbc0043704247aacf4c8a48bf97d",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 24,
+          "texto": "- US-048: Como autor, quiero registrar stop type, offset y plataforma central, para conservar evidencia nativa de andenes. **CA:** Medium Road Tram peatones 2/3: 0/true; lane 10: 0/false; no inferir por otros assets ni heredar stops a derivados."
+        },
+        {
+          "linea": 101,
+          "texto": "- Disposición y criterio propuesto: Conservar ejemplos Medium Road Tram; disponibilidad universal de Center Platform no acreditada; no inferir por AI o lane."
+        },
+        {
+          "linea": 143,
+          "texto": "- **US-048 — D**. ejemplares Medium Road Tram por lane aún no contrastados; P164. Caso propuesto: Preservar 2/3 0/true y 10 0/false como dato contextual pendiente de cotejo captura/prefab; no universalizar Center Platform ni heredar stops."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "CONTEXTO.md",
+      "sha256_base": "ce1dc43922e59acfcab808d66fc8d00aedb67c0c192655c5e6b6f2ed37197163",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": [
+        {
+          "linea": 127,
+          "texto": "Prevalece sobre estados históricos v1.24/25. Usuario confirma P16: ambos lanes peatonales centrales 2/3 de Medium Road Tram tienen Stop Offset 0 y Center Platform activado; lane 10 permanece 0/false según captura. Usuario aclara que los parámetros solicitados se comparten en todos los niveles excepto paradas. Aplicar al alcance de parámetros consultados; no inferir igualdad de geometría, offsets, flags, props, AI o prefabs ni presencia de paradas en todos los niveles. Propuesta de herencia por elevación en MODELO_DATOS.md, sin ratificar. [Investigación nativa v0.3 §11](nativo/INVESTIGACION_WF05.md), P15/P16/DLC resueltos; WF-05 cerrado focalizado, WF-08/19 disponibles. No repetir preguntas; conservar X de comportamiento no acreditado, sin pruebas. WF-02 cerrado, N/S/W sin ratificar, PW mínimo Ground/Slope, parking C, TWLTL visual, Doubledecker WF-38 y diferimientos JP/IT vigentes. Próximo recomendado WF-08, no iniciado. No fuentes originales, CRP, Excel ni app."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "FUENTES.md",
+      "sha256_base": "c56242219e4c4d851f015bde0b638d45520afdf25d123808de645382e6e37581",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 89,
+          "texto": "CS07: seis capturas de Asset Editor aportadas por usuario 04/12/2026, Basic, donantes identificados por usuario y cotejados con NetInfo_Lanes.tsv. Transcripción y límites en [WF-05 §10](nativo/INVESTIGACION_WF05.md); no se incluyen imágenes originales. CS06 revisitada 04/12/2026 (Stop Offset, Center Platform), documentación comunitaria no prueba de funcionamiento. Confirmación del usuario de tabla DLC de familia v1.24. No se han ejecutado pruebas ni modificado addons.zip."
+        },
+        {
+          "linea": 92,
+          "texto": "CS08: confirmaciones textuales del usuario, 04/12/2026, de Center Platform activado y Stop Offset 0 en ambos lanes peatonales centrales consultados de Medium Road Tram, y parámetros solicitados compartidos entre niveles excepto paradas. [WF-05 §11](nativo/INVESTIGACION_WF05.md). No nueva captura ni ensayo, ni nueva consulta externa; distinguir de CS07 lane 10. No modificar addons.zip."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "MAP.md",
+      "sha256_base": "3f5fb3412fd7500d16bb5a946ed8a372188a66a7b75eae77b43e302d6344b8bd",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 146,
+          "texto": "[Carriles y comportamiento nativo](tickets/WF-05.md) sigue abierto avanzado. [Evidencia §10](nativo/INVESTIGACION_WF05.md): P15 resuelta, categoría Taxi visible, DLC por familia confirmado, P16 parcial (lane 10 no es 2/3). Solo falta aclaración específica de Stop Offset/Center Platform en los dos lanes peatonales centrales o diferimiento expreso. 39 tickets: 24 cerrados, 15 abiertos (8 disponibles, 7 bloqueados); dependencias intactas. No ratificación ni fase de pruebas."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "MODELO_DATOS.md",
+      "sha256_base": "56396daed0f15481636e5910ee0bc8e04711e56a1e002ef928716f5c479acaec",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 94,
+          "texto": "[WF-05 §11](nativo/INVESTIGACION_WF05.md): campos Stop Offset 0 y Center Platform true confirmados por usuario para lanes peatonales 2/3 de Medium Road Tram. Lane 10 conserva 0/false. Parámetros solicitados compartidos entre niveles salvo paradas. Candidato a configuración base compartida (LaneType/VehicleType, categorías vehiculares, permisos/Allow Connect consultados) con valores de parada específicos de cada elevación (StopType, Stop Offset, Center Platform); conservar evidencia, null desconocido, overrides explícitos y diferencias originales por prefab. No heredar geometría, offsets físicos, props, flags, AI ni crear niveles inexistentes por esta aclaración. No completar Mixed ni garantizar funcionalidad. WF-19 desbloqueado, esquema sigue pendiente de aprobación."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "README.md",
+      "sha256_base": "e7e797e39b666ba90505140626e83f082576950577554e93f0394e35a956e844",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; estado antiguo P16 parcial no anula confirmación CS08; tampoco acredita ensayo",
+      "anclas": [
+        {
+          "linea": 92,
+          "texto": "P15 resuelta con evidencia del editor, DLC de familia confirmado; P16 parcial (captura de vía no de andén). WF-05 abierto avanzado, solo resta aclarar Stop Offset/Center Platform de lanes 2/3 o diferirlos explícitamente; no repetir P15/DLC ni realizar pruebas. Ver investigación nativa v0.2 §10. No incluye capturas, addons.zip, originales, CRP, Excel ni app."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "componentes/BIBLIOTECA_WF08.md",
+      "sha256_base": "9a5acbd727fa4a6d23a1c04496f0a941b1eb3eab46e2bab0e9cc951c474fb6b5",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 39,
+          "texto": "| Transporte | señal parada, marquesina, poste tranvía/trole, catenaria si donante, plataforma | parada localizada y flags; no trasladar StopType/Offset/Center Platform a todos los niveles; distinguir poste de andén |"
+        },
+        {
+          "linea": 54,
+          "texto": "| Medium Road Tram, 8 | Tram Pole Center | X0 Y−0.6 Z0, Angle0; dos registros observados Offset−1 y 0, CornerAngle1 y 0, Repeat0 |"
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "datos/CONTRATO_WF19.md",
+      "sha256_base": "4bdc36f5e1c5b6179ac86ff5641365ec2451aaa3287da8494be4d52ea613e8db",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; por nivel, no heredar stops; desconocido no es false",
+      "anclas": [
+        {
+          "linea": 36,
+          "texto": "- Niveles: compartir tipos/categorías/permisos/Allow Connect consultados según WF-05, con correspondencia de roles explícita. Parada StopType/Stop Offset/Center Platform específica por nivel; preservar 0 y false observados, no heredar por defecto. Geometría, speed, offsets, props, AI, flags y evidencia no se heredan por la aclaración. Conservar observaciones originales y discrepancias explícitas, no producir niveles inexistentes. Selectores 1/2 separados, Mixed parcial y None observado no equivalen a desconocido; no fabricar máscara ni algoritmo. No validar comportamiento por coincidencia de geometría."
+        },
+        {
+          "linea": 60,
+          "texto": "| Andén tram por nivel | Stop Offset 0 y Center Platform true donde confirmado; ausencia de evidencia en otro nivel no es false ni herencia automática. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "especificacion/AIN_SPEC_v1.1.md",
+      "sha256_base": "99adbf1517c14a3f2697af5c54dfec4f31de42082559025e854d66dd3ce4d980",
+      "tratamiento": "precedencia externa obligatoria; SPEC/tracker sin editar hasta S1.7",
+      "anclas": [
+        {
+          "linea": 96,
+          "texto": "48. **US-048.** Como autor, quiero registrar stop type, offset y plataforma central, para conservar evidencia nativa de andenes. **CA:** Registrar Stop Offset y Center Platform únicamente cuando estén acreditados para el prefab/lane; conservar observación histórica 2/3: 0/true y 10: 0/false como referencia pendiente de contraste, no como regla universal. No heredar stops a derivados."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "especificacion/BLOQUE_A_US_AT.md",
+      "sha256_base": "435602ea27bd41103a451ca13b8d2a2d9a85b607dc42056af1836f3adc2742f2",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 336,
+          "texto": "- Histórico: 48. **US-048.** Como autor, quiero registrar stop type, offset y plataforma central, para conservar evidencia nativa de andenes. **CA:** Medium Road Tram peatones 2/3: 0/true; lane 10: 0/false; no inferir por otros assets ni heredar stops a derivados."
+        },
+        {
+          "linea": 337,
+          "texto": "- Disposición vigente candidata: 48. **US-048.** Como autor, quiero registrar stop type, offset y plataforma central, para conservar evidencia nativa de andenes. **CA:** Registrar Stop Offset y Center Platform únicamente cuando estén acreditados para el prefab/lane; conservar observación histórica 2/3: 0/true y 10: 0/false como referencia pendiente de contraste, no como regla universal. No heredar stops a derivados."
+        },
+        {
+          "linea": 338,
+          "texto": "- Cotejo separado (no obligación adicional automática): Conservar ejemplos Medium Road Tram; disponibilidad universal de Center Platform no acreditada; no inferir por AI o lane."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "especificacion/PRECEDENCIA_NORMATIVA.md",
+      "sha256_base": "af4e8d1763761c3f2baf91ade65ac3f808f1961c3143d6d20aa703f6df26355d",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-08",
+      "ruta": "especificacion/ux/CONTRATO_PRODUCCION_CS1.md",
+      "sha256_base": "151c3c9c4e8fb19baa7429864013f63768e69255c49ba49e4ea6adab49034904",
+      "tratamiento": "apéndice vigente en contrato/contexto",
+      "anclas": []
+    },
+    {
+      "id": "S16-08",
+      "ruta": "especificacion/ux/TRAZABILIDAD_IMPLEMENTACION.md",
+      "sha256_base": "e032a67ae6a354db657ddee1654a985a53abdea5aaf34974e0e253cb48e564ad",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 56,
+          "texto": "| US-048 | AIN-10 | — | Cotejar Center Platform por tipo de lane: PropertiesC lo enumera, historial de usuario indica UI distinta. No inferir disponibilidad por prefab ni borrar observación histórica. | Medium Road Tram peatones 2/3: 0/true; lane 10: 0/false; no inferir por otros assets ni heredar stops a derivados. |"
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "nativo/INVESTIGACION_WF05.md",
+      "sha256_base": "d1d7eb12995ace2180ed3abce8e052cb8b07110987a13ef78c0dbebd8147042d",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente; §11 prevalece sobre §10; CS08 textual, CS07 captura; export no contiene campos",
+      "anclas": [
+        {
+          "linea": 8,
+          "texto": "- Lane fields exportados: PrefabName, LaneIndex, Position, Width, VerticalOffset, LaneType, VehicleType, Direction, FinalDirection, SpeedLimit, StopType. Faltan Stop Offset, Allow Connect, Use Terrain Height, Center Platform, Elevated, entre otros de documentación comunitaria; no inventar sus valores. Master_v2 incluye m_connectGroup, m_canCrossLanes, m_setVehicleFlags, m_enableMiddleNodes y referencias de elevación; no contiene campos detallados RoadAI (p.ej. Highway Rules, Traffic Lights, reglas específicas bus/peatonal) ni economía/ruido. Mantener pendiente, sin nombres internos no verificados."
+        },
+        {
+          "linea": 109,
+          "texto": "Captura 6 de Medium Road Tram Basic muestra seleccionado LaneIndex 10, Vehicle/Tram, X+3.1, Width 3, Y -0.3, Forward, SpeedLimit 1, StopType None, Stop Offset 0, categorías Mixed/Mixed, Allow Connect marcado; Use Terrain Height, Center Platform y Elevated no marcados. Center Platform sí figura como casilla, no campo numérico. No se puede inferir su valor en los lanes de andén. Usuario indica que solo existe Stop Offset; la captura muestra la casilla desactivada en el lane de vía. CSL Modding (CS06, revisitado 04/12/2026, https://cslmodding.info/asset/network/#center-platform ) describe Center Platform para lanes peatonales de paradas centrales y Stop Offset como desplazamiento de parada, fuente comunitaria no prueba nativa."
+        },
+        {
+          "linea": 112,
+          "texto": "| 2 | -0.8 | 1 | Pedestrian | None | Both | Tram | X (no observado) | X (no observado) |"
+        },
+        {
+          "linea": 113,
+          "texto": "| 3 | +0.8 | 1 | Pedestrian | None | Both | Tram | X (no observado) | X (no observado) |"
+        },
+        {
+          "linea": 114,
+          "texto": "| 10 | +3.1 | 3 | Vehicle | Tram | Forward | None | 0 E | false E |"
+        },
+        {
+          "linea": 115,
+          "texto": "Solo falta seleccionar los dos Pedestrian,None,±0.8 y leer Stop Offset y la casilla Center Platform; no ejecutar prueba. Alternativamente acordar diferir este dato específico, manteniendo donantes y valores desconocidos. No asignar 0/false por defecto a 2/3."
+        },
+        {
+          "linea": 121,
+          "texto": "Prevalece sobre estados y dudas anteriores, en particular §§8 y 10.2–10.3. Fuente CS08 = confirmaciones textuales del usuario en conversación, no nuevas capturas ni ensayo de juego. Usuario confirma Center Platform seleccionado y Stop Offset 0 para ambos lanes peatonales centrales consultados de Medium Road Tram Basic."
+        },
+        {
+          "linea": 125,
+          "texto": "| 2 | -0.8 | 1 | Pedestrian | None | Both | Tram | 0 (CS08) | true (CS08) |"
+        },
+        {
+          "linea": 126,
+          "texto": "| 3 | +0.8 | 1 | Pedestrian | None | Both | Tram | 0 (CS08) | true (CS08) |"
+        },
+        {
+          "linea": 127,
+          "texto": "| 10 | +3.1 | 3 | Vehicle | Tram | Forward | None | 0 (CS07) | false (CS07) |"
+        },
+        {
+          "linea": 129,
+          "texto": "Usuario añade que todos los parámetros solicitados, excepto las paradas, se comparten en todos los niveles. Registrar como aclaración de configuración para los parámetros consultados (tipos, categorías, permisos y Allow Connect), no como afirmación de igualdad universal de datos entre prefabs ni como regla sobre dimensiones, offsets geométricos, props, flags, AI, speed o elevaciones inexistentes. Propuesta WF-19: base compartida y excepciones/registro por elevación para StopType, Stop Offset y Center Platform; permitir preservar valores originales y diferencias documentadas. No completar máscaras Mixed ni valores no observados. No inferir que las paradas centrales existen en todos los niveles ni que las tres propiedades garantizan el comportamiento."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "prototipo/FLUJO_WF20.md",
+      "sha256_base": "d448777f5aff6ab165e147298cb2697f75d201bf91c3f2c1542dc7c9ca48dd49",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 202,
+          "texto": "| P57 precisión | Paradas exclusivamente Ground: los demás niveles no generan configuración activa ni props exclusivos de parada. Mantener roles de circulación compatibles y C geométrica; datos nativos originales y desconocidos preservados. No trasladar valores StopType/Stop Offset/Center Platform ni inventar valores nativos de desactivación. P58 pendiente: transformación de elementos físicos destinados a parada. |"
+        },
+        {
+          "linea": 230,
+          "texto": "| StopType/Stop Offset/Center Platform | No aplicables como configuración activa; no inventar valores nativos |"
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "tickets/WF-05.md",
+      "sha256_base": "6be45776f6080c734da496fdcede6887c17e8dce954f3662e9109c47f8b7b016",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 55,
+          "texto": "[Investigación nativa v0.3 §11](../nativo/INVESTIGACION_WF05.md). Usuario confirma P16: lanes peatonales 2/3 de Medium Road Tram, Stop Offset=0 y Center Platform=true en ambos. Parámetros solicitados compartidos entre niveles salvo paradas (no igualdad universal de geometría ni de prefabs). P15 y DLC ya resueltos. Cierre focalizado por criterio de resolución satisfecho, no validación de juego. Conservar X para comportamiento especializado, campos y máscaras no acreditados; no reabrir P15/P16 ni añadir fase de pruebas. WF-08/19 disponibles, N/S/W sin ratificar."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "tickets/WF-08.md",
+      "sha256_base": "703a70603450f43bb9bd96d5b95c44cc51d887a101e2aad6583a710a72e2c79b",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 34,
+          "texto": "[WF-05 §10](../nativo/INVESTIGACION_WF05.md): permisos por dos selectores de categoría, patrones bus documentados, máscara Mixed parcial, Taxi categoría; Stop Offset/Center Platform no extrapolables a andenes. DLC de familia confirmado; no certificar dependencia por asset. WF-05 permanece abierto por P16; se mantiene bloqueo formal."
+        },
+        {
+          "linea": 37,
+          "texto": "[Carriles y comportamiento nativo](WF-05.md) cerrado; [investigación §11](../nativo/INVESTIGACION_WF05.md) confirma Stop Offset 0 y Center Platform true en lanes peatonales 2/3 del andén Medium Road Tram. Parámetros consultados compartidos entre niveles salvo paradas, sin extrapolar geometría ni máscaras; base común y excepciones de parada por elevación como propuesta. Ticket disponible, su decisión HITL no resuelta. Sin ratificación N/S/W ni validación de juego."
+        }
+      ]
+    },
+    {
+      "id": "S16-08",
+      "ruta": "tickets/WF-19.md",
+      "sha256_base": "a5ef60c984f83d8070fe6f4c47bdab38b5f1650c9e0f68d032c853692fe66631",
+      "tratamiento": "precedencia externa obligatoria en lectura/aplicación; conservar antecedente",
+      "anclas": [
+        {
+          "linea": 37,
+          "texto": "[WF-05 §10](../nativo/INVESTIGACION_WF05.md): permisos por dos selectores de categoría, patrones bus documentados, máscara Mixed parcial, Taxi categoría; Stop Offset/Center Platform no extrapolables a andenes. DLC de familia confirmado; no certificar dependencia por asset. WF-05 permanece abierto por P16; se mantiene bloqueo formal."
+        },
+        {
+          "linea": 40,
+          "texto": "[Carriles y comportamiento nativo](WF-05.md) cerrado; [investigación §11](../nativo/INVESTIGACION_WF05.md) confirma Stop Offset 0 y Center Platform true en lanes peatonales 2/3 del andén Medium Road Tram. Parámetros consultados compartidos entre niveles salvo paradas, sin extrapolar geometría ni máscaras; base común y excepciones de parada por elevación como propuesta. Ticket disponible, su decisión HITL no resuelta. Sin ratificación N/S/W ni validación de juego."
+        }
+      ]
+    }
+  ],
+  "busqueda": {
+    "alcance": "Todo Markdown de la base S1.5; coincidencias textuales, no equivalencia semántica. No se considera cada resultado una sustitución.",
+    "patrones": {
+      "1-ejes": "\\bP122\\b|\\bP102\\b|eje[s]?\\s+[XYZ]|[XYZ]\\s+(?:transversal|longitudinal|vertical)|\\b(?:XZ|XY|YZ)\\b|\\bY0\\b|\\bY\\s*[−-]0[.,]15\\b",
+      "2-familias": "\\bQuays?\\b|\\bFlood\\s*Walls?\\b|\\bCanals?\\b|\\bFences?\\b",
+      "3-roads": "US-0(?:15|31|32)\\b|W/HW/PW/C|W\\s*=\\s*(?:2\\s*HW|C\\s*\\+\\s*2\\s*PW)|\\bC\\s+(?:Ground|en Ground)|\\bPW\\s*(?:local|simétrico)|\\bP54\\b",
+      "4-curaduria": "\\bP183\\b|AIN-18\\b|\\bP38\\b|contratos?\\s+(?:tempranos?|familia/AI)",
+      "5-texturas": "(?<!\\w)_[ci]\\b|\\b05490\\b|\\bP144\\b|\\bP157\\b",
+      "6-ciclovia": "P101\\.13\\b|serpent\\w*|(?:mediana|ciclovía).{0,100}(?:recta|curva)|(?:recta|curva).{0,100}(?:mediana|ciclovía)",
+      "7-grafo": "\\b164\\s+(?:aristas|bloqueos|dependencias|interfaces)|\\b159\\s+(?:aristas|bloqueos|dependencias)|RAT-01|(?:cinco|5)\\s+integraciones|(?:siete|7)\\s+unidades",
+      "8-center-platform": "\\bCenter\\s+Platform\\b|US-048\\b|Medium Road Tram"
+    },
+    "resultados": {
+      "1-ejes": {
+        ".scratch/ain-vanilla-edition/TRAZABILIDAD_TICKETS.md": [
+          36,
+          37,
+          50
+        ],
+        ".scratch/ain-vanilla-edition/issues/06-superficies-y.md": [
+          15,
+          16,
+          21
+        ],
+        ".scratch/ain-vanilla-edition/issues/12-apoyos-monorrail.md": [
+          15
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": [
+          97
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-04.md": [
+          123
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-05.md": [
+          136
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-06.md": [
+          16,
+          20,
+          21,
+          49,
+          50,
+          52,
+          60,
+          61,
+          63,
+          84,
+          87,
+          88,
+          97
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08A.md": [
+          107
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08B.md": [
+          74,
+          87
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08C.md": [
+          37,
+          39,
+          55,
+          91,
+          93,
+          107
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08D.md": [
+          142,
+          146,
+          161
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-09.md": [
+          184
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-10.md": [
+          136
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-11.md": [
+          50,
+          52,
+          69,
+          72,
+          81
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12A.md": [
+          45
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12B.md": [
+          19,
+          39,
+          53
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12C.md": [
+          74
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-13.md": [
+          48
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-14.md": [
+          160
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-15.md": [
+          201
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19F.md": [
+          87,
+          96
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21A.md": [
+          45,
+          58,
+          67
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21B.md": [
+          86
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22A.md": [
+          10,
+          126,
+          130,
+          190,
+          197,
+          206,
+          231
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22B.md": [
+          43
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22C.md": [
+          37,
+          39,
+          47,
+          55
+        ],
+        "CONTEXTO.md": [
+          14,
+          171,
+          246,
+          261,
+          264,
+          267,
+          390
+        ],
+        "HANDOFF_AIN_WF_UX_08.md": [
+          40
+        ],
+        "MAP.md": [
+          13,
+          273,
+          276
+        ],
+        "MAP_UX.md": [
+          69
+        ],
+        "MODELO_DATOS.md": [
+          222
+        ],
+        "README.md": [
+          220,
+          223,
+          226
+        ],
+        "catalogo/PENDIENTES_P101.md": [
+          2
+        ],
+        "catalogo/PROPUESTA_WF10.md": [
+          2,
+          94,
+          103
+        ],
+        "componentes/BIBLIOTECA_WF08.md": [
+          50,
+          52,
+          56
+        ],
+        "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md": [
+          508
+        ],
+        "especificacion/AIN_SPEC_v1.0.md": [
+          55,
+          56,
+          73,
+          172
+        ],
+        "especificacion/AIN_SPEC_v1.1.md": [
+          84,
+          86,
+          139,
+          185,
+          284,
+          345,
+          365,
+          763,
+          1308,
+          1312,
+          1425,
+          1912,
+          2060,
+          2062,
+          2095
+        ],
+        "especificacion/AIN_SPEC_v1.1_PARCIAL.md": [
+          75,
+          174,
+          254
+        ],
+        "especificacion/AUDITORIA_SPEC_v1.1.md": [
+          16
+        ],
+        "especificacion/BLOQUE_A_US_AT.md": [
+          196,
+          198,
+          203,
+          205,
+          281,
+          282,
+          294,
+          295,
+          443,
+          582,
+          583
+        ],
+        "especificacion/DECISIONES_SUSTITUIDAS.md": [
+          5
+        ],
+        "especificacion/DISCREPANCIAS_MATERIALES.md": [
+          21
+        ],
+        "especificacion/MATRIZ_TRAZABILIDAD_v1.1.md": [
+          348
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3A_Contraste_Transversal.md": [
+          49,
+          103
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md": [
+          24,
+          25,
+          37,
+          44,
+          71,
+          134,
+          170
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md": [
+          73,
+          80
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md": [
+          22,
+          31,
+          38,
+          88,
+          93,
+          118
+        ],
+        "especificacion/ux/AUDITORIA_DEPENDENCIAS_164.md": [
+          15,
+          91,
+          119,
+          150,
+          151
+        ],
+        "especificacion/ux/AUDITORIA_SEMANTICA_TRACKER_073.md": [
+          359
+        ],
+        "especificacion/ux/BLOQUE_C_AUDITORIA.md": [
+          59
+        ],
+        "especificacion/ux/CAMBIOS_PENDIENTES_RATIFICACION.md": [
+          9
+        ],
+        "especificacion/ux/CONTRATOS_ENTRE_UNIDADES.md": [
+          9
+        ],
+        "especificacion/ux/CONTRATO_MODELO_DOMINIO.md": [
+          36
+        ],
+        "especificacion/ux/CONTRATO_VISUAL.md": [
+          5,
+          8,
+          18,
+          38,
+          55
+        ],
+        "especificacion/ux/COTEJO_AT_024.md": [
+          139
+        ],
+        "especificacion/ux/COTEJO_CV_CP_RI_047.md": [
+          25,
+          29,
+          142
+        ],
+        "especificacion/ux/COTEJO_P01_P22.md": [
+          164,
+          312,
+          314
+        ],
+        "especificacion/ux/COTEJO_P23_P195.md": [
+          46,
+          141,
+          147,
+          168,
+          171,
+          175
+        ],
+        "especificacion/ux/COTEJO_US_097.md": [
+          251,
+          252,
+          254,
+          260,
+          261,
+          263,
+          360,
+          362,
+          377,
+          567,
+          569,
+          747,
+          749
+        ],
+        "especificacion/ux/ESCENARIOS_COMPLEMENTARIOS_AT.md": [
+          225
+        ],
+        "especificacion/ux/ESTADO_RI.md": [
+          67
+        ],
+        "especificacion/ux/FUENTE_TRASPASO.md": [
+          35,
+          66
+        ],
+        "especificacion/ux/GLOSSARY.md": [
+          5
+        ],
+        "especificacion/ux/INDICE_DECISIONES_ORIGINALES.md": [
+          106,
+          126
+        ],
+        "especificacion/ux/MATRIZ_UX_104.md": [
+          46
+        ],
+        "especificacion/ux/R4_4_INDICE_COMPLETO.md": [
+          53,
+          54,
+          66,
+          73,
+          100,
+          214,
+          221,
+          240,
+          249,
+          256
+        ],
+        "especificacion/ux/R4_4_INTERFACES.md": [
+          52,
+          63,
+          152
+        ],
+        "especificacion/ux/R4_4_PRECEDENCIA_CANDIDATOS.md": [
+          31,
+          32,
+          37,
+          42,
+          49,
+          78,
+          82,
+          85
+        ],
+        "especificacion/ux/R4_5C_CONTRASTE_LITERAL.md": [
+          11,
+          12,
+          17,
+          19,
+          22,
+          29
+        ],
+        "especificacion/ux/R4_5E_CONTRASTE_LITERAL.md": [
+          11,
+          19,
+          22,
+          42
+        ],
+        "especificacion/ux/R4_INDICE_R3.md": [
+          22,
+          23,
+          35,
+          42,
+          69,
+          183,
+          190,
+          209,
+          218,
+          225
+        ],
+        "especificacion/ux/REGISTRO_DECISIONES_UX.md": [
+          108,
+          128
+        ],
+        "especificacion/ux/REQUISITOS_COMPLEMENTARIOS_RC104.md": [
+          318
+        ],
+        "especificacion/ux/RI06_DICTAMEN_INDIVIDUAL.md": [
+          52,
+          63,
+          152
+        ],
+        "especificacion/ux/RI06_REGISTRO_RESIDUAL.md": [
+          42,
+          128,
+          129,
+          130,
+          136
+        ],
+        "especificacion/ux/RI06_SUFICIENCIA.md": [
+          206,
+          360
+        ],
+        "especificacion/ux/RI07_CONTRASTE_RC104.md": [
+          280,
+          315,
+          316,
+          317,
+          318,
+          635,
+          636,
+          664,
+          666,
+          667
+        ],
+        "especificacion/ux/RI07_CONTRASTE_RESIDUAL76.md": [
+          380,
+          381,
+          382,
+          422,
+          423,
+          424
+        ],
+        "especificacion/ux/RI07_DISPOSICION_INTEGRAL.md": [
+          39,
+          40,
+          46,
+          51,
+          65,
+          108,
+          118
+        ],
+        "especificacion/ux/RI07_DISPOSICION_RC64.md": [
+          207,
+          226,
+          228,
+          382,
+          397
+        ],
+        "especificacion/ux/RI11_ADENDA_CONSOLIDADA.md": [
+          182,
+          330,
+          332,
+          394,
+          489,
+          495,
+          516,
+          519,
+          523,
+          714
+        ],
+        "especificacion/ux/RI11_CONSOLIDACION_PARCIAL.md": [
+          9
+        ],
+        "especificacion/ux/RI11_CONTRASTE_P195.md": [
+          18,
+          47,
+          108,
+          128,
+          204
+        ],
+        "especificacion/ux/RI11_DICTAMEN_SUFICIENCIA.md": [
+          80,
+          98
+        ],
+        "especificacion/ux/RI11_DISPOSICION_80.md": [
+          197,
+          209,
+          215,
+          221,
+          227,
+          233,
+          239,
+          275,
+          287,
+          296,
+          297,
+          299,
+          371
+        ],
+        "especificacion/ux/RI11_MATRIZ_DO_P.md": [
+          132
+        ],
+        "especificacion/ux/RI11_PROPAGACION_NORMATIVA.md": [
+          7
+        ],
+        "especificacion/ux/RI11_RECONSTRUCCION_SEMANTICA.md": [
+          72
+        ],
+        "especificacion/ux/RI11_S1_1_CONCILIACION_SEMANTICA.md": [
+          43,
+          44,
+          50,
+          52,
+          55,
+          69,
+          112,
+          122,
+          197
+        ],
+        "especificacion/ux/RI11_S1_2_CRITERIOS.md": [
+          7,
+          50,
+          467,
+          469,
+          470,
+          472,
+          489
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_CONSOLIDADA.md": [
+          246,
+          247,
+          248,
+          254,
+          255,
+          256,
+          302,
+          303,
+          304,
+          319,
+          342,
+          343,
+          454,
+          455,
+          456,
+          584,
+          798,
+          799,
+          878,
+          879,
+          880
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_PARCIAL.md": [
+          260,
+          262,
+          269,
+          270,
+          271,
+          323,
+          325,
+          343,
+          368,
+          370,
+          494,
+          495,
+          496,
+          881,
+          883,
+          971,
+          973
+        ],
+        "especificacion/ux/RI11_S1_INVENTARIO.md": [
+          35,
+          36,
+          42,
+          47,
+          61,
+          104,
+          114
+        ],
+        "especificacion/ux/RI11_S1_SUPLEMENTOS_CANDIDATOS.md": [
+          194,
+          206,
+          212,
+          218,
+          224,
+          230,
+          236,
+          272,
+          284,
+          293,
+          294,
+          296,
+          368
+        ],
+        "especificacion/ux/TRAZABILIDAD_IMPLEMENTACION.md": [
+          3,
+          36,
+          37,
+          50
+        ],
+        "nativo/ANEXO_SLOPE_MODELO.md": [
+          8
+        ],
+        "nativo/INVESTIGACION_WF05.md": [
+          32,
+          34,
+          36,
+          37
+        ],
+        "prototipo/FLUJO_WF20.md": [
+          35,
+          46,
+          49,
+          91
+        ],
+        "secciones/PROPUESTA_WF06.md": [
+          40
+        ],
+        "secciones/PROPUESTA_WF09.md": [
+          38,
+          49
+        ],
+        "tickets/WF-09.md": [
+          44
+        ],
+        "tickets/WF-10.md": [
+          4,
+          34,
+          37,
+          40
+        ],
+        "tickets/WF-39.md": [
+          12
+        ],
+        "tickets/WF-40.md": [
+          99,
+          106
+        ],
+        "tickets/WF-UX-08.md": [
+          68
+        ]
+      },
+      "2-familias": {
+        ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": [
+          46,
+          47,
+          48,
+          49,
+          69,
+          70,
+          71,
+          72
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07A.md": [
+          43
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07B.md": [
+          1,
+          10,
+          46,
+          57
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07C.md": [
+          1,
+          10,
+          36
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07D.md": [
+          1,
+          10,
+          36,
+          47
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07E.md": [
+          1,
+          10,
+          37,
+          38,
+          46,
+          57,
+          58
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08D.md": [
+          126,
+          153
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-09.md": [
+          57
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-18.md": [
+          122
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19E.md": [
+          46,
+          108,
+          112
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21B.md": [
+          106
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22A.md": [
+          201
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22B.md": [
+          49,
+          60
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25A.md": [
+          1,
+          10,
+          47
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25B.md": [
+          1,
+          10,
+          37
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25C.md": [
+          1,
+          10,
+          37
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25D.md": [
+          1,
+          10,
+          37
+        ],
+        "catalogo/PROPUESTA_WF10.md": [
+          46
+        ],
+        "componentes/BIBLIOTECA_WF08.md": [
+          69
+        ],
+        "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md": [
+          427,
+          713,
+          715
+        ],
+        "especificacion/AIN_SPEC_v1.1.md": [
+          272,
+          273,
+          276,
+          277,
+          282,
+          283,
+          288,
+          291,
+          292,
+          293,
+          294,
+          298,
+          428,
+          994,
+          997,
+          998,
+          1078,
+          1094
+        ],
+        "especificacion/AIN_SPEC_v1.1_PARCIAL.md": [
+          254
+        ],
+        "especificacion/BLOQUE_A_US_AT.md": [
+          226,
+          415
+        ],
+        "especificacion/DECISIONES_SUSTITUIDAS.md": [
+          6
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3A_Contraste_Transversal.md": [
+          62,
+          79,
+          80,
+          81,
+          83,
+          84,
+          85
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md": [
+          51
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md": [
+          5,
+          19,
+          21,
+          22,
+          23,
+          43,
+          64,
+          68,
+          84,
+          94,
+          95,
+          96,
+          97,
+          107,
+          108,
+          109,
+          110,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          139
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md": [
+          26,
+          37,
+          50,
+          51,
+          52,
+          53,
+          120,
+          121,
+          122,
+          123,
+          128,
+          129,
+          130,
+          131
+        ],
+        "especificacion/ux/AUDITORIA_DEPENDENCIAS_164.md": [
+          55,
+          56,
+          57,
+          58,
+          85,
+          86,
+          87,
+          88,
+          95,
+          96,
+          97,
+          98,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          154,
+          155,
+          156,
+          157
+        ],
+        "especificacion/ux/AUDITORIA_SEMANTICA_FRONTERAS.md": [
+          7,
+          11,
+          15,
+          19,
+          23,
+          27,
+          31,
+          35,
+          51
+        ],
+        "especificacion/ux/AUDITORIA_SEMANTICA_TRACKER_073.md": [
+          238,
+          239,
+          244,
+          245,
+          250,
+          251,
+          256,
+          257,
+          376,
+          377,
+          382,
+          383,
+          388,
+          389,
+          394,
+          395
+        ],
+        "especificacion/ux/AUDITORIA_WF_UX_08.md": [
+          13
+        ],
+        "especificacion/ux/BLOQUE_C_AUDITORIA.md": [
+          39,
+          40,
+          41,
+          42,
+          62,
+          63,
+          64,
+          65
+        ],
+        "especificacion/ux/CONTRATO_MODELO_DOMINIO.md": [
+          5,
+          8,
+          11,
+          24,
+          25,
+          28,
+          29,
+          34,
+          35,
+          40,
+          43,
+          44,
+          45,
+          46,
+          50
+        ],
+        "especificacion/ux/CONTRATO_PRODUCCION_CS1.md": [
+          9
+        ],
+        "especificacion/ux/COTEJO_P23_P195.md": [
+          22,
+          26,
+          27,
+          30,
+          31,
+          44,
+          45,
+          58,
+          61,
+          62,
+          63,
+          64,
+          70,
+          76,
+          254
+        ],
+        "especificacion/ux/COTEJO_US_097.md": [
+          290,
+          533
+        ],
+        "especificacion/ux/ESCENARIOS_COMPLEMENTARIOS_AT.md": [
+          275
+        ],
+        "especificacion/ux/FUENTE_TRASPASO.md": [
+          26,
+          28,
+          39,
+          41,
+          46,
+          52,
+          61
+        ],
+        "especificacion/ux/GLOSSARY.md": [
+          4
+        ],
+        "especificacion/ux/INVENTARIO_UX_ORIGINAL.md": [
+          78
+        ],
+        "especificacion/ux/MATRIZ_UX_104.md": [
+          75
+        ],
+        "especificacion/ux/PLAN_IMPLEMENTACION.md": [
+          8,
+          34
+        ],
+        "especificacion/ux/R4_4_INDICE_COMPLETO.md": [
+          80,
+          164,
+          165,
+          185,
+          205,
+          209,
+          225,
+          244,
+          255,
+          268
+        ],
+        "especificacion/ux/R4_4_INTERFACES.md": [
+          11,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          97,
+          98,
+          99,
+          100,
+          110,
+          111,
+          112,
+          113,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          154,
+          155,
+          156,
+          157,
+          162,
+          163,
+          164,
+          165
+        ],
+        "especificacion/ux/R4_4_PRECEDENCIA_CANDIDATOS.md": [
+          61,
+          71,
+          84,
+          90
+        ],
+        "especificacion/ux/R4_5D_CONTRASTE_LITERAL.md": [
+          9,
+          19
+        ],
+        "especificacion/ux/R4_5E_CONTRASTE_LITERAL.md": [
+          11,
+          21,
+          27
+        ],
+        "especificacion/ux/R4_INDICE_R3.md": [
+          49,
+          133,
+          134,
+          154,
+          174,
+          178,
+          194,
+          213,
+          224,
+          237
+        ],
+        "especificacion/ux/REGISTRO_DECISIONES_UX.md": [
+          35,
+          36,
+          39,
+          40,
+          45,
+          46,
+          51,
+          54,
+          55,
+          56,
+          57,
+          61,
+          191
+        ],
+        "especificacion/ux/REQUISITOS_COMPLEMENTARIOS_RC104.md": [
+          549,
+          552,
+          553,
+          633,
+          649
+        ],
+        "especificacion/ux/RESOLUCION_DEPENDENCIAS_047.md": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "especificacion/ux/RI06_DICTAMEN_INDIVIDUAL.md": [
+          11,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          97,
+          98,
+          99,
+          100,
+          110,
+          111,
+          112,
+          113,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          154,
+          155,
+          156,
+          157,
+          162,
+          163,
+          164,
+          165
+        ],
+        "especificacion/ux/RI06_REGISTRO_RESIDUAL.md": [
+          35,
+          36,
+          37,
+          38,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          132,
+          133,
+          134,
+          135,
+          139,
+          141,
+          143,
+          145,
+          155,
+          156,
+          157,
+          158
+        ],
+        "especificacion/ux/RI06_SUFICIENCIA.md": [
+          27,
+          28,
+          29,
+          30,
+          35,
+          36,
+          37,
+          42,
+          43,
+          44,
+          49,
+          50,
+          51,
+          56,
+          57,
+          58,
+          226,
+          231,
+          236,
+          241,
+          302,
+          316,
+          317,
+          318,
+          319,
+          354,
+          356
+        ],
+        "especificacion/ux/RI07_CONTRASTE_RC104.md": [
+          367,
+          368,
+          369,
+          454,
+          455,
+          456,
+          599,
+          601,
+          694,
+          696
+        ],
+        "especificacion/ux/RI07_CONTRASTE_RESIDUAL76.md": [
+          305,
+          307,
+          311,
+          312,
+          313,
+          359,
+          361,
+          394,
+          396,
+          464,
+          466,
+          484,
+          485,
+          490,
+          491,
+          492,
+          496,
+          497
+        ],
+        "especificacion/ux/RI07_DISPOSICION_INTEGRAL.md": [
+          58,
+          82,
+          83,
+          126,
+          127,
+          128
+        ],
+        "especificacion/ux/RI07_DISPOSICION_RC64.md": [
+          271
+        ],
+        "especificacion/ux/RI07_RI11_CONTROL_RESIDUAL.md": [
+          158,
+          162,
+          174,
+          178,
+          380,
+          383,
+          387,
+          390
+        ],
+        "especificacion/ux/RI11_ADENDA_CONSOLIDADA.md": [
+          370,
+          374,
+          375,
+          378,
+          379,
+          392,
+          393,
+          406,
+          409,
+          410,
+          411,
+          412,
+          418,
+          424,
+          602,
+          715
+        ],
+        "especificacion/ux/RI11_CONSOLIDACION_PARCIAL.md": [
+          10
+        ],
+        "especificacion/ux/RI11_CONTRASTE_P195.md": [
+          36,
+          39,
+          40,
+          46,
+          51,
+          54,
+          55,
+          57,
+          61
+        ],
+        "especificacion/ux/RI11_DICTAMEN_SUFICIENCIA.md": [
+          99
+        ],
+        "especificacion/ux/RI11_DISPOSICION_80.md": [
+          293,
+          474,
+          481
+        ],
+        "especificacion/ux/RI11_MATRIZ_DO_P.md": [
+          114
+        ],
+        "especificacion/ux/RI11_PROPAGACION_NORMATIVA.md": [
+          8
+        ],
+        "especificacion/ux/RI11_RECONSTRUCCION_SEMANTICA.md": [
+          132
+        ],
+        "especificacion/ux/RI11_S1_1_CONCILIACION_SEMANTICA.md": [
+          62,
+          86,
+          87,
+          129,
+          130,
+          131,
+          132
+        ],
+        "especificacion/ux/RI11_S1_2_CRITERIOS.md": [
+          78,
+          339,
+          456,
+          581
+        ],
+        "especificacion/ux/RI11_S1_4_RESERVAS_TECNICAS.md": [
+          37
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_CONSOLIDADA.md": [
+          398,
+          400,
+          590,
+          592,
+          598,
+          600,
+          688,
+          728,
+          736,
+          768,
+          776,
+          864,
+          936,
+          942,
+          944,
+          950,
+          952,
+          958,
+          960
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_PARCIAL.md": [
+          431,
+          432,
+          647,
+          648,
+          656,
+          657,
+          1035,
+          1043,
+          1044,
+          1052,
+          1053,
+          1061,
+          1062
+        ],
+        "especificacion/ux/RI11_S1_SUPLEMENTOS_CANDIDATOS.md": [
+          290,
+          470
+        ],
+        "especificacion/ux/TRAZABILIDAD_IMPLEMENTACION.md": [
+          23
+        ],
+        "nativo/INVESTIGACION_WF03.md": [
+          18
+        ]
+      },
+      "3-roads": {
+        ".scratch/ain-vanilla-edition/INDICE.md": [
+          21
+        ],
+        ".scratch/ain-vanilla-edition/TRAZABILIDAD_TICKETS.md": [
+          23,
+          39,
+          40
+        ],
+        ".scratch/ain-vanilla-edition/issues/03-ground-editor.md": [
+          15,
+          23,
+          84
+        ],
+        ".scratch/ain-vanilla-edition/issues/09-proyeccion.md": [
+          1,
+          10,
+          14,
+          15,
+          28
+        ],
+        ".scratch/ain-vanilla-edition/issues/10-adaptaciones.md": [
+          6,
+          7
+        ],
+        ".scratch/ain-vanilla-edition/issues/11-slope-tunnel.md": [
+          6
+        ],
+        ".scratch/ain-vanilla-edition/issues/12-apoyos-monorrail.md": [
+          6
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": [
+          15
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-03.md": [
+          20
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-04.md": [
+          40,
+          87,
+          93,
+          106,
+          125
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-06.md": [
+          39,
+          86
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07A.md": [
+          16
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07B.md": [
+          16,
+          37,
+          57
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07C.md": [
+          16
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07D.md": [
+          16
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07E.md": [
+          16,
+          44,
+          58
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-09.md": [
+          1,
+          10,
+          19,
+          20,
+          26,
+          38,
+          44,
+          49,
+          53,
+          54,
+          55,
+          91,
+          95,
+          104,
+          114,
+          124,
+          134,
+          144,
+          154,
+          164,
+          186,
+          187,
+          191
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-10.md": [
+          117
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-17.md": [
+          39,
+          173
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-18.md": [
+          39,
+          119
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21A.md": [
+          16
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21B.md": [
+          66,
+          69,
+          106
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22B.md": [
+          34,
+          37,
+          47,
+          60
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25A.md": [
+          37,
+          47
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25D.md": [
+          37
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25E.md": [
+          62
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-32.md": [
+          41,
+          45,
+          60
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md": [
+          16,
+          32,
+          45
+        ],
+        "CONTEXTO.md": [
+          15,
+          16,
+          79,
+          88,
+          183,
+          185,
+          186,
+          224,
+          230,
+          236,
+          243,
+          271,
+          364,
+          394
+        ],
+        "FUENTES.md": [
+          173
+        ],
+        "INICIO_SIGUIENTE_CHAT.md": [
+          16
+        ],
+        "INICIO_WF_UX_08_HISTORIAL.md": [
+          33
+        ],
+        "MAP.md": [
+          202,
+          205,
+          208
+        ],
+        "MAP_UX.md": [
+          26
+        ],
+        "MODELO_DATOS.md": [
+          58,
+          150,
+          153,
+          191
+        ],
+        "README.md": [
+          148,
+          151,
+          154
+        ],
+        "catalogo/PROPUESTA_WF10.md": [
+          53
+        ],
+        "codigo/evidencia/v1.95-estado.md": [
+          2
+        ],
+        "codigo/evidencia/v1.96-revision.md": [
+          7,
+          8
+        ],
+        "componentes/BIBLIOTECA_WF08.md": [
+          22
+        ],
+        "especificacion/AIN_SPEC_v1.0.md": [
+          42,
+          62,
+          63,
+          153,
+          168,
+          216
+        ],
+        "especificacion/AIN_SPEC_v1.1.md": [
+          55,
+          75,
+          76,
+          166,
+          181,
+          229,
+          288,
+          297,
+          298,
+          548,
+          700,
+          788,
+          892,
+          1116,
+          1407,
+          1410,
+          1560,
+          1563
+        ],
+        "especificacion/AIN_SPEC_v1.1_PARCIAL.md": [
+          44,
+          64,
+          65,
+          155,
+          170,
+          218
+        ],
+        "especificacion/BLOQUE_A_US_AT.md": [
+          103,
+          105,
+          106,
+          215,
+          217,
+          218,
+          222,
+          224,
+          225,
+          695,
+          721,
+          722
+        ],
+        "especificacion/DECISIONES_SUSTITUIDAS.md": [
+          7
+        ],
+        "especificacion/MATRIZ_TRAZABILIDAD_v1.1.md": [
+          21,
+          37,
+          38
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3A_Contraste_Transversal.md": [
+          11
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md": [
+          9,
+          23,
+          52,
+          53,
+          57,
+          137,
+          139
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md": [
+          19,
+          23,
+          29,
+          40,
+          84,
+          139
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md": [
+          18,
+          19,
+          37,
+          50,
+          53,
+          84,
+          88
+        ],
+        "especificacion/ux/AUDITORIA_DEPENDENCIAS_164.md": [
+          16,
+          17,
+          18,
+          79,
+          113,
+          120
+        ],
+        "especificacion/ux/AUDITORIA_INCREMENTAL.md": [
+          15
+        ],
+        "especificacion/ux/AUDITORIA_SEMANTICA_FRONTERAS.md": [
+          33,
+          41,
+          49
+        ],
+        "especificacion/ux/AUDITORIA_SEMANTICA_TRACKER_073.md": [
+          18,
+          52,
+          53,
+          54
+        ],
+        "especificacion/ux/BLOQUE_B_RC034.md": [
+          108,
+          220
+        ],
+        "especificacion/ux/BLOQUE_C_AUDITORIA.md": [
+          11,
+          15
+        ],
+        "especificacion/ux/CONTRATO_MODELO_DOMINIO.md": [
+          5,
+          40,
+          49,
+          50
+        ],
+        "especificacion/ux/COTEJO_AT_024.md": [
+          31,
+          37,
+          49,
+          67,
+          71,
+          97,
+          107,
+          125,
+          355,
+          427,
+          431
+        ],
+        "especificacion/ux/COTEJO_CV_CP_RI_047.md": [
+          124,
+          127,
+          277,
+          280
+        ],
+        "especificacion/ux/COTEJO_P23_P195.md": [
+          58,
+          70,
+          75,
+          76
+        ],
+        "especificacion/ux/COTEJO_US_097.md": [
+          9,
+          18,
+          131,
+          133,
+          134,
+          135,
+          153,
+          243,
+          275,
+          279,
+          284,
+          286,
+          287,
+          288,
+          558,
+          711
+        ],
+        "especificacion/ux/ESCENARIOS_COMPLEMENTARIOS_AT.md": [
+          117,
+          119,
+          121,
+          123,
+          125
+        ],
+        "especificacion/ux/FUENTE_TRASPASO.md": [
+          22,
+          67
+        ],
+        "especificacion/ux/GLOSSARY.md": [
+          5
+        ],
+        "especificacion/ux/INDICE_DECISIONES_ORIGINALES.md": [
+          58
+        ],
+        "especificacion/ux/MATRIZ_COBERTURA_SEMANTICA.md": [
+          19,
+          35,
+          36
+        ],
+        "especificacion/ux/MATRIZ_UX_104.md": [
+          19,
+          38,
+          49,
+          62,
+          90
+        ],
+        "especificacion/ux/R4_4_INDICE_COMPLETO.md": [
+          38,
+          52,
+          81,
+          82,
+          86,
+          164,
+          171,
+          182,
+          225,
+          236,
+          237,
+          255,
+          268,
+          299
+        ],
+        "especificacion/ux/R4_4_INTERFACES.md": [
+          66,
+          68
+        ],
+        "especificacion/ux/R4_4_PRECEDENCIA_CANDIDATOS.md": [
+          61,
+          63,
+          70,
+          81,
+          84,
+          90,
+          101
+        ],
+        "especificacion/ux/R4_4b_AUDITORIA.md": [
+          30
+        ],
+        "especificacion/ux/R4_5C_CONTRASTE_LITERAL.md": [
+          27
+        ],
+        "especificacion/ux/R4_5D_CONTRASTE_LITERAL.md": [
+          9,
+          11,
+          18
+        ],
+        "especificacion/ux/R4_5E_CONTRASTE_LITERAL.md": [
+          7,
+          11,
+          18,
+          21,
+          27,
+          28,
+          38,
+          42
+        ],
+        "especificacion/ux/R4_INDICE_R3.md": [
+          7,
+          21,
+          50,
+          51,
+          55,
+          133,
+          140,
+          151,
+          194,
+          205,
+          206,
+          224,
+          237,
+          268
+        ],
+        "especificacion/ux/REGISTRO_DECISIONES_UX.md": [
+          60
+        ],
+        "especificacion/ux/REQUISITOS_COMPLEMENTARIOS_RC104.md": [
+          103,
+          255,
+          343,
+          447,
+          671
+        ],
+        "especificacion/ux/RI06_DICTAMEN_INDIVIDUAL.md": [
+          66,
+          68
+        ],
+        "especificacion/ux/RI06_REGISTRO_RESIDUAL.md": [
+          17,
+          18,
+          19,
+          20,
+          22,
+          99
+        ],
+        "especificacion/ux/RI06_SUFICIENCIA.md": [
+          89,
+          90
+        ],
+        "especificacion/ux/RI07_CONTRASTE_RC104.md": [
+          399
+        ],
+        "especificacion/ux/RI07_CONTRASTE_RESIDUAL76.md": [
+          6,
+          311,
+          312,
+          394,
+          395,
+          464,
+          465,
+          496,
+          497
+        ],
+        "especificacion/ux/RI07_DISPOSICION_INTEGRAL.md": [
+          5,
+          82,
+          83,
+          86,
+          93,
+          112,
+          117,
+          125,
+          128,
+          139
+        ],
+        "especificacion/ux/RI07_DISPOSICION_RC64.md": [
+          286
+        ],
+        "especificacion/ux/RI07_RI11_CONTROL_RESIDUAL.md": [
+          22,
+          299,
+          301,
+          302
+        ],
+        "especificacion/ux/RI07_TRAZABILIDAD_LITERAL.md": [
+          43,
+          59,
+          60
+        ],
+        "especificacion/ux/RI11_ADENDA_CONSOLIDADA.md": [
+          406,
+          418,
+          423,
+          424,
+          716
+        ],
+        "especificacion/ux/RI11_CONTRASTE_P195.md": [
+          51,
+          60,
+          61
+        ],
+        "especificacion/ux/RI11_DICTAMEN_CIERRE_CONDICIONADO.md": [
+          7
+        ],
+        "especificacion/ux/RI11_DICTAMEN_SUFICIENCIA.md": [
+          100
+        ],
+        "especificacion/ux/RI11_DISPOSICION_80.md": [
+          76,
+          275
+        ],
+        "especificacion/ux/RI11_PROPAGACION_NORMATIVA.md": [
+          8,
+          9
+        ],
+        "especificacion/ux/RI11_S1_1_CONCILIACION_SEMANTICA.md": [
+          15,
+          86,
+          87,
+          90,
+          97,
+          116,
+          121,
+          129,
+          132,
+          143
+        ],
+        "especificacion/ux/RI11_S1_2_CRITERIOS.md": [
+          98,
+          187
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_CONSOLIDADA.md": [
+          24,
+          590,
+          592,
+          598,
+          622,
+          624,
+          678,
+          680,
+          827,
+          830,
+          832,
+          870,
+          934,
+          936,
+          958,
+          960,
+          1046,
+          1048
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_PARCIAL.md": [
+          9,
+          647,
+          656,
+          683,
+          746,
+          747,
+          914,
+          917,
+          918,
+          962,
+          1034,
+          1035,
+          1061,
+          1160
+        ],
+        "especificacion/ux/RI11_S1_INVENTARIO.md": [
+          108
+        ],
+        "especificacion/ux/RI11_S1_SUPLEMENTOS_CANDIDATOS.md": [
+          74,
+          272
+        ],
+        "especificacion/ux/TRAZABILIDAD_IMPLEMENTACION.md": [
+          23,
+          39,
+          40,
+          116
+        ],
+        "nativo/ANEXO_SLOPE_MODELO.md": [
+          14,
+          21
+        ],
+        "nativo/INVESTIGACION_WF03.md": [
+          36
+        ],
+        "nativo/INVESTIGACION_WF39.md": [
+          33
+        ],
+        "perfiles/AU/INVESTIGACION_AU.md": [
+          146,
+          206
+        ],
+        "perfiles/COMPARATIVA/SINTESIS_REGIONAL.md": [
+          91
+        ],
+        "perfiles/DE/INVESTIGACION_DE.md": [
+          183,
+          246
+        ],
+        "perfiles/JP/INVESTIGACION_JP.md": [
+          112,
+          161,
+          170,
+          206
+        ],
+        "perfiles/PE/INVESTIGACION_PE.md": [
+          113,
+          146,
+          215
+        ],
+        "perfiles/US/INVESTIGACION_US.md": [
+          112
+        ],
+        "prototipo/FLUJO_WF20.md": [
+          9,
+          52,
+          135,
+          137,
+          169,
+          186,
+          193,
+          194,
+          198,
+          246,
+          248,
+          272,
+          308
+        ],
+        "secciones/PROPUESTA_WF06.md": [
+          43,
+          64
+        ],
+        "secciones/PROPUESTA_WF09.md": [
+          4,
+          25,
+          26,
+          28,
+          33,
+          46
+        ],
+        "secciones/PROPUESTA_WF12.md": [
+          38
+        ],
+        "tickets/WF-06.md": [
+          25
+        ],
+        "tickets/WF-07.md": [
+          13,
+          31
+        ],
+        "tickets/WF-09.md": [
+          28,
+          41
+        ],
+        "tickets/WF-10.md": [
+          25
+        ],
+        "tickets/WF-12.md": [
+          25
+        ],
+        "tickets/WF-20.md": [
+          53,
+          56
+        ],
+        "tickets/WF-39.md": [
+          18
+        ],
+        "tickets/WF-UX-08.md": [
+          23
+        ]
+      },
+      "4-curaduria": {
+        ".scratch/ain-vanilla-edition/FUENTES_Y_GATES.md": [
+          14
+        ],
+        ".scratch/ain-vanilla-edition/INDICE.md": [
+          30,
+          32,
+          33,
+          35,
+          59,
+          68,
+          75
+        ],
+        ".scratch/ain-vanilla-edition/TRAZABILIDAD_TICKETS.md": [
+          10,
+          17,
+          20,
+          21,
+          119,
+          122,
+          134,
+          136
+        ],
+        ".scratch/ain-vanilla-edition/issues/15-p101-transporte.md": [
+          23
+        ],
+        ".scratch/ain-vanilla-edition/issues/17-catalogo-identidad.md": [
+          21,
+          26
+        ],
+        ".scratch/ain-vanilla-edition/issues/18-familias.md": [
+          3
+        ],
+        ".scratch/ain-vanilla-edition/issues/20-equivalencia.md": [
+          6
+        ],
+        ".scratch/ain-vanilla-edition/issues/21-fichas.md": [
+          6
+        ],
+        ".scratch/ain-vanilla-edition/issues/23-thumbnail-road.md": [
+          6
+        ],
+        ".scratch/ain-vanilla-edition/issues/32-flujo-windows.md": [
+          25
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/CAMBIOS_DEPENDENCIAS.md": [
+          24,
+          26,
+          27,
+          29,
+          38
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": [
+          24,
+          26,
+          38,
+          83
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-13.md": [
+          43
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-15.md": [
+          196
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-18.md": [
+          1,
+          3,
+          36,
+          47,
+          58,
+          69,
+          84,
+          100,
+          108,
+          109
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-20.md": [
+          7
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-32.md": [
+          7
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md": [
+          10,
+          16
+        ],
+        "CONTEXTO.md": [
+          148,
+          151,
+          154
+        ],
+        "FUENTES.md": [
+          113
+        ],
+        "MAP.md": [
+          58,
+          170,
+          173,
+          176
+        ],
+        "MODELO_DATOS.md": [
+          115,
+          118,
+          121
+        ],
+        "README.md": [
+          116,
+          119,
+          122
+        ],
+        "especificacion/AIN_SPEC_v1.1.md": [
+          281,
+          426,
+          580
+        ],
+        "especificacion/BLOQUE_A_US_AT.md": [
+          13,
+          62,
+          83,
+          90,
+          741
+        ],
+        "especificacion/DECISIONES_SUSTITUIDAS.md": [
+          8
+        ],
+        "especificacion/MATRIZ_TRAZABILIDAD_v1.1.md": [
+          8,
+          15,
+          18,
+          19,
+          112,
+          144
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3A_Contraste_Transversal.md": [
+          46
+        ],
+        "especificacion/ux/AUDITORIA_DEPENDENCIAS_164.md": [
+          10,
+          22,
+          24,
+          27,
+          29,
+          30,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          101,
+          104,
+          107,
+          110,
+          128
+        ],
+        "especificacion/ux/AUDITORIA_SEMANTICA_TRACKER_073.md": [
+          106,
+          121,
+          193,
+          197
+        ],
+        "especificacion/ux/BLOQUE_B_RC034.md": [
+          44,
+          45,
+          156
+        ],
+        "especificacion/ux/BLOQUE_C_AUDITORIA.md": [
+          23,
+          32
+        ],
+        "especificacion/ux/CONTRATO_MODELO_DOMINIO.md": [
+          11,
+          33
+        ],
+        "especificacion/ux/COTEJO_AT_024.md": [
+          155
+        ],
+        "especificacion/ux/COTEJO_P23_P195.md": [
+          19,
+          22,
+          35,
+          252
+        ],
+        "especificacion/ux/COTEJO_US_097.md": [
+          15,
+          78,
+          105,
+          114
+        ],
+        "especificacion/ux/DISCREPANCIAS_PENDIENTES_RATIFICACION.md": [
+          5
+        ],
+        "especificacion/ux/ESCENARIOS_COMPLEMENTARIOS_AT.md": [
+          161
+        ],
+        "especificacion/ux/FUENTE_TRASPASO.md": [
+          28
+        ],
+        "especificacion/ux/INDICE_DECISIONES_ORIGINALES.md": [
+          42,
+          187
+        ],
+        "especificacion/ux/MATRIZ_COBERTURA_SEMANTICA.md": [
+          6,
+          13,
+          16,
+          17,
+          110,
+          142
+        ],
+        "especificacion/ux/MATRIZ_UX_104.md": [
+          23
+        ],
+        "especificacion/ux/PLAN_IMPLEMENTACION.md": [
+          32
+        ],
+        "especificacion/ux/REGISTRO_DECISIONES_UX.md": [
+          44,
+          189
+        ],
+        "especificacion/ux/REQUISITOS_COMPLEMENTARIOS_RC104.md": [
+          135
+        ],
+        "especificacion/ux/RESOLUCION_DEPENDENCIAS_047.md": [
+          9,
+          46
+        ],
+        "especificacion/ux/RI06_REGISTRO_RESIDUAL.md": [
+          10,
+          13,
+          16,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          59,
+          61,
+          64,
+          65,
+          68,
+          73,
+          104,
+          121,
+          168,
+          169
+        ],
+        "especificacion/ux/RI07_CONTRASTE_RC104.md": [
+          504,
+          506
+        ],
+        "especificacion/ux/RI07_RI11_CONTROL_RESIDUAL.md": [
+          256
+        ],
+        "especificacion/ux/RI07_TRAZABILIDAD_LITERAL.md": [
+          13,
+          30,
+          37,
+          40,
+          41
+        ],
+        "especificacion/ux/RI11_ADENDA_CONSOLIDADA.md": [
+          367,
+          370,
+          383,
+          600,
+          717
+        ],
+        "especificacion/ux/RI11_CONTRASTE_P195.md": [
+          44,
+          189
+        ],
+        "especificacion/ux/RI11_DICTAMEN_SUFICIENCIA.md": [
+          101,
+          103
+        ],
+        "especificacion/ux/RI11_DISPOSICION_80.md": [
+          28,
+          203,
+          365,
+          474
+        ],
+        "especificacion/ux/RI11_MATRIZ_DO_P.md": [
+          147
+        ],
+        "especificacion/ux/RI11_PROPAGACION_NORMATIVA.md": [
+          10,
+          12
+        ],
+        "especificacion/ux/RI11_RECONSTRUCCION_SEMANTICA.md": [
+          130
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_CONSOLIDADA.md": [
+          24,
+          676,
+          680,
+          684
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_PARCIAL.md": [
+          744,
+          753
+        ],
+        "especificacion/ux/RI11_S1_SUPLEMENTOS_CANDIDATOS.md": [
+          26,
+          200,
+          362,
+          470
+        ],
+        "especificacion/ux/TRAZABILIDAD_IMPLEMENTACION.md": [
+          10,
+          17,
+          20,
+          21,
+          119,
+          134
+        ],
+        "perfiles/AU/INVESTIGACION_AU.md": [
+          230
+        ],
+        "prototipo/FLUJO_WF20.md": [
+          15,
+          25
+        ],
+        "tickets/WF-20.md": [
+          24
+        ],
+        "tickets/WF-40.md": [
+          94,
+          99,
+          105,
+          108,
+          111,
+          118
+        ]
+      },
+      "5-texturas": {
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08D.md": [
+          93,
+          113
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19A.md": [
+          43,
+          78
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19D.md": [
+          10,
+          33,
+          63,
+          83,
+          86,
+          93,
+          113,
+          135,
+          139,
+          150,
+          152,
+          153,
+          155,
+          157
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19F.md": [
+          48,
+          50,
+          85
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19G.md": [
+          33,
+          44,
+          48,
+          56,
+          57
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22A.md": [
+          53,
+          63,
+          73,
+          159,
+          199,
+          200,
+          201
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-31.md": [
+          36,
+          50,
+          66
+        ],
+        "CONTEXTO.md": [
+          390
+        ],
+        "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md": [
+          613,
+          615,
+          779,
+          783
+        ],
+        "especificacion/AIN_SPEC_v1.1.md": [
+          387,
+          400,
+          923,
+          947,
+          963,
+          987,
+          1027,
+          1035,
+          1038,
+          1043,
+          1067,
+          1107,
+          1131,
+          1147,
+          1267,
+          1344,
+          1461,
+          1465,
+          1506,
+          1510
+        ],
+        "especificacion/AIN_SPEC_v1.1_PARCIAL.md": [
+          4,
+          254
+        ],
+        "especificacion/BLOQUE_A_US_AT.md": [
+          464
+        ],
+        "especificacion/DECISIONES_SUSTITUIDAS.md": [
+          9
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md": [
+          47,
+          55,
+          57,
+          58,
+          60,
+          62,
+          71,
+          74,
+          75,
+          119,
+          140
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md": [
+          24,
+          25,
+          26,
+          83
+        ],
+        "especificacion/ux/AUDITORIA_DEPENDENCIAS_164.md": [
+          67,
+          132,
+          138,
+          139,
+          140
+        ],
+        "especificacion/ux/AUDITORIA_SEMANTICA_TRACKER_073.md": [
+          323
+        ],
+        "especificacion/ux/BLOQUE_C_AUDITORIA.md": [
+          53
+        ],
+        "especificacion/ux/CONTRATO_PRODUCCION_CS1.md": [
+          5,
+          9,
+          27,
+          40
+        ],
+        "especificacion/ux/COTEJO_AT_024.md": [
+          301
+        ],
+        "especificacion/ux/COTEJO_CV_CP_RI_047.md": [
+          61,
+          178,
+          182,
+          223,
+          227
+        ],
+        "especificacion/ux/COTEJO_P23_P195.md": [
+          188,
+          190,
+          205,
+          218
+        ],
+        "especificacion/ux/COTEJO_US_097.md": [
+          594,
+          596,
+          864
+        ],
+        "especificacion/ux/ESCENARIOS_COMPLEMENTARIOS_AT.md": [
+          57,
+          59,
+          61,
+          83,
+          87,
+          253,
+          259,
+          263,
+          265,
+          269,
+          297,
+          303
+        ],
+        "especificacion/ux/FUENTE_TRASPASO.md": [
+          39,
+          66
+        ],
+        "especificacion/ux/INDICE_DECISIONES_ORIGINALES.md": [
+          137,
+          148,
+          161,
+          169
+        ],
+        "especificacion/ux/MATRIZ_UX_104.md": [
+          66,
+          69,
+          71,
+          74,
+          79,
+          80,
+          81,
+          84,
+          89,
+          92,
+          94,
+          109
+        ],
+        "especificacion/ux/R4_4_INDICE_COMPLETO.md": [
+          189,
+          196,
+          198,
+          199,
+          201,
+          203,
+          212,
+          215,
+          216,
+          242,
+          243,
+          244,
+          298
+        ],
+        "especificacion/ux/R4_4_INTERFACES.md": [
+          122
+        ],
+        "especificacion/ux/R4_4_PRECEDENCIA_CANDIDATOS.md": [
+          73,
+          75,
+          77,
+          79,
+          100
+        ],
+        "especificacion/ux/R4_5B_CONTRASTE_LITERAL.md": [
+          9,
+          11,
+          15
+        ],
+        "especificacion/ux/R4_5D_CONTRASTE_LITERAL.md": [
+          23,
+          27
+        ],
+        "especificacion/ux/R4_5E_CONTRASTE_LITERAL.md": [
+          11,
+          19,
+          20,
+          21,
+          22,
+          27,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          42
+        ],
+        "especificacion/ux/R4_INDICE_R3.md": [
+          158,
+          165,
+          167,
+          168,
+          170,
+          172,
+          181,
+          184,
+          185,
+          211,
+          212,
+          213,
+          267
+        ],
+        "especificacion/ux/REGISTRO_DECISIONES_UX.md": [
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171
+        ],
+        "especificacion/ux/REQUISITOS_COMPLEMENTARIOS_RC104.md": [
+          478,
+          502,
+          518,
+          542,
+          582,
+          590,
+          593,
+          598,
+          622,
+          662,
+          686,
+          702,
+          822
+        ],
+        "especificacion/ux/RI06_DICTAMEN_INDIVIDUAL.md": [
+          122
+        ],
+        "especificacion/ux/RI06_REGISTRO_RESIDUAL.md": [
+          110,
+          111,
+          112,
+          114,
+          118
+        ],
+        "especificacion/ux/RI06_SUFICIENCIA.md": [
+          167
+        ],
+        "especificacion/ux/RI07_CONTRASTE_RC104.md": [
+          49,
+          73,
+          126,
+          521,
+          522,
+          550,
+          551,
+          564,
+          565,
+          566,
+          571,
+          572,
+          585,
+          586,
+          643,
+          644,
+          667,
+          675,
+          680,
+          681,
+          687,
+          688,
+          694,
+          695
+        ],
+        "especificacion/ux/RI07_CONTRASTE_RESIDUAL76.md": [
+          352,
+          353,
+          373,
+          374,
+          375
+        ],
+        "especificacion/ux/RI07_DISPOSICION_INTEGRAL.md": [
+          96,
+          99,
+          100,
+          101,
+          102,
+          103,
+          109,
+          110,
+          115,
+          116,
+          138
+        ],
+        "especificacion/ux/RI07_DISPOSICION_RC64.md": [
+          42,
+          63,
+          103,
+          326,
+          339,
+          345,
+          351,
+          357,
+          389,
+          397,
+          404,
+          409,
+          415
+        ],
+        "especificacion/ux/RI11_ADENDA_CONSOLIDADA.md": [
+          536,
+          538,
+          553,
+          566,
+          718
+        ],
+        "especificacion/ux/RI11_CONSOLIDACION_PARCIAL.md": [
+          11
+        ],
+        "especificacion/ux/RI11_CONTRASTE_P195.md": [
+          150,
+          163
+        ],
+        "especificacion/ux/RI11_COTEJO_DO_RECUPERADO.md": [
+          111,
+          140
+        ],
+        "especificacion/ux/RI11_DICTAMEN_RECUPERACION_DO.md": [
+          5
+        ],
+        "especificacion/ux/RI11_DICTAMEN_SUFICIENCIA.md": [
+          102
+        ],
+        "especificacion/ux/RI11_DISPOSICION_80.md": [
+          365,
+          395,
+          408,
+          480
+        ],
+        "especificacion/ux/RI11_EVIDENCIA_DO.md": [
+          3,
+          98
+        ],
+        "especificacion/ux/RI11_MATRIZ_DO_P.md": [
+          95
+        ],
+        "especificacion/ux/RI11_PROPAGACION_NORMATIVA.md": [
+          11
+        ],
+        "especificacion/ux/RI11_S1_1_CONCILIACION_SEMANTICA.md": [
+          100,
+          103,
+          104,
+          105,
+          106,
+          107,
+          113,
+          114,
+          119,
+          120,
+          141,
+          142
+        ],
+        "especificacion/ux/RI11_S1_2_CRITERIOS.md": [
+          546
+        ],
+        "especificacion/ux/RI11_S1_4_RESERVAS_TECNICAS.md": [
+          37
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_CONSOLIDADA.md": [
+          702,
+          704,
+          726,
+          734,
+          736,
+          742,
+          750,
+          758,
+          760,
+          806,
+          814,
+          816,
+          854,
+          862,
+          1038
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_PARCIAL.md": [
+          773,
+          800,
+          809,
+          810,
+          818,
+          827,
+          836,
+          837,
+          890,
+          899,
+          900,
+          944,
+          953,
+          1143,
+          1151,
+          1152
+        ],
+        "especificacion/ux/RI11_S1_SUPLEMENTOS_CANDIDATOS.md": [
+          362,
+          392,
+          404,
+          476
+        ],
+        "especificacion/ux/TRAZABILIDAD_IMPLEMENTACION.md": [
+          74
+        ],
+        "perfiles/AU/INVESTIGACION_AU.md": [
+          177
+        ]
+      },
+      "6-ciclovia": {
+        ".scratch/ain-vanilla-edition/TRAZABILIDAD_TICKETS.md": [
+          58,
+          119,
+          152
+        ],
+        ".scratch/ain-vanilla-edition/issues/14-p101-car-bici.md": [
+          15,
+          22,
+          40
+        ],
+        ".scratch/ain-vanilla-edition/issues/18-familias.md": [
+          27
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-14.md": [
+          20,
+          32,
+          53,
+          117,
+          120,
+          163,
+          172
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-18.md": [
+          25,
+          82,
+          123
+        ],
+        "CONTEXTO.md": [
+          267
+        ],
+        "MODELO_DATOS.md": [
+          225
+        ],
+        "catalogo/PENDIENTES_P101.md": [
+          23
+        ],
+        "catalogo/PROPUESTA_WF10.md": [
+          39
+        ],
+        "catalogo/RESOLUCION_P101.md": [
+          19,
+          45
+        ],
+        "componentes/BIBLIOTECA_WF08.md": [
+          19
+        ],
+        "datos/CONTRATO_WF19.md": [
+          33
+        ],
+        "especificacion/AIN_SPEC_v1.0.md": [
+          85,
+          182,
+          219
+        ],
+        "especificacion/AIN_SPEC_v1.1.md": [
+          98,
+          195,
+          232,
+          1701,
+          1727
+        ],
+        "especificacion/AIN_SPEC_v1.1_PARCIAL.md": [
+          87,
+          184,
+          221
+        ],
+        "especificacion/BLOQUE_A_US_AT.md": [
+          350,
+          351,
+          742,
+          743
+        ],
+        "especificacion/DECISIONES_SUSTITUIDAS.md": [
+          10
+        ],
+        "especificacion/MATRIZ_TRAZABILIDAD_v1.1.md": [
+          274
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md": [
+          80,
+          102
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md": [
+          44
+        ],
+        "especificacion/ux/AUDITORIA_SEMANTICA_TRACKER_073.md": [
+          84
+        ],
+        "especificacion/ux/BLOQUE_C_AUDITORIA.md": [
+          19
+        ],
+        "especificacion/ux/COTEJO_AT_024.md": [
+          153
+        ],
+        "especificacion/ux/COTEJO_US_097.md": [
+          449
+        ],
+        "especificacion/ux/MATRIZ_COBERTURA_SEMANTICA.md": [
+          272
+        ],
+        "especificacion/ux/R4_4_INDICE_COMPLETO.md": [
+          109,
+          131,
+          186
+        ],
+        "especificacion/ux/R4_INDICE_R3.md": [
+          78,
+          100,
+          155
+        ],
+        "especificacion/ux/RI07_CONTRASTE_RESIDUAL76.md": [
+          130,
+          131,
+          132,
+          133,
+          134
+        ],
+        "especificacion/ux/RI07_RI11_CONTROL_RESIDUAL.md": [
+          239
+        ],
+        "especificacion/ux/RI11_ADENDA_CONSOLIDADA.md": [
+          719
+        ],
+        "especificacion/ux/RI11_CONSOLIDACION_PARCIAL.md": [
+          12
+        ],
+        "especificacion/ux/RI11_DICTAMEN_SUFICIENCIA.md": [
+          103
+        ],
+        "especificacion/ux/RI11_PROPAGACION_NORMATIVA.md": [
+          12
+        ],
+        "especificacion/ux/TRAZABILIDAD_IMPLEMENTACION.md": [
+          58,
+          119,
+          154
+        ],
+        "nativo/INVESTIGACION_WF03.md": [
+          40
+        ],
+        "nativo/INVESTIGACION_WF05.md": [
+          73
+        ],
+        "perfiles/AU/INVESTIGACION_AU.md": [
+          5,
+          89,
+          288
+        ],
+        "perfiles/COMPARATIVA/SINTESIS_REGIONAL.md": [
+          65
+        ],
+        "perfiles/DE/INVESTIGACION_DE.md": [
+          100
+        ],
+        "perfiles/ES/INVESTIGACION_ES.md": [
+          129
+        ],
+        "perfiles/PE/INVESTIGACION_PE.md": [
+          78,
+          197,
+          215
+        ],
+        "perfiles/US/INVESTIGACION_US.md": [
+          125,
+          162
+        ],
+        "prototipo/FLUJO_WF20.md": [
+          152
+        ],
+        "secciones/PROPUESTA_WF06.md": [
+          43
+        ]
+      },
+      "7-grafo": {
+        ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": [
+          92,
+          97
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-04.md": [
+          117
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-05.md": [
+          127
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-06.md": [
+          78
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-13.md": [
+          42
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-15.md": [
+          195
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-18.md": [
+          107
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-21B.md": [
+          85
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22A.md": [
+          189
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22B.md": [
+          42
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-23.md": [
+          96
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-26A.md": [
+          96
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-32.md": [
+          52,
+          53,
+          60
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S03.md": [
+          71
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S04.md": [
+          114
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S06.md": [
+          114
+        ],
+        "CONTEXTO.md": [
+          412,
+          416,
+          419,
+          422,
+          431
+        ],
+        "HANDOFF_AIN_WF_UX_08.md": [
+          12,
+          14,
+          15,
+          33,
+          40,
+          47,
+          52,
+          57,
+          69
+        ],
+        "INICIO_R4_4a_HISTORICO.md": [
+          16
+        ],
+        "INICIO_SIGUIENTE_CHAT.md": [
+          20
+        ],
+        "INICIO_WF_UX_08_HISTORIAL.md": [
+          51,
+          55,
+          61,
+          64
+        ],
+        "MAP_UX.md": [
+          44,
+          48,
+          51,
+          54,
+          64,
+          69,
+          76,
+          81
+        ],
+        "README.md": [
+          285,
+          289,
+          292
+        ],
+        "continuidad/fuentes/RI11_RATIFICACIONES_DO001_DO115_LITERAL.md": [
+          688,
+          709
+        ],
+        "especificacion/AIN_SPEC_v1.1.md": [
+          27,
+          418,
+          1733,
+          1743,
+          1745,
+          2090,
+          2095,
+          2102
+        ],
+        "especificacion/AUDITORIA_SPEC_v1.1.md": [
+          3,
+          11,
+          16
+        ],
+        "especificacion/DECISIONES_SUSTITUIDAS.md": [
+          8,
+          11
+        ],
+        "especificacion/DISCREPANCIAS_MATERIALES.md": [
+          16,
+          21
+        ],
+        "especificacion/MATRIZ_TRAZABILIDAD_v1.1.md": [
+          301,
+          348,
+          355
+        ],
+        "especificacion/PRECEDENCIA_NORMATIVA.md": [
+          6
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3A_Contraste_Transversal.md": [
+          3
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md": [
+          175
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md": [
+          89,
+          144
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md": [
+          84,
+          101,
+          141
+        ],
+        "especificacion/ux/AUDITORIA_DEPENDENCIAS_164.md": [
+          1
+        ],
+        "especificacion/ux/AUDITORIA_INCREMENTAL.md": [
+          6
+        ],
+        "especificacion/ux/AUDITORIA_SEMANTICA_FRONTERAS.md": [
+          67
+        ],
+        "especificacion/ux/AUDITORIA_WF_UX_08.md": [
+          7
+        ],
+        "especificacion/ux/BLOQUE_C_AUDITORIA.md": [
+          5
+        ],
+        "especificacion/ux/COTEJO_P23_P195.md": [
+          244
+        ],
+        "especificacion/ux/ESTADO_RI.md": [
+          24,
+          28,
+          32,
+          38,
+          52,
+          59,
+          62,
+          67,
+          74,
+          79,
+          84
+        ],
+        "especificacion/ux/PLAN_IMPLEMENTACION.md": [
+          24
+        ],
+        "especificacion/ux/R4_4_INDICE_COMPLETO.md": [
+          299
+        ],
+        "especificacion/ux/R4_4_INTERFACES.md": [
+          3
+        ],
+        "especificacion/ux/R4_4_PRECEDENCIA_CANDIDATOS.md": [
+          101
+        ],
+        "especificacion/ux/R4_4_RESULTADO.md": [
+          5
+        ],
+        "especificacion/ux/R4_4b_AUDITORIA.md": [
+          18,
+          28,
+          35
+        ],
+        "especificacion/ux/R4_5E_CONTRASTE_LITERAL.md": [
+          38
+        ],
+        "especificacion/ux/R4_INDICE_R3.md": [
+          268
+        ],
+        "especificacion/ux/R4_REEVALUACION_RI.md": [
+          3,
+          18
+        ],
+        "especificacion/ux/RATIFICACION_GRAFO_R1_R5.md": [
+          1,
+          11,
+          13
+        ],
+        "especificacion/ux/RATIFICACION_R8.md": [
+          4,
+          9
+        ],
+        "especificacion/ux/REGISTRO_DECISIONES_UX.md": [
+          181
+        ],
+        "especificacion/ux/RI06_DICTAMEN_INDIVIDUAL.md": [
+          3
+        ],
+        "especificacion/ux/RI06_REGISTRO_RESIDUAL.md": [
+          9,
+          10,
+          12,
+          13,
+          15,
+          16,
+          17,
+          19,
+          25,
+          31,
+          47,
+          51,
+          57,
+          59,
+          60,
+          61,
+          62,
+          63,
+          68,
+          71,
+          74,
+          77,
+          80,
+          83,
+          89,
+          90,
+          94,
+          95,
+          98,
+          100,
+          103,
+          104,
+          107,
+          109,
+          111,
+          113,
+          118,
+          121,
+          122,
+          127,
+          128,
+          130,
+          131,
+          147,
+          148,
+          152,
+          160
+        ],
+        "especificacion/ux/RI06_SUFICIENCIA.md": [
+          364
+        ],
+        "especificacion/ux/RI11_ADENDA_CONSOLIDADA.md": [
+          592,
+          620,
+          630,
+          632,
+          688,
+          693,
+          717,
+          720
+        ],
+        "especificacion/ux/RI11_CONSOLIDACION_PARCIAL.md": [
+          16
+        ],
+        "especificacion/ux/RI11_DICTAMEN_SUFICIENCIA.md": [
+          101,
+          104
+        ],
+        "especificacion/ux/RI11_MATRIZ_DO_P.md": [
+          107,
+          147
+        ],
+        "especificacion/ux/RI11_PROPAGACION_NORMATIVA.md": [
+          3,
+          10,
+          13
+        ],
+        "especificacion/ux/RI11_RECONSTRUCCION_SEMANTICA.md": [
+          123
+        ],
+        "tickets/WF-UX-08.md": [
+          41,
+          45,
+          48,
+          51,
+          60,
+          63,
+          68,
+          75,
+          80
+        ]
+      },
+      "8-center-platform": {
+        ".scratch/ain-vanilla-edition/TRAZABILIDAD_TICKETS.md": [
+          56
+        ],
+        ".scratch/ain-vanilla-edition/issues/10-adaptaciones.md": [
+          19,
+          23
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": [
+          97
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-10.md": [
+          24,
+          93,
+          98,
+          101,
+          143
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19D.md": [
+          127,
+          138
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-19E.md": [
+          87
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-22A.md": [
+          162
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-30C.md": [
+          79
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S02.md": [
+          88
+        ],
+        ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S05.md": [
+          99
+        ],
+        "CONTEXTO.md": [
+          121,
+          124,
+          127,
+          413
+        ],
+        "FUENTES.md": [
+          89,
+          92
+        ],
+        "HANDOFF_AIN_WF_UX_08.md": [
+          40
+        ],
+        "INICIO_WF_UX_08_HISTORIAL.md": [
+          19,
+          52
+        ],
+        "MAP.md": [
+          146
+        ],
+        "MAP_UX.md": [
+          45,
+          69
+        ],
+        "MODELO_DATOS.md": [
+          88,
+          91,
+          94,
+          153
+        ],
+        "README.md": [
+          92,
+          286
+        ],
+        "catalogo/PENDIENTES_P101.md": [
+          57
+        ],
+        "catalogo/PROPUESTA_WF10.md": [
+          36
+        ],
+        "componentes/BIBLIOTECA_WF08.md": [
+          39,
+          54
+        ],
+        "datos/CONTRATO_WF19.md": [
+          36,
+          60
+        ],
+        "especificacion/AIN_SPEC_v1.0.md": [
+          83
+        ],
+        "especificacion/AIN_SPEC_v1.1.md": [
+          96,
+          1347,
+          1356,
+          1455,
+          1464,
+          1473,
+          1518,
+          1554,
+          2095
+        ],
+        "especificacion/AIN_SPEC_v1.1_PARCIAL.md": [
+          85,
+          265
+        ],
+        "especificacion/AUDITORIA_SPEC_v1.1.md": [
+          16
+        ],
+        "especificacion/BLOQUE_A_US_AT.md": [
+          334,
+          336,
+          337,
+          338
+        ],
+        "especificacion/DECISIONES_SUSTITUIDAS.md": [
+          12
+        ],
+        "especificacion/DISCREPANCIAS_MATERIALES.md": [
+          3,
+          21
+        ],
+        "especificacion/MATRIZ_TRAZABILIDAD_v1.1.md": [
+          54,
+          348
+        ],
+        "especificacion/ux/AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md": [
+          68,
+          173
+        ],
+        "especificacion/ux/AUDITORIA_INCREMENTAL.md": [
+          9
+        ],
+        "especificacion/ux/AUDITORIA_SEMANTICA_TRACKER_073.md": [
+          60
+        ],
+        "especificacion/ux/AUDITORIA_WF_UX_08.md": [
+          14
+        ],
+        "especificacion/ux/BLOQUE_C_AUDITORIA.md": [
+          16
+        ],
+        "especificacion/ux/COTEJO_CV_CP_RI_047.md": [
+          64,
+          73,
+          172,
+          181,
+          190,
+          235,
+          271
+        ],
+        "especificacion/ux/COTEJO_US_097.md": [
+          428,
+          431,
+          434
+        ],
+        "especificacion/ux/DISCREPANCIAS_PENDIENTES_RATIFICACION.md": [
+          7
+        ],
+        "especificacion/ux/ESTADO_RI.md": [
+          67
+        ],
+        "especificacion/ux/MATRIZ_COBERTURA_SEMANTICA.md": [
+          52
+        ],
+        "especificacion/ux/R4_4_INDICE_COMPLETO.md": [
+          97
+        ],
+        "especificacion/ux/R4_INDICE_R3.md": [
+          66
+        ],
+        "especificacion/ux/RECUPERACION_DOCX.md": [
+          8
+        ],
+        "especificacion/ux/RI07_DISPOSICION_INTEGRAL.md": [
+          64
+        ],
+        "especificacion/ux/RI07_RI11_CONTROL_RESIDUAL.md": [
+          370
+        ],
+        "especificacion/ux/RI07_TRAZABILIDAD_LITERAL.md": [
+          76
+        ],
+        "especificacion/ux/RI11_ADENDA_CONSOLIDADA.md": [
+          721
+        ],
+        "especificacion/ux/RI11_CONSOLIDACION_PARCIAL.md": [
+          13
+        ],
+        "especificacion/ux/RI11_DICTAMEN_SUFICIENCIA.md": [
+          105
+        ],
+        "especificacion/ux/RI11_PROPAGACION_NORMATIVA.md": [
+          14
+        ],
+        "especificacion/ux/RI11_S1_1_CONCILIACION_SEMANTICA.md": [
+          68,
+          227
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_CONSOLIDADA.md": [
+          443,
+          446,
+          448
+        ],
+        "especificacion/ux/RI11_S1_5_DISPOSICION_PARCIAL.md": [
+          482,
+          485,
+          486
+        ],
+        "especificacion/ux/RI11_S1_INVENTARIO.md": [
+          60
+        ],
+        "especificacion/ux/TRAZABILIDAD_IMPLEMENTACION.md": [
+          56
+        ],
+        "nativo/INVESTIGACION_WF03.md": [
+          31,
+          44
+        ],
+        "nativo/INVESTIGACION_WF05.md": [
+          8,
+          40,
+          64,
+          81,
+          87,
+          106,
+          109,
+          110,
+          115,
+          121,
+          123,
+          129
+        ],
+        "perfiles/US/VANILLA_CONTRASTE.md": [
+          13
+        ],
+        "prototipo/FLUJO_WF20.md": [
+          202,
+          230
+        ],
+        "secciones/PROPUESTA_WF09.md": [
+          19
+        ],
+        "tickets/WF-05.md": [
+          49,
+          52,
+          55
+        ],
+        "tickets/WF-08.md": [
+          34,
+          37
+        ],
+        "tickets/WF-19.md": [
+          37,
+          40
+        ],
+        "tickets/WF-UX-08.md": [
+          42,
+          68
+        ]
+      }
+    }
+  }
+}

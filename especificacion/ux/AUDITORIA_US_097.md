@@ -1,0 +1,3 @@
+# Auditoría US — avance
+
+97 historias evaluadas individualmente: {'A': 40, 'M': 49, 'R': 8}. Cotejo propuesto en COTEJO_US_097.md. 44 UX sin US histórica en matriz: UX-06, UX-07, UX-10, UX-11, UX-19, UX-20, UX-21, UX-23, UX-26, UX-27, UX-45, UX-49, UX-51, UX-54, UX-59, UX-60, UX-61, UX-63, UX-64, UX-65, UX-67, UX-68, UX-70, UX-71, UX-72, UX-73, UX-74, UX-75, UX-77, UX-78, UX-79, UX-80, UX-81, UX-82, UX-83, UX-85, UX-86, UX-87, UX-88, UX-90, UX-93, UX-99, UX-100, UX-103. No se consideran cubiertas por asignación de propietario. Pendiente verificar cada enlace UX y decisión, formular requisitos complementarios, cotejar 24 AT y CV/CP/RI, validar semántica del tracker y ratificar discrepancias. No se certifica cobertura integral ni se modifica código.

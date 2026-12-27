@@ -1,0 +1,99 @@
+{
+  "base_sha256": "7ee77c513129e6ef939e8d07fd5a49b3aaafac346a015bfbd296cc2d013e73ed",
+  "cambios": {
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": {
+      "accion": "modificado",
+      "justificacion": "M01/M02/M03: vigencia y propagación de decisiones ratificadas; antecedentes preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07E.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08A.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-10.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-12C.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-14.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-15.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-23.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-24.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25B.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25C.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-25D.md": {
+      "accion": "modificado",
+      "justificacion": "M02/M03: propagación ratificada al propietario; metadatos y obligaciones preservados."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "M01: apuntador único y preservación explícita de antecedentes."
+    },
+    "especificacion/AIN_SPEC_v1.1.md": {
+      "accion": "modificado",
+      "justificacion": "M01/M02/M03: vigencia y propagación de decisiones ratificadas; antecedentes preservados."
+    },
+    "especificacion/PRECEDENCIA_NORMATIVA.md": {
+      "accion": "modificado",
+      "justificacion": "M01/M02/M03: vigencia y propagación de decisiones ratificadas; antecedentes preservados."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_AUDITORIA_REMEDIACION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diff exacto y revisión de dos ejes."
+    },
+    "especificacion/ux/RI11_AUDITORIA_REMEDIACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen, alcance y reserva de proceso M04."
+    },
+    "especificacion/ux/RI11_PROPAGACION_FINAL_G2_G6.md": {
+      "accion": "nuevo",
+      "justificacion": "M01/M02/M03: vigencia y propagación de decisiones ratificadas; antecedentes preservados."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_AUDITORIA_REMEDIACION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de controles reproducidos y regresiones."
+    },
+    "herramientas_documentales/test_ri11_integral.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresión documental específica M01-M03; red/green."
+    },
+    "tickets/SPEC-001.md": {
+      "accion": "modificado",
+      "justificacion": "M01/M02/M03: vigencia y propagación de decisiones ratificadas; antecedentes preservados."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión de diff: 73 metadatos, 130 filas del índice sin cambios; no eliminación; red/green y 45 regresiones; M04 fuera de remediación y abierta para cierre de fase.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión separada de alcance M01–M03: 14 casos, 11 propietarios, fuente ratificada y obligación residual; excepciones F-R2 y B05.2-R3; 129 obligaciones vigentes y cero aceptación funcional. M04 abierta como reserva de proceso.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

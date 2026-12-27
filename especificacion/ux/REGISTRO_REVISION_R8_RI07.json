@@ -1,0 +1,40 @@
+{
+  "base_sha256": "7da40c5f2d9db03f51977efc5dacbe5b83b9d7c29a5fc740f856e1b25095065e",
+  "cambios": {
+    "herramientas_documentales/EVIDENCIA_R8_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación R8 y continuidad RI-07; sin cambios de producto."
+    },
+    "especificacion/ux/RATIFICACION_R8.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación R8 y continuidad RI-07; sin cambios de producto."
+    },
+    "especificacion/ux/RI07_TRAZABILIDAD_LITERAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación R8 y continuidad RI-07; sin cambios de producto."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Ratificación R8 y continuidad RI-07; sin cambios de producto."
+    },
+    "especificacion/ux/ESTADO_RI.md": {
+      "accion": "modificado",
+      "justificacion": "Ratificación R8 y continuidad RI-07; sin cambios de producto."
+    },
+    "especificacion/ux/REGISTRO_REVISION_R8_RI07.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "121 IDs esperados de RI-07 cotejados con SPEC y propietarios R4.4; diferencias explícitas, referencias por línea; continuidad vigente añadida sin borrar historia.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "R8 reproduce ratificación y reserva; RI-07 parcial, diferencias no declaradas equivalentes; no cambios de grafo, tickets ni producto.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "implementación, RI-11/13"
+}

@@ -1,0 +1,28 @@
+import os,sys
+from PySide6.QtWidgets import QApplication,QWidget,QLayout,QLabel,QStyleFactory
+from PySide6.QtGui import QFont
+from ain.ground_gui import GroundDialog
+from ain.ground import Ground,Strip
+app=QApplication([])
+def measure(d,w):
+ d.resize(w,850);app.processEvents()
+ return (d.width(),d.minimumWidth(),d.scroll.viewport().width(),d.scroll.widget().width(),d.scroll.widget().minimumWidth(),d.position.width())
+def create():
+ d=GroundDialog(None,Ground('1.5',(Strip('a','A','3'),Strip('b','Bordillo de referencia','5'),Strip('c','C','1'))));d.insert_width.setText('1');d.zone.setCurrentText('PW derecho');d.show();return d
+def walk_layout(l,depth=0):
+ print('  '*depth,'LAYOUT',type(l).__name__,l.geometry().width(),l.minimumSize().width(),l.sizeHint().width())
+ for n in range(l.count()):
+  item=l.itemAt(n);w=item.widget()
+  if w:
+   print('  '*(depth+1),type(w).__name__,w.objectName(),getattr(w,'text',lambda:'')()[:90] if hasattr(w,'text') else '', 'width/min/minhint/hint/max',w.width(),w.minimumWidth(),w.minimumSizeHint().width(),w.sizeHint().width(),w.maximumWidth())
+   if w.layout():walk_layout(w.layout(),depth+2)
+  elif item.layout():walk_layout(item.layout(),depth+1)
+if __name__=='__main__':
+ initial=app.font()
+ for style in ('Fusion','Windows'):
+  app.setStyle(style)
+  for px in (24,28,32,36,40,44,48):
+   font=QFont(initial);font.setPixelSize(px);app.setFont(font)
+   d=create(); a=measure(d,950);b=measure(d,1200);print(style,px,a,b,'RED' if b[-1]<=a[-1] else 'GREEN',flush=True)
+   if px in (24,44):walk_layout(d.layout());walk_layout(d.scroll.widget().layout())
+   d.close()

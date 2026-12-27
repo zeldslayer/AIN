@@ -1,0 +1,39 @@
+{
+  "base_sha256": "87f4ec2e02dfb90302bb9519aab8e3e9873e5f4278330f948ce97d55328814fa",
+  "cambios": {
+    "especificacion/ux/RI11_RES_B_P1_DICTAMEN.md": {
+      "accion": "nuevo",
+      "justificacion": "Revisión P1 y continuidad sin modificación normativa"
+    },
+    "especificacion/ux/RI11_RES_B_P1_MATRIZ.json": {
+      "accion": "nuevo",
+      "justificacion": "Revisión P1 y continuidad sin modificación normativa"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Revisión P1 y continuidad sin modificación normativa"
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Revisión P1 y continuidad sin modificación normativa"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_P1_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Revisión P1 y continuidad sin modificación normativa"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RES_B_P1.json": {
+      "accion": "nuevo",
+      "justificacion": "Revisión P1 y continuidad sin modificación normativa"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "30 identidades, fuentes y propietarios cotejados; cambios declarados.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "24 directas y 6 transversales acreditadas; ninguna reserva levantada ni nueva dependencia.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

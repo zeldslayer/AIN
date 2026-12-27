@@ -1,0 +1,40 @@
+{
+  "base_sha256": "b01534a5fc5d454fabc1814f0f2de06a18beacefb18a6ee00d73fe96dc663414",
+  "cambios": {
+    "especificacion/ux/RI11_MATRIZ_DO_P.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar informe analítico existente con sus límites"
+    },
+    "especificacion/ux/RI11_RECONSTRUCCION_SEMANTICA.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar informe analítico existente con sus límites"
+    },
+    "especificacion/ux/RI11_DICTAMEN_SUFICIENCIA.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar informe analítico existente con sus límites"
+    },
+    "especificacion/ux/RI11_ESTADO_CONSOLIDADO.md": {
+      "accion": "nuevo",
+      "justificacion": "Estado y reservas explícitos"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_CONSOLIDADO.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Identidades exactas, unicidad, localizadores literales y ocho filas comprobados; informes previos conservados sin alterar; alcance parcial explícito.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Consolidación documental parcial solamente; reservas y límites explícitos, sin cierre ni cambios protegidos. No se certifica suficiencia operativa ni literalidad DO.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "RI-13 e implementación"
+}

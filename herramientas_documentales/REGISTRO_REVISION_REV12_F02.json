@@ -1,0 +1,129 @@
+{
+  "base_sha256": "07cd80dad62ddb0ee3a8ed3e638dba109e46bc3e97567aa5f04fda9fc4ea0ccb",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente de continuidad"
+    },
+    "herramientas_documentales/perfil_ain03_rev12_f02.json": {
+      "accion": "nuevo",
+      "justificacion": "Nuevo perfil versionado, hashes acumulativos de base y vigentes"
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV12_F02.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de diff y doble eje PQA"
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_rev12_f02.py": {
+      "accion": "nuevo",
+      "justificacion": "Validador nuevo que encadena perfil previo y comprueba 49 pruebas"
+    },
+    "codigo/tests/test_rev12_f02.py": {
+      "accion": "nuevo",
+      "justificacion": "Prueba pública de contraste renderizado: señal roja y verde, selección preservada"
+    },
+    "codigo/evidencia/REV12_F02_RED.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución o dictamen de revisión F02"
+    },
+    "codigo/evidencia/REV12_F02_GREEN.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución o dictamen de revisión F02"
+    },
+    "codigo/evidencia/PQA_REV12_F02_SALIDA_INTENTO02.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución o dictamen de revisión F02"
+    },
+    "codigo/evidencia/PQA_REV12_F02_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución o dictamen de revisión F02"
+    },
+    "codigo/evidencia/v1.103.4-REV12-F02.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución o dictamen de revisión F02"
+    },
+    "codigo/evidencia/REV12_F02_REGRESION.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución o dictamen de revisión F02"
+    },
+    "codigo/evidencia/AIN03-v1103.3-Windows.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro Windows original v1.103.3, no evidencia de v1.103.4"
+    },
+    "codigo/evidencia/PQA_REV12_F02_SALIDA_INTENTO01.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución o dictamen de revisión F02"
+    },
+    "codigo/ain/ground_gui.py": {
+      "accion": "modificado",
+      "justificacion": "Corrección visual de contraste; geometría y reglas intactas"
+    },
+    "codigo/evidencia/archivo_v11033/INICIO_SIGUIENTE_CHAT.md.txt": {
+      "accion": "nuevo",
+      "justificacion": "Bytes históricos intactos del archivo sustituido"
+    },
+    "codigo/evidencia/archivo_v11033/ground_gui.py.txt": {
+      "accion": "nuevo",
+      "justificacion": "Bytes históricos intactos del archivo sustituido"
+    },
+    "continuidad/planes/REV-12-F02.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/planes/REV-12-VM-V11033.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/planes/REV-12-F02-VM.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/cierres/REV-12-F02.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/cierres/REV-12-VM-V11033.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/fuentes/REV-12-F02_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/fuentes/REV-12-F02-VM_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/fuentes/REV-12-V11033-ARRANQUE_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/fuentes/REV-12-F02_INDICE_OPERATIVO.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    },
+    "continuidad/fuentes/REV-12-SECUENCIA-WF-INFRA_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: evidencia literal, índice retrospectivo o plan prospectivo, sin sustituir historia"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión sobre ZIP fijo: todos los archivos existentes cotejados por hash, dos excepciones archivadas. Colisión de nombres de TXT detectada y reparada antes del sello, originales exactos recuperados. Prueba por píxeles reales sin invocar helper; RED ocho subcasos, GREEN y 49 métodos sin omisiones. Fuentes C01 distinguen alcance operativo de literal; perfil y pruebas anteriores intactos.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Diff funcional limitado al dibujo de texto de GroundView; preserva selección, geometría, datos, fuentes Noto y controles. 31+20 testimonios conservados sin inventar criterios. Windows y aceptación F02 pendientes. F03 reserva técnica, título externo adaptativo y respaldo opaco son decisiones visuales declaradas. No se cierra REV-12 ni AIN-03; ninguna migración iniciada.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "REV-12-CIERRE",
+    "WF-INFRA-01",
+    "AIN-03-ACEPTACION",
+    "AIN-04"
+  ]
+}

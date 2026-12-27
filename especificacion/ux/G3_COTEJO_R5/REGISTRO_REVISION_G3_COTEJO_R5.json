@@ -1,0 +1,55 @@
+{
+  "base_sha256": "907a7d6aa5f00039dc42521cb80bce1c62e3c217ba3e8b37d1018925f88b15b7",
+  "cambios": {
+    "especificacion/ux/G3_COTEJO_R5/crear_matriz.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia y propuesta documental de cotejo G3 R5, no cambio normativo"
+    },
+    "especificacion/ux/G3_COTEJO_R5/G3_COTEJO_60.csv": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia y propuesta documental de cotejo G3 R5, no cambio normativo"
+    },
+    "especificacion/ux/G3_COTEJO_R5/METRICAS.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia y propuesta documental de cotejo G3 R5, no cambio normativo"
+    },
+    "especificacion/ux/G3_COTEJO_R5/analizar.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia y propuesta documental de cotejo G3 R5, no cambio normativo"
+    },
+    "especificacion/ux/G3_COTEJO_R5/FUENTES_SHA256.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia y propuesta documental de cotejo G3 R5, no cambio normativo"
+    },
+    "especificacion/ux/G3_COTEJO_R5/G3_DISPOSICION_14.csv": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia y propuesta documental de cotejo G3 R5, no cambio normativo"
+    },
+    "especificacion/ux/G3_COTEJO_R5/PQA_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia y propuesta documental de cotejo G3 R5, no cambio normativo"
+    },
+    "especificacion/ux/G3_COTEJO_R5/DICTAMEN_G3_R5.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia y propuesta documental de cotejo G3 R5, no cambio normativo"
+    },
+    "especificacion/ux/G3_COTEJO_R5/REANUDAR.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia y propuesta documental de cotejo G3 R5, no cambio normativo"
+    },
+    "especificacion/ux/G3_COTEJO_R5/REGISTRO_REVISION_G3_COTEJO_R5.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia y propuesta documental de cotejo G3 R5, no cambio normativo"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Solo nuevos documentos; fuentes identificadas; cuatro reservas de dominio explícitamente abiertas, no hallazgos de integridad documental.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "60 filas y 14 condiciones cotejadas; propuesta sin ratificar; SPEC, tracker, estados, exclusiones y propietarios intactos.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

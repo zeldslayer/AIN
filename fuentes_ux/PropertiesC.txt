@@ -1,0 +1,213 @@
+#ROAD PROPERTIES
+
+Half Width: Distance from midpoint of segment to edge (m).
+Pavement Width: Width of pavement at edge of road (m).
+Segment Length: Length of segment source mesh (m).
+Min Height: Defines collision area for water and building other roads over/under it.
+Max Height: Defines collision area for water and building other roads over/under it.
+Max Slope: Maximum slope angle allowed for building the road.
+Max Build Angle: Maximum angle allowed for intersecting the road. Limited to 135 by the game (degrees).
+Max Turn Angle: Maximum angle of the road until a node is used instead of segment. Can be overridden by checking Enable Bending Nodes.
+Min Corner Offset: Amount to offset (or "smoothen") corners towards the inside of the turn. Increases corner smoothing, this is more noticeable for Sharp turns at low angles. High values Will make the road hard to use in tight situations.
+Build Height: Vertical offset of the road from base line. When building the road, it Will be created higher or lower than the player has chosen based on this value.
+Surface Level: Level of the road's surface. Used by vehicles and citizens to move at the correct height. Individual lanes can also be offset from this with their property Vertical Offset.
+Create Pavement: Which terrain texture is used on pavement-mapped areas. Used by Basic shader when Lower Terrain is unchecked. Bridge shader always generates pavement and Rail shaderalways generates gravel.
+Create Gravel: Applies surface paint based on the half-width of the road.
+Create Ruining: Applies surface paint based on the half-width of the road.
+Flatten Terrain: Flatten terrain around the road.
+Lower Terrain: Lower the terrain to the bottom of the mesh.
+Clip Terrain: Clip the terrain under the road. Use if your road is on ground level or slightly sunken. Uses Half Width to determine the width of clipped area.
+Follow Terrain: Follow the terrain level. Usually unchecked for elevated and bridge to have straight bridges instead of slightly wobbling along terrain level.
+Flat Junctions: Force junctions to be flat.
+Clip Segment Ends: Use smartly bent nodes in junctions instead of straight overlapping segments. Usually only unchecked for wall ruins.
+Twist Segment Ends: Twists segment ends to align to the pillar, only used for power lines and cable car paths to make sure the wires connect to the pylon correctly.
+Straight Segment Ends: Don't bend segment ends in sharply angled junctions.
+Enable Bending Segments: Automatically bends segments when building intersections at Sharp angles.
+Enable Bending Nodes: Use a bent segment instead of a node on Sharp corners.
+Can Cross Lanes: Uncheck to disable crossing the oncoming traff ic's lanes, for instance when the road has a middle platform.
+Can Collide: Check the road for collisions. Usually left checked.
+Block Water: Checked in canals, quays and flood walls. Uses Min Height and Max Height to determine vertical bounds of the blocking area, and Half Width for horizontal.
+Auto Remove: Automatically remove the road if something is built over it (requires checking Can Collide). Usually only used in some beautification nets, such as pedestrian paths and wall ruins.
+Connect Group: Restrict connecting the road to other road types of the chosen group. Tiene estas opciones: NarrowTram, WideTram, CenterTram, DoubleTrain, SingleTrain, TrainStation, DoubleMetro, DoubleMonorail, SingleMonorail, MonorailStation, SingleMetro, OnewayStart, Directional, PathPowerLine, MetroStation, NarrowTrolleybus, WideTrolleybus, SingleTrolleybus, CenterTrolleybus, Taxiways, Pedestrian, Network, LargeWideTram, WideMonorail
+Only same connection group: Determines if Connect Group restrictions are applied.
+Enable Zoning: Sin significado, pero su efecto es Creates the zoning grid based on the road half-width, but no closer than 8m to the center. (SOLO EN BASIC)
+Traffic Lights: Sin significado, pero su efecto es Enables the traffic lights node flag for intersections involving the road. The actual traffic light props themselves must be added as lane props.
+Highway Rules: Sin significado, pero su efecto es Unknown, involved in code related to lane routing and simulation. Enabled only for all highways.
+Accumulate Snow: Sin significado, pero su efecto es Allows for the snow to accumulate on the road on winter maps.
+Noise Accumulation: Sin significado, pero su efecto es Affects noise pollution simulation.
+Noise Radius: Sin significado,  pero su efecto es Affects noise pollution simulation.
+Center Area Width: Sin significado, desconocido
+Construction Cost: Sin significado
+Maintenance Cost: Sin significado
+Left Fence Offset: Offset from road edge for fence on left side of road (positive closer in, negative further out)  (SOLO EN BASIC)
+Right Fence Offset: Offset from road edge for fence on right side of road (positive closer in, negative further out)  (SOLO EN BASIC)
+Elevation Cost: Sin significado, Su función principal es simular el coste adicional que supone construir infraestructura elevada (como puentes o viaductos) en comparación con una carretera a nivel del suelo. (NO APARECE EN BASIC)
+Bridge Pillar Offset: Sin significado, pero su efecto es Raises or lowers the pillars. (SOLO APARECE EN ELEVATED Y BRIDGE)
+Middle Pillar Offset: Sin significado, pero su efecto es Raises or lowers the pillars. (SOLO APARECE EN ELEVATED Y BRIDGE)
+Double Length: Sin significado, pero su efecto es Used for the large highway bridges, alternates between two types of pillars and allows building longer segments than usual. Only works with disabled bending segments. (SOLO APARECE EN ELEVATED Y BRIDGE)
+Can Modify: Sin significado, pero enabled for all elevated networks (SOLO APARECE EN ELEVATED Y BRIDGE)
+Pillar: (Carga en pilar que aparece en los nodos) (SOLO APARECE EN ELEVATED Y BRIDGE)
+Middle pillar: (Carga en pilar cuando se activa Double Lenght) (SOLO APARECE EN ELEVATED Y BRIDGE)
+
+
+#LANES
+
+Position: Horizontal position of the lane along the width of the road, from the middle point of the road (m).
+Width: Width of the lane (m).
+Vertical Offset: Vertical position of the lane from the road's Surface Level (m).
+Stop Offset: Position where a vehicle can pull up to stop, calculated from lane's Position (m).
+Speed Limit: For vehicles usually from 0.8 (two lane road) to 2 (highway). Usually 0.25 for pedestrian lanes.
+Direction: Forward for right hand lanes, backward for left. Will be automatically flipped if using left-hand traffic. Tiene estas opciones: None, Forward, Backward, Both, AvoidBackward, AvoidForward, Avoid, AvoidBoth.
+Lane Type: General type of the road. Leave to None if the lane isn't meant to be used, for example to be container for props or to represent the middle platform such as in 4 lane roads. Tiene estas opciones: None, Vehicle, Pedestrian, Parking, PublicTransport, CargoVehicle, TransportVehicle, EvacuationTransport, Tour, All.
+Vehicle Type: Allowed vehicle types if Lane Type is set to Vehicle. Tiene estas opciones: Car, Metro, Train, Ship, Plane, Tram, Helicopter, Meteor, Vortex, Ferry, Monorail, CableCar, Blimp, Balloon, Rocket, Trolleybus, TrolleybusRightPole, TrolleybusLeftPole.
+Vehicle Category Part 1: Allowed vehicle categories. Tiene estas opciones: Bicycle, PassengerCar, CargoTruck, Bus, Trolleybus, Taxi, PassengerPlane, CargoPlane, PrivatePlane, PassengerCopter, PassengerBalloon, PassengerBlimp, PassengerShip,CargoShip, PassengerFerry, FishingBoat, PassengerTrain, CargoTrain, MetroTrain, Monorail, Tram, CableCar.
+Vehicle Category Part 2: Allowed vehicle categories. Tiene estas opciones: Ambulance, Hearse, Police, Disaster, FireTruck, PostTruck, GarbageTruck, MaintenanceTruck, ParkTruck, SnowTruck, VacuumTruck, AmbulanceCopter, FireCopter, PoliceCopter, DisasterCopter, Rocket, Meteor, Vortex, BankTruck, RaceCar
+Stop Type: Vehicle types that can use this lane for stopping. Tiene estas opciones: Car, Metro, Train, Ship, Plane, Tram, Helicopter, Meteor, Vortex, Ferry, Monorail, CableCar, Blimp, Balloon, Rocket, Trolleybus, TrolleybusRightPole, TrolleybusLeftPole.
+Allow Connect: <<Unknown, usually true.>>, parece que hace Used to find road access for buildings. Likely used for spawning or visiting vehicles. Usually disabled on any slope, elevated and bridge networks, also disabled on blimp, monorail, and cable car paths.
+Use Terrain Height: Override Vertical Offset and Surface Level with terrain height.
+Center Platform: Is the lane used as center platform for pedestrians to access public transport?. Parece que hace Used for pedestrian lanes for tram stops in the middle of the avenue.
+Elevated: <<Seems to prevent this lane being used for pathfinding?>>, parece que hace Used for elevated pedestrian lanes which are not accessible from the regular roadside pedestrian lanes. Used only for the medium road monorail station stop lanes. 
+
+#LANE PROPERTIES PROPS
+
+Flags Required: Can only be rendered when all of these flags are set on the Lane. Tiene estas opciones: Create, Deleted, Inverted, JoinedJunction, ForwardRight, Merge, Stop, stop2, YieldStart, YieldEnd, StartOneWayLeft, StartOneWayRight, EndOneWayLeft, EndOneWayRight.
+Flags Forbidden: Can only be rendered when none of these flags are set on the Lane. Tiene estas opciones: Create, Deleted, Inverted, JoinedJunction, ForwardRight, Merge, Stop, stop2, YieldStart, YieldEnd, StartOneWayLeft, StartOneWayRight, EndOneWayLeft, EndOneWayRight.
+Start Flags Required: Can only be rendered when all of these flags are set on the starting Node (including Start Flags Required 2). Tiene estas opciones: Create, Deleted, Inverted, JoinedJunction, ForwardRight, Merge, Stop, stop2, YieldStart, YieldEnd, StartOneWayLeft, StartOneWayRight, EndOneWayLeft, EndOneWayRight.
+Start Flags Required 2: Can only be rendered when all of these flags are set on the starting Node (including Start Flags Required). Tiene estas opciones: PedestrianBollards, PedestrianStreetTransition, RegularRoadEnd, OnSegmentStart, OnSegmentEnd, EventClosed, EventActive, EventBarriers, EventBarrierHeavy.
+Start Flags Forbidden: Can only be rendered when none of these flags are set on the starting Node (including Start Flags Forbidden 2). Tiene estas opciones: Create, Deleted, Inverted, JoinedJunction, ForwardRight, Merge, Stop, stop2, YieldStart, YieldEnd, StartOneWayLeft, StartOneWayRight, EndOneWayLeft, EndOneWayRight.
+Start Flags Forbidden 2: Can only be rendered when none of these flags are set on the starting Node (including Start Flags Forbidden). Tiene estas opciones: PedestrianBollards, PedestrianStreetTransition, RegularRoadEnd, OnSegmentStart, OnSegmentEnd, EventClosed, EventActive, EventBarriers, EventBarrierHeavy.
+End Flags Required: Can only be rendered when all of these flags are set on the ending Node (including End Flags Required 2). Tiene estas opciones: Create, Deleted, Inverted, JoinedJunction, ForwardRight, Merge, Stop, stop2, YieldStart, YieldEnd, StartOneWayLeft, StartOneWayRight, EndOneWayLeft, EndOneWayRight.
+End Flags Required 2: Can only be rendered when all of these flags are set on the ending Node (including End Flags Required). Tiene estas opciones: PedestrianBollards, PedestrianStreetTransition, RegularRoadEnd, OnSegmentStart, OnSegmentEnd, EventClosed, EventActive, EventBarriers, EventBarrierHeavy.
+End Flags Forbidden: Can only be rendered when none of these flags are set on the ending Node (including End Flags Forbidden 2). Tiene estas opciones: Create, Deleted, Inverted, JoinedJunction, ForwardRight, Merge, Stop, stop2, YieldStart, YieldEnd, StartOneWayLeft, StartOneWayRight, EndOneWayLeft, EndOneWayRight.
+End Flags Forbidden 2: Can only be rendered when none of these flags are set on the ending Node (including End Flags Forbidden). Tiene estas opciones: PedestrianBollards, PedestrianStreetTransition, RegularRoadEnd, OnSegmentStart, OnSegmentEnd, EventClosed, EventActive, EventBarriers, EventBarrierHeavy.
+Color Mode: Use the Default (random) prop color, or take the color from the starting or ending Node. Used by traffic lights to propagate light color from intersection to prop. Tiene estas opciones: Default, StartState, EndState
+Position: The prop's offset from the middle of the lane (m). First value is the desired position sideways from the road axis, the second value is the height from the terrain surface, the third value is offset along the road axis.
+Angle: Angle of the prop (degrees).
+Segment Offset: Position along the segment to start placing this prop (-1 ... 1).
+Repeat Distance: Distance between repetitions of the prop, starting from segment offset (m).
+Min Length: Can only render on lanes longer than this (m).
+Corner Angle: <<Munge the prop position by this fraction (0 .. 1) of the interpolated angle from the start to the end of the lane>>
+Probability: Percentage chance of this prop appearing (0 .. 100)
+Upgradable: Can this tree be replaced using the Upgrade tool?
+Disable Ruined Trees: Should this tree not appear damaged from pollution or fire?
+
+
+#SEGMENT PROPERTIES
+
+Forward Required: Can only be rendered (normally) when all of these flags are set.Tiene estas opciones: Created, Deleted, Original, Collapsed, Invert, Untouchable, End, Bend, WaitingPath, WaitingPath, PathFailed, PathLength, TrafficStart, TrafficEnd, CrossingStart, CrossingEnd, StopRight, StopLeft, StopRight2, StopLeft2, HeavyBan, Blocked, Flooded, BikeBan, CarBan, AsymForward, AsymBackward, CustomName, NameVisible1, NameVisible2, YieldStart, YieldEnd.
+Forward Required 2: Can only be rendered (normally) when all of these flags are set. Tiene estas opciones: ForbidTurn, BollardEnterStart, BollardEnterEnd, BollardExitStart, BollardExitEnd, ZoneNone, ZoneLeft, ZoneRight, FenceLeftlnvert, FenceRightlnvert, Invertible, Upgradeable, EventClose, EventActive, EventBarrierHeavy, EventBarrierLight, Eventlnvert.
+Forward Forbidden: Can only be rendered (normally) when none of these flags are set.Tiene estas opciones: Created, Deleted, Original, Collapsed, Invert, Untouchable, End, Bend, WaitingPath, WaitingPath, PathFailed, PathLength, TrafficStart, TrafficEnd, CrossingStart, CrossingEnd, StopRight, StopLeft, StopRight2, StopLeft2, HeavyBan, Blocked, Flooded, BikeBan, CarBan, AsymForward, AsymBackward, CustomName, NameVisible1, NameVisible2, YieldStart, YieldEnd.
+Forward Forbidden 2: Can only be rendered (normally) when none of these flags are set. Tiene estas opciones: ForbidTurn, BollardEnterStart, BollardEnterEnd, BollardExitStart, BollardExitEnd, ZoneNone, ZoneLeft, ZoneRight, FenceLeftlnvert, FenceRightlnvert, Invertible, Upgradeable, EventClose, EventActive, EventBarrierHeavy, EventBarrierLight, Eventlnvert.
+Backward Required: Can only be rendered (mirrored) when all of these flags are set.Tiene estas opciones: Created, Deleted, Original, Collapsed, Invert, Untouchable, End, Bend, WaitingPath, WaitingPath, PathFailed, PathLength, TrafficStart, TrafficEnd, CrossingStart, CrossingEnd, StopRight, StopLeft, StopRight2, StopLeft2, HeavyBan, Blocked, Flooded, BikeBan, CarBan, AsymForward, AsymBackward, CustomName, NameVisible1, NameVisible2, YieldStart, YieldEnd.
+Backward Required 2: Can only be rendered (mirrored) when all of these flags are set. Tiene estas opciones: ForbidTurn, BollardEnterStart, BollardEnterEnd, BollardExitStart, BollardExitEnd, ZoneNone, ZoneLeft, ZoneRight, FenceLeftlnvert, FenceRightlnvert, Invertible, Upgradeable, EventClose, EventActive, EventBarrierHeavy, EventBarrierLight, Eventlnvert.
+Backward Forbidden: Can only be rendered (mirrored) when none of these flags are set.Tiene estas opciones: Created, Deleted, Original, Collapsed, Invert, Untouchable, End, Bend, WaitingPath, WaitingPath, PathFailed, PathLength, TrafficStart, TrafficEnd, CrossingStart, CrossingEnd, StopRight, StopLeft, StopRight2, StopLeft2, HeavyBan, Blocked, Flooded, BikeBan, CarBan, AsymForward, AsymBackward, CustomName, NameVisible1, NameVisible2, YieldStart, YieldEnd.
+Backward Forbidden 2: Can only be rendered (mirrored) rwhen none of these flags are set. Tiene estas opciones: ForbidTurn, BollardEnterStart, BollardEnterEnd, BollardExitStart, BollardExitEnd, ZoneNone, ZoneLeft, ZoneRight, FenceLeftlnvert, FenceRightlnvert, Invertible, Upgradeable, EventClose, EventActive, EventBarrierHeavy, EventBarrierLight, Eventlnvert.
+Disable Bend Nodes: Prevent the segment from being used in Sharp angles (Max Turn Angle in road's Properties menu).
+Road Color: en formato RGB, lo normal es 128, 128, 128
+Shader: Basic, Bridge, Rail, Wire, Fence
+Model: (Esto es para cargar el mesh)
+
+#NODE PROPERTIES
+
+Flags Required: Can only be rendered when all of these flags are set (including Flags Required 2).Tiene estas opciones: Created, Deleted, Original, Disabled, End, Middle, Bend, Junction, Moveable, Untouchable, Outside, Temporary, Double, Fixed, OnGround, Ambiguous, Water, Sewage, ForbidLaneConnection, Underground, Transition, LevelCrossing, OneWayOut, TrafficLights, Heating, Electricity, Collapsed, DisableOnlyMiddle, AsymForward, AsymBackward, CustomTrafficLights.
+Flags Required 2: Can only be rendered when all of these flags are set (including Flags Required).Tiene estas opciones: PedestrianBollards, PedestrianStreetTransition, RegularRoadEnd, OnSegmentStart, OnSegmentEnd, EventActive, EventBarriers, EventBarrierHeavy, EventBarrierLight.
+Flags Forbidden: Can only be rendered when none of these flags are set (including Flags Forbidden 2).Tiene estas opciones: Created, Deleted, Original, Disabled, End, Middle, Bend, Junction, Moveable, Untouchable, Outside, Temporary, Double, Fixed, OnGround, Ambiguous, Water, Sewage, ForbidLaneConnection, Underground, Transition, LevelCrossing, OneWayOut, TrafficLights, Heating, Electricity, Collapsed, DisableOnlyMiddle, AsymForward, AsymBackward, CustomTrafficLights.
+Flags Forbidden 2: Can only be rendered when none of these flags are set (including Flags Forbidden).Tiene estas opciones: PedestrianBollards, PedestrianStreetTransition, RegularRoadEnd, OnSegmentStart, OnSegmentEnd, EventActive, EventBarriers, EventBarrierHeavy, EventBarrierLight.
+Connect Group: Only render when at least one of these flags is set on the Node.  For example, rails need direct connect to connect directly between rail segments whereas a road node should have it off for roadway junctions which spread and take up an area.  Tiene estas opciones: NarrowTram, WideTram, CenterTram, DoubleTrain, SingleTrain, TrainStation, DoubleMetro, DoubleMonorail, SingleMonorail, MonorailStation, SingleMetro, OnewayStart, Directional, PathPowerLine, MetroStation, NarrowTrolleybus, WideTrolleybus, SingleTrolleybus, CenterTrolleybus, Taxiways, Pedestrian, Network, LargeWideTram, WideMonorail.
+Direct Connect: Allows a node to connect in a straight line between segments rather than spreading to cover the area between segments.
+Forbid Any Tags: Can only be rendered when the adjacent node's or segment's Netlnfo has no tags set.
+Min Segments with same Tags: Can only be rendered when there are at least this many connected segments with Tags Required and without Tags Forbidden.
+Max Segments with same Tags: Can only be rendered when there are at most this many connected segments with Tags Required and without Tags Forbidden.
+Min Segments with diff. Tags: Can only be rendered when there are at least this many connected segments without Tags Required or with Tags Forbidden (including no tags).
+Max Segments with diff. Tags: Can only be rendered when there are at most this many connected segments without Tags Required or with Tags Forbidden (including no tags).
+Shader: Basic, Bridge, Rail, Wire, Fence
+Model: (Esto es para cargar el mesh)
+
+
+
+##Lane flags can be used to control when lane props are visible.
+Created: Active for all lanes of created networks.
+Deleted: Unknown.
+Inverted: Active for all lanes on left side traffic maps.
+JoinedJunction: Related to very short segments, with intersections on both sides. Used to hide traffic lights on such segments.
+Forward: Likely active for all "forward" lanes based on the direction the road was built.
+Left: Used for arrow decal lane props.
+Right: Used for arrow decal lane props.
+Merge: Likely active for lanes which continue to merge to a lower amount of lanes.
+Stop: Active for lanes which are bus stops. Used in combination with Stop2 for sightseeing bus stops.
+Stop2: Active for lanes which are tram stops. Used in combination with Stop for sightseeing bus stops.
+YieldStart: Active for lanes of segments which have a player assigned stop sign at the start of the segment based on the direction it was built.
+YieldEnd: Active for lanes of segments which have a player assigned stop sign at the end of the segment based on the direction it was built.
+StartOneWayLeft: Likely active for lanes which begin after splitting off from the right side of a one-way road at a significant enough angle, the same angle required for the previous lane to get the Right flag.
+StartOneWayRight: Likely active for lanes which begin after splitting off from the left side of a one-way road at a significant enough angle, the same angle required for the previous lane to get the Left flag. Also used for "no right turn" signs.
+EndOneWayLeft: Likely active for lanes of a one-way road which is about to merge with another one-way road from the left side at a significant enough angle, the same angle required for the other one-way road to get the Left flag. Also used for "no left turn" signs.
+EndOneWayRight: Likely active for lanes of a one-way road which is about to merge with another one-way road from the right side at a significant enough angle, the same angle required for the other one-way road to get the Right flag. 
+
+##Segment flags are used to determine when certain segments appear or how they appear.
+Created: Active for all created segments.
+Deleted: Unknown.
+Original: Active for segments of networks which were on the map originally, not created by the user.
+Collapsed: Unknown. Likely related to Natural Disasters DLC.
+Invert: Active for every other segment of a continuously drawn network. Can be used to prevent the segment mesh from flipping every other segment.
+Untouchable: Active for segments of networks which are placed within buildings, and therefore can't be deleted or upgraded under normal circumstances.
+End: Active for a dead end - where the road ends.
+Bend: Used to display a bend segment mesh where a Bend node is.
+WaitingPath: Related to transport lines and combustion engine ban district policy. Unlikely to be related to normal networks created by the player directly.
+PathFailed: Related to transport lines and pathfinding. Unlikely to be related to normal networks created by the player directly.
+PathLength: Related to transport lines and pathfinding. Unlikely to be related to normal networks created by the player directly.
+AccessFailed: Related to pathfinding.
+TrafficStart: Related to traffic light state. Also active for some "end" segments of networks using decoration wall AI.
+TrafficEnd: Related to traffic light state. Also active for some "end" segments of networks using decoration wall AI.
+CrossingStart: Related to traffic light state. Also active for some "end" segments of cable car networks, canals, or decoration walls.
+CrossingEnd: Related to traffic light state. Also active for some "end" segments of cable car networks, canals, or decoration walls.
+StopRight: Active for segments with a bus stop on the right side based on the direction the road was built.
+StopLeft: Active for segments with a bus stop on the left side based on the direction the road was built.
+StopRight2: Active for segments with a tram stop on the right side based on the direction the road was built.
+StopLeft2: Active for segments with a tram stop on the left side based on the direction the road was built.
+HeavyBan: Active for segments inside a district which has the heavy traffic ban policy.
+Blocked: Unknown. Likely related to traffic simulation when a building fire blocks nearby segments.
+Flooded: Active for segments which are flooded with water.
+BikeBan: Active for segments inside a district which has the bike ban policy.
+CarBan: Active for segments inside a district which has the old town policy.
+AsymForward: Used to display an asymmetric segment mesh where an AsymForward node is.
+AsymBackward: Used to display an asymmetric segment mesh where an AsymBackward node is.
+CustomName: Active for segments which have a custom street name assigned by the player.
+NameVisible1: Active for segments which display the street name.
+NameVisible2: Active for segments which display the street name.
+YieldStart: Active for segments which have a player assigned stop sign at the start of the segment based on the direction it was built.
+YieldEnd: Active for segments which have a player assigned stop sign at the end of the segment based on the direction it was built. 
+
+
+##Node flags are used to determine when certain nodes or lane props appear.
+Created: Active for all created nodes.
+Deleted: Unknown.
+Original: Active for nodes of networks which were on the map originally, not created by the user.
+Disabled: Unknown.
+End: Active for a dead end - where the road ends.
+Middle: Active for nodes between 2 segments of the same network.
+Bend: Active for nodes for sharp corners where a road changes direction suddenly and nodes where an asymmetric network changes direction.
+Junction: Active for nodes which are intersections and transitions between 2 different networks.
+Moveable: Possibly related to nodes which will be automatically moved when creating an intersection which splits a segment into two.
+Untouchable: Active for nodes of networks which are placed within buildings, and therefore can't be deleted or upgraded under normal circumstances.
+Outside: Active for nodes which are at the edge of the map and connected to the "outside world".
+Temporary: Unknown.
+Double: Active for the "middle" node of a double length network. For example - the node where the big pillar for highway suspension bridges is.
+Fixed: Related to public transport line stops, unlikely to be related to normal networks created by the player directly.
+OnGround: Active for nodes which are on the ground, as opposed to being part of an elevated, bridge, or tunnel network. Likely to be based on the AI of the network.
+Ambiguous: Unknown. Likely to be related to automatically generated "transport lines" from the "outside world".
+Water: Related to water/sewage pipes.
+Sewage: Related to water/sewage pipes.
+ForbidLaneConnection: Related to invisible networks such as pedestrian paths, ship dock or busway networks.
+Underground: Active for nodes of networks which are tunnels.
+Transition: Active for nodes between networks which have different "levels". For roads - dirt road is level 1 and the other roads have level 2 - 5 based on their UI category.
+LevelCrossing: Active for nodes which are train/road intersections. But also could be used for other things such as the canal lowered end node.
+OneWayOut: Active for nodes which have literally only one way out - only one network with lanes which lead "out" from the current node.
+TrafficLights: Active for nodes which have traffic lights.
+OneWayIn: Active for nodes which have literally only one way in - only one network with lanes which lead "in" from the surrounding nodes.
+Heating: Related to water/sewage/heating pipes.
+Electricity: Related to power line networks.
+Collapsed: Unknown. Likely related to Natural Disasters DLC.
+DisableOnlyMiddle: Related to ship paths.
+AsymForward: Active for nodes where an asymmetric network changes direction from backward to forward, related to the direction in which the player draws the road.
+AsymBackward: Active for nodes where an asymmetric network changes direction from forward to backward, related to the direction in which the player draws the road.
+CustomTrafficLights: Active for nodes for which the player has toggled traffic lights.

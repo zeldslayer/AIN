@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "lote": "RI11-G1-01",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "Registro retrospectivo de opciones recuperadas semánticamente; no hay presellado independiente ni texto íntegro de la propuesta original.",
+  "ids_esperados": [
+    "RI11-G1-01/A",
+    "RI11-G1-01/B",
+    "RI11-G1-01/C",
+    "RI11-G1-01/D"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-G1-01/A",
+      "referencia": "RC-062",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G1_01_PROPUESTA.md",
+        "sha256": "1b964ca02a841eac1107e53eafa02932d9ee373465a828bac89d3adbcd11f9cc",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI11-G1-01/A"
+    },
+    {
+      "id": "RI11-G1-01/B",
+      "referencia": "RC-066",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G1_01_PROPUESTA.md",
+        "sha256": "1b964ca02a841eac1107e53eafa02932d9ee373465a828bac89d3adbcd11f9cc",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "RI11-G1-01/B"
+    },
+    {
+      "id": "RI11-G1-01/C",
+      "referencia": "RC-076",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G1_01_PROPUESTA.md",
+        "sha256": "1b964ca02a841eac1107e53eafa02932d9ee373465a828bac89d3adbcd11f9cc",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "RI11-G1-01/C"
+    },
+    {
+      "id": "RI11-G1-01/D",
+      "referencia": "RC-061",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G1_01_PROPUESTA.md",
+        "sha256": "1b964ca02a841eac1107e53eafa02932d9ee373465a828bac89d3adbcd11f9cc",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "RI11-G1-01/D"
+    }
+  ]
+}

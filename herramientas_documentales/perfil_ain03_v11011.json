@@ -1,0 +1,17 @@
+{
+  "version": "AIN03-V11011-REV10-F01",
+  "perfil_previo_sha256": "6ffb010501c4a7cda6ca299e206bf337f64e1e18364750f981648d6c813f3d20",
+  "validador_previo_sha256": "7386719996b9ab5a14d9c0cec5bd4063874caa8bbaea318251db46a81d271e08",
+  "autorizacion": "continuidad/fuentes/AIN03_REV10_F01_AUTORIZACION.md",
+  "cambio": {
+    "ruta": "codigo/ain/ground_gui.py",
+    "anterior": "371f2fc0f2c3d41b2bee1bc5acfff27db454034fe85422b100188e9949573fd6",
+    "archivo_historico": "codigo/evidencia/archivo_v1101/ground_gui.py.txt",
+    "vigente": "f270f0878eb3a2821baaee7ac41b723d9577d4173308d09da1665a03fdc4ad89"
+  },
+  "regresion": {
+    "ruta": "codigo/tests/test_rev10_f01.py",
+    "sha256": "fa4b4dca5a6a6fcd606c4207164f86a667f3d94a925d09800df28527dc3a645c",
+    "minimo_producto": 33
+  }
+}

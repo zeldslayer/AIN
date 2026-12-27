@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI11-S12",
+  "origen": "mensaje_usuario_literal_2026-12-21_sin_ID_tecnico",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_S12_AUTORIZACION.md",
+    "sha256": "282e43822cd8b7ef7e8027cfd004bb490892c0e258890dc88ad8c17610fff82b",
+    "desde": 4,
+    "hasta": 4
+  },
+  "texto_respuesta": "completar la conciliación semántica de S1.1 y resolver individualmente las 47 coberturas parciales de S1.2, incorporando las obligaciones ratificadas a sus criterios correspondientes.",
+  "resultados": [
+    {
+      "id": "RI11-S12",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_S12_AUTORIZACION.md",
+        "sha256": "282e43822cd8b7ef7e8027cfd004bb490892c0e258890dc88ad8c17610fff82b",
+        "desde": 4,
+        "hasta": 4
+      }
+    }
+  ]
+}

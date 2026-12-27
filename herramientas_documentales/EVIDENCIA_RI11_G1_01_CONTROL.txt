@@ -1,0 +1,11 @@
+RI11-G1-01 — control diferencial documental
+Base fijada: 85959403d34415d32955773bc6740dbd53323ed13637ca1b959193f8c9498232
+PASS — población exacta: RC-061, RC-062, RC-066, RC-076; 125 casos íntegramente idénticos.
+PASS — 129 obligaciones, propietarios, condiciones de aceptación y estado de aceptación funcional preservados; 0 aceptaciones funcionales.
+PASS — cuatro únicos cambios de reserva D: 18 -> 14. 96 P + 19 D = 115 de 129.
+PASS — D vigentes restantes: {'G2': 6, 'G4': 2, 'G5': 4, 'G6': 2}; G1 4/4 levantadas.
+PASS — cuatro contratos y sus condiciones de aceptación y evidencia pendiente propagados idénticos a SPEC v1.1 y unidades propietarias AIN-S02, AIN-S04, AIN-08D.
+PASS — 139 huellas protegidas inalteradas, incluyendo grafo/tickets de base. Todas las modificaciones a archivos existentes conservan bytes históricos.
+PASS — mensajes originales de respuestas (dos) y aprobación literal (uno) preservados; 24 IDs/27 ocurrencias.
+LIMITACIÓN C01 — no presellado de G1; solo recuperación semántica de propuesta y respuestas literales recuperadas. Enunciados originales y G1-12/A literal no disponibles. No se declara captura literal integral ni cumplimiento del requisito temporal del presellado.
+CONTROL DE ALCANCE — no cambio de código ni de estados/dep. de ejecución. Sin prueba funcional nueva, sin G2, cierre RI-11/S1.8, RI-13 o implementación.

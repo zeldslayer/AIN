@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "WF-UX-08-CIERRE",
+  "origen": "mensaje_usuario_literal; autorización directa de cierre documental",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/WF_UX_08_CIERRE_RESPUESTA.md",
+    "sha256": "822110c4e89c260d0c5930b756b6563d17419c11b112affa5ae5f64ccd1b1ee9",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Formalizar WF-UX-08-CIERRE,",
+  "resultados": [
+    {
+      "id": "WF-UX-08-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF_UX_08_CIERRE_RESPUESTA.md",
+        "sha256": "822110c4e89c260d0c5930b756b6563d17419c11b112affa5ae5f64ccd1b1ee9",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "lote": "REV-12-F02-VM",
+  "origen": "Cuatro PASS expresos v1.103.4",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+    "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Validación manual REV-12-F02 v1.103.4: VM-F02.01–04 PASS. Confirmo que los 20 PASS de v1.103.3 cubrieron también los 14 criterios anteriores.",
+  "resultados": [
+    {
+      "id": "VM-F02.01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-F02.02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-F02.03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-F02.04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-F02-VM_RESPUESTA.md",
+        "sha256": "36b5c816d90b35d6aeb234ff2dcbaa84ff6189aa9f3d85266ec9cf346447d481",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

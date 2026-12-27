@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "lote": "RI11-RES-02",
+  "origen": "mensaje literal propietario; ID técnico desconocido",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_RES_02_RESPUESTA.md",
+    "sha256": "8efdc7df2e56c791f59ab7a0516c245f2dd56c7217b9e6d68efd289e7931c058",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ratifico RI11-RES-02/A, RI11-RES-02/B, RI11-RES-02/C, RI11-RES-02/D. Materializa exclusivamente las disposiciones aprobadas, actualiza C01 y el estado documental, ejecuta PQA-01 de entrada y salida y genera el checkpoint. Mantén RI-11 abierto. No inicies RI-13 ni implementación.",
+  "resultados": [
+    {
+      "id": "RI11-RES-02/A",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RES_02_RESPUESTA.md",
+        "sha256": "8efdc7df2e56c791f59ab7a0516c245f2dd56c7217b9e6d68efd289e7931c058",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-RES-02/B",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RES_02_RESPUESTA.md",
+        "sha256": "8efdc7df2e56c791f59ab7a0516c245f2dd56c7217b9e6d68efd289e7931c058",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-RES-02/C",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RES_02_RESPUESTA.md",
+        "sha256": "8efdc7df2e56c791f59ab7a0516c245f2dd56c7217b9e6d68efd289e7931c058",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "RI11-RES-02/D",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_RES_02_RESPUESTA.md",
+        "sha256": "8efdc7df2e56c791f59ab7a0516c245f2dd56c7217b9e6d68efd289e7931c058",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

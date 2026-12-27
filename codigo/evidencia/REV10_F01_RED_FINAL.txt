@@ -1,0 +1,98 @@
+test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) ... This plugin does not support propagateSizeHints()
+
+  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=16, width=950, label='PW izquierdo') ... FAIL
+  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=16, width=1200, label='PW izquierdo') ... FAIL
+  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=24, width=950, label='PW izquierdo') ... FAIL
+  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=24, width=1200, label='PW izquierdo') ... FAIL
+This plugin does not support propagateSizeHints()
+  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=9, width=950, label='PW izquierdo') ... FAIL
+  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=9, width=1200, label='PW izquierdo') ... FAIL
+  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=16, width=950, label='PW izquierdo') ... FAIL
+  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=16, width=1200, label='PW izquierdo') ... FAIL
+  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=24, width=950, label='PW izquierdo') ... FAIL
+  test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=24, width=1200, label='PW izquierdo') ... FAIL
+
+======================================================================
+FAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=16, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f01_red_base/codigo/tests/test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles
+    self.assertGreaterEqual(
+AssertionError: 135 not greater than or equal to 136 : area=135, label='PW izquierdo', arrow=16
+
+======================================================================
+FAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=16, width=1200, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f01_red_base/codigo/tests/test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles
+    self.assertGreaterEqual(
+AssertionError: 135 not greater than or equal to 136 : area=135, label='PW izquierdo', arrow=16
+
+======================================================================
+FAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=24, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f01_red_base/codigo/tests/test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles
+    self.assertGreaterEqual(
+AssertionError: 199 not greater than or equal to 207 : area=199, label='PW izquierdo', arrow=16
+
+======================================================================
+FAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Windows', points=24, width=1200, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f01_red_base/codigo/tests/test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles
+    self.assertGreaterEqual(
+AssertionError: 199 not greater than or equal to 207 : area=199, label='PW izquierdo', arrow=16
+
+======================================================================
+FAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=9, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f01_red_base/codigo/tests/test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles
+    self.assertGreaterEqual(
+AssertionError: 76 not greater than or equal to 78 : area=76, label='PW izquierdo', arrow=19
+
+======================================================================
+FAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=9, width=1200, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f01_red_base/codigo/tests/test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles
+    self.assertGreaterEqual(
+AssertionError: 76 not greater than or equal to 78 : area=76, label='PW izquierdo', arrow=19
+
+======================================================================
+FAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=16, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f01_red_base/codigo/tests/test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles
+    self.assertGreaterEqual(
+AssertionError: 130 not greater than or equal to 136 : area=130, label='PW izquierdo', arrow=19
+
+======================================================================
+FAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=16, width=1200, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f01_red_base/codigo/tests/test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles
+    self.assertGreaterEqual(
+AssertionError: 130 not greater than or equal to 136 : area=130, label='PW izquierdo', arrow=19
+
+======================================================================
+FAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=24, width=950, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f01_red_base/codigo/tests/test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles
+    self.assertGreaterEqual(
+AssertionError: 194 not greater than or equal to 207 : area=194, label='PW izquierdo', arrow=19
+
+======================================================================
+FAIL: test_zone_label_has_clearance_from_arrow_across_fonts_and_styles (test_rev10_f01.Rev10F01Tests.test_zone_label_has_clearance_from_arrow_across_fonts_and_styles) (style='Fusion', points=24, width=1200, label='PW izquierdo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f01_red_base/codigo/tests/test_rev10_f01.py", line 52, in test_zone_label_has_clearance_from_arrow_across_fonts_and_styles
+    self.assertGreaterEqual(
+AssertionError: 194 not greater than or equal to 207 : area=194, label='PW izquierdo', arrow=19
+
+----------------------------------------------------------------------
+Ran 1 test in 0.598s
+
+FAILED (failures=10)

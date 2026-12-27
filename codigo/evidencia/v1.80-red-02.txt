@@ -1,0 +1,22 @@
+test_evidence_revision_reopens_with_raw_and_source (test_evidence.EvidenceTests.test_evidence_revision_reopens_with_raw_and_source) ... ERROR
+test_exact_conversion_and_non_nominal_values (test_evidence.EvidenceTests.test_exact_conversion_and_non_nominal_values) ... ok
+test_nominal_and_derived_at01 (test_evidence.EvidenceTests.test_nominal_and_derived_at01) ... ok
+
+======================================================================
+ERROR: test_evidence_revision_reopens_with_raw_and_source (test_evidence.EvidenceTests.test_evidence_revision_reopens_with_raw_and_source)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ain80git/codigo/tests/test_evidence.py", line 61, in test_evidence_revision_reopens_with_raw_and_source
+    second = catalog.confirm(first.as_id, 1, replace(first.candidate, evidence=(m, measure('1.25'))))
+                                             ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/dataclasses.py", line 1596, in replace
+    return _replace(obj, **changes)
+  File "/usr/lib/python3.13/dataclasses.py", line 1630, in _replace
+    return self.__class__(**changes)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^
+TypeError: Candidate.__init__() got an unexpected keyword argument 'evidence'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.015s
+
+FAILED (errors=1)

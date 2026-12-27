@@ -1,0 +1,3 @@
+ESTÁNDARES PASS: 139 huellas, SPEC v1.0, historial de tickets y metadatos, enlaces nuevos válidos, tabla original 73 exacta, cero bajas.
+ESPECIFICACIÓN PASS: 80 condiciones con pares propietario exactos (156), 129 identidades y categorías S1.1/R9, 33 D, 50 pares S16 en SPEC/tracker (incluido grafo protegido externo), 159 bloqueos, 5 integraciones, gate 7.
+Alcance: sin pruebas funcionales; revisión de traslado literal y destinos, no auditoría global S1.8.

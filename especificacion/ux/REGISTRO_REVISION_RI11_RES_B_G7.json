@@ -1,0 +1,39 @@
+{
+  "base_sha256": "a410c0461c54aa08835699f3e15d259a795ff55623acaf2135afc0eaf090ed26",
+  "cambios": {
+    "especificacion/ux/RI11_RES_B_G7_DICTAMEN.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen G7 y continuidad documental"
+    },
+    "especificacion/ux/RI11_RES_B_G7_MATRIZ.json": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen G7 y continuidad documental"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Dictamen G7 y continuidad documental"
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Dictamen G7 y continuidad documental"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES_B_G7_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen G7 y continuidad documental"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RES_B_G7.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Histórico preservado; cambios declarados; PQA entrada 41 pruebas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "US-071 cotejado con WF-18, SPEC y ticket; D mantenida, sin conversión aprobada.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

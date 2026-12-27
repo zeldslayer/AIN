@@ -1,0 +1,31 @@
+{
+  "historicos": 761,
+  "actuales": 771,
+  "diferencias_por_campo": {
+    "AITypeFullName": 0,
+    "m_constructionCost": 0,
+    "m_maintenanceCost": 0,
+    "m_noiseAccumulation": 0,
+    "m_noiseRadius": 0,
+    "GetConstructionCost_NoArgs": 0,
+    "GetMaintenanceCost_NoArgs": 0
+  },
+  "adicionales": [
+    "RBR C+2C test.RBR C+2C B",
+    "RBR C+2C test.RBR C+2C E",
+    "RBR C+2C test.RBR C+2C S",
+    "RBR C+2C test.RBR C+2C T",
+    "RBR C+2C test.RBR C+2C_Data",
+    "RBR C+C test.RBR C+C B",
+    "RBR C+C test.RBR C+C E",
+    "RBR C+C test.RBR C+C S",
+    "RBR C+C test.RBR C+C T",
+    "RBR C+C test.RBR C+C_Data"
+  ],
+  "hashes": {
+    "NetInfo_AI_current.tsv": "36d0c308fa5bd8639ad048d0e3400ceec0fe5e962b83f25fea9ba03731ce9fa5",
+    "NetInfo_AI_metadata.txt": "f8877d755ee66df58e2db3d67a3e81c2f81b63f145641abe0ac8a104da18f238",
+    "metadata.txt": "36dc3cab9d40bbc6027cd1b0609df9142d773bb2f0e84d4b6228133e9acc6f09",
+    "NetInfo_AI.tsv": "151de4012592da9d873649fec7f7714aa3ddd46860b33bf956a899680a16cf34"
+  }
+}

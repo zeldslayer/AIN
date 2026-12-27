@@ -1,0 +1,91 @@
+{
+  "base_sha256": "8008bd111a07d81446eec2e13fad322ab78f6bab04b0b085bb18c7b7dee1a728",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente de cierre; anterior archivado íntegro."
+    },
+    "herramientas_documentales/validar_checkpoint_ain03_rev11_cierre.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil/validador acumulativo de cierre; anteriores inmutables."
+    },
+    "herramientas_documentales/perfil_ain03_rev11_cierre.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil/validador acumulativo de cierre; anteriores inmutables."
+    },
+    "codigo/evidencia/REV11_CIERRE_v1.102.1.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia PQA real de fallo/recuperación o dictamen de cierre F03."
+    },
+    "codigo/evidencia/PQA_REV11_CIERRE_ENTRADA_OK.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia PQA real de fallo/recuperación o dictamen de cierre F03."
+    },
+    "codigo/evidencia/PQA_REV11_CIERRE_ENTRADA_INTENTO_FAIL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia PQA real de fallo/recuperación o dictamen de cierre F03."
+    },
+    "codigo/evidencia/archivo_v11021/INICIO_SIGUIENTE_CHAT.md.txt": {
+      "accion": "nuevo",
+      "justificacion": "Versión histórica byte a byte."
+    },
+    "continuidad/planes/REV-11-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice retrospectivo, registro Windows original."
+    },
+    "continuidad/planes/REV-11-F01-VM.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice retrospectivo, registro Windows original."
+    },
+    "continuidad/cierres/REV-11-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice retrospectivo, registro Windows original."
+    },
+    "continuidad/cierres/REV-11-F01-VM.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice retrospectivo, registro Windows original."
+    },
+    "continuidad/fuentes/AIN03-v1102.1-Windows.txt": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice retrospectivo, registro Windows original."
+    },
+    "continuidad/fuentes/REV-11-F01-VM_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice retrospectivo, registro Windows original."
+    },
+    "continuidad/fuentes/REV-11-F01-VM_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice retrospectivo, registro Windows original."
+    },
+    "continuidad/fuentes/REV11_CIERRE_REANUDACION.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice retrospectivo, registro Windows original."
+    },
+    "continuidad/fuentes/REV-11-CIERRE_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice retrospectivo, registro Windows original."
+    },
+    "continuidad/fuentes/REV-11-CIERRE_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal, índice retrospectivo, registro Windows original."
+    },
+    "herramientas_documentales/REGISTRO_REVISION_REV11_CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro revisión de alcance y preservación."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Pasada sobre diff ZIP: 902 hashes de archivos históricos intactos con apuntador archivado; fuente Windows bruta y 2 logs PQA, C01 con anclajes precisos, manifiesto canónico, perfil y validador nuevos sin modificar anteriores. No cambios en código, tests, SPEC o tickets. Revisión propia separada sobre ZIP sin Git.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "C01–C07 aceptadas: evidencia Windows coincide con 41 IDs exactos, 31 manuales por las cinco fuentes, F03 no bloqueante sin afirmar causalidad; C01 49/254/0; PQA entrada PASS. Cierre de REV-11 exclusivamente, conserva AIN-03 abierto y no inicia REV-12/AIN-04.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "REV-12",
+    "AIN-04"
+  ]
+}

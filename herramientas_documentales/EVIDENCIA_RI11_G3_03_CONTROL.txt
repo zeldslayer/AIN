@@ -1,0 +1,1 @@
+PASS: cuatro cambios exactos RC-078/075/068/086; 125 casos idénticos; 129 obligaciones vigentes; 18 reservas vigentes; cero aceptaciones funcionales. Matriz G3-17 cotejada con fuente literal.

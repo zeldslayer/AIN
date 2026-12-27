@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "lote": "RI11-RES-02",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "recuperacion retrospectiva literal de propuesta visible; no presellada en C01",
+  "ids_esperados": [
+    "RI11-RES-02/A",
+    "RI11-RES-02/B",
+    "RI11-RES-02/C",
+    "RI11-RES-02/D"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-RES-02/A",
+      "referencia": "RI11_RES_B_CONSOLIDACION.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RES_02_PROPUESTA.md",
+        "sha256": "51004b5b773d38ff68336b794e41bb5a48444236ce443fe13795939218731a06",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI11-RES-02/A"
+    },
+    {
+      "id": "RI11-RES-02/B",
+      "referencia": "RI11_RES_B_CONSOLIDACION.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RES_02_PROPUESTA.md",
+        "sha256": "51004b5b773d38ff68336b794e41bb5a48444236ce443fe13795939218731a06",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "RI11-RES-02/B"
+    },
+    {
+      "id": "RI11-RES-02/C",
+      "referencia": "RI11_RES_B_CONSOLIDACION.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RES_02_PROPUESTA.md",
+        "sha256": "51004b5b773d38ff68336b794e41bb5a48444236ce443fe13795939218731a06",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "RI11-RES-02/C"
+    },
+    {
+      "id": "RI11-RES-02/D",
+      "referencia": "RI11_RES_B_CONSOLIDACION.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_RES_02_PROPUESTA.md",
+        "sha256": "51004b5b773d38ff68336b794e41bb5a48444236ce443fe13795939218731a06",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "RI11-RES-02/D"
+    }
+  ]
+}

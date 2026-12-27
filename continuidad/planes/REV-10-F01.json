@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "REV-10-F01",
+  "espacio": "AIN/AIN-03",
+  "origen": "extracto retrospectivo de la propuesta del asistente; sin presellado acreditado",
+  "ids_esperados": [
+    "REV-10-F01"
+  ],
+  "decisiones": [
+    {
+      "id": "REV-10-F01",
+      "referencia": "REV-10; corrección visual identificada por el propietario",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN03_REV10_F01_PROPUESTA.md",
+        "sha256": "02fc1239ac8a37d83d828345c4b977a694c99b24342eae4bdf6335933b41393e",
+        "desde": 1,
+        "hasta": 6
+      },
+      "ancla": "REV-10-F01"
+    }
+  ]
+}

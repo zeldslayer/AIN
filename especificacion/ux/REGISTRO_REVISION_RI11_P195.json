@@ -1,0 +1,28 @@
+{
+  "base_sha256": "3a14d58c63b9887d288c058ffe2c0f810630403c232ef7975d7158dc907b0673",
+  "cambios": {
+    "especificacion/ux/RI11_CONTRASTE_P195.md": {
+      "accion": "nuevo",
+      "justificacion": "Matriz individual de registros y reservas"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_P195.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "195 IDs consecutivos, anclajes únicos para P23–195, bloques completos P01–22; diff limitado a tres rutas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "P30 y P102 preservan corrección expresa; 135 disposiciones no literales no se declaran equivalentes; cobertura operativa y sustituciones pendientes. SPEC, grafo y tickets intactos.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "RI-13 e implementación"
+}

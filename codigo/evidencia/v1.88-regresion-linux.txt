@@ -1,0 +1,23 @@
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_evidence_revision_reopens_with_raw_and_source (test_evidence.EvidenceTests.test_evidence_revision_reopens_with_raw_and_source) ... ok
+test_exact_conversion_and_non_nominal_values (test_evidence.EvidenceTests.test_exact_conversion_and_non_nominal_values) ... ok
+test_nominal_and_derived_at01 (test_evidence.EvidenceTests.test_nominal_and_derived_at01) ... ok
+test_catalog_ground_revision_preserves_evidence (test_ground.GroundTests.test_catalog_ground_revision_preserves_evidence) ... ok
+test_complete_component_center_and_integrated_curb (test_ground.GroundTests.test_complete_component_center_and_integrated_curb) ... ok
+test_crossing_partition_and_invalid_draft (test_ground.GroundTests.test_crossing_partition_and_invalid_draft) ... ok
+test_edit_order_and_roundtrip (test_ground.GroundTests.test_edit_order_and_roundtrip) ... ok
+test_exact_asymmetric_section (test_ground.GroundTests.test_exact_asymmetric_section) ... ok
+test_ground_minimum_and_empty_draft_diagnostics (test_ground.GroundTests.test_ground_minimum_and_empty_draft_diagnostics) ... ok
+test_insert_by_zone_preserves_physical_order (test_ground.GroundTests.test_insert_by_zone_preserves_physical_order) ... ok
+test_zone_insertion_rejects_displaced_component (test_ground.GroundTests.test_zone_insertion_rejects_displaced_component) ... ok
+test_create_edit_reopen_using_widgets (test_gui.GuiTests.test_create_edit_reopen_using_widgets) ... skipped 'PySide6 no instalado; flujo Qt no ejecutado'
+test_evidence_edit_reopen_and_cancel_using_widgets (test_gui.GuiTests.test_evidence_edit_reopen_and_cancel_using_widgets) ... skipped 'PySide6 no instalado; flujo Qt no ejecutado'
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.103s
+
+OK (skipped=2)

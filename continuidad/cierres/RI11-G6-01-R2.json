@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "lote": "RI11-G6-01-R2",
+  "origen": "Respuesta literal del propietario; ID de mensaje no disponible.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11-G6-01-R2_RESPUESTA.md",
+    "sha256": "058da6933d2c802c1cccc42a90264cf4ed461961276611494dfa9d5362b12c1a",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo B05-R2 modifixando B05.2 las velocidades puede estar al lado de la carretera y va a reflejar la velocidad de la calzada",
+  "resultados": [
+    {
+      "id": "B05.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_RESPUESTA.md",
+        "sha256": "058da6933d2c802c1cccc42a90264cf4ed461961276611494dfa9d5362b12c1a",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "B05.2",
+      "estado": "correccion",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_RESPUESTA.md",
+        "sha256": "058da6933d2c802c1cccc42a90264cf4ed461961276611494dfa9d5362b12c1a",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "B05.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_RESPUESTA.md",
+        "sha256": "058da6933d2c802c1cccc42a90264cf4ed461961276611494dfa9d5362b12c1a",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "B05.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_RESPUESTA.md",
+        "sha256": "058da6933d2c802c1cccc42a90264cf4ed461961276611494dfa9d5362b12c1a",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "B05.5",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_RESPUESTA.md",
+        "sha256": "058da6933d2c802c1cccc42a90264cf4ed461961276611494dfa9d5362b12c1a",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "B05.6",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11-G6-01-R2_RESPUESTA.md",
+        "sha256": "058da6933d2c802c1cccc42a90264cf4ed461961276611494dfa9d5362b12c1a",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

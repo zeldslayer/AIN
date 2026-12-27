@@ -1,0 +1,18 @@
+test_dimension_vocabulary_in_edit_controls_and_zone_context (test_rev12.Rev12Tests.test_dimension_vocabulary_in_edit_controls_and_zone_context) ... ok
+test_native_dimension_names_and_exact_values_update (test_rev12.Rev12Tests.test_native_dimension_names_and_exact_values_update) ... ok
+test_physical_limits_and_selected_center_on_both_views (test_rev12.Rev12Tests.test_physical_limits_and_selected_center_on_both_views) ... This plugin does not support propagateSizeHints()
+ERROR
+
+======================================================================
+ERROR: test_physical_limits_and_selected_center_on_both_views (test_rev12.Rev12Tests.test_physical_limits_and_selected_center_on_both_views)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/rev12_work/codigo/tests/test_rev12.py", line 58, in test_physical_limits_and_selected_center_on_both_views
+    self.assertEqual(view.coordinate_label.text(),
+                     ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroundView' object has no attribute 'coordinate_label'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.315s
+
+FAILED (errors=1)

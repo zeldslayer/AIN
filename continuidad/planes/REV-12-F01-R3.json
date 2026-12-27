@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lote": "REV-12-F01-R3",
+  "espacio": "AIN/AIN-03/REV-12/F01-R3",
+  "origen": "Propuesta recuperada retrospectivamente; sin presellado acreditado. R3.2 sustituye DejaVu por Noto Sans por instrucción literal.",
+  "ids_esperados": [
+    "R3.1",
+    "R3.2",
+    "R3.3",
+    "R3.4",
+    "R3.5",
+    "R3.6",
+    "R3.7"
+  ],
+  "decisiones": [
+    {
+      "id": "R3.1",
+      "referencia": "Propuesta REV-12-F01-R3",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_PROPUESTA.md",
+        "sha256": "b6e7b905d56e936fc66d138b7b3ef18cb4fe5e6cd4db5fd878c19e6947aedd91",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "R3.1"
+    },
+    {
+      "id": "R3.2",
+      "referencia": "Propuesta REV-12-F01-R3",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_PROPUESTA.md",
+        "sha256": "b6e7b905d56e936fc66d138b7b3ef18cb4fe5e6cd4db5fd878c19e6947aedd91",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "R3.2"
+    },
+    {
+      "id": "R3.3",
+      "referencia": "Propuesta REV-12-F01-R3",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_PROPUESTA.md",
+        "sha256": "b6e7b905d56e936fc66d138b7b3ef18cb4fe5e6cd4db5fd878c19e6947aedd91",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "R3.3"
+    },
+    {
+      "id": "R3.4",
+      "referencia": "Propuesta REV-12-F01-R3",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_PROPUESTA.md",
+        "sha256": "b6e7b905d56e936fc66d138b7b3ef18cb4fe5e6cd4db5fd878c19e6947aedd91",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "R3.4"
+    },
+    {
+      "id": "R3.5",
+      "referencia": "Propuesta REV-12-F01-R3",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_PROPUESTA.md",
+        "sha256": "b6e7b905d56e936fc66d138b7b3ef18cb4fe5e6cd4db5fd878c19e6947aedd91",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "R3.5"
+    },
+    {
+      "id": "R3.6",
+      "referencia": "Propuesta REV-12-F01-R3",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_PROPUESTA.md",
+        "sha256": "b6e7b905d56e936fc66d138b7b3ef18cb4fe5e6cd4db5fd878c19e6947aedd91",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "R3.6"
+    },
+    {
+      "id": "R3.7",
+      "referencia": "Propuesta REV-12-F01-R3",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/REV-12-F01-R3_PROPUESTA.md",
+        "sha256": "b6e7b905d56e936fc66d138b7b3ef18cb4fe5e6cd4db5fd878c19e6947aedd91",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "R3.7"
+    }
+  ]
+}

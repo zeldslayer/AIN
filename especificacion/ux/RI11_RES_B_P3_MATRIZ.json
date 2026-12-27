@@ -1,0 +1,132 @@
+[
+  {
+    "id": "RC-036",
+    "owner": "AIN-08A",
+    "residuo": "RAT-03/R4.5-C: etiquetar usuarios acreditados y distinguir permitido, prohibido y desconocido; evidencia contextual por combinación, no deducir acceso de geometría.",
+    "fuente": "- **Dueño:** AIN-08A. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:43; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:30; R4_5C_CONTRASTE_LITERAL.md:15; RI11_S1_1_CONCILIACION_SEMANTICA.md:47.\n- **Brecha:** P: RAT-03 caso dice usuarios permitidos pero requiere respaldo nativo.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** RAT-03/R4.5-C: etiquetar usuarios acreditados y distinguir permitido, prohibido y desconocido; evidencia contextual por combinación, no deducir acceso de geometría.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2243,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08A.md",
+    "ticket_line": 126,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "RC-054",
+    "owner": "AIN-08D",
+    "residuo": "RAT-03/R4.5-C y US-068: conversión visible bidireccional, 1.0 nominal = 50 km/h; conservar nombre/unidad; no deducir velocidad legal ni imponer precisión.",
+    "fuente": "- **Dueño:** AIN-08D. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:53; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:46; R4_5C_CONTRASTE_LITERAL.md:24; RI11_S1_1_CONCILIACION_SEMANTICA.md:57.\n- **Brecha:** P: conversión visible bidireccional RAT-03; caso actual solo ida.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** RAT-03/R4.5-C y US-068: conversión visible bidireccional, 1.0 nominal = 50 km/h; conservar nombre/unidad; no deducir velocidad legal ni imponer precisión.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2253,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-08D.md",
+    "ticket_line": 183,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "US-051",
+    "owner": "AIN-14",
+    "residuo": "P101.15/16/18: preferir lane ciclista propio, riesgo de atasco mixto; conservar referencia literal a limitación del caso 15 sin inventar magnitud ni unidad; bus+bici condicionado.",
+    "fuente": "- **Dueño:** AIN-14. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:69; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:81; R4_5C_CONTRASTE_LITERAL.md:32; RI11_S1_1_CONCILIACION_SEMANTICA.md:73.\n- **Brecha:** P: P101.15/16 exige conservar limitación 15 como consideración, fuente/unidad no inventadas.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** P101.15/16/18: preferir lane ciclista propio, riesgo de atasco mixto; conservar referencia literal a limitación del caso 15 sin inventar magnitud ni unidad; bus+bici condicionado.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2269,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-14.md",
+    "ticket_line": 193,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "US-055",
+    "owner": "AIN-15",
+    "residuo": "P101.02/31: separar política distrital, calle simple y variantes Bus Lanes/Tram Tracks; servicio/emergencia/transporte distintos; no generalizar acceso ni control granular vanilla.",
+    "fuente": "- **Dueño:** AIN-15. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:71; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:87; R4_5C_CONTRASTE_LITERAL.md:34; RI11_S1_1_CONCILIACION_SEMANTICA.md:75.\n- **Brecha:** P: P101.02/31 exige variantes concretas Bus Lanes/Tram Tracks y emergencia, no acceso general.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** P101.02/31: separar política distrital, calle simple y variantes Bus Lanes/Tram Tracks; servicio/emergencia/transporte distintos; no generalizar acceso ni control granular vanilla.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2271,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-15.md",
+    "ticket_line": 236,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "US-058",
+    "owner": "AIN-15",
+    "residuo": "P27/P101.23/32: edificio requerido para peaje funcional y parada taxi especializada; diseño/producción del Embedded Building independiente de asignación a red; DLC específico solo acreditado.",
+    "fuente": "- **Dueño:** AIN-15. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:72; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:89; R4_5C_CONTRASTE_LITERAL.md:35; RI11_S1_1_CONCILIACION_SEMANTICA.md:76.\n- **Brecha:** P: P27 independencia Embedded Buildings no explícita en CA red/edificio.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** P27/P101.23/32: edificio requerido para peaje funcional y parada taxi especializada; diseño/producción del Embedded Building independiente de asignación a red; DLC específico solo acreditado.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2272,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-15.md",
+    "ticket_line": 237,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "P101.16",
+    "owner": "AIN-14",
+    "residuo": "Conservar literalmente «considerar limitación de 15» y remitir a caso 15 coche+bici; riesgo atasco y preferencia lane propio; no convertir 15 en umbral ni inventar unidad.",
+    "fuente": "- **Dueño:** AIN-14. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:74; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:105; R4_5C_CONTRASTE_LITERAL.md:36; RI11_S1_1_CONCILIACION_SEMANTICA.md:78.\n- **Brecha:** P: considerar limitación 15; US-051 no la menciona; unidad/condición solo si acreditada.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** Conservar literalmente «considerar limitación de 15» y remitir a caso 15 coche+bici; riesgo atasco y preferencia lane propio; no convertir 15 en umbral ni inventar unidad.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2274,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-14.md",
+    "ticket_line": 195,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "P101.17",
+    "owner": "AIN-14",
+    "residuo": "Schutzstreifen funcional excluido; motos consideradas vehículos. No atribuir prioridad a una marca ni deducir función nativa de representación.",
+    "fuente": "- **Dueño:** AIN-14. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:75; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:106; R4_5C_CONTRASTE_LITERAL.md:37; RI11_S1_1_CONCILIACION_SEMANTICA.md:79.\n- **Brecha:** P: US-052 excluye Schutzstreifen funcional pero no conserva motos como vehículos.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** Schutzstreifen funcional excluido; motos consideradas vehículos. No atribuir prioridad a una marca ni deducir función nativa de representación.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2275,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-14.md",
+    "ticket_line": 196,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "P101.31",
+    "owner": "AIN-15",
+    "residuo": "Reglas fijas de distrito y variantes Bus Lanes/Tram Tracks; sin bus en calle peatonal simple; Workshop + TM:PE solo control granular según configuración, no vanilla; separar servicio/emergencia/transporte.",
+    "fuente": "- **Dueño:** AIN-15. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:79; AIN_WF-UX-08_R3B_Contraste_Nucleo_Vial.md:120; R4_5C_CONTRASTE_LITERAL.md:38; RI11_S1_1_CONCILIACION_SEMANTICA.md:83.\n- **Brecha:** P: US-055 debe distinguir política de distrito, simple vs Bus Lanes/Tram Tracks, servicio/emergencia/transporte.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** Reglas fijas de distrito y variantes Bus Lanes/Tram Tracks; sin bus en calle peatonal simple; Workshop + TM:PE solo control granular según configuración, no vanilla; separar servicio/emergencia/transporte.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2279,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-15.md",
+    "ticket_line": 241,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "RC-035",
+    "owner": "AIN-07A",
+    "residuo": "P26: función y tipo nativo en clasificación dual, incluidos Props/Trees; comprobar ambos ejes y no forzar taxonomía exhaustiva ni deducir tipo del símbolo.",
+    "fuente": "- **Dueño:** AIN-07A. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:81; AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md:15; R4_5D_CONTRASTE_LITERAL.md:8; RI11_S1_1_CONCILIACION_SEMANTICA.md:85.\n- **Brecha:** P: P26 exige función y tipo nativo, incluidos Props/Trees.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** P26: función y tipo nativo en clasificación dual, incluidos Props/Trees; comprobar ambos ejes y no forzar taxonomía exhaustiva ni deducir tipo del símbolo.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2281,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-07A.md",
+    "ticket_line": 183,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "US-006",
+    "owner": "AIN-17",
+    "residuo": "P25: Design Region, Signage Style, Marking Style, Driving Side y Measurement System independientes; cambiar uno no implica los demás; PE+US y EU según CA, SHARED ambiguo no permitido.",
+    "fuente": "- **Dueño:** AIN-17. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:89; AIN_WF-UX-08_R3C_Contraste_Auxiliares_Recursos_Catalogo_Fichas.md:32; R4_5D_CONTRASTE_LITERAL.md:14; RI11_S1_1_CONCILIACION_SEMANTICA.md:93.\n- **Brecha:** P: P25: CA de regiones no comprende cinco dimensiones independientes.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** P25: Design Region, Signage Style, Marking Style, Driving Side y Measurement System independientes; cambiar uno no implica los demás; PE+US y EU según CA, SHARED ambiguo no permitido.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2289,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-17.md",
+    "ticket_line": 218,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "US-015",
+    "owner": "AIN-03",
+    "residuo": "P54: aclaración externa W/HW/PW/C solo Roads correspondiente; AIN-03 inalterado, v1.100 Windows 30/30 y control manual pendientes; no añadir CA ni extender fórmulas.",
+    "fuente": "- **Dueño:** AIN-03. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:112; AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:18; R4_5E_CONTRASTE_LITERAL.md:18; RI11_S1_1_CONCILIACION_SEMANTICA.md:116.\n- **Brecha:** P: P54 restringe W/HW/PW/C a Roads, sin modificación del ticket protegido.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** P54: aclaración externa W/HW/PW/C solo Roads correspondiente; AIN-03 inalterado, v1.100 Windows 30/30 y control manual pendientes; no añadir CA ni extender fórmulas.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Aclaración externa; AIN-03 protegido.",
+    "spec_line": 2312,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-03.md",
+    "ticket_line": null,
+    "dictamen": "Mantener obligación independiente; cobertura documental externa, ticket protegido"
+  },
+  {
+    "id": "RC-095",
+    "owner": "AIN-26A",
+    "residuo": "R6: dueño único 26A contrato común de preview simultánea, fuentes/revisiones; S05 presentación, 25E integración Props/Decals, 23/auxiliares proveedores; no nuevas aristas ni regeneración automática al abrir.",
+    "fuente": "- **Dueño:** AIN-26A. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:131; AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:59; R4_5E_CONTRASTE_LITERAL.md:30; RI11_S1_1_CONCILIACION_SEMANTICA.md:135.\n- **Brecha:** P: RAT-03/R6: propietario único 26A, 25E integración, S05 soporte de presentación.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** R6: dueño único 26A contrato común de preview simultánea, fuentes/revisiones; S05 presentación, 25E integración Props/Decals, 23/auxiliares proveedores; no nuevas aristas ni regeneración automática al abrir.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. R6 dueño 26A; resto candidato.",
+    "spec_line": 2331,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-26A.md",
+    "ticket_line": 127,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  },
+  {
+    "id": "US-082",
+    "owner": "AIN-26C",
+    "residuo": "P119/P161: regeneración individual/lote de dependientes exclusivamente; preservar referencias no afectadas y override excepcional versionado/trazable; preview no es regeneración y no imponer algoritmo.",
+    "fuente": "- **Dueño:** AIN-26C. Categoría S1.1: Independiente; R3: P.\n- **Autoridad:** RI07_DISPOSICION_INTEGRAL.md:132; AIN_WF-UX-08_R3D_Contraste_Vistas_Publicacion_Produccion.md:63; R4_5E_CONTRASTE_LITERAL.md:31; RI11_S1_1_CONCILIACION_SEMANTICA.md:136.\n- **Brecha:** P: P119/P161: regeneración individual/lote solo dependientes, override trazable.\n- **Cobertura remitida:** ninguna de la población de 80; autoridad original independiente.\n- **Disposición individual:** P119/P161: regeneración individual/lote de dependientes exclusivamente; preservar referencias no afectadas y override excepcional versionado/trazable; preview no es regeneración y no imponer algoritmo.\n- **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo.",
+    "spec_line": 2332,
+    "ticket": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-26C.md",
+    "ticket_line": 88,
+    "dictamen": "Mantener obligación independiente; incorporación literal acreditada, aceptación funcional pendiente"
+  }
+]

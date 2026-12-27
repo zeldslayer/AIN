@@ -1,0 +1,1 @@
+PASS: 129 filas; únicamente cuatro capacidades G5 modificadas. 129 obligaciones y cero aceptaciones funcionales; 2 reservas D restantes. Condiciones y evidencias originales preservadas. 52 disposiciones. C01 retrospectivo; sin prueba de juego.

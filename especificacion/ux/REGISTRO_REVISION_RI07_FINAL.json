@@ -1,0 +1,32 @@
+{
+  "base_sha256": "c4958cb85b31e17e3c98b9b260bde0129e987db1a539095ac4690a9bc9daece6",
+  "cambios": {
+    "especificacion/ux/RI07_DISPOSICION_INTEGRAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro individual de 129 reservas y propuesta R9"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad y estado de propuesta R9"
+    },
+    "especificacion/ux/ESTADO_RI.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad y estado de propuesta R9"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI07_FINAL.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión del diff"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Pertenencia exacta de 95 IDs R4.5; 96 P y 33 D preservados por fila, capacidad S01 separada; estado y referencias explícitos.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "RI-07 original 121 trazables; R6/R7.1 y US-015 preservados; propuesta no ratificada, sin modificación de tickets ni fuentes.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "RI-11/13 e implementación"
+}

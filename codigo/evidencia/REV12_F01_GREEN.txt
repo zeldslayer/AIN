@@ -1,0 +1,8 @@
+test_position_grows_with_large_font_and_keeps_full_controls (test_rev12_f01.Rev12F01Tests.test_position_grows_with_large_font_and_keeps_full_controls) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.168s
+
+OK

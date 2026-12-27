@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "lote": "RI11-G3-03",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "Registro retrospectivo de opciones visibles; no presellado independiente.",
+  "ids_esperados": [
+    "RI11-G3-03/A",
+    "RI11-G3-03/B",
+    "RI11-G3-03/C",
+    "RI11-G3-03/D"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-G3-03/A",
+      "referencia": "RC-078",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G3_03_PROPUESTA.md",
+        "sha256": "c82e732e7293c3510b91edac5fc82cc5a8c4c12c3da0d3de33cc0d75b5509a16",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI11-G3-03/A"
+    },
+    {
+      "id": "RI11-G3-03/B",
+      "referencia": "RC-075",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G3_03_PROPUESTA.md",
+        "sha256": "c82e732e7293c3510b91edac5fc82cc5a8c4c12c3da0d3de33cc0d75b5509a16",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "RI11-G3-03/B"
+    },
+    {
+      "id": "RI11-G3-03/C",
+      "referencia": "RC-068",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G3_03_PROPUESTA.md",
+        "sha256": "c82e732e7293c3510b91edac5fc82cc5a8c4c12c3da0d3de33cc0d75b5509a16",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "RI11-G3-03/C"
+    },
+    {
+      "id": "RI11-G3-03/D",
+      "referencia": "RC-086",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_G3_03_PROPUESTA.md",
+        "sha256": "c82e732e7293c3510b91edac5fc82cc5a8c4c12c3da0d3de33cc0d75b5509a16",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "RI11-G3-03/D"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "base_sha256": "dd9f2c7a323b5286879aee8f116bcaad79452463cdb4e9d2e5e60eb715166e07",
+  "cambios": {
+    "continuidad/fuentes/RI11_RES_02_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-RES-02 ratificada; preservación histórica y trazabilidad"
+    },
+    "continuidad/planes/RI11-RES-02.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-RES-02 ratificada; preservación histórica y trazabilidad"
+    },
+    "continuidad/fuentes/RI11_RES_02_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-RES-02 ratificada; preservación histórica y trazabilidad"
+    },
+    "continuidad/cierres/RI11-RES-02.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-RES-02 ratificada; preservación histórica y trazabilidad"
+    },
+    "especificacion/ux/RI11_RES_02_VIGENTE.json": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-RES-02 ratificada; preservación histórica y trazabilidad"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-RES-02 ratificada; preservación histórica y trazabilidad"
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-RES-02 ratificada; preservación histórica y trazabilidad"
+    },
+    "especificacion/ux/RI11_ESTADO_CONSOLIDADO.md": {
+      "accion": "modificado",
+      "justificacion": "Materialización RI11-RES-02 ratificada; preservación histórica y trazabilidad"
+    },
+    "especificacion/ux/RI11_RES_02_VIGENTE.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-RES-02 ratificada; preservación histórica y trazabilidad"
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_RES02_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Materialización RI11-RES-02 ratificada; preservación histórica y trazabilidad"
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_RES02.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de cambios"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "129 IDs únicos; 96 P levantadas, 33 D vigentes; C01 literal retrospectivo identificado",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "129 obligaciones vigentes, ninguna aceptación funcional; SPEC y tracker sin cambios",
+    "hallazgos_materiales_abiertos": []
+  }
+}

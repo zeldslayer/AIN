@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "RI11-S17",
+  "origen": "mensaje_usuario_literal_sin_ID_tecnico",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/RI11_S17_AUTORIZACION.md",
+    "sha256": "75abb03ea2925cf82e9323d889f9fb0d316fd7dc817bce2da98afbf50853ab2f",
+    "desde": 4,
+    "hasta": 4
+  },
+  "texto_respuesta": "Ejecuta íntegramente RI-11/S1.7 sobre el ZIP adjunto AIN_RI11_S1_6_COMPLETADA_DOCUMENTAL(1).zip. Aplica Wayfinder, To-Spec y Code Review de Matt Pocock. Consolida SPEC-001 y tracker según las obligaciones ratificadas de S1.1–S1.6. Preserva SPEC original, fuentes históricas, tickets protegidos, 159 bloqueos y 33 reservas D. Ejecuta PQA-01 de entrada y salida, regresión, registro C01 y genera ZIP consolidado con manifiesto SHA-256. No inicies S1.8, RI-13 ni implementación. Entrega los archivos modificados y resultados efectivos, no un plan.",
+  "resultados": [
+    {
+      "id": "RI11-S17",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/RI11_S17_AUTORIZACION.md",
+        "sha256": "75abb03ea2925cf82e9323d889f9fb0d316fd7dc817bce2da98afbf50853ab2f",
+        "desde": 4,
+        "hasta": 4
+      }
+    }
+  ]
+}

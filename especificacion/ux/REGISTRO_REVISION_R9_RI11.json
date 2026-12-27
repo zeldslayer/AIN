@@ -1,0 +1,36 @@
+{
+  "base_sha256": "32294e7a9b91c0d3b93b5056c5807ea333eeac82a3072cd0ee6df76699c103ed",
+  "cambios": {
+    "especificacion/ux/RATIFICACION_R9.md": {
+      "accion": "nuevo",
+      "justificacion": "Registrar autorización literal R9"
+    },
+    "especificacion/ux/RI11_CONSOLIDACION_PARCIAL.md": {
+      "accion": "nuevo",
+      "justificacion": "Inventario exacto y contraste focal de precedencia; adenda externa R8/R9"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar estado vigente R9 y RI-11"
+    },
+    "especificacion/ux/ESTADO_RI.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar estado vigente R9 y RI-11"
+    },
+    "especificacion/ux/REGISTRO_REVISION_R9_RI11.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión del diff"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "195 IDs exactos sin huecos; referencias R8/R9 existentes; estado vigente añadido sin borrar historia; alcance parcial explícito.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Ratificación literal R9, reserva 129 preservada, SPEC y tickets intactos; contraste focal no presentado como cierre RI-11.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "RI-13 e implementación"
+}

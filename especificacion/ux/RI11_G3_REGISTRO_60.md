@@ -1,0 +1,64 @@
+# G3 — registro semántico retrospectivo
+
+Fuente: continuidad/fuentes/RI11_G3_RESPUESTAS_RECUPERADAS.md. No es transcripción autenticada ni plan presellado; preguntas reconstruidas semánticamente a partir del intercambio, respuestas recuperadas con posibles diferencias de espacios.
+
+- G3-01: Cinco perfiles Basic Bridge Rail Wire Fence; Fence usa shader Fence.
+- G3-02: Selección independiente por segmento/nodo, salvo Fence. G2-02 interpretado como G3-02.
+- G3-03: LOD asignado automáticamente según respuesta experta; diferencias históricas Main/LOD requieren contraste.
+- G3-04: Mismos campos, cambia interpretación.
+- G3-05: Basic: normal defectuoso, especular ignorado.
+- G3-06: Rail sin restricción de tipo Network.
+- G3-07: Wire: plano vertical subdivisible/curvable, U -1 a 1; V -H/2 a H/2; G=0, B magnitud viento, R fase.
+- G3-08: Fence sigue terreno; sin nodos ni mezcla con otros shaders; lane props pueden no ajustarse según AI/settings.
+- G3-09: Cambio shader conserva recursos y reinterpreta canales.
+- G3-10: Sin restricciones generales por variante.
+- G3-11: Incompatibilidad Fence dentro de Network.
+- G3-12: Basic especular ignorado, normal parcial.
+- G3-13: Wire Alpha ignorado, 255.
+- G3-14: UV vertical generalizable -H/2 a H/2.
+- G3-15: Wire sin texturas.
+- G3-16: _c no usado; conservar exclusión histórica _i.
+- G3-17: Matriz literal en fuente de respuestas; S compatible, P parcial, N no usado.
+- G3-18: Defaults propuestos aceptados excepto diffuse: alpha blanco, normal plana 128/128/255, specular/pavement/road/color negro; color no usado en Networks.
+- G3-19: _d obligatorio excepto Wire.
+- G3-20: Empaquetado automático ACI/XYS.
+- G3-21: Main rectangular potencia de dos; LOD cuadrado potencia de dos.
+- G3-22: Mapas pueden tener distintas resoluciones.
+- G3-23: LOD mismos mapas que Main.
+- G3-24: LOD personalizado sin texturas: error de importación.
+- G3-25: PNG JPG TGA 8 bits.
+- G3-26: ACI canales desconocidos, empaquetado automático.
+- G3-27: XYS canales desconocidos, empaquetado automático.
+- G3-28: Diffuse RGB, alpha de archivo ignorado.
+- G3-29: Alpha negro transparente, blanco opaco.
+- G3-30: Alpha igual Basic Bridge Rail Fence.
+- G3-31: _p mezcla pavimento tema con Diffuse.
+- G3-32: _r mezcla asfalto tema con Diffuse.
+- G3-33: Superposición _p/_r resultado incorrecto.
+- G3-34: Specular intensidad, negro ausencia reflejo.
+- G3-35: Normal -Y Networks tileables, +Y props/similares; inversión automática no acreditada.
+- G3-36: Visualización esquemática aprobada.
+- G3-37: Alpha gradual permitido.
+- G3-38: Máscaras _p/_r negro sin mezcla, blanco máxima, gris intermedia.
+- G3-39: Magenta puro desactiva UV stretching en no Wire.
+- G3-40: Default RGBA blanco 255.
+- G3-41: Vertex Paint no obligatorio salvo Wire.
+- G3-42: Autoría: color uniforme por cara; no inferir incapacidad de interpolación del motor.
+- G3-43: Mismo significado Main/LOD.
+- G3-44: Mismo significado segmentos/nodos.
+- G3-45: Props/edificios: amarillo 255/255/0 sin nieve; 255/255/128 sin nieve 3D; negro AnimUV, resto blanco. Complementario, no ampliar alcance.
+- G3-46: FBX conserva colores.
+- G3-47: Visualización canales, RGB, semántica e incompatibilidades aprobada.
+- G3-48: Asignación automática según función y shader, sin inventar valores.
+- G3-49: Máximos declarados Main 2048x2048, LOD 512x512.
+- G3-50: Orientativas Main 512/1024/2048 cuadrados; LOD 64/128/256 cuadrados; Main rectangular permitido.
+- G3-51: Sin generación automática LOD; carretera desaparece a distancia.
+- G3-52: Main mesh obligatorio, diffuse obligatorio salvo Wire; otros mapas opcionales; Vertex Paint obligatorio Wire; LOD opcional, diffuse LOD personalizado obligatorio salvo Wire.
+- G3-53: Compartir texturas permitido; LSM optimiza carga según experto.
+- G3-54: Omitir mapas opcionales ausentes salvo necesidad explícita.
+- G3-55: Solo advertencias: ausencia recursos obligatorios, dimensiones incompatibles, LOD incompleto, Fence incompatible, Wire incompatible, superposición _p/_r.
+- G3-56: Advertencias aprobadas: resolución alta, mapas no usados, normal/specular Basic, diferencias resolución, ausencia LOD.
+- G3-57: No generación automática texturas LOD desde Main.
+- G3-58: Wire mismas reglas Main/LOD.
+- G3-59: Magenta selectivo por caras.
+- G3-60: Diffuse no generado, debe suministrarse.

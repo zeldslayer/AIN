@@ -1,0 +1,7 @@
+test_coincident_selection_cycles_without_losing_surface (test_ground_view.GroundSceneTests.test_coincident_selection_cycles_without_losing_surface) ... ok
+test_exact_bounds_and_semantic_marks (test_ground_view.GroundSceneTests.test_exact_bounds_and_semantic_marks) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK

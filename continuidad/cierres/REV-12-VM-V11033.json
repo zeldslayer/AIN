@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "lote": "REV-12-VM-V11033",
+  "origen": "20 PASS expresos reportados; observación de contraste conservada en respuesta íntegra.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+    "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+    "desde": 1,
+    "hasta": 22
+  },
+  "texto_respuesta": "Resultados de validación manual REV-12 v1.103.3:\nVM12-01: PASS\nVM12-02: PASS\nVM12-03: PASS\nVM12-04: PASS\nVM12-05: PASS\nVM12-06: PASS\nVM12-07: PASS\nVM12-08: PASS\nVM12-09: PASS\nVM12-10: PASS\nVM12-11: PASS\nVM12-12: PASS\nVM12-13: PASS\nVM12-14: PASS\nVM12-15: PASS\nVM12-16: PASS\nVM12-17: PASS\nVM12-18: PASS\nVM12-19: PASS\nVM12-20: PASS\nObservaciones: El problema encontrado es que los datos sobre los esquemas no tiene el constraste suficiente con el color de selección",
+  "resultados": [
+    {
+      "id": "VM12-01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "VM12-02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "VM12-03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 4,
+        "hasta": 4
+      }
+    },
+    {
+      "id": "VM12-04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 5,
+        "hasta": 5
+      }
+    },
+    {
+      "id": "VM12-05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 6,
+        "hasta": 6
+      }
+    },
+    {
+      "id": "VM12-06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 7,
+        "hasta": 7
+      }
+    },
+    {
+      "id": "VM12-07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 8,
+        "hasta": 8
+      }
+    },
+    {
+      "id": "VM12-08",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 9,
+        "hasta": 9
+      }
+    },
+    {
+      "id": "VM12-09",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 10,
+        "hasta": 10
+      }
+    },
+    {
+      "id": "VM12-10",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 11,
+        "hasta": 11
+      }
+    },
+    {
+      "id": "VM12-11",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 12,
+        "hasta": 12
+      }
+    },
+    {
+      "id": "VM12-12",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 13,
+        "hasta": 13
+      }
+    },
+    {
+      "id": "VM12-13",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 14,
+        "hasta": 14
+      }
+    },
+    {
+      "id": "VM12-14",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 15,
+        "hasta": 15
+      }
+    },
+    {
+      "id": "VM12-15",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 16,
+        "hasta": 16
+      }
+    },
+    {
+      "id": "VM12-16",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 17,
+        "hasta": 17
+      }
+    },
+    {
+      "id": "VM12-17",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 18,
+        "hasta": 18
+      }
+    },
+    {
+      "id": "VM12-18",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 19,
+        "hasta": 19
+      }
+    },
+    {
+      "id": "VM12-19",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 20,
+        "hasta": 20
+      }
+    },
+    {
+      "id": "VM12-20",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-12-VM-V11033_RESPUESTA.md",
+        "sha256": "5ce2a35137624cbe0452fdf8eafb5d5b879a68a618a401ad06fe95aba349100d",
+        "desde": 21,
+        "hasta": 21
+      }
+    }
+  ]
+}

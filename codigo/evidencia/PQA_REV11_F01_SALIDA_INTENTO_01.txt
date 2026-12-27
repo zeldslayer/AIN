@@ -1,0 +1,1 @@
+PQA-01 SALIDA: FAIL — Línea de manifiesto inválida

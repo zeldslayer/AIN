@@ -1,0 +1,15 @@
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_create_edit_reopen_using_widgets (test_gui.GuiTests.test_create_edit_reopen_using_widgets) ... skipped 'PySide6 no instalado; flujo Qt no ejecutado'
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.070s
+
+OK (skipped=1)
+<sys>:0: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fbbc532f5b0>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<sys>:0: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fbbc532f4c0>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback

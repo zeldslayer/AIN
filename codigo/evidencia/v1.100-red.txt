@@ -1,0 +1,24 @@
+test_catalog_ground_revision_preserves_evidence (test_ground.GroundTests.test_catalog_ground_revision_preserves_evidence) ... ok
+test_complete_component_center_and_integrated_curb (test_ground.GroundTests.test_complete_component_center_and_integrated_curb) ... ok
+test_contextual_positions_after_recalculation (test_ground.GroundTests.test_contextual_positions_after_recalculation) ... ERROR
+test_crossing_partition_and_invalid_draft (test_ground.GroundTests.test_crossing_partition_and_invalid_draft) ... ok
+test_edit_order_and_roundtrip (test_ground.GroundTests.test_edit_order_and_roundtrip) ... ok
+test_exact_asymmetric_section (test_ground.GroundTests.test_exact_asymmetric_section) ... ok
+test_ground_minimum_and_empty_draft_diagnostics (test_ground.GroundTests.test_ground_minimum_and_empty_draft_diagnostics) ... ok
+test_ground_width_range_diagnostic_preserves_exact_draft (test_ground.GroundTests.test_ground_width_range_diagnostic_preserves_exact_draft) ... ok
+test_insert_by_zone_preserves_physical_order (test_ground.GroundTests.test_insert_by_zone_preserves_physical_order) ... ok
+test_zone_insertion_rejects_displaced_component (test_ground.GroundTests.test_zone_insertion_rejects_displaced_component) ... ok
+
+======================================================================
+ERROR: test_contextual_positions_after_recalculation (test_ground.GroundTests.test_contextual_positions_after_recalculation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ain100/codigo/tests/test_ground.py", line 91, in test_contextual_positions_after_recalculation
+    self.assertEqual(g.valid_insertions('PW izquierdo', s), (0,))
+                     ^^^^^^^^^^^^^^^^^^
+AttributeError: 'Ground' object has no attribute 'valid_insertions'
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.017s
+
+FAILED (errors=1)

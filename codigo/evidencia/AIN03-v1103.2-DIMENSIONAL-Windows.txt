@@ -1,0 +1,226 @@
+QFontDatabase: Cannot find font directory D:/APPS/AIN/codigo/.venv/Lib/site-packages/PySide6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+This plugin does not support propagateSizeHints()
+Fusion 24 (950, 492, 912, 912, 884, 527) (1200, 492, 1162, 1162, 884, 777) GREEN
+This plugin does not support propagateSizeHints()
+ LAYOUT QVBoxLayout 1200 492 886
+   QScrollArea   width/min/minhint/hint/max 1178 0 70 864 16777215
+   _DiagnosticPanel  INFO:
+Geometr├¡a sin diagn├│sticos. width/min/minhint/hint/max 1178 0 82 256 16777215
+   QPushButton  Aplicar al borrador width/min/minhint/hint/max 1178 0 470 470 16777215
+   QPushButton  Cancelar width/min/minhint/hint/max 1178 0 206 206 16777215
+ LAYOUT QVBoxLayout 0 884 1124
+   QLabel  Ground ┬À Pavement Width (PW) por lado (m) width/min/minhint/hint/max 1144 0 192 456 16777215
+   QLineEdit  1.5 width/min/minhint/hint/max 1144 0 30 414 16777215
+   QLabel  Total Width (W): 9 m
+Half Width (HW): 4.5 m
+Pavement Width (PW): 1.5 m
+Central Width (C):  width/min/minhint/hint/max 1144 0 192 576 16777215
+   QTableWidget   width/min/minhint/hint/max 1144 0 70 256 16777215
+   LAYOUT QGridLayout 1144 826 826
+     QPushButton  A├▒adir al final width/min/minhint/hint/max 569 0 374 374 16777215
+     QPushButton  Eliminar selecci├│n width/min/minhint/hint/max 569 0 446 446 16777215
+     QPushButton  Mover arriba width/min/minhint/hint/max 569 0 302 302 16777215
+     QPushButton  Mover abajo width/min/minhint/hint/max 569 0 278 278 16777215
+   LAYOUT QHBoxLayout 1144 705 727
+     _ZoneComboBox   width/min/minhint/hint/max 361 0 361 361 16777215
+     LAYOUT QVBoxLayout 777 338 360
+       QLabel  Posici├│n v├ílida width/min/minhint/hint/max 777 0 192 360 16777215
+       QComboBox   width/min/minhint/hint/max 777 0 338 338 16777215
+   LAYOUT QHBoxLayout 1144 866 1106
+     QLabel  Physical Width (m) width/min/minhint/hint/max 432 0 192 432 16777215
+     QLineEdit  1 width/min/minhint/hint/max 264 264 30 414 264
+     QPushButton  Insertar en zona width/min/minhint/hint/max 398 0 398 398 16777215
+   QLabel  Zona: Pavement Width (PW) ÔÇö derecho width/min/minhint/hint/max 1144 0 192 480 16777215
+   LAYOUT QFormLayout 1144 612 996
+     QLabel  Nombre width/min/minhint/hint/max 144 0 144 144 16777215
+     QLineEdit   width/min/minhint/hint/max 562 0 30 414 16777215
+     QLabel  Physical Width (m) width/min/minhint/hint/max 432 0 432 432 16777215
+     QLineEdit   width/min/minhint/hint/max 562 0 30 414 16777215
+     QLabel  Useful Width (m) width/min/minhint/hint/max 384 0 384 384 16777215
+     QLineEdit   width/min/minhint/hint/max 562 0 30 414 16777215
+     QLabel  Clearance (m) width/min/minhint/hint/max 312 0 312 312 16777215
+     QLineEdit   width/min/minhint/hint/max 562 0 30 414 16777215
+     QLabel  Marca (0/1) width/min/minhint/hint/max 264 0 264 264 16777215
+     QLineEdit   width/min/minhint/hint/max 562 0 30 414 16777215
+     QLabel  Bordillo integrado (0/1) width/min/minhint/hint/max 576 0 576 576 16777215
+     QLineEdit   width/min/minhint/hint/max 562 0 30 414 16777215
+     QLabel  Desglose f├¡sico por zona width/min/minhint/hint/max 576 0 576 576 16777215
+     QLabel   width/min/minhint/hint/max 562 0 24 24 16777215
+   GroundView   width/min/minhint/hint/max 1144 0 -1 -1 16777215
+   QLabel  X Coordinate (m) ┬À L├¡mites f├¡sicos: ÔêÆ4.5 | ÔêÆ1.5 | 3.5 | 4.5 width/min/minhint/hint/max 1144 0 240 288 16777215
+   GroundView   width/min/minhint/hint/max 1144 0 -1 -1 16777215
+   QLabel  X Coordinate (m) ┬À L├¡mites f├¡sicos: ÔêÆ4.5 | ÔêÆ1.5 | 3.5 | 4.5 width/min/minhint/hint/max 1144 0 240 288 16777215
+   QLabel   width/min/minhint/hint/max 1144 0 24 24 16777215
+Fusion 28 (950, 568, 912, 1020, 1020, 579) (1200, 568, 1162, 1162, 1020, 721) GREEN
+This plugin does not support propagateSizeHints()
+Fusion 32 (950, 644, 912, 1156, 1156, 659) (1200, 644, 1162, 1162, 1156, 665) GREEN
+This plugin does not support propagateSizeHints()
+Fusion 36 (950, 720, 912, 1292, 1292, 739) (1200, 720, 1162, 1292, 1292, 739) RED
+This plugin does not support propagateSizeHints()
+Fusion 40 (950, 796, 912, 1428, 1428, 819) (1200, 796, 1162, 1428, 1428, 819) RED
+This plugin does not support propagateSizeHints()
+Fusion 44 (950, 872, 912, 1564, 1564, 899) (1200, 872, 1162, 1564, 1564, 899) RED
+This plugin does not support propagateSizeHints()
+ LAYOUT QVBoxLayout 1200 872 1606
+   QScrollArea   width/min/minhint/hint/max 1178 0 70 1584 16777215
+   _DiagnosticPanel  INFO:
+Geometr├¡a sin diagn├│sticos. width/min/minhint/hint/max 1178 0 82 256 16777215
+   QPushButton  Aplicar al borrador width/min/minhint/hint/max 1178 0 850 850 16777215
+   QPushButton  Cancelar width/min/minhint/hint/max 1178 0 366 366 16777215
+ LAYOUT QVBoxLayout 1564 1564 2004
+   QLabel  Ground ┬À Pavement Width (PW) por lado (m) width/min/minhint/hint/max 1546 0 352 836 16777215
+   QLineEdit  1.5 width/min/minhint/hint/max 1546 0 50 754 16777215
+   QLabel  Total Width (W): 9 m
+Half Width (HW): 4.5 m
+Pavement Width (PW): 1.5 m
+Central Width (C):  width/min/minhint/hint/max 1546 0 352 1056 16777215
+   QTableWidget   width/min/minhint/hint/max 1546 0 70 256 16777215
+   LAYOUT QGridLayout 1546 1486 1486
+     QPushButton  A├▒adir al final width/min/minhint/hint/max 734 0 674 674 16777215
+     QPushButton  Eliminar selecci├│n width/min/minhint/hint/max 806 0 806 806 16777215
+     QPushButton  Mover arriba width/min/minhint/hint/max 734 0 542 542 16777215
+     QPushButton  Mover abajo width/min/minhint/hint/max 806 0 498 498 16777215
+   LAYOUT QHBoxLayout 1546 1225 1307
+     _ZoneComboBox   width/min/minhint/hint/max 641 0 641 641 16777215
+     LAYOUT QVBoxLayout 899 578 660
+       QLabel  Posici├│n v├ílida width/min/minhint/hint/max 899 0 352 660 16777215
+       QComboBox   width/min/minhint/hint/max 899 0 578 578 16777215
+   LAYOUT QHBoxLayout 1546 1546 1986
+     QLabel  Physical Width (m) width/min/minhint/hint/max 352 0 352 792 16777215
+     QLineEdit  1 width/min/minhint/hint/max 464 464 50 754 464
+     QPushButton  Insertar en zona width/min/minhint/hint/max 718 0 718 718 16777215
+   QLabel  Zona: Pavement Width (PW) ÔÇö derecho width/min/minhint/hint/max 1546 0 352 880 16777215
+   LAYOUT QFormLayout 1546 1112 1816
+     QLabel  Nombre width/min/minhint/hint/max 264 0 264 264 16777215
+     QLineEdit   width/min/minhint/hint/max 484 0 50 754 16777215
+     QLabel  Physical Width (m) width/min/minhint/hint/max 792 0 792 792 16777215
+     QLineEdit   width/min/minhint/hint/max 484 0 50 754 16777215
+     QLabel  Useful Width (m) width/min/minhint/hint/max 704 0 704 704 16777215
+     QLineEdit   width/min/minhint/hint/max 484 0 50 754 16777215
+     QLabel  Clearance (m) width/min/minhint/hint/max 572 0 572 572 16777215
+     QLineEdit   width/min/minhint/hint/max 484 0 50 754 16777215
+     QLabel  Marca (0/1) width/min/minhint/hint/max 484 0 484 484 16777215
+     QLineEdit   width/min/minhint/hint/max 484 0 50 754 16777215
+     QLabel  Bordillo integrado (0/1) width/min/minhint/hint/max 1056 0 1056 1056 16777215
+     QLineEdit   width/min/minhint/hint/max 484 0 50 754 16777215
+     QLabel  Desglose f├¡sico por zona width/min/minhint/hint/max 1056 0 1056 1056 16777215
+     QLabel   width/min/minhint/hint/max 484 0 44 44 16777215
+   GroundView   width/min/minhint/hint/max 1546 0 -1 -1 16777215
+   QLabel  X Coordinate (m) ┬À L├¡mites f├¡sicos: ÔêÆ4.5 | ÔêÆ1.5 | 3.5 | 4.5 width/min/minhint/hint/max 1546 0 440 528 16777215
+   GroundView   width/min/minhint/hint/max 1546 0 -1 -1 16777215
+   QLabel  X Coordinate (m) ┬À L├¡mites f├¡sicos: ÔêÆ4.5 | ÔêÆ1.5 | 3.5 | 4.5 width/min/minhint/hint/max 1546 0 440 528 16777215
+   QLabel   width/min/minhint/hint/max 1546 0 44 44 16777215
+Fusion 48 (950, 948, 912, 1700, 1700, 979) (1200, 948, 1162, 1700, 1700, 979) RED
+This plugin does not support propagateSizeHints()
+Windows 24 (950, 490, 907, 907, 882, 525) (1200, 490, 1157, 1157, 882, 775) GREEN
+This plugin does not support propagateSizeHints()
+ LAYOUT QVBoxLayout 1200 490 886
+   QScrollArea   width/min/minhint/hint/max 1178 0 64 864 16777215
+   _DiagnosticPanel  INFO:
+Geometr├¡a sin diagn├│sticos. width/min/minhint/hint/max 1178 0 74 256 16777215
+   QPushButton  Aplicar al borrador width/min/minhint/hint/max 1178 0 468 468 16777215
+   QPushButton  Cancelar width/min/minhint/hint/max 1178 0 204 204 16777215
+ LAYOUT QVBoxLayout 1157 882 1122
+   QLabel  Ground ┬À Pavement Width (PW) por lado (m) width/min/minhint/hint/max 1139 0 192 456 16777215
+   QLineEdit  1.5 width/min/minhint/hint/max 1139 0 32 416 16777215
+   QLabel  Total Width (W): 9 m
+Half Width (HW): 4.5 m
+Pavement Width (PW): 1.5 m
+Central Width (C):  width/min/minhint/hint/max 1139 0 192 576 16777215
+   QTableWidget   width/min/minhint/hint/max 1139 0 64 256 16777215
+   LAYOUT QGridLayout 1139 822 822
+     QPushButton  A├▒adir al final width/min/minhint/hint/max 567 0 372 372 16777215
+     QPushButton  Eliminar selecci├│n width/min/minhint/hint/max 566 0 444 444 16777215
+     QPushButton  Mover arriba width/min/minhint/hint/max 567 0 300 300 16777215
+     QPushButton  Mover abajo width/min/minhint/hint/max 566 0 276 276 16777215
+   LAYOUT QHBoxLayout 1139 705 724
+     _ZoneComboBox   width/min/minhint/hint/max 358 0 358 358 16777215
+     LAYOUT QVBoxLayout 775 341 360
+       QLabel  Posici├│n v├ílida width/min/minhint/hint/max 775 0 192 360 16777215
+       QComboBox   width/min/minhint/hint/max 775 0 341 341 16777215
+   LAYOUT QHBoxLayout 1139 864 1104
+     QLabel  Physical Width (m) width/min/minhint/hint/max 432 0 192 432 16777215
+     QLineEdit  1 width/min/minhint/hint/max 264 264 32 416 264
+     QPushButton  Insertar en zona width/min/minhint/hint/max 396 0 396 396 16777215
+   QLabel  Zona: Pavement Width (PW) ÔÇö derecho width/min/minhint/hint/max 1139 0 192 480 16777215
+   LAYOUT QFormLayout 1139 614 998
+     QLabel  Nombre width/min/minhint/hint/max 144 0 144 144 16777215
+     QLineEdit   width/min/minhint/hint/max 557 0 32 416 16777215
+     QLabel  Physical Width (m) width/min/minhint/hint/max 432 0 432 432 16777215
+     QLineEdit   width/min/minhint/hint/max 557 0 32 416 16777215
+     QLabel  Useful Width (m) width/min/minhint/hint/max 384 0 384 384 16777215
+     QLineEdit   width/min/minhint/hint/max 557 0 32 416 16777215
+     QLabel  Clearance (m) width/min/minhint/hint/max 312 0 312 312 16777215
+     QLineEdit   width/min/minhint/hint/max 557 0 32 416 16777215
+     QLabel  Marca (0/1) width/min/minhint/hint/max 264 0 264 264 16777215
+     QLineEdit   width/min/minhint/hint/max 557 0 32 416 16777215
+     QLabel  Bordillo integrado (0/1) width/min/minhint/hint/max 576 0 576 576 16777215
+     QLineEdit   width/min/minhint/hint/max 557 0 32 416 16777215
+     QLabel  Desglose f├¡sico por zona width/min/minhint/hint/max 576 0 576 576 16777215
+     QLabel   width/min/minhint/hint/max 557 0 24 24 16777215
+   GroundView   width/min/minhint/hint/max 1139 0 -1 -1 16777215
+   QLabel  X Coordinate (m) ┬À L├¡mites f├¡sicos: ÔêÆ4.5 | ÔêÆ1.5 | 3.5 | 4.5 width/min/minhint/hint/max 1139 0 240 288 16777215
+   GroundView   width/min/minhint/hint/max 1139 0 -1 -1 16777215
+   QLabel  X Coordinate (m) ┬À L├¡mites f├¡sicos: ÔêÆ4.5 | ÔêÆ1.5 | 3.5 | 4.5 width/min/minhint/hint/max 1139 0 240 288 16777215
+   QLabel   width/min/minhint/hint/max 1139 0 24 24 16777215
+Windows 28 (950, 566, 907, 1018, 1018, 580) (1200, 566, 1157, 1157, 1018, 719) GREEN
+This plugin does not support propagateSizeHints()
+Windows 32 (950, 642, 907, 1154, 1154, 660) (1200, 642, 1157, 1157, 1154, 663) GREEN
+This plugin does not support propagateSizeHints()
+Windows 36 (950, 718, 907, 1290, 1290, 740) (1200, 718, 1157, 1290, 1290, 740) RED
+This plugin does not support propagateSizeHints()
+Windows 40 (950, 794, 907, 1426, 1426, 820) (1200, 794, 1157, 1426, 1426, 820) RED
+This plugin does not support propagateSizeHints()
+Windows 44 (950, 870, 907, 1562, 1562, 900) (1200, 870, 1157, 1562, 1562, 900) RED
+This plugin does not support propagateSizeHints()
+ LAYOUT QVBoxLayout 1200 870 1606
+   QScrollArea   width/min/minhint/hint/max 1178 0 64 1584 16777215
+   _DiagnosticPanel  INFO:
+Geometr├¡a sin diagn├│sticos. width/min/minhint/hint/max 1178 0 74 256 16777215
+   QPushButton  Aplicar al borrador width/min/minhint/hint/max 1178 0 848 848 16777215
+   QPushButton  Cancelar width/min/minhint/hint/max 1178 0 364 364 16777215
+ LAYOUT QVBoxLayout 0 1562 2002
+   QLabel  Ground ┬À Pavement Width (PW) por lado (m) width/min/minhint/hint/max 1544 0 352 836 16777215
+   QLineEdit  1.5 width/min/minhint/hint/max 1544 0 52 756 16777215
+   QLabel  Total Width (W): 9 m
+Half Width (HW): 4.5 m
+Pavement Width (PW): 1.5 m
+Central Width (C):  width/min/minhint/hint/max 1544 0 352 1056 16777215
+   QTableWidget   width/min/minhint/hint/max 1544 0 64 256 16777215
+   LAYOUT QGridLayout 1544 1482 1482
+     QPushButton  A├▒adir al final width/min/minhint/hint/max 734 0 672 672 16777215
+     QPushButton  Eliminar selecci├│n width/min/minhint/hint/max 804 0 804 804 16777215
+     QPushButton  Mover arriba width/min/minhint/hint/max 734 0 540 540 16777215
+     QPushButton  Mover abajo width/min/minhint/hint/max 804 0 496 496 16777215
+   LAYOUT QHBoxLayout 1544 1225 1304
+     _ZoneComboBox   width/min/minhint/hint/max 638 0 638 638 16777215
+     LAYOUT QVBoxLayout 900 581 660
+       QLabel  Posici├│n v├ílida width/min/minhint/hint/max 900 0 352 660 16777215
+       QComboBox   width/min/minhint/hint/max 900 0 581 581 16777215
+   LAYOUT QHBoxLayout 1544 1544 1984
+     QLabel  Physical Width (m) width/min/minhint/hint/max 352 0 352 792 16777215
+     QLineEdit  1 width/min/minhint/hint/max 464 464 52 756 464
+     QPushButton  Insertar en zona width/min/minhint/hint/max 716 0 716 716 16777215
+   QLabel  Zona: Pavement Width (PW) ÔÇö derecho width/min/minhint/hint/max 1544 0 352 880 16777215
+   LAYOUT QFormLayout 1544 1114 1818
+     QLabel  Nombre width/min/minhint/hint/max 264 0 264 264 16777215
+     QLineEdit   width/min/minhint/hint/max 482 0 52 756 16777215
+     QLabel  Physical Width (m) width/min/minhint/hint/max 792 0 792 792 16777215
+     QLineEdit   width/min/minhint/hint/max 482 0 52 756 16777215
+     QLabel  Useful Width (m) width/min/minhint/hint/max 704 0 704 704 16777215
+     QLineEdit   width/min/minhint/hint/max 482 0 52 756 16777215
+     QLabel  Clearance (m) width/min/minhint/hint/max 572 0 572 572 16777215
+     QLineEdit   width/min/minhint/hint/max 482 0 52 756 16777215
+     QLabel  Marca (0/1) width/min/minhint/hint/max 484 0 484 484 16777215
+     QLineEdit   width/min/minhint/hint/max 482 0 52 756 16777215
+     QLabel  Bordillo integrado (0/1) width/min/minhint/hint/max 1056 0 1056 1056 16777215
+     QLineEdit   width/min/minhint/hint/max 482 0 52 756 16777215
+     QLabel  Desglose f├¡sico por zona width/min/minhint/hint/max 1056 0 1056 1056 16777215
+     QLabel   width/min/minhint/hint/max 482 0 44 44 16777215
+   GroundView   width/min/minhint/hint/max 1544 0 -1 -1 16777215
+   QLabel  X Coordinate (m) ┬À L├¡mites f├¡sicos: ÔêÆ4.5 | ÔêÆ1.5 | 3.5 | 4.5 width/min/minhint/hint/max 1544 0 440 528 16777215
+   GroundView   width/min/minhint/hint/max 1544 0 -1 -1 16777215
+   QLabel  X Coordinate (m) ┬À L├¡mites f├¡sicos: ÔêÆ4.5 | ÔêÆ1.5 | 3.5 | 4.5 width/min/minhint/hint/max 1544 0 440 528 16777215
+   QLabel   width/min/minhint/hint/max 1544 0 44 44 16777215
+Windows 48 (950, 946, 907, 1698, 1698, 980) (1200, 946, 1157, 1698, 1698, 980) RED

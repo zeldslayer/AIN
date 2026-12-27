@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "RI11-S1",
+  "espacio": "AIN/WF-UX-08/RI-11/S1",
+  "origen": "registro_retrospectivo_no_pre_sellado",
+  "ids_esperados": [
+    "RI11-S1"
+  ],
+  "decisiones": [
+    {
+      "id": "RI11-S1",
+      "referencia": "RI-11/S1 propuesta en conversación",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/RI11_S1_AUTORIZACION.md",
+        "sha256": "bfc0ade4be2ffd3f303c33543e786207d529dcb104ad08d15f52ae54be4e47e9",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "RI11-S1"
+    }
+  ]
+}

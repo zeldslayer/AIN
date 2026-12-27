@@ -1,0 +1,68 @@
+{
+  "base_sha256": "ad6f2332d69c88f47ce7eb4b20c0d4284df716869d94a784d21dd8b0fa8e6261",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "herramientas_documentales/EVIDENCIA_RI11_G6_01_ENTRADA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "especificacion/ux/RI11_G6_01_RESOLUCION.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "especificacion/ux/RI11_G6_01_VIGENTE.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "continuidad/fuentes/RI11-G6-01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "continuidad/fuentes/RI11-G6-01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "continuidad/fuentes/RI11-G6-01-R2_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "continuidad/fuentes/RI11-G6-01-R2_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "continuidad/planes/RI11-G6-01-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "continuidad/planes/RI11-G6-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "continuidad/cierres/RI11-G6-01-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "continuidad/cierres/RI11-G6-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Ratificación G6 y continuidad; antecedentes preservados."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_G6_01_RATIFICADA.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y diff exacto."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "129 filas cotejadas; exactamente dos modificadas; obligaciones y aceptación preservadas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "A01–A10 y B01–B12 cotejadas con respuestas; excepción B05.2-R3 explícita; pruebas gráficas pendientes.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "limitacion": "C01 retrospectivo; sin presellado ni pruebas funcionales; fuentes históricas intactas."
+}

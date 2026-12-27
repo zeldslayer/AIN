@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "REV-11-F01",
+  "origen": "Respuesta literal del propietario; Autorización de corrección, no aceptación del código.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/REV-11-F01_RESPUESTA.md",
+    "sha256": "d40031f9e51c61489a18de99f61d7543f8d31b89e7a83d96a5b7ba3c9b35e641",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo REV-11-F01. Ejecuta F01.1–F01.7 en v1.102.1 sobre el checkpoint v1.102. Aplica las skills pertinentes de Matt Pocock, TDD, regresión integral, PQA-01 de entrada y salida, registro C01 y checkpoint ZIP con SHA-256. Preserva las ocho aprobaciones manuales REV-11 y las diecisiete REV-10. No modifiques las reglas de validación ni inicies REV-12 o AIN-04. Entrega los archivos efectivos.",
+  "resultados": [
+    {
+      "id": "F01.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01_RESPUESTA.md",
+        "sha256": "d40031f9e51c61489a18de99f61d7543f8d31b89e7a83d96a5b7ba3c9b35e641",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01_RESPUESTA.md",
+        "sha256": "d40031f9e51c61489a18de99f61d7543f8d31b89e7a83d96a5b7ba3c9b35e641",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01_RESPUESTA.md",
+        "sha256": "d40031f9e51c61489a18de99f61d7543f8d31b89e7a83d96a5b7ba3c9b35e641",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01_RESPUESTA.md",
+        "sha256": "d40031f9e51c61489a18de99f61d7543f8d31b89e7a83d96a5b7ba3c9b35e641",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.5",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01_RESPUESTA.md",
+        "sha256": "d40031f9e51c61489a18de99f61d7543f8d31b89e7a83d96a5b7ba3c9b35e641",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.6",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01_RESPUESTA.md",
+        "sha256": "d40031f9e51c61489a18de99f61d7543f8d31b89e7a83d96a5b7ba3c9b35e641",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.7",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/REV-11-F01_RESPUESTA.md",
+        "sha256": "d40031f9e51c61489a18de99f61d7543f8d31b89e7a83d96a5b7ba3c9b35e641",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

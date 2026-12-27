@@ -1,0 +1,47 @@
+{
+  "base_sha256": "3940c923e7de5cace40a187fb629df584455429a54db21a03cf4336947a9fff9",
+  "cambios": {
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Avance parcial S1: inventario, candidatos, continuidad o registro; no cierre normativo."
+    },
+    "continuidad/cierres/RI11-S1.json": {
+      "accion": "nuevo",
+      "justificacion": "Avance parcial S1: inventario, candidatos, continuidad o registro; no cierre normativo."
+    },
+    "continuidad/fuentes/RI11_S1_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Avance parcial S1: inventario, candidatos, continuidad o registro; no cierre normativo."
+    },
+    "continuidad/planes/RI11-S1.json": {
+      "accion": "nuevo",
+      "justificacion": "Avance parcial S1: inventario, candidatos, continuidad o registro; no cierre normativo."
+    },
+    "especificacion/ux/RI11_S1_INVENTARIO.md": {
+      "accion": "nuevo",
+      "justificacion": "Avance parcial S1: inventario, candidatos, continuidad o registro; no cierre normativo."
+    },
+    "especificacion/ux/REGISTRO_REVISION_RI11_S1_PARCIAL.json": {
+      "accion": "nuevo",
+      "justificacion": "Avance parcial S1: inventario, candidatos, continuidad o registro; no cierre normativo."
+    },
+    "especificacion/ux/RI11_S1_ESTADO.md": {
+      "accion": "nuevo",
+      "justificacion": "Avance parcial S1: inventario, candidatos, continuidad o registro; no cierre normativo."
+    },
+    "especificacion/ux/RI11_S1_SUPLEMENTOS_CANDIDATOS.md": {
+      "accion": "nuevo",
+      "justificacion": "Avance parcial S1: inventario, candidatos, continuidad o registro; no cierre normativo."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión de alcance del checkpoint parcial: 80 P y 129 filas preservadas; enlaces explícitos no acreditan equivalencia; no se modifican documentos normativos ni se declara cierre. Pendientes registrados como trabajo futuro, no como defectos de integridad del paquete.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión de alcance del checkpoint parcial: 80 P y 129 filas preservadas; enlaces explícitos no acreditan equivalencia; no se modifican documentos normativos ni se declara cierre. Pendientes registrados como trabajo futuro, no como defectos de integridad del paquete.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

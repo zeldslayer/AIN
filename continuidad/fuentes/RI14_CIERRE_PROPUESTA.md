@@ -1,0 +1,1 @@
+RI14-CIERRE — ¿Ratificas el cierre exclusivamente documental de RI-14, con el paquete de continuidad recuperable y validado, fuentes y antecedentes preservados, M04 histórica aceptada, 129 obligaciones funcionales vigentes y 0 aceptaciones funcionales, RI-11/13 cerrados y WF-UX-08 abierto, sin iniciar implementación ni declarar verificado el respaldo independiente en tu PC?
