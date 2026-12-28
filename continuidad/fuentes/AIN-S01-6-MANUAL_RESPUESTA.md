@@ -1,0 +1,1 @@
+Validación manual AIN-S01.6-F01: T04-09 PASS; VM-S01.01–02 y 04–08 PASS; VM-S01.03 NO_OBSERVABLE_UI. Escala Windows 100 %. Continúa con la conciliación de evidencias sin integrar en main ni iniciar S01.7 o AIN-04.

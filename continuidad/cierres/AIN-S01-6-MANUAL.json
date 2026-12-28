@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-6-MANUAL",
+  "origen": "Mensaje literal del propietario, 2026-12-28, ID desconocido; NO_OBSERVABLE_UI indexado como diferido exclusivamente visual; no deuda funcional.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+    "sha256": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Validación manual AIN-S01.6-F01: T04-09 PASS; VM-S01.01–02 y 04–08 PASS; VM-S01.03 NO_OBSERVABLE_UI. Escala Windows 100 %. Continúa con la conciliación de evidencias sin integrar en main ni iniciar S01.7 o AIN-04.",
+  "resultados": [
+    {
+      "id": "T04-09",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+        "sha256": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-S01.01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+        "sha256": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-S01.02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+        "sha256": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-S01.03",
+      "estado": "diferido",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+        "sha256": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-S01.04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+        "sha256": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-S01.05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+        "sha256": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-S01.06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+        "sha256": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-S01.07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+        "sha256": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VM-S01.08",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+        "sha256": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

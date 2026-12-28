@@ -1,3 +1,8 @@
+# AIN-S01.6-CIERRE — candidato documental (2026-12-28 Lima)
+Leer [acta](especificacion/ux/AIN-S01_6_CIERRE.md) y [matriz](.github/ain-s01-6-cierre/MATRIZ_ACEPTACION.json). Base F01 c6493ae2bf84e78bca260106033a60d1ba7d0b2b; verificar PQA sucesor Windows/Ubuntu del SHA exacto antes de declarar S01.6 cerrado. CA01–10 suficientes, 8 PASS y 1 NO_OBSERVABLE_UI, RD01–04 aceptadas. C01 esperado 87/387/0. S01 e Issue #4 abiertos; esperar aprobación puntual S01.7; no integrar main, no iniciar S01.7 ni AIN-04.
+ 
+## Antecedentes preservados (no operativos)
+ 
 # Continuidad S01.6-F01
 Candidato: rama ain-s01/s01-6-f01; T04-09 y ocho VM pendientes. Ver .github/ain-s01-6-f01/INFORME.md y VALIDACION_WINDOWS.md. No fusionar ni iniciar S01.7 o AIN-04.
 

@@ -1,0 +1,1 @@
+Apruebo AIN-S01.6-CIERRE y acepto la suficiencia de las evidencias con las limitaciones documentales identificadas. Formaliza los resultados manuales, CA01–CA10, C01 y PQA-01 sucesor. No integres en main ni inicies S01.7 o AIN-04.
