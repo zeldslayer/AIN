@@ -1,0 +1,133 @@
+Fixture local artificial, RED causal con stubs deliberadamente vacíos (no es defecto de producto); GREEN implementación mínima. También hubo RED inicial por módulo ausente, no contabilizado como causal.
+test_authorization (test_gate.GateTests.test_authorization) ... FAIL
+test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) ... 
+  test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) (vals=('pull_request', 'refs/heads/ain-s01/s01-3-plan', 'zeldslayer/AIN', 'abc', 'abc', '8384da7553d05330968fdac4b0363359edbb6fca')) ... FAIL
+  test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) (vals=('push', 'refs/heads/other', 'zeldslayer/AIN', 'abc', 'abc', '8384da7553d05330968fdac4b0363359edbb6fca')) ... FAIL
+  test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) (vals=('push', 'refs/heads/ain-s01/s01-3-plan', 'fork/AIN', 'abc', 'abc', '8384da7553d05330968fdac4b0363359edbb6fca')) ... FAIL
+  test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) (vals=('push', 'refs/heads/ain-s01/s01-3-plan', 'zeldslayer/AIN', 'abc', 'def', '8384da7553d05330968fdac4b0363359edbb6fca')) ... FAIL
+  test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) (vals=('push', 'refs/heads/ain-s01/s01-3-plan', 'zeldslayer/AIN', 'abc', 'abc', 'bad')) ... FAIL
+test_exact_diff (test_gate.GateTests.test_exact_diff) ... ok
+test_missing_addition (test_gate.GateTests.test_missing_addition) ... FAIL
+test_population (test_gate.GateTests.test_population) ... FAIL
+test_product_change (test_gate.GateTests.test_product_change) ... FAIL
+test_route (test_gate.GateTests.test_route) ... ok
+test_unexpected_addition (test_gate.GateTests.test_unexpected_addition) ... FAIL
+test_wrong_mode (test_gate.GateTests.test_wrong_mode) ... FAIL
+
+======================================================================
+FAIL: test_authorization (test_gate.GateTests.test_authorization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 37, in test_authorization
+    with self.assertRaises(ValueError): validate_authorization(b'**S01.3-DP02** B')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) (vals=('pull_request', 'refs/heads/ain-s01/s01-3-plan', 'zeldslayer/AIN', 'abc', 'abc', '8384da7553d05330968fdac4b0363359edbb6fca'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 30, in test_bad_routes_or_head_or_base
+    with self.subTest(vals=vals),self.assertRaises(ValueError): validate_event(*vals)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) (vals=('push', 'refs/heads/other', 'zeldslayer/AIN', 'abc', 'abc', '8384da7553d05330968fdac4b0363359edbb6fca'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 30, in test_bad_routes_or_head_or_base
+    with self.subTest(vals=vals),self.assertRaises(ValueError): validate_event(*vals)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) (vals=('push', 'refs/heads/ain-s01/s01-3-plan', 'fork/AIN', 'abc', 'abc', '8384da7553d05330968fdac4b0363359edbb6fca'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 30, in test_bad_routes_or_head_or_base
+    with self.subTest(vals=vals),self.assertRaises(ValueError): validate_event(*vals)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) (vals=('push', 'refs/heads/ain-s01/s01-3-plan', 'zeldslayer/AIN', 'abc', 'def', '8384da7553d05330968fdac4b0363359edbb6fca'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 30, in test_bad_routes_or_head_or_base
+    with self.subTest(vals=vals),self.assertRaises(ValueError): validate_event(*vals)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) (vals=('push', 'refs/heads/ain-s01/s01-3-plan', 'zeldslayer/AIN', 'abc', 'abc', 'bad'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 30, in test_bad_routes_or_head_or_base
+    with self.subTest(vals=vals),self.assertRaises(ValueError): validate_event(*vals)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_missing_addition (test_gate.GateTests.test_missing_addition)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 18, in test_missing_addition
+    with self.assertRaises(ValueError): validate_diff(self.base,self.candidate)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_population (test_gate.GateTests.test_population)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 34, in test_population
+    with self.assertRaises(ValueError): validate_population(line,'salida')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_product_change (test_gate.GateTests.test_product_change)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 12, in test_product_change
+    with self.assertRaises(ValueError): validate_diff(self.base,self.candidate)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_unexpected_addition (test_gate.GateTests.test_unexpected_addition)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 15, in test_unexpected_addition
+    with self.assertRaises(ValueError): validate_diff(self.base,self.candidate)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_wrong_mode (test_gate.GateTests.test_wrong_mode)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/ratificacion/pqa/test_gate.py", line 21, in test_wrong_mode
+    with self.assertRaises(ValueError): validate_diff(self.base,self.candidate)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+FAILED (failures=11)
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+test_bad_routes_or_head_or_base (test_gate.GateTests.test_bad_routes_or_head_or_base) ... ok
+test_exact_diff (test_gate.GateTests.test_exact_diff) ... ok
+test_missing_addition (test_gate.GateTests.test_missing_addition) ... ok
+test_population (test_gate.GateTests.test_population) ... ok
+test_product_change (test_gate.GateTests.test_product_change) ... ok
+test_route (test_gate.GateTests.test_route) ... ok
+test_unexpected_addition (test_gate.GateTests.test_unexpected_addition) ... ok
+test_wrong_mode (test_gate.GateTests.test_wrong_mode) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK
