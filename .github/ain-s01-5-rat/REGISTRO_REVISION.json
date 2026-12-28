@@ -1,0 +1,59 @@
+{
+  "base_commit": "d949011a5565d0e43003c0d18667862f00971711",
+  "cambios": {
+    ".github/ain-s01-5-rat/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Alcance, base, población y reservas."
+    },
+    ".github/ain-s01-5-rat/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Revisión por dos ejes y justificación del diff."
+    },
+    ".github/ain-s01-5-rat/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor, fuente/plan sellados y C01 exacto."
+    },
+    ".github/ain-s01-5-rat/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas y población del overlay autorizado."
+    },
+    ".github/ain-s01-5-rat/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay F01 completo y 13 controles exactos sin skips."
+    },
+    ".github/ain-s01-5-rat/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "13 controles positivos y negativos de ratificación y preservación."
+    },
+    ".github/workflows/ain-s01-5-rat.yml": {
+      "accion": "nuevo",
+      "justificacion": "Workflow aislado de ratificación."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador aditivo, historia preservada."
+    },
+    "continuidad/cierres/AIN-S01-5-PLAN.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre de los cuatro IDs del plan preexistente."
+    },
+    "continuidad/fuentes/AIN-S01-5_PLAN_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Mensaje literal íntegro del propietario."
+    },
+    "especificacion/ux/AIN-S01_5_RATIFICACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Materialización de decisiones ratificadas sin editar la propuesta."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente del overlay, fuentes y plan anclados, identidad exacta de 13 controles sin skips, replay F01 intacto, 13/13 locales; CI exacta obligatoria.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente de las cuatro respuestas explícitas en un cierre C01, contrato aditivo, CA06/09 y T05 pendientes de implementación; reservas y límites preservados.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

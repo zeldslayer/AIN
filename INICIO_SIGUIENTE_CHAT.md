@@ -1,3 +1,8 @@
+# AIN-S01.5.1-RAT — ratificación documental (2026-12-28 Lima)
+Base d949011a5565d0e43003c0d18667862f00971711. DP01 Sí, DP02 A, DP03 A, DP04 Sí; leer especificacion/ux/AIN-S01_5_RATIFICACION.md y continuidad/cierres/AIN-S01-5-PLAN.json. Verificar PQA-01 del SHA exacto. Esperar autorización puntual S01.5.2; T04-09 reservado S01.6, S01 e Issue #4 abiertos, PR #7 borrador. No S01.5.2, AIN-04, PR ni fusión.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.5.1-F01 — candidato de corrección CI (2026-12-28 Lima)
 Base 782dfc2e041c6441f124bbbb207dedf5fd1e81ce. Leer .github/ain-s01-5-f01/README.md y TDD.txt. CI exacta Windows y Ubuntu requerida; mantener cuatro DP pendientes y T04-09 manual S01.6. No S01.5.2/AIN-04/PR/fusión. S01 e Issue #4 abiertos.
 
