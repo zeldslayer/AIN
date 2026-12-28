@@ -1,0 +1,131 @@
+{
+  "base_commit": "9d8cfd4d3a9a53130ab62dd1061dd1289df45013",
+  "run_id": 52381768433,
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 162023858391,
+      "os": "windows-latest",
+      "conclusion": "success",
+      "markers": [
+        "2026-12-28T20:44:16.0189967Z PASS: C01 — 81 lotes, 373 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "2026-12-28T20:44:16.3337681Z PASS: PQA S01.5.3-F01 entrada; alcance exacto e históricos protegidos",
+        "2026-12-28T20:48:51.3918917Z PASS: C01 — 81 lotes, 373 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "2026-12-28T20:48:53.8118093Z PASS: 107 identidades históricas + 1 F01",
+        "2026-12-28T20:49:03.6272160Z Ran 108 tests in 9.476s",
+        "2026-12-28T20:49:08.1360960Z PASS: C01 — 82 lotes, 374 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "2026-12-28T20:49:08.4656078Z PASS: PQA S01.5.3-F01 salida; alcance exacto e históricos protegidos",
+        "2026-12-28T20:49:08.4705195Z PASS: S01.5.3-F01; 108 producto + 217 históricos + 13 S01.5.3 + 13 F01 = 351"
+      ],
+      "entries": {
+        "test_contract_only_roads_and_quays": [
+          "2026-12-28T20:49:01.5684469Z test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok"
+        ],
+        "test_neutral_context_and_invalid_contract": [
+          "2026-12-28T20:49:01.6401823Z test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok"
+        ],
+        "test_revision_is_explicit_and_historical": [
+          "2026-12-28T20:49:01.7865585Z test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok"
+        ],
+        "test_rejects_missing_and_fabricated_revision_selection": [
+          "2026-12-28T20:49:01.7305973Z test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... ok"
+        ],
+        "test_ground_only_for_real_road_in_road_context": [
+          "2026-12-28T20:49:01.6218529Z test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... ok"
+        ],
+        "test_alternation_and_no_write_preserve_classification_and_history": [
+          "2026-12-28T20:49:01.5497709Z test_alternation_and_no_write_preserve_classification_and_history (test_s01_5_2.CommonQueryTests.test_alternation_and_no_write_preserve_classification_and_history) ... ok"
+        ],
+        "test_props_and_decals_are_not_reclassified_in_neutral_context": [
+          "2026-12-28T20:49:01.6919558Z test_props_and_decals_are_not_reclassified_in_neutral_context (test_s01_5_2.CommonQueryTests.test_props_and_decals_are_not_reclassified_in_neutral_context) ... ok"
+        ],
+        "test_five_contracts_and_dimensions": [
+          "2026-12-28T20:49:02.5811537Z test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok"
+        ],
+        "test_classification_explicit_states_and_historical_absence": [
+          "2026-12-28T20:49:02.1855374Z test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok"
+        ],
+        "test_ai_observation_gate_preserves_conflicts_and_context": [
+          "2026-12-28T20:49:01.9818918Z test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok"
+        ],
+        "test_variant_and_nsw_declarations_require_authoritative_revision": [
+          "2026-12-28T20:49:02.6757311Z test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ok"
+        ],
+        "test_availability_manual_production_and_owner_destinations": [
+          "2026-12-28T20:49:02.0971335Z test_availability_manual_production_and_owner_destinations (test_s01_5_3.IntegratedQueryTests.test_availability_manual_production_and_owner_destinations) ... ok"
+        ],
+        "test_five_assets_historical_queries_preserve_real_publication_references": [
+          "2026-12-28T20:49:02.5609046Z test_five_assets_historical_queries_preserve_real_publication_references (test_s01_5_3.IntegratedQueryTests.test_five_assets_historical_queries_preserve_real_publication_references) ... ok"
+        ],
+        "test_declaration_rejects_equal_python_values_with_different_json_payload": [
+          "2026-12-28T20:49:02.2235008Z test_declaration_rejects_equal_python_values_with_different_json_payload (test_s01_5_3.IntegratedQueryTests.test_declaration_rejects_equal_python_values_with_different_json_payload) ... ok"
+        ],
+        "test_fixture_commits_rolls_back_and_closes": [
+          "2026-12-28T20:49:02.7119325Z test_fixture_commits_rolls_back_and_closes (test_s01_5_3_f01.FixtureLifecycleTests.test_fixture_commits_rolls_back_and_closes) ... ok"
+        ]
+      }
+    },
+    {
+      "id": 162023859238,
+      "os": "ubuntu-latest",
+      "conclusion": "success",
+      "markers": [
+        "2026-12-28T20:44:13.3508079Z PASS: C01 — 81 lotes, 373 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "2026-12-28T20:44:13.3795145Z PASS: PQA S01.5.3-F01 entrada; alcance exacto e históricos protegidos",
+        "2026-12-28T20:46:15.0141057Z PASS: C01 — 81 lotes, 373 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "2026-12-28T20:46:15.9000197Z PASS: 107 identidades históricas + 1 F01",
+        "2026-12-28T20:46:20.8140250Z Ran 108 tests in 4.647s",
+        "2026-12-28T20:46:22.5818581Z PASS: C01 — 82 lotes, 374 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "2026-12-28T20:46:22.6121652Z PASS: PQA S01.5.3-F01 salida; alcance exacto e históricos protegidos",
+        "2026-12-28T20:46:22.6153503Z PASS: S01.5.3-F01; 108 producto + 217 históricos + 13 S01.5.3 + 13 F01 = 351"
+      ],
+      "entries": {
+        "test_contract_only_roads_and_quays": [
+          "2026-12-28T20:46:20.5913519Z test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok"
+        ],
+        "test_neutral_context_and_invalid_contract": [
+          "2026-12-28T20:46:20.5984579Z test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok"
+        ],
+        "test_revision_is_explicit_and_historical": [
+          "2026-12-28T20:46:20.6113919Z test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok"
+        ],
+        "test_rejects_missing_and_fabricated_revision_selection": [
+          "2026-12-28T20:46:20.6069370Z test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... ok"
+        ],
+        "test_ground_only_for_real_road_in_road_context": [
+          "2026-12-28T20:46:20.5971198Z test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... ok"
+        ],
+        "test_alternation_and_no_write_preserve_classification_and_history": [
+          "2026-12-28T20:46:20.5886685Z test_alternation_and_no_write_preserve_classification_and_history (test_s01_5_2.CommonQueryTests.test_alternation_and_no_write_preserve_classification_and_history) ... ok"
+        ],
+        "test_props_and_decals_are_not_reclassified_in_neutral_context": [
+          "2026-12-28T20:46:20.6041459Z test_props_and_decals_are_not_reclassified_in_neutral_context (test_s01_5_2.CommonQueryTests.test_props_and_decals_are_not_reclassified_in_neutral_context) ... ok"
+        ],
+        "test_five_contracts_and_dimensions": [
+          "2026-12-28T20:46:20.7143751Z test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok"
+        ],
+        "test_classification_explicit_states_and_historical_absence": [
+          "2026-12-28T20:46:20.6479261Z test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok"
+        ],
+        "test_ai_observation_gate_preserves_conflicts_and_context": [
+          "2026-12-28T20:46:20.6331953Z test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok"
+        ],
+        "test_variant_and_nsw_declarations_require_authoritative_revision": [
+          "2026-12-28T20:46:20.7231374Z test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ok"
+        ],
+        "test_availability_manual_production_and_owner_destinations": [
+          "2026-12-28T20:46:20.6411081Z test_availability_manual_production_and_owner_destinations (test_s01_5_3.IntegratedQueryTests.test_availability_manual_production_and_owner_destinations) ... ok"
+        ],
+        "test_five_assets_historical_queries_preserve_real_publication_references": [
+          "2026-12-28T20:46:20.7128095Z test_five_assets_historical_queries_preserve_real_publication_references (test_s01_5_3.IntegratedQueryTests.test_five_assets_historical_queries_preserve_real_publication_references) ... ok"
+        ],
+        "test_declaration_rejects_equal_python_values_with_different_json_payload": [
+          "2026-12-28T20:46:20.6519933Z test_declaration_rejects_equal_python_values_with_different_json_payload (test_s01_5_3.IntegratedQueryTests.test_declaration_rejects_equal_python_values_with_different_json_payload) ... ok"
+        ],
+        "test_fixture_commits_rolls_back_and_closes": [
+          "2026-12-28T20:46:20.7259044Z test_fixture_commits_rolls_back_and_closes (test_s01_5_3_f01.FixtureLifecycleTests.test_fixture_commits_rolls_back_and_closes) ... ok"
+        ]
+      }
+    }
+  ]
+}

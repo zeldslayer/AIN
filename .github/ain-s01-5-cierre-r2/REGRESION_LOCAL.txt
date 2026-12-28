@@ -1,0 +1,48 @@
+RED: prueba test_literal sobre gate sin pins independientes; exit=1
+test_literal (test_gate.GateTests.test_literal) ...
+  test_literal (test_gate.GateTests.test_literal) (path='continuidad/fuentes/AIN-S01-5-CIERRE-R2_PROPUESTA.md') ... FAIL
+  test_literal (test_gate.GateTests.test_literal) (path='continuidad/planes/AIN-S01-5-CIERRE-R2.json') ... FAIL
+
+======================================================================
+FAIL: test_literal (test_gate.GateTests.test_literal) (path='continuidad/fuentes/AIN-S01-5-CIERRE-R2_PROPUESTA.md')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153f01/.github/ain-s01-5-cierre-r2/test_gate.py", line 38, in test_literal
+    with self.subTest(path=path),self.assertRaisesRegex(ValueError,msg):gate.validate_authorization(altered)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_literal (test_gate.GateTests.test_literal) (path='continuidad/planes/AIN-S01-5-CIERRE-R2.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153f01/.github/ain-s01-5-cierre-r2/test_gate.py", line 38, in test_literal
+    with self.subTest(path=path),self.assertRaisesRegex(ValueError,msg):gate.validate_authorization(altered)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.012s
+
+FAILED (failures=2)
+
+GREEN: gate con pins; python -B -m unittest discover -s . -p test_gate.py -v
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+test_ci (test_gate.GateTests.test_ci) ... ok
+test_ci_failed (test_gate.GateTests.test_ci_failed) ... ok
+test_ci_lost_test (test_gate.GateTests.test_ci_lost_test) ... ok
+test_diff (test_gate.GateTests.test_diff) ... ok
+test_disposition (test_gate.GateTests.test_disposition) ... ok
+test_event (test_gate.GateTests.test_event) ... ok
+test_literal (test_gate.GateTests.test_literal) ... ok
+test_matrix (test_gate.GateTests.test_matrix) ... ok
+test_matrix_evidence (test_gate.GateTests.test_matrix_evidence) ... ok
+test_population (test_gate.GateTests.test_population) ... ok
+test_profile (test_gate.GateTests.test_profile) ... ok
+test_reservation (test_gate.GateTests.test_reservation) ... ok
+test_scope (test_gate.GateTests.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.119s
+
+OK

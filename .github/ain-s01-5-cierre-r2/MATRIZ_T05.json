@@ -1,0 +1,202 @@
+{
+  "base_commit": "9d8cfd4d3a9a53130ab62dd1061dd1289df45013",
+  "criterios": [
+    "CA06",
+    "CA09"
+  ],
+  "casos": [
+    {
+      "id": "T05-01",
+      "criterios": [
+        "CA06"
+      ],
+      "servicios": [
+        "SC01",
+        "SC02"
+      ],
+      "pruebas": [
+        "test_five_contracts_and_dimensions",
+        "test_neutral_context_and_invalid_contract",
+        "test_props_and_decals_are_not_reclassified_in_neutral_context"
+      ],
+      "obligacion": "Cinco contratos, cuatro divisiones y neutral; Props/Decals no son familias; rechazo inválidos.",
+      "autoridad": "AIN-S01_5_PLAN.md / AIN-S01_5_RATIFICACION.md",
+      "resultado": "PASS",
+      "destino": "S01.5"
+    },
+    {
+      "id": "T05-02",
+      "criterios": [
+        "CA06"
+      ],
+      "servicios": [
+        "SC01",
+        "SC02"
+      ],
+      "pruebas": [
+        "test_contract_only_roads_and_quays"
+      ],
+      "obligacion": "Misma consulta comparativa, HW semiancho/Corner Radius, PW aplicable/raw_only, W/C no aplicables a Quays; consulta sin escritura.",
+      "autoridad": "AIN-S01_5_PLAN.md / AIN-S01_5_RATIFICACION.md",
+      "resultado": "PASS",
+      "destino": "S01.5"
+    },
+    {
+      "id": "T05-03",
+      "criterios": [
+        "CA06"
+      ],
+      "servicios": [
+        "SC02"
+      ],
+      "pruebas": [
+        "test_five_contracts_and_dimensions"
+      ],
+      "obligacion": "Flood Walls/Canals semiancho y PW raw; Fences HW/PW/W/C desconocidos; Ground ausente, sin motor auxiliar.",
+      "autoridad": "AIN-S01_5_PLAN.md / AIN-S01_5_RATIFICACION.md",
+      "resultado": "PASS",
+      "destino": "S01.5"
+    },
+    {
+      "id": "T05-04",
+      "criterios": [
+        "CA06",
+        "CA09"
+      ],
+      "servicios": [
+        "SC01",
+        "SC02"
+      ],
+      "pruebas": [
+        "test_ground_only_for_real_road_in_road_context",
+        "test_five_assets_historical_queries_preserve_real_publication_references"
+      ],
+      "obligacion": "Ground sólo división real Roads y contexto Roads; W y diagnóstico PW exactos, familia ausente intacta; aux no Ground.",
+      "autoridad": "AIN-S01_5_PLAN.md / AIN-S01_5_RATIFICACION.md",
+      "resultado": "PASS",
+      "destino": "S01.5"
+    },
+    {
+      "id": "T05-05",
+      "criterios": [
+        "CA09"
+      ],
+      "servicios": [
+        "SC01",
+        "SC03",
+        "SC05"
+      ],
+      "pruebas": [
+        "test_revision_is_explicit_and_historical",
+        "test_five_assets_historical_queries_preserve_real_publication_references"
+      ],
+      "obligacion": "Cinco AS, dos revisiones cada uno, cinco referencias sintéticas no vacías sembradas en SQLite real; get/active/payload y estado Calificado histórico intactos.",
+      "autoridad": "AIN-S01_5_PLAN.md / AIN-S01_5_RATIFICACION.md",
+      "resultado": "PASS",
+      "destino": "S01.5"
+    },
+    {
+      "id": "T05-06",
+      "criterios": [
+        "CA09"
+      ],
+      "servicios": [
+        "SC03"
+      ],
+      "pruebas": [
+        "test_classification_explicit_states_and_historical_absence"
+      ],
+      "obligacion": "Ausencia histórica distinta de desconocido, pendiente y no aplicable; Datum completo y gate sin certificación.",
+      "autoridad": "AIN-S01_5_PLAN.md / AIN-S01_5_RATIFICACION.md",
+      "resultado": "PASS",
+      "destino": "S01.5"
+    },
+    {
+      "id": "T05-07",
+      "criterios": [
+        "CA09"
+      ],
+      "servicios": [
+        "SC03"
+      ],
+      "pruebas": [
+        "test_ai_observation_gate_preserves_conflicts_and_context"
+      ],
+      "obligacion": "None/vacío/FIELD_ABSENT y fuente conservados, concordancia literal/caso diferente, conflicto prevalece; familia y contexto independientes, nunca certificado.",
+      "autoridad": "AIN-S01_5_PLAN.md / AIN-S01_5_RATIFICACION.md",
+      "resultado": "PASS",
+      "destino": "S01.5"
+    },
+    {
+      "id": "T05-08",
+      "criterios": [
+        "CA06",
+        "CA09"
+      ],
+      "servicios": [
+        "SC01",
+        "SC04"
+      ],
+      "pruebas": [
+        "test_rejects_missing_and_fabricated_revision_selection",
+        "test_variant_and_nsw_declarations_require_authoritative_revision",
+        "test_declaration_rejects_equal_python_values_with_different_json_payload"
+      ],
+      "obligacion": "Revisión real exacta, rechazo inexistente/fabricada/ajena y payload bool/int distinto; N/S/W contextual y variante explícita; no generar niveles auxiliares.",
+      "autoridad": "AIN-S01_5_PLAN.md / AIN-S01_5_RATIFICACION.md",
+      "resultado": "PASS",
+      "destino": "S01.5"
+    },
+    {
+      "id": "T05-09",
+      "criterios": [
+        "CA09"
+      ],
+      "servicios": [
+        "SC05"
+      ],
+      "pruebas": [
+        "test_availability_manual_production_and_owner_destinations"
+      ],
+      "obligacion": "Cinco familias; editor vial disponible sólo en ámbito vial, manual_future no producción; destinos S02/S05/07B–E/AIN-18/26A y alcances intactos.",
+      "autoridad": "AIN-S01_5_PLAN.md / AIN-S01_5_RATIFICACION.md",
+      "resultado": "PASS",
+      "destino": "S01.5"
+    },
+    {
+      "id": "T05-10",
+      "criterios": [
+        "CA06",
+        "CA09"
+      ],
+      "servicios": [
+        "SC01",
+        "SC02",
+        "SC03",
+        "SC04",
+        "SC05"
+      ],
+      "pruebas": [
+        "test_alternation_and_no_write_preserve_classification_and_history",
+        "test_five_assets_historical_queries_preserve_real_publication_references",
+        "test_props_and_decals_are_not_reclassified_in_neutral_context",
+        "test_variant_and_nsw_declarations_require_authoritative_revision"
+      ],
+      "obligacion": "Alternancia repetida en cinco familias y neutral; AS/revisión/payload, Ground, evidencia/referencias, publicación e historial preservados; variantes no persistidas por inspección de consulta read-only + prueba de declaración (sin aserción de relectura tras declaración), Props/Decals no reclasificados.",
+      "autoridad": "AIN-S01_5_PLAN.md / AIN-S01_5_RATIFICACION.md",
+      "resultado": "PASS",
+      "destino": "S01.5"
+    }
+  ],
+  "reserva": {
+    "id": "T04-09",
+    "destino": "S01.6",
+    "estado": "PENDIENTE_MANUAL",
+    "entorno": "Windows real, área cliente efectiva 1100×650 y redimensionado",
+    "senal_local": "Linux Qt offscreen 1100×711 efectivo al solicitar 1100×650",
+    "criterio_fallo": "No alcanzar 1100×650 efectivos, recorte, control inaccesible o pérdida de estado",
+    "evidencia_requerida": "Tamaño solicitado/efectivo, DPI/escala, capturas cinco contextos y neutral; legibilidad, selector y borrador"
+  },
+  "reserva_historica": "F03 no bloqueante; no reabierta",
+  "limite": "S01 abierto; suficiencia documental de CA06/CA09, no validación nativa ni aceptación global; S01.6/AIN-04/main/PR #7/Issue #4 sin cambios"
+}

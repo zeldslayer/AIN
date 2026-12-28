@@ -1,0 +1,1 @@
+Sólo cierre documental S01.5 posterior a F01; 108 pruebas producto intactas, sin cambios en codigo/ ni historia. C01 registra ejecución autorizada, no aprobación global S01. T04-09 reservado S01.6, F03 no bloqueante. No main, PR #7, Issue #4, S01.6 ni AIN-04.

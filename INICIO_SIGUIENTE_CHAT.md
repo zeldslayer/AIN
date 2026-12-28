@@ -1,3 +1,8 @@
+# AIN-S01.5-CIERRE-R2 — candidato documental
+Base 9d8cfd4d3a9a53130ab62dd1061dd1289df45013. F01 CI PASS ambas plataformas. Leer especificacion/ux/AIN-S01_5_CIERRE_R2.md; comprobar CI sucesora exacta antes de habilitar cierre. T04-09 manual reservado S01.6, F03 no bloqueante. S01 abierto; no S01.6/AIN-04/PR/fusión/cierre Issue #4.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.5.3-F01 — candidato corrección fixture (2026-12-28 Lima)
 Base 8169033308d5aa56aa3d0b147d24e730bb29915e. Leer especificacion/ux/AIN-S01_5_3_F01.md. 108 producto; exigir CI Ubuntu/Windows exacta antes de S01.5-CIERRE. T04-09 manual reservado S01.6. PR #7 borrador, Issue #4 abierto. No S01.6/AIN-04 ni main.
 
