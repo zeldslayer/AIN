@@ -1,0 +1,2 @@
+# PQA-01 sucesor S01.5.3
+Pipeline push aislado, Python 3.12 y PySide6-Essentials 6.12.1, Windows/Ubuntu. Reproduce S01.5.2 exacto y todas sus puertas históricas; verifica las 100 identidades anteriores más siete nuevas, sin skips; 217 controles históricos + controles sucesores. Integridad por diff, huellas de overlay, C01 80/372/0 → 81/373/0, historial y test superseded exacto. No equivale a aceptación manual; T04-09 reservado S01.6. Véanse TDD.txt y REGRESION_LOCAL.txt (Linux local; CI exacta pendiente al crear el commit).

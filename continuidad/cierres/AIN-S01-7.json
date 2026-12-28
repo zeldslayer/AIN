@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-7",
+  "origen": "Autorización literal del propietario; ID mensaje desconocido; 2026-12-28 Lima",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-7_RESPUESTA.md",
+    "sha256": "47d380d74f47ac98fdca1f41694c63969ace1582e08960dd7d8b68534ad613e2",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo AIN-S01.7. Ejecuta la formalización del cierre integral de AIN-S01 y prepara el PR definitivo, aplicando C01, PQA-01 y regresión integral. No integres en main ni inicies AIN-04.",
+  "resultados": [
+    {
+      "id": "AIN-S01.7",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-7_RESPUESTA.md",
+        "sha256": "47d380d74f47ac98fdca1f41694c63969ace1582e08960dd7d8b68534ad613e2",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

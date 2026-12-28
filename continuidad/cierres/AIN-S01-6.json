@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-6",
+  "origen": "Autorización puntual literal; ID mensaje desconocido; no aceptación global",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-6_RESPUESTA.md",
+    "sha256": "0dccf7f5aa5c1b02a68676701abf01ca099d45a50298c3a69bf09d5f654dbb3a",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente etapa**\n\n**AIN-S01.6 — Auditoría integral de aceptación de AIN-S01, revisión transversal de CA01–CA10 y resolución de la validación manual T04-09**",
+  "resultados": [
+    {
+      "id": "AIN-S01.6",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-6_RESPUESTA.md",
+        "sha256": "0dccf7f5aa5c1b02a68676701abf01ca099d45a50298c3a69bf09d5f654dbb3a",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}

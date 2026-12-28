@@ -1,0 +1,2 @@
+# PQA-01 V3 S01.6 (espera)
+Entrada: base R2 exacta y CI 365 controles por plataforma. Salida: sólo overlay autorizado, C01 85 lotes/385 registros/9 pendientes, hashes y matriz CA, replay histórico sin debilitar. La regresión del candidato repite identidades sin tocar producto. Los nueve pendientes son T04-09 + VM-S01.01–08 del plan; no confundir con un fallo de integridad. La prueba manual real espera al propietario. No cerrar S01.6/S01 general, no S01.7 ni AIN-04.

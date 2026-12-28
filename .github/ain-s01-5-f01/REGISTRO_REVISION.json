@@ -1,0 +1,71 @@
+{
+  "base_commit": "782dfc2e041c6441f124bbbb207dedf5fd1e81ce",
+  "cambios": {
+    ".github/ain-s01-5-f01/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Diagnóstico, alcance, población y reserva."
+    },
+    ".github/ain-s01-5-f01/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro completo de diff y revisión."
+    },
+    ".github/ain-s01-5-f01/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia local y causa reproducida."
+    },
+    ".github/ain-s01-5-f01/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Puerta sucesora con inventario exacto, autorización y C01."
+    },
+    ".github/ain-s01-5-f01/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor de huellas exactas."
+    },
+    ".github/ain-s01-5-f01/replay.py": {
+      "accion": "nuevo",
+      "justificacion": "Override Git exclusivamente en proceso hijo; preservar bytes de checkout."
+    },
+    ".github/ain-s01-5-f01/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Reejecución íntegra del perfil histórico y regresión F01 sin skips."
+    },
+    ".github/ain-s01-5-f01/test_replay.py": {
+      "accion": "nuevo",
+      "justificacion": "Test RED/GREEN con Git real y test_pending histórico."
+    },
+    ".github/workflows/ain-s01-5-f01.yml": {
+      "accion": "nuevo",
+      "justificacion": "CI sucesora aislada."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador aditivo de continuidad."
+    },
+    "continuidad/cierres/AIN-S01-5-1-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de autorización puntual literal."
+    },
+    "continuidad/fuentes/AIN-S01-5-1-F01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de autorización puntual literal."
+    },
+    "continuidad/fuentes/AIN-S01-5-1-F01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de autorización puntual literal."
+    },
+    "continuidad/planes/AIN-S01-5-1-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de autorización puntual literal."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente: suite F01 exige identidad, ejecución exacta y cero skips; fuentes ancladas independientemente; Git temporal, sin cambios históricos.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente: autorización literal fijada, C01 aditivo, producto y 93 pruebas protegidos por inventario, replay histórico completo y cuatro DP pendientes; CI final exigida.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

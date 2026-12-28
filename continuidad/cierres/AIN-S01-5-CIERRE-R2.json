@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-5-CIERRE-R2",
+  "origen": "Autorización puntual literal del propietario; ID mensaje desconocido; no ratificación de aceptación global S01",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-5-CIERRE-R2_RESPUESTA.md",
+    "sha256": "f90f5966a3db1f03aa518195c1d2374b98167cd686cb2e0d73a5046c9d531b7d",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente etapa**\n\n**AIN-S01.5-CIERRE-R2**",
+  "resultados": [
+    {
+      "id": "AIN-S01.5-CIERRE-R2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-5-CIERRE-R2_RESPUESTA.md",
+        "sha256": "f90f5966a3db1f03aa518195c1d2374b98167cd686cb2e0d73a5046c9d531b7d",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}

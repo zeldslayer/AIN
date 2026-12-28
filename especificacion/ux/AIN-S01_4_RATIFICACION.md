@@ -1,0 +1,12 @@
+# AIN-S01.4 — diseño y frontera ratificados, no implementación
+Base exacta b8d7696251154863d27dd1dbf3d14056b36e057b (PQA-01 2/2, 214 pruebas por plataforma). Fuente prospectiva: [propuesta DP](../../continuidad/fuentes/AIN-S01-4_PLAN_PROPUESTA.md). Respuesta literal [DP01–DP04](../../continuidad/fuentes/AIN-S01-4_PLAN_RESPUESTA.md), [cierre C01](../../continuidad/cierres/AIN-S01-4-PLAN.json). El [plan](AIN-S01_4_PLAN.md) se conserva histórico e íntegro; se hacen vinculantes sus cuatro decisiones con las disposiciones expresas siguientes.
+
+| ID | Decisión | Efecto |
+|---|---|---|
+| S01.4-DP01 | Sí | Selector contextual de cinco familias más neutral (no familia); sin escritura, filtro, recarga ni pérdida del borrador; contexto inicial según familia conocida; Roads sin familia conocida puede iniciar en contexto operativo Roads sin clasificación implícita; auxiliares sin familia conocida/Props/Decals neutral. |
+| S01.4-DP02 | A | Aplicabilidad desde contract_for y estado de editor separado; identidad real visible; Ground solo candidato Roads y vista Roads; W manual únicamente si candidato Roads, vista Roads y sin Ground en borrador; W derivado bloqueado; distinguir editor auxiliar no implementado y Ground existente no utilizable en contexto/candidato actual; guardar explícito siempre se dirige al candidato real, no a la vista consultada. Conservar borrador y no asignar familia. |
+| S01.4-DP03 | A | Clasificación real de solo lectura; distinguir ausencia histórica de estados explícitos; asignación inicial permanece en API Catalog con evidencia; no UI de asignación ni reclasificación. |
+| S01.4-DP04 | Sí | Frontera Qt pública y Catalog SQLite temporal real; T04-01–09 del plan, sin tests privados, mocks tautológicos ni simulación de geometría; vertical Roads/Quays, restantes después, regresión acumulativa; T04-09 manual S01.6. |
+
+## Siguiente ejecución — requiere autorización expresa
+AIN-S01.4.2: primera vertical Roads/Quays mediante TDD, T04-02 y T04-04; selector contextual, aplicabilidad y navegación no mutante. Proteger W/Ground, AS, división, revisión, payload, evidencia, campos y borrador; no persistir selección. Definir perfil de ejecución con alcance de código y tests públicos antes de editar. T04-01 completo y T04-03/05/06/07/08 quedan en S01.4.3. T04-09 es validación manual diferida S01.6. No abrir S01.5, AIN-04, integración main, PR o cierre Issue #4. S01 y S01.4 abiertos. Las ratificaciones no son aceptación funcional ni autorización de implementación.

@@ -1,0 +1,80 @@
+{
+  "base_commit": "a26598b025508234f9bd9067ccd5b67a5316a3d0",
+  "cambios": {
+    ".github/ain-s01-3/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Control y evidencia de ejecución S01.3.3"
+    },
+    ".github/ain-s01-3/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Control y evidencia de ejecución S01.3.3"
+    },
+    ".github/ain-s01-3/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Control y evidencia de ejecución S01.3.3"
+    },
+    ".github/ain-s01-3/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control y evidencia de ejecución S01.3.3"
+    },
+    ".github/ain-s01-3/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Control y evidencia de ejecución S01.3.3"
+    },
+    ".github/ain-s01-3/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Control y evidencia de ejecución S01.3.3"
+    },
+    ".github/ain-s01-3/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control y evidencia de ejecución S01.3.3"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Control y evidencia de ejecución S01.3.3"
+    },
+    ".github/workflows/ain-s01-3.yml": {
+      "accion": "nuevo",
+      "justificacion": "Control y evidencia de ejecución S01.3.3"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador aditivo"
+    },
+    "codigo/ain/domain.py": {
+      "accion": "modificado",
+      "justificacion": "Anexo de tipos públicos sin modificar bytes anteriores"
+    },
+    "codigo/tests/test_s01_variant.py": {
+      "accion": "nuevo",
+      "justificacion": "Siete pruebas del contrato y preservación"
+    },
+    "continuidad/cierres/AIN-S01-3-3.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de la autorización puntual"
+    },
+    "continuidad/fuentes/AIN-S01-3-3_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de la autorización puntual"
+    },
+    "continuidad/fuentes/AIN-S01-3-3_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de la autorización puntual"
+    },
+    "continuidad/planes/AIN-S01-3-3.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 de la autorización puntual"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente Standards: tres materiales iniciales (fixture dependiente, IDs, mutabilidad) y borde reason textual corregidos mediante negativos; 7/7 + 9/9 local confirmados; reserva T08-04 completa diferida; revisión sobre proyección, no CI.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente Spec: cardinalidad auxiliar, bypass workflow, IDs controles y fixture DP01 corregidos; fuente WF19 y DP01–03 preservada; 7/7 + 9/9 verificados; no certificación CS1 ni aceptación CA08 integral.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "S01.3.4, S01.4 y AIN-04; fusión no autorizada"
+}

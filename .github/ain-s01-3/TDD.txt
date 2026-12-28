@@ -1,0 +1,337 @@
+Proyección local de archivos exactos de GitHub, TDD incremental. RED1/2 ausencia de interfaz (no fallo incidental de dependencia); RED3/4/5/6/7 aserciones causales. GREEN suite local posterior. RED gate ausencia de función de workflow; no afirmar RED causal para todos los controles.
+--- red1.txt
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ERROR
+
+======================================================================
+ERROR: test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 9, in test_explicit_independent_descriptor
+    descriptor = d.VariantDescriptor(variant, elevation)
+                 ^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'ain.domain' has no attribute 'VariantDescriptor'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
+--- red2.txt
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ERROR
+
+======================================================================
+ERROR: test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 16, in test_road_only_declared_levels
+    self.assertEqual(d.VariantDeclarations(rev, (ground,)).descriptors, (ground,))
+                     ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'ain.domain' has no attribute 'VariantDeclarations'
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+FAILED (errors=1)
+--- red3.txt
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... 
+  test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad=None) ... FAIL
+  test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad='Ground') ... FAIL
+  test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad=Datum(state='conocido', value=0, reason='', candidate=None)) ... FAIL
+  test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad=Datum(state='conocido', value='', reason='', candidate=None)) ... FAIL
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... FAIL
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+======================================================================
+FAIL: test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 34, in test_descriptor_rejects_implicit_or_untyped_inputs
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad='Ground')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 34, in test_descriptor_rejects_implicit_or_untyped_inputs
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad=Datum(state='conocido', value=0, reason='', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 34, in test_descriptor_rejects_implicit_or_untyped_inputs
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad=Datum(state='conocido', value='', reason='', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 34, in test_descriptor_rejects_implicit_or_untyped_inputs
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 36, in test_descriptor_rejects_implicit_or_untyped_inputs
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.003s
+
+FAILED (failures=5)
+--- red4.txt
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) ... 
+  test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) (invalid=None) ... FAIL
+  test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) (invalid=[]) ... FAIL
+  test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) (invalid=('Ground',)) ... FAIL
+test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) ... FAIL
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... ok
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... FAIL
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+======================================================================
+FAIL: test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) (invalid=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 42, in test_collection_requires_explicit_revision_and_immutable_descriptors
+    with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) (invalid=[])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 42, in test_collection_requires_explicit_revision_and_immutable_descriptors
+    with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) (invalid=('Ground',))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 42, in test_collection_requires_explicit_revision_and_immutable_descriptors
+    with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 44, in test_collection_requires_explicit_revision_and_immutable_descriptors
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 54, in test_no_reclassification_or_payload_changes
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+FAILED (failures=5)
+--- red5.txt
+test_auxiliary_cannot_declare_two_distinct_known_levels (test_s01_variant.VariantContractTests.test_auxiliary_cannot_declare_two_distinct_known_levels) ... FAIL
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) ... ok
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... ok
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+======================================================================
+FAIL: test_auxiliary_cannot_declare_two_distinct_known_levels (test_s01_variant.VariantContractTests.test_auxiliary_cannot_declare_two_distinct_known_levels)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 67, in test_auxiliary_cannot_declare_two_distinct_known_levels
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+FAILED (failures=1)
+--- red6.txt
+test_auxiliary_cannot_declare_two_distinct_known_levels (test_s01_variant.VariantContractTests.test_auxiliary_cannot_declare_two_distinct_known_levels) ... ok
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) ... ok
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... 
+  test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad=Datum(state='pendiente', value=None, reason='fixture', candidate=['Ground'])) ... FAIL
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+======================================================================
+FAIL: test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad=Datum(state='pendiente', value=None, reason='fixture', candidate=['Ground']))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 34, in test_descriptor_rejects_implicit_or_untyped_inputs
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+FAILED (failures=1)
+--- red7.txt
+test_auxiliary_cannot_declare_two_distinct_known_levels (test_s01_variant.VariantContractTests.test_auxiliary_cannot_declare_two_distinct_known_levels) ... ok
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) ... ok
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... 
+  test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad=Datum(state='conocido', value='valid', reason=[], candidate=None)) ... FAIL
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+======================================================================
+FAIL: test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) (bad=Datum(state='conocido', value='valid', reason=[], candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/codigo/tests/test_s01_variant.py", line 34, in test_descriptor_rejects_implicit_or_untyped_inputs
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+FAILED (failures=1)
+--- green1.txt
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+--- green2.txt
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK
+--- green3.txt
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... ok
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+--- green4.txt
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) ... ok
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... ok
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
+--- green5.txt
+test_auxiliary_cannot_declare_two_distinct_known_levels (test_s01_variant.VariantContractTests.test_auxiliary_cannot_declare_two_distinct_known_levels) ... ok
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) ... ok
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... ok
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
+--- green6.txt
+test_auxiliary_cannot_declare_two_distinct_known_levels (test_s01_variant.VariantContractTests.test_auxiliary_cannot_declare_two_distinct_known_levels) ... ok
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) ... ok
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... ok
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
+--- green7.txt
+test_auxiliary_cannot_declare_two_distinct_known_levels (test_s01_variant.VariantContractTests.test_auxiliary_cannot_declare_two_distinct_known_levels) ... ok
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) ... ok
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... ok
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK
+--- red_gate.txt
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+test_exact_diff (test_gate.GateTests.test_exact_diff) ... ok
+test_persistence_protected (test_gate.GateTests.test_persistence_protected) ... ok
+test_population (test_gate.GateTests.test_population) ... ok
+test_pr_base_and_head (test_gate.GateTests.test_pr_base_and_head) ... ok
+test_pr_route (test_gate.GateTests.test_pr_route) ... ok
+test_push_route (test_gate.GateTests.test_push_route) ... ok
+test_unknown_or_missing_or_mode (test_gate.GateTests.test_unknown_or_missing_or_mode) ... ok
+test_workflow_hashes (test_gate.GateTests.test_workflow_hashes) ... ERROR
+
+======================================================================
+ERROR: test_workflow_hashes (test_gate.GateTests.test_workflow_hashes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0133/qa/test_gate.py", line 40, in test_workflow_hashes
+    from gate import validate_workflows
+ImportError: cannot import name 'validate_workflows' from 'gate' (/workspace/scratch/7fbffad8cc5e/s0133/qa/gate.py)
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+FAILED (errors=1)
+--- green_gate.txt
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+test_exact_diff (test_gate.GateTests.test_exact_diff) ... ok
+test_persistence_protected (test_gate.GateTests.test_persistence_protected) ... ok
+test_population (test_gate.GateTests.test_population) ... ok
+test_pr_base_and_head (test_gate.GateTests.test_pr_base_and_head) ... ok
+test_pr_route (test_gate.GateTests.test_pr_route) ... ok
+test_push_route (test_gate.GateTests.test_push_route) ... ok
+test_unknown_or_missing_or_mode (test_gate.GateTests.test_unknown_or_missing_or_mode) ... ok
+test_workflow_hashes (test_gate.GateTests.test_workflow_hashes) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK

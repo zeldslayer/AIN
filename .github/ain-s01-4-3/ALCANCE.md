@@ -1,0 +1,2 @@
+# Frontera de S01.4.3
+Base ed974b4642bc30d8f26f1ceefc6e312d17828a98; árbol 3dbf3fefef020909d6c3c429a7e4a5de5600f059. DP01 Sí, DP02 A, DP03 A, DP04 Sí. Sólo integración Flood Walls, Canals, Fences y T04-01/03/05–08 con Qt público y Catalog SQLite real. Producto: gui.py y nuevo test_s01_4_3_ui.py. No alteración de dominio, contratos, persistencia, fuentes o pruebas históricas. T04-09 manual en S01.6; no cierre S01.4, no S01.5/AIN-04, no PR ni merge.

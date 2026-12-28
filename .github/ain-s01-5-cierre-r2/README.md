@@ -1,0 +1,1 @@
+PQA-01 sucesor: entrada/salida C01, inventario exacto, perfil SHA-256, evidencia CI y matriz T05; replay F01 completo desde SHA exacto. No repetir el producto como conteo adicional; 108 producto + 243 históricos + nuevos controles documentales. Cierre condicionado a CI Ubuntu y Windows.

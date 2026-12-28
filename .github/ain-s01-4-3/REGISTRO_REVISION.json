@@ -1,0 +1,87 @@
+{
+  "base_commit": "ed974b4642bc30d8f26f1ceefc6e312d17828a98",
+  "cambios": {
+    ".github/ain-s01-4-3/ALCANCE.md": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    ".github/ain-s01-4-3/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    ".github/ain-s01-4-3/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    ".github/ain-s01-4-3/REGRESION_LOCAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    ".github/ain-s01-4-3/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    ".github/ain-s01-4-3/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    ".github/ain-s01-4-3/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    ".github/ain-s01-4-3/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    ".github/ain-s01-4-3/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    ".github/workflows/ain-s01-4-3.yml": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    "codigo/ain/gui.py": {
+      "accion": "modificado",
+      "justificacion": "Integración desde catálogo de dominio, sin duplicar reglas"
+    },
+    "codigo/tests/test_s01_4_3_ui.py": {
+      "accion": "nuevo",
+      "justificacion": "Pruebas públicas Qt/SQLite T04-01/03/05–08"
+    },
+    "continuidad/cierres/AIN-S01-4-3.json": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    "continuidad/fuentes/AIN-S01-4-3_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    "continuidad/fuentes/AIN-S01-4-3_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    "continuidad/planes/AIN-S01-4-3.json": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    },
+    "especificacion/ux/AIN-S01_4_3.md": {
+      "accion": "nuevo",
+      "justificacion": "Continuidad, trazabilidad o control sucesor exclusivo S01.4.3"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente: oráculo replicaba ternario; corregido a expectativas literales y regresión 93/93 ×3. Abreviaturas y repetición setup no bloqueantes; no refactor histórico.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente: T04-01/03/06/08 cubiertos, T04-07 acumulativo; T04-05 cobertura suficiente reforzada con estado explícito del editor. Sin defecto bloqueante ni ampliación de alcance.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

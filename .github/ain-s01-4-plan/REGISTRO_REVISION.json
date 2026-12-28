@@ -1,0 +1,77 @@
+{
+  "base_commit": "9f003800b40be2a495c2cd0a46ef0a1a12b77147",
+  "base_tree": "f5cef54054278fd8478b5e0ce1650c537ff67eb1",
+  "cambios": {
+    ".github/ain-s01-4-plan/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor y controles documentales de preparación sin cambios de producto."
+    },
+    ".github/ain-s01-4-plan/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor y controles documentales de preparación sin cambios de producto."
+    },
+    ".github/ain-s01-4-plan/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor y controles documentales de preparación sin cambios de producto."
+    },
+    ".github/ain-s01-4-plan/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor y controles documentales de preparación sin cambios de producto."
+    },
+    ".github/ain-s01-4-plan/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor y controles documentales de preparación sin cambios de producto."
+    },
+    ".github/ain-s01-4-plan/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor y controles documentales de preparación sin cambios de producto."
+    },
+    ".github/workflows/ain-s01-4-plan.yml": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor y controles documentales de preparación sin cambios de producto."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar entrada única; conservar antecedentes byte a byte."
+    },
+    "continuidad/cierres/AIN-S01-4-1.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 autorización literal o plan prospectivo de cuatro DP pendientes."
+    },
+    "continuidad/fuentes/AIN-S01-4-1_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 autorización literal o plan prospectivo de cuatro DP pendientes."
+    },
+    "continuidad/fuentes/AIN-S01-4-1_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 autorización literal o plan prospectivo de cuatro DP pendientes."
+    },
+    "continuidad/fuentes/AIN-S01-4_PLAN_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 autorización literal o plan prospectivo de cuatro DP pendientes."
+    },
+    "continuidad/planes/AIN-S01-4-1.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 autorización literal o plan prospectivo de cuatro DP pendientes."
+    },
+    "continuidad/planes/AIN-S01-4-PLAN.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 autorización literal o plan prospectivo de cuatro DP pendientes."
+    },
+    "especificacion/ux/AIN-S01_4_PLAN.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA07 CA02 CA05 y frontera/plan TDD propuestos, sin implementación."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Eje independiente standards41: huellas, literal y sufijo histórico cotejados, 120 antiguos preservados. Hallazgo test circular corregido con SHA abc independiente y comprobación alteración/omisión; RED mutación de omisión exit 1, GREEN 9/9 exit 0. Eliminada ruta PR muerta y padre único exigido. Inventario y ruta cotejados contra base remota y autorización, fixtures comprueban comportamiento.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Eje independiente spec41: D01–D03 y matriz conformes; correcciones incorporadas sobre W derivado bloqueado, estados de clasificación, AS distintos/idempotencia/historial, T04-01 completado en segunda vertical y neutral/estado editor. Relectura de cambios frente a CA07/02/05 por responsable. DP pendientes y sin código de producto.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "estado": "Candidato documental, CI salida pendiente; S01.4.2 y posteriores no autorizados."
+}

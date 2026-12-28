@@ -1,0 +1,4 @@
+# AIN-S01.3.3 — registro de autorización de ejecución
+Antecedente prospectivo: propuesta DP01–DP03 presellada en 24afe0bd89d78f8d9d3f0ff64a8f6043ad1684ec y ratificación en 622a9cc2fe680b9d3331c562433eb2dd72143946. Recomendación de continuación presentada después de CI PREP 52330479306, registrada en comentario 8155956104. El índice de la autorización puntual se formaliza retrospectivamente; no se declara presellado JSON de este lote específico.
+AIN-S01.3.3 — Implementación del contrato de dominio de variante y elevación, mediante TDD y conforme a DP01–DP03.
+Alcance: añadir tipos de dominio a domain.py sin tocar Candidate/Revision/payload existentes; nuevo test local; controles de ejecución y continuidad; ruta push/PR exclusiva; no persistencia, S01.3.4 ni posteriores, no fusión. Base PREP a26598b025508234f9bd9067ccd5b67a5316a3d0.

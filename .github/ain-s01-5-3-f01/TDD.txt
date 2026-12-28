@@ -1,0 +1,29 @@
+Reproducción local (Linux, Python 3.12, PySide6-Essentials 6.12.1).
+Desde codigo/: QT_QPA_PLATFORM=offscreen python -B -W always::ResourceWarning -m unittest discover -s tests -p test_s01_5_3_f01.py -v
+RED: mismo helper y test que GREEN salvo la línea del contexto:
+    with sqlite3.connect(path) as db:
+GREEN: contexto de cierre externo y transacción interna; cleanup de seguridad del test registrado antes de salir del contexto bajo prueba.
+
+test_fixture_commits_rolls_back_and_closes (test_s01_5_3_f01.FixtureLifecycleTests.test_fixture_commits_rolls_back_and_closes) ... FAIL
+
+======================================================================
+FAIL: test_fixture_commits_rolls_back_and_closes (test_s01_5_3_f01.FixtureLifecycleTests.test_fixture_commits_rolls_back_and_closes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153f01/codigo/tests/test_s01_5_3_f01.py", line 19, in test_fixture_commits_rolls_back_and_closes
+    with self.assertRaisesRegex(sqlite3.ProgrammingError, 'closed database'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ProgrammingError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)
+RED exit=1
+test_fixture_commits_rolls_back_and_closes (test_s01_5_3_f01.FixtureLifecycleTests.test_fixture_commits_rolls_back_and_closes) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+GREEN exit=0

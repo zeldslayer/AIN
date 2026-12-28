@@ -1,0 +1,61 @@
+{
+  "base_commit": "b8d7696251154863d27dd1dbf3d14056b36e057b",
+  "base_tree": "469e199391e440d04dc8a45574420ed80a1fe852",
+  "cambios": {
+    ".github/ain-s01-4-rat/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Perfil y controles de integridad y regresión acumulativa sin producto."
+    },
+    ".github/ain-s01-4-rat/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil y controles de integridad y regresión acumulativa sin producto."
+    },
+    ".github/ain-s01-4-rat/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil y controles de integridad y regresión acumulativa sin producto."
+    },
+    ".github/ain-s01-4-rat/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil y controles de integridad y regresión acumulativa sin producto."
+    },
+    ".github/ain-s01-4-rat/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil y controles de integridad y regresión acumulativa sin producto."
+    },
+    ".github/ain-s01-4-rat/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil y controles de integridad y regresión acumulativa sin producto."
+    },
+    ".github/workflows/ain-s01-4-rat.yml": {
+      "accion": "nuevo",
+      "justificacion": "Perfil y controles de integridad y regresión acumulativa sin producto."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Avanzar apuntador preservando todos los antecedentes."
+    },
+    "continuidad/cierres/AIN-S01-4-PLAN.json": {
+      "accion": "nuevo",
+      "justificacion": "Respuesta literal y cierre prospectivo C01 de cuatro DP; no se crea nueva autorización."
+    },
+    "continuidad/fuentes/AIN-S01-4_PLAN_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Respuesta literal y cierre prospectivo C01 de cuatro DP; no se crea nueva autorización."
+    },
+    "especificacion/ux/AIN-S01_4_RATIFICACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Disposición ratificada y siguiente frontera condicionada."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Eje independiente rat41standards: literal y cinco referencias C01, historia byte a byte, inventario 10 altas + 1 modificación, ruta exclusiva, padre y árbol exactos; 11/11 local. Prueba de disposición RED al retirar comprobación (exit 1) y GREEN 11/11 (exit 0). Duplicación deliberada de runner por perfiles históricos inmutables, allowlist cotejada independientemente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Eje independiente rat41spec: cuatro identificadores, respuesta exacta, SHA, estados, DP02 A/DP03 A, alcance y frontera conformes; precisión menor sobre W derivado bloqueado y estados de editor incorporada. No inicio de implementación.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "estado": "Ratificación documental; PQA salida CI pendiente. No autorización S01.4.2."
+}

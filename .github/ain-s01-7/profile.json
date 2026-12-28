@@ -1,0 +1,43 @@
+{
+  "base_commit": "5286ffcb448f05fe376f76c9f61674e46601158b",
+  "base_tree": "6c70b4035383fddfd41966ae77ab9cf055cb85d9",
+  "added": [
+    ".github/ain-s01-7/EVIDENCIA_ENTRADA.json",
+    ".github/ain-s01-7/PRUEBAS_LOCALES.txt",
+    ".github/ain-s01-7/REGISTRO_REVISION.json",
+    ".github/ain-s01-7/gate.py",
+    ".github/ain-s01-7/profile.json",
+    ".github/ain-s01-7/run_ci.py",
+    ".github/ain-s01-7/test_gate.py",
+    "continuidad/cierres/AIN-S01-7.json",
+    "continuidad/fuentes/AIN-S01-7_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S01-7_RESPUESTA.md",
+    "continuidad/planes/AIN-S01-7.json",
+    "especificacion/ux/AIN-S01_CIERRE.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    ".scratch/ain-vanilla-edition/revision_ux/DEPENDENCIAS.json",
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md",
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s01-7/EVIDENCIA_ENTRADA.json": "3f26a8559eabeac46b39c3559fcd8173f7affce5e9fd01a6c8cfe6efe90b4937",
+    ".github/ain-s01-7/PRUEBAS_LOCALES.txt": "a1e9178e9e6c279e0969893686043358d4577e6b9513b5feb90721e107a32e3c",
+    ".github/ain-s01-7/REGISTRO_REVISION.json": "d9e2f56a5a79e6db254305aece7891be66a90186ccc11400413c3da4c7efe3eb",
+    ".github/ain-s01-7/gate.py": "217454662a349355593288256725de018c79fb202391c6a13a3c889c2f6ff42b",
+    ".github/ain-s01-7/run_ci.py": "da45e3f8d5415c5c68dac8954ab2ed722d5feff00a1697aaa96cde7eca1b7404",
+    ".github/ain-s01-7/test_gate.py": "7700c05b7beaeeeb1a7b720af6eece780dc47f227e6ce21c9998e66cfcca5b6c",
+    ".github/workflows/ain-ci.yml": "fedfd154ff4a219cbc179620dcbceb8a29d6d7f268cbd2e7376671e326a8d87f",
+    ".scratch/ain-vanilla-edition/revision_ux/DEPENDENCIAS.json": "7f04413ce054c067dfb41ac1382cbe6c070774d9d7d9fd72d1cc379184f7e7e0",
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": "1ed9463509bf30dfec3d1cc4f15aa95aec96d85187f92918ea01b90a52382f94",
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md": "122bd6825dd664d72147e56d36044dc13f4b5d42ade827bd0df44456aa0eeeb4",
+    "INICIO_SIGUIENTE_CHAT.md": "37e8bbf14e3dd70e946bf6685e92b9c19fac6986447838ec7d42abbf4a748b46",
+    "continuidad/cierres/AIN-S01-7.json": "95b5579c7edc62fc0db8ab48c1a48c1d3f20b6d03f8cca9e877f2f67292889a3",
+    "continuidad/fuentes/AIN-S01-7_PROPUESTA.md": "217b03b6fe465edcefe4972c36552eda4c0ca4c796107622dd03bf69fd9688fb",
+    "continuidad/fuentes/AIN-S01-7_RESPUESTA.md": "47d380d74f47ac98fdca1f41694c63969ace1582e08960dd7d8b68534ad613e2",
+    "continuidad/planes/AIN-S01-7.json": "dbef290f0e27baf9b13fca781912e5aaebbe75604d111027c59054dab19d4dff",
+    "especificacion/ux/AIN-S01_CIERRE.md": "b9ed4ef5c4f41f2fffc315d3d0b1719e655f0698d494dfd39ceff42c169a29be"
+  }
+}

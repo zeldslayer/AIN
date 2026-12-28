@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-6",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Índice retrospectivo literal de la etapa autorizada; no acredita presellado",
+  "ids_esperados": [
+    "AIN-S01.6"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.6",
+      "referencia": "CA01–10, T04-09",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6_PROPUESTA.md",
+        "sha256": "0cd5f99d20ab7e9f551644f77aa21bb282b52dcca680be6a3fb18fb3bb6157c6",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S01.6"
+    }
+  ]
+}

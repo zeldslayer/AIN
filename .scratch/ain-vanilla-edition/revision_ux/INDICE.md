@@ -1,8 +1,10 @@
 # Tracker revisado — 73 registros / 64 unidades
 
-> **Estado del candidato AIN-03-CIERRE:** AIN-01/02/03 cerrados; 61 unidades no iniciadas, 9 agregadores. AA01 PASS y aceptación expresa del propietario. Pendiente PQA-01 V2 e integración autorizada. No iniciar AIN-04 ni otra unidad. Los balances anteriores son históricos de planificación; los 159 bloqueos estructurales permanecen intactos.
+> **Candidato AIN-S01.7 (estado condicionado):** 4 cerrados (AIN-01/02/03/S01), 60 no iniciados, 9 agregadores; 159 bloqueos y 5 integraciones sin cambio. CA01–CA10 aceptados con reservas delimitadas. Pendiente PQA sucesor bilateral y autorización separada de fusión. Issue #4 abierto; AIN-04 no iniciado y bloqueado por S04. Los balances anteriores son historia. [Acta](../../../especificacion/ux/AIN-S01_CIERRE.md).
 
-> **Estado vigente:** WF-UX-08 cerrado exclusivamente en planificación por WF-UX-08-CIERRE. RI-14 y RI-11/13 cerrados documentalmente; RI-06/07 con reservas históricas ratificadas; M04 preservada. SPEC-001 v1.1 definitiva para planificación. 129 obligaciones funcionales vigentes, 0 aceptaciones funcionales de esas obligaciones. 73 registros, 64 ejecutables, 9 agregadores, 159 bloqueos y 5 integraciones intactos. AIN-01/02 cerrados, AIN-03 protegido; ninguna nueva ejecución autorizada. Consultar `INICIO_SIGUIENTE_CHAT.md` (desde raíz). Los estados de fase anteriores son históricos; las obligaciones no sustituidas permanecen vigentes.
+> **Antecedente histórico del candidato AIN-03-CIERRE:** AIN-01/02/03 cerrados; 61 unidades no iniciadas, 9 agregadores. AA01 PASS y aceptación expresa del propietario. Pendiente PQA-01 V2 e integración autorizada. No iniciar AIN-04 ni otra unidad. Los balances anteriores son históricos de planificación; los 159 bloqueos estructurales permanecen intactos.
+
+> **Antecedente histórico de planificación (no operativo):** WF-UX-08 cerrado exclusivamente en planificación por WF-UX-08-CIERRE. RI-14 y RI-11/13 cerrados documentalmente; RI-06/07 con reservas históricas ratificadas; M04 preservada. SPEC-001 v1.1 definitiva para planificación. 129 obligaciones funcionales vigentes, 0 aceptaciones funcionales de esas obligaciones. 73 registros, 64 ejecutables, 9 agregadores, 159 bloqueos y 5 integraciones intactos. AIN-01/02 cerrados, AIN-03 protegido; ninguna nueva ejecución autorizada. Consultar `INICIO_SIGUIENTE_CHAT.md` (desde raíz). Los estados de fase anteriores son históricos; las obligaciones no sustituidas permanecen vigentes.
 
 > RI-14: cerrado documentalmente por RI14-CIERRE; estado operativo en `INICIO_SIGUIENTE_CHAT.md` (desde raíz). RI-11 y RI-13 cerrados; las cláusulas de estado de fase anteriores son históricas. Sin cambios de criterios funcionales ni autorización.
 
@@ -42,7 +44,7 @@ Vigencia G6 y cierre documental RI-11: consultar [propagación final](../../../e
 | [AIN-30](issues/AIN-30.md) | Diagnóstico, compatibilidad y producción manual | — | aggregate_non_executable |
 | [AIN-31](issues/AIN-31.md) | Entrega de asset, selección o colección | AIN-27, AIN-29, AIN-30C, AIN-20, AIN-22C, AIN-26C | not-started |
 | [AIN-32](issues/AIN-32.md) | Flujo completo Windows y cierre de aceptación | AIN-31, AIN-18, AIN-08D, AIN-12B, AIN-19G, AIN-S06 | not-started |
-| [AIN-S01](issues/AIN-S01.md) | Familias, AI y variantes | AIN-03 | not-started |
+| [AIN-S01](issues/AIN-S01.md) | Familias, AI y variantes | AIN-03 | closed |
 | [AIN-S02](issues/AIN-S02.md) | Diccionario nativo y flags | AIN-S01 | not-started |
 | [AIN-S03](issues/AIN-S03.md) | Edición, transacciones y Undo/Redo | AIN-03 | not-started |
 | [AIN-S04](issues/AIN-S04.md) | Diagnósticos contextualizados | AIN-S02 | not-started |

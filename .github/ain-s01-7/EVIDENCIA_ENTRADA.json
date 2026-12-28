@@ -1,0 +1,32 @@
+{
+  "commit": "5286ffcb448f05fe376f76c9f61674e46601158b",
+  "tree": "6c70b4035383fddfd41966ae77ab9cf055cb85d9",
+  "workflow_run": 52404829269,
+  "conclusion": "success",
+  "jobs": [
+    {
+      "os": "ubuntu-latest",
+      "id": 162102082092,
+      "conclusion": "success",
+      "pqa_entrada": "PASS",
+      "pqa_salida": "PASS"
+    },
+    {
+      "os": "windows-latest",
+      "id": 162102082710,
+      "conclusion": "success",
+      "pqa_entrada": "PASS",
+      "pqa_salida": "PASS"
+    }
+  ],
+  "historicos": 371,
+  "producto": 110,
+  "controles_s016": 10,
+  "c01": [
+    87,
+    387,
+    0
+  ],
+  "matriz_sha256": "8f4917344b06bf87265ac3eb33ab944e1eeee575a6897bbfa40b1a5a964c33c4",
+  "limite": "Verificado por API y registro de logs del SHA exacto; no certificación nativa nueva."
+}

@@ -1,0 +1,2 @@
+# PQA-01 sucesor S01.4-CIERRE
+Base 7997459115033d7547cbd9fdb81fd22e22292bd4; árbol 4aa7c7f6a15f1b3ce7bd033c8302fffa59de7fac. CI entrada 52349559441, ambos jobs success, 93 producto + 162 controles = 255 por OS. Cierre: 93 identidades exactas, 162 históricos + 16 sucesores = 178 controles, total 271 por OS, además de comprobaciones anidadas. C01 75/364/0 -> 76/365/0, DO115/115. Matriz T04 y extractos CI sellados; T04-09 pendiente, no aceptación manual/nativa. Cierre efectivo sólo tras CI del SHA exacto. S01 e Issue #4 abiertos; esperar autorización S01.5.

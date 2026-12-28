@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-3-PLAN",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Propuesta prospectiva CA08; auditoría y planificación autorizadas, implementación no autorizada. Base main 8384da7553d05330968fdac4b0363359edbb6fca.",
+  "ids_esperados": [
+    "S01.3-DP01",
+    "S01.3-DP02",
+    "S01.3-DP03"
+  ],
+  "decisiones": [
+    {
+      "id": "S01.3-DP01",
+      "referencia": "CA08/P135/P136/P183/WF19/D03",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-3_PLAN_PROPUESTA.md",
+        "sha256": "f6b05f45928eb2412ac28f7a4edfb8f52434e3021a518d0af670ce1bc5e25cfc",
+        "desde": 15,
+        "hasta": 15
+      },
+      "ancla": "S01.3-DP01"
+    },
+    {
+      "id": "S01.3-DP02",
+      "referencia": "CA08/WF19/DP01 de S01.2/contrato S01",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-3_PLAN_PROPUESTA.md",
+        "sha256": "f6b05f45928eb2412ac28f7a4edfb8f52434e3021a518d0af670ce1bc5e25cfc",
+        "desde": 16,
+        "hasta": 16
+      },
+      "ancla": "S01.3-DP02"
+    },
+    {
+      "id": "S01.3-DP03",
+      "referencia": "CONTROL_CALIDAD.md/CA08/CA10/F03",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-3_PLAN_PROPUESTA.md",
+        "sha256": "f6b05f45928eb2412ac28f7a4edfb8f52434e3021a518d0af670ce1bc5e25cfc",
+        "desde": 17,
+        "hasta": 17
+      },
+      "ancla": "S01.3-DP03"
+    }
+  ]
+}

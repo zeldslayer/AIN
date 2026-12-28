@@ -1,0 +1,87 @@
+{
+  "base_commit": "7997459115033d7547cbd9fdb81fd22e22292bd4",
+  "cambios": {
+    ".github/ain-s01-4-cierre/ALCANCE.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    ".github/ain-s01-4-cierre/EVIDENCIA_CI_ENTRADA.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    ".github/ain-s01-4-cierre/MATRIZ_T04.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre documental CA07/02/05 y matriz T04 con reserva"
+    },
+    ".github/ain-s01-4-cierre/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    ".github/ain-s01-4-cierre/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    ".github/ain-s01-4-cierre/REGRESION_LOCAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    ".github/ain-s01-4-cierre/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    ".github/ain-s01-4-cierre/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    ".github/ain-s01-4-cierre/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    ".github/ain-s01-4-cierre/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    ".github/ain-s01-4-cierre/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    ".github/workflows/ain-s01-4-cierre.yml": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador de continuidad aditivo; historia íntegra"
+    },
+    "continuidad/cierres/AIN-S01-4-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    "continuidad/fuentes/AIN-S01-4-CIERRE_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    "continuidad/fuentes/AIN-S01-4-CIERRE_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    "continuidad/planes/AIN-S01-4-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia/registro literal o control sucesor exclusivo S01.4-CIERRE"
+    },
+    "especificacion/ux/AIN-S01_4_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Cierre documental CA07/02/05 y matriz T04 con reserva"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente y repetición: dos hallazgos materiales (matriz/criterio falso y CI ajeno terminado en ok); 3 RED reales, anclaje canónico independiente matriz y extractos, 16/16 GREEN; repetición independiente PASS. Duplicación versionada no bloqueante.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente CA02/05/07, DP01–DP04, ocho casos automatizados y reserva S01.6. Precisada condición FAIL si no alcanza 1100×650 efectivos, aun sin recorte a 711. Revisión repetida PASS. S01.5/S01.6/AIN-04/fusión no iniciados.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

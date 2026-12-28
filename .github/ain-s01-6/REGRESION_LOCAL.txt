@@ -1,0 +1,19 @@
+Regresión local de espejo parcial: 42/43 blobs ain/tests iguales al remoto; sólo LICENSE.txt ausente, fuente TTF intacta. Primera invocación desde raíz falló por import; segunda desde codigo: 108 tests PASS.
+
+----------------------------------------------------------------------
+Ran 108 tests in 2.442s
+
+OK
+Lanzador: primer probe detectó sombra de width() por DatumEditor; corregido a size().width(). Segundo probe Linux offscreen: client=[1100,711], mínimo=[464,711], Noto Sans, no aceptación Windows.
+Gate local:
+test_failed_platform (test_gate.GateTests.test_failed_platform) ... ok
+test_false_manual_pass (test_gate.GateTests.test_false_manual_pass) ... ok
+test_missing_ca (test_gate.GateTests.test_missing_ca) ... ok
+test_missing_test (test_gate.GateTests.test_missing_test) ... ok
+test_protected_product (test_gate.GateTests.test_protected_product) ... ok
+test_real_matrix_and_evidence (test_gate.GateTests.test_real_matrix_and_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

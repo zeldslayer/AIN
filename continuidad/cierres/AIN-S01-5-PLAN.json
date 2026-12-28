@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-5-PLAN",
+  "origen": "Respuesta literal propietario, 2026-12-28 Lima; ID mensaje desconocido. Ratificación explícita de diseño y frontera TDD; no ejecución de producto.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-5_PLAN_RESPUESTA.md",
+    "sha256": "a5eb98f1db3f2a5c6478e759feaa34700aa50f4799d313d0519f4e8ac9094a40",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ratifico S01.5-DP01 Sí, DP02 A, DP03 A y DP04 Sí. Materializa las cuatro decisiones aprobadas, aplica C01, PQA-01 y regresión integral. No inicies S01.5.2 ni AIN-04 ni integres en main.",
+  "resultados": [
+    {
+      "id": "S01.5-DP01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-5_PLAN_RESPUESTA.md",
+        "sha256": "a5eb98f1db3f2a5c6478e759feaa34700aa50f4799d313d0519f4e8ac9094a40",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01.5-DP02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-5_PLAN_RESPUESTA.md",
+        "sha256": "a5eb98f1db3f2a5c6478e759feaa34700aa50f4799d313d0519f4e8ac9094a40",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01.5-DP03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-5_PLAN_RESPUESTA.md",
+        "sha256": "a5eb98f1db3f2a5c6478e759feaa34700aa50f4799d313d0519f4e8ac9094a40",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01.5-DP04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-5_PLAN_RESPUESTA.md",
+        "sha256": "a5eb98f1db3f2a5c6478e759feaa34700aa50f4799d313d0519f4e8ac9094a40",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

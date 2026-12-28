@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-4-1",
+  "origen": "Respuesta literal propietario, 2026-12-28 Lima; ID mensaje desconocido",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-4-1_RESPUESTA.md",
+    "sha256": "fbfc744737e3eb457a0036eb8fbce06976202fb3fe19a310096eb3de429bf74f",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente ejecución**\n\n**AIN-S01.4.1 — Auditoría de requisitos y planificación de la UI mínima de catálogo, selección y aplicabilidad de familias, conforme a CA07, CA02 y CA05, con definición de la frontera pública TDD.**",
+  "resultados": [
+    {
+      "id": "AIN-S01.4.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-4-1_RESPUESTA.md",
+        "sha256": "fbfc744737e3eb457a0036eb8fbce06976202fb3fe19a310096eb3de429bf74f",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}

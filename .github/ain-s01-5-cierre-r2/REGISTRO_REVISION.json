@@ -1,0 +1,90 @@
+{
+  "base_commit": "9d8cfd4d3a9a53130ab62dd1061dd1289df45013",
+  "base_tree": "0663629300174c88342253301ac7aefb3bcb988f",
+  "cambios": {
+    ".github/ain-s01-5-cierre-r2/ALCANCE.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    ".github/ain-s01-5-cierre-r2/EVIDENCIA_CI_ENTRADA.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    ".github/ain-s01-5-cierre-r2/MATRIZ_T05.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    ".github/ain-s01-5-cierre-r2/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    ".github/ain-s01-5-cierre-r2/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    ".github/ain-s01-5-cierre-r2/REGRESION_LOCAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    ".github/ain-s01-5-cierre-r2/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    ".github/ain-s01-5-cierre-r2/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    ".github/ain-s01-5-cierre-r2/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    ".github/ain-s01-5-cierre-r2/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    ".github/workflows/ain-s01-5-cierre-r2.yml": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador actual, historia íntegra"
+    },
+    "continuidad/cierres/AIN-S01-5-CIERRE-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    "continuidad/fuentes/AIN-S01-5-CIERRE-R2_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    "continuidad/fuentes/AIN-S01-5-CIERRE-R2_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    "continuidad/planes/AIN-S01-5-CIERRE-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    },
+    "especificacion/ux/AIN-S01_5_CIERRE_R2.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría, trazabilidad, control o evidencia documental R2 autorizada"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente: inventario exacto y replay F01, protección de código/historia; hallazgo de huellas de propuesta/plan resuelto. Prueba negativa JSON válido y propuesta alterada: RED dos subfallos sin huellas; GREEN 14/14. Lectura Git blobs portable. Sin hallazgos materiales abiertos. CI integral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente del PLAN/RATIFICACION, código, pruebas y jobs; autoridad primaria CA06/CA09 cotejada remotamente por SHA exacto. Referencias sintéticas sembradas en SQLite real; variantes no persistidas por inspección + prueba de declaración, sin aserción de relectura posterior. Diez casos, cinco servicios y reserva T04-09 intactos. Cierre documental condicionado a CI.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "excepciones": [
+    "C01 índice retrospectivo de autorización puntual y propuesta literal, no acredita presellado JSON.",
+    "Evidencia CI contiene extractos cotejados (no logs completos), enlazados al run exacto.",
+    "Duplicación deliberada de pequeños helpers runner histórico para no modificar perfil sellado.",
+    "C01/PQA integral requiere repositorio completo en CI."
+  ]
+}

@@ -1,0 +1,12 @@
+Hecho: job Windows 161926889214: test_pending (test_gate.GateTests.test_pending) ERROR, test_gate.py:76, gate.py:78, ValueError: preguntas o plan prospectivo alterados; Ran 13 tests, FAILED (errors=1). Entrada PQA PASS.
+Repro Linux Git real sobre blobs exactos de los archivos usados por la prueba histórica:
+git -c core.autocrlf=true worktree add --detach <crlf> HEAD
+python -B -m unittest discover -s .github/ain-s01-5-plan -p test_gate.py
+13 ejecutadas, 1 ERROR idéntico. LF 13/13 PASS.
+Hipótesis contrastadas: checkout CRLF (predice error y recuperación LF); blobs alterados (predice huellas blob distintas, descartada); autoridad JSON alterada (predice diferencia no limitada a EOL, descartada).
+DP_PLAN blob/LF SHA256 85b746d2b409ac2ada6c616995dc401347bca5f7059e9847f99c1d7e99b2eae8; CRLF 08a9d6a664a55849be8660b64f12337ae8f4c5ddefbf5242abf8e267dcf82c7f.
+DP_SOURCE blob/LF SHA256 8b6bce21f7d19ca5e0b2830feaf6af7e0b0d189d13e8605f5e7196f8c3b3ff75; CRLF 124c9259c582106cc983cdd5e38528465b1ed1919947ca4045b045cf0179dc9e. Ambos CRLF == blob.replace(LF,CRLF).
+Frontera ya acordada: suite PQA CLI histórica, prueba real test_pending; no se crea frontera de producto.
+RED: python -B -m unittest -v test_replay (sin override), 1 FAIL; subprocess test_pending reproduce ValueError idéntico.
+GREEN: misma prueba con core.autocrlf=false por entorno de Git, 1/1 PASS, igualdad bytes de los cinco blobs y configuración local true preservada. Worktree eliminado. Repro completo 13/13 PASS con checkout LF.
+Regresión histórica y C01 integral: ejecutar CI sucesora exacta Windows y Ubuntu; no afirmar PASS remoto antes del resultado.

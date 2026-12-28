@@ -777,8 +777,8 @@
       "p101": [],
       "refs": "P54–56 P67 P136 P183",
       "parent": "SPEC-001",
-      "status": "not-started",
-      "authorization": "not-authorized"
+      "status": "closed",
+      "authorization": "owner-accepted-AIN-S01.7-no-new-execution"
     },
     {
       "id": "AIN-S02",

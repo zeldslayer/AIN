@@ -1,0 +1,2 @@
+# Frontera S01.4-CIERRE
+Base 7997459115033d7547cbd9fdb81fd22e22292bd4; árbol 4aa7c7f6a15f1b3ce7bd033c8302fffa59de7fac. Auditoría CA07/02/05 y 9 casos: 8 automatizados, 1 reservado manual S01.6. Sin producto, pruebas producto, SPEC previo, grafo, tickets, fuentes previas o gates anteriores modificados. Nueva matriz, evidencia CI, controles y C01; sólo apuntador aditivo. Sin S01.5, S01.6, AIN-04, PR ni fusión.

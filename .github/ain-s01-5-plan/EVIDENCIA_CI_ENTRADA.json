@@ -1,0 +1,79 @@
+{
+  "base_commit": "faca3c637247439d1016910973b94c13003e91cf",
+  "run_id": 52351625717,
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 161920475161,
+      "os": "ubuntu-latest",
+      "conclusion": "success",
+      "marcadores": {
+        "PASS: C01 — 75 lotes, 364 registros, 0 pendientes; DO 115/115": "2026-12-28T17:51:19.6401699Z PASS: C01 — 75 lotes, 364 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "PASS: C01 — 76 lotes, 365 registros, 0 pendientes; DO 115/115": "2026-12-28T17:52:33.4404312Z PASS: C01 — 76 lotes, 365 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "PASS: PQA S01.4-CIERRE entrada": "2026-12-28T17:51:19.6544780Z PASS: PQA S01.4-CIERRE entrada; cierre documental, producto e históricos protegidos",
+        "PASS: PQA S01.4-CIERRE salida": "2026-12-28T17:52:33.4526157Z PASS: PQA S01.4-CIERRE salida; cierre documental, producto e históricos protegidos",
+        "PASS: 93 identidades de producto históricas intactas": "2026-12-28T17:52:25.2682935Z PASS: 93 identidades de producto históricas intactas",
+        "Ran 93 tests": "2026-12-28T17:52:28.5677697Z Ran 93 tests in 3.088s",
+        "Ran 16 tests": "2026-12-28T17:52:32.1488147Z Ran 16 tests in 0.003s",
+        "PASS: secuencia CI S01.4-CIERRE integral": "2026-12-28T17:52:36.5103322Z PASS: secuencia CI S01.4-CIERRE integral"
+      },
+      "conteos": [
+        8,
+        10,
+        7,
+        7,
+        7,
+        7,
+        7,
+        9,
+        93,
+        13,
+        9,
+        9,
+        12,
+        15,
+        9,
+        11,
+        11,
+        11,
+        16
+      ]
+    },
+    {
+      "id": 161920474631,
+      "os": "windows-latest",
+      "conclusion": "success",
+      "marcadores": {
+        "PASS: C01 — 75 lotes, 364 registros, 0 pendientes; DO 115/115": "2026-12-28T17:51:17.0242809Z PASS: C01 — 75 lotes, 364 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "PASS: C01 — 76 lotes, 365 registros, 0 pendientes; DO 115/115": "2026-12-28T17:53:54.2671692Z PASS: C01 — 76 lotes, 365 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "PASS: PQA S01.4-CIERRE entrada": "2026-12-28T17:51:17.3164238Z PASS: PQA S01.4-CIERRE entrada; cierre documental, producto e históricos protegidos",
+        "PASS: PQA S01.4-CIERRE salida": "2026-12-28T17:53:55.2540543Z PASS: PQA S01.4-CIERRE salida; cierre documental, producto e históricos protegidos",
+        "PASS: 93 identidades de producto históricas intactas": "2026-12-28T17:53:38.8666667Z PASS: 93 identidades de producto históricas intactas",
+        "Ran 93 tests": "2026-12-28T17:53:45.7178694Z Ran 93 tests in 6.636s",
+        "Ran 16 tests": "2026-12-28T17:53:52.1272051Z Ran 16 tests in 0.004s",
+        "PASS: secuencia CI S01.4-CIERRE integral": "2026-12-28T17:53:56.8062098Z PASS: secuencia CI S01.4-CIERRE integral"
+      },
+      "conteos": [
+        8,
+        10,
+        7,
+        7,
+        7,
+        7,
+        7,
+        9,
+        93,
+        13,
+        9,
+        9,
+        12,
+        15,
+        9,
+        11,
+        11,
+        11,
+        16
+      ]
+    }
+  ]
+}

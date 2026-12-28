@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-6-F01",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Índice retrospectivo de autorización; no acredita presellado",
+  "ids_esperados": [
+    "AIN-S01.6-F01"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.6-F01",
+      "referencia": "F01.1–F01.7",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-F01_PROPUESTA.md",
+        "sha256": "8ca22ac3b428ebcb37e1907886296bf46cb978b6933b40f01c35c0b2e0778cf7",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S01.6-F01"
+    }
+  ]
+}

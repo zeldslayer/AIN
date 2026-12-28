@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-5-2",
+  "origen": "Autorización literal propietario 2026-12-28 Lima; ID mensaje desconocido",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-5-2_RESPUESTA.md",
+    "sha256": "53872a43c964a6e6e7097b1245e1f9599c1f860c57401752adb161826e8f98c0",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente etapa**\n\n**AIN-S01.5.2 — Implementación mediante TDD de la primera vertical de integración de servicios comunes SC01 y SC02, aplicada a las familias Roads y Quays.**",
+  "resultados": [
+    {
+      "id": "AIN-S01.5.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-5-2_RESPUESTA.md",
+        "sha256": "53872a43c964a6e6e7097b1245e1f9599c1f860c57401752adb161826e8f98c0",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}

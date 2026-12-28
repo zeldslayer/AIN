@@ -1,0 +1,1 @@
+Apruebo AIN-S01.5.1-F01. Ejecuta el diagnóstico y corrección de PQA-01 en Windows mediante Diagnosing Bugs, TDD, Code Review, regresión integral y C01. Preserva las 93 pruebas. No integres en main ni inicies S01.5.2 o AIN-04.

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-5-2",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Índice retrospectivo de autorización puntual; secuencia y frontera prospectivas ya ratificadas",
+  "ids_esperados": [
+    "AIN-S01.5.2"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.5.2",
+      "referencia": "CA06/CA09 / S01.5-DP01–DP04 / T05-01/02/04 según alcance",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-5-2_PROPUESTA.md",
+        "sha256": "6df9afe2cbb43245ea2f2f3cf1fff3c1177e5255766d9cf6dbeab64b356fd60b",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "AIN-S01.5.2"
+    }
+  ]
+}

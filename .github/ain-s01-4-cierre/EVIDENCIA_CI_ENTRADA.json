@@ -1,0 +1,151 @@
+{
+  "base_commit": "7997459115033d7547cbd9fdb81fd22e22292bd4",
+  "run_id": 52349559441,
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 161913400744,
+      "os": "ubuntu-latest",
+      "conclusion": "success",
+      "pruebas": {
+        "test_all_five_contracts_and_four_divisions": {
+          "inicio": "2026-12-28T17:40:43.7137258Z test_all_five_contracts_and_four_divisions (test_s01_4_3_ui.FamilyIntegrationTests.test_all_five_contracts_and_four_divisions)",
+          "resultado": "2026-12-28T17:40:43.7229087Z ok"
+        },
+        "test_road_to_quay_contract_and_editor_availability": {
+          "inicio": "2026-12-28T17:40:43.9647426Z test_road_to_quay_contract_and_editor_availability (test_s01_4_ui.FamilyContextTests.test_road_to_quay_contract_and_editor_availability)",
+          "resultado": "2026-12-28T17:40:43.9768504Z ok"
+        },
+        "test_auxiliary_rules_and_neutral": {
+          "inicio": "2026-12-28T17:40:43.7234039Z test_auxiliary_rules_and_neutral (test_s01_4_3_ui.FamilyIntegrationTests.test_auxiliary_rules_and_neutral)",
+          "resultado": "2026-12-28T17:40:43.7314600Z ok"
+        },
+        "test_road_navigation_preserves_asset_revision_and_draft": {
+          "inicio": "2026-12-28T17:40:43.9177733Z test_road_navigation_preserves_asset_revision_and_draft (test_s01_4_ui.FamilyContextTests.test_road_navigation_preserves_asset_revision_and_draft)",
+          "resultado": "2026-12-28T17:40:43.9646466Z ok"
+        },
+        "test_nonroad_candidates_cannot_use_road_editor": {
+          "inicio": "2026-12-28T17:40:43.8063781Z test_nonroad_candidates_cannot_use_road_editor (test_s01_4_3_ui.FamilyIntegrationTests.test_nonroad_candidates_cannot_use_road_editor)",
+          "resultado": "2026-12-28T17:40:43.8368148Z ok"
+        },
+        "test_distinct_assets_explicit_confirmation_and_history": {
+          "inicio": "2026-12-28T17:40:43.7320664Z test_distinct_assets_explicit_confirmation_and_history (test_s01_4_3_ui.FamilyIntegrationTests.test_distinct_assets_explicit_confirmation_and_history)",
+          "resultado": "2026-12-28T17:40:43.7792780Z ok"
+        },
+        "test_road_ground_draft_through_all_contracts": {
+          "inicio": "2026-12-28T17:40:43.8372650Z test_road_ground_draft_through_all_contracts (test_s01_4_3_ui.FamilyIntegrationTests.test_road_ground_draft_through_all_contracts)",
+          "resultado": "2026-12-28T17:40:43.9176767Z ok"
+        },
+        "test_new_open_and_explicit_division_context": {
+          "inicio": "2026-12-28T17:40:43.7799878Z test_new_open_and_explicit_division_context (test_s01_4_3_ui.FamilyIntegrationTests.test_new_open_and_explicit_division_context)",
+          "resultado": "2026-12-28T17:40:43.8062877Z ok"
+        },
+        "test_ground_numeric_draft_confirm_reopen": {
+          "inicio": "2026-12-28T17:40:41.3206777Z test_ground_numeric_draft_confirm_reopen (test_gui.GuiTests.test_ground_numeric_draft_confirm_reopen) ... This plugin does not support propagateSizeHints()",
+          "resultado": "2026-12-28T17:40:41.3367270Z ok"
+        }
+      },
+      "marcadores": {
+        "PASS: C01 — 74 lotes, 363 registros, 0 pendientes; DO 115/115": "2026-12-28T17:39:31.9494423Z PASS: C01 — 74 lotes, 363 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "PASS: C01 — 75 lotes, 364 registros, 0 pendientes; DO 115/115": "2026-12-28T17:40:48.6835254Z PASS: C01 — 75 lotes, 364 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "PASS: PQA S01.4.3 entrada": "2026-12-28T17:39:31.9741936Z PASS: PQA S01.4.3 entrada; alcance producto exacto e históricos protegidos",
+        "PASS: PQA S01.4.3 salida": "2026-12-28T17:40:48.7079272Z PASS: PQA S01.4.3 salida; alcance producto exacto e históricos protegidos",
+        "PASS: 87 identidades de producto históricas + 6 pruebas": "2026-12-28T17:40:40.8218848Z PASS: 87 identidades de producto históricas + 6 pruebas T04-01/03/05–08",
+        "Ran 93 tests": "2026-12-28T17:40:44.0691408Z Ran 93 tests in 3.031s",
+        "PASS: secuencia CI S01.4.3 integral": "2026-12-28T17:40:51.4828226Z PASS: secuencia CI S01.4.3 integral"
+      },
+      "conteos": [
+        8,
+        10,
+        7,
+        7,
+        7,
+        7,
+        7,
+        9,
+        93,
+        13,
+        9,
+        9,
+        12,
+        15,
+        9,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "id": 161913400383,
+      "os": "windows-latest",
+      "conclusion": "success",
+      "pruebas": {
+        "test_all_five_contracts_and_four_divisions": {
+          "inicio": "2026-12-28T17:43:16.7641692Z test_all_five_contracts_and_four_divisions (test_s01_4_3_ui.FamilyIntegrationTests.test_all_five_contracts_and_four_divisions)",
+          "resultado": "2026-12-28T17:43:16.7960620Z T04-01: five family contracts, separate from four catalog divisions. ... ok"
+        },
+        "test_road_to_quay_contract_and_editor_availability": {
+          "inicio": "2026-12-28T17:43:17.7457653Z test_road_to_quay_contract_and_editor_availability (test_s01_4_ui.FamilyContextTests.test_road_to_quay_contract_and_editor_availability)",
+          "resultado": "2026-12-28T17:43:17.7748186Z T04-02: the context selector presents contractual applicability, not geometry. ... ok"
+        },
+        "test_auxiliary_rules_and_neutral": {
+          "inicio": "2026-12-28T17:43:16.7969304Z test_auxiliary_rules_and_neutral (test_s01_4_3_ui.FamilyIntegrationTests.test_auxiliary_rules_and_neutral)",
+          "resultado": "2026-12-28T17:43:16.8237844Z T04-03: literal dimensional semantics, no invented values. ... ok"
+        },
+        "test_road_navigation_preserves_asset_revision_and_draft": {
+          "inicio": "2026-12-28T17:43:17.6294973Z test_road_navigation_preserves_asset_revision_and_draft (test_s01_4_ui.FamilyContextTests.test_road_navigation_preserves_asset_revision_and_draft)",
+          "resultado": "2026-12-28T17:43:17.7455460Z T04-04: consult Quays and return, then deliberately confirm the real Road. ... ok"
+        },
+        "test_nonroad_candidates_cannot_use_road_editor": {
+          "inicio": "2026-12-28T17:43:17.3041225Z test_nonroad_candidates_cannot_use_road_editor (test_s01_4_3_ui.FamilyIntegrationTests.test_nonroad_candidates_cannot_use_road_editor)",
+          "resultado": "2026-12-28T17:43:17.4664504Z T04-05: consulting any contract does not grant road editing to non-Roads. ... ok"
+        },
+        "test_distinct_assets_explicit_confirmation_and_history": {
+          "inicio": "2026-12-28T17:43:16.8246085Z test_distinct_assets_explicit_confirmation_and_history (test_s01_4_3_ui.FamilyIntegrationTests.test_distinct_assets_explicit_confirmation_and_history)",
+          "resultado": "2026-12-28T17:43:17.1452967Z T04-06: real API, distinct identities, historical classification and no-op confirm. ... ok"
+        },
+        "test_road_ground_draft_through_all_contracts": {
+          "inicio": "2026-12-28T17:43:17.4673713Z test_road_ground_draft_through_all_contracts (test_s01_4_3_ui.FamilyIntegrationTests.test_road_ground_draft_through_all_contracts)",
+          "resultado": "2026-12-28T17:43:17.6293234Z T04-07: create, edit, apply, reopen, consult auxiliaries, explicitly confirm. ... ok"
+        },
+        "test_new_open_and_explicit_division_context": {
+          "inicio": "2026-12-28T17:43:17.1463214Z test_new_open_and_explicit_division_context (test_s01_4_3_ui.FamilyIntegrationTests.test_new_open_and_explicit_division_context)",
+          "resultado": "2026-12-28T17:43:17.3031208Z T04-08: initial context is derived from actual identity only when appropriate. ... ok"
+        },
+        "test_ground_numeric_draft_confirm_reopen": {
+          "inicio": "2026-12-28T17:43:11.1318502Z test_ground_numeric_draft_confirm_reopen (test_gui.GuiTests.test_ground_numeric_draft_confirm_reopen) ... ok",
+          "resultado": "2026-12-28T17:43:11.1318502Z test_ground_numeric_draft_confirm_reopen (test_gui.GuiTests.test_ground_numeric_draft_confirm_reopen) ... ok"
+        }
+      },
+      "marcadores": {
+        "PASS: C01 — 74 lotes, 363 registros, 0 pendientes; DO 115/115": "2026-12-28T17:39:30.8390035Z PASS: C01 — 74 lotes, 363 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "PASS: C01 — 75 lotes, 364 registros, 0 pendientes; DO 115/115": "2026-12-28T17:43:32.0429264Z PASS: C01 — 75 lotes, 364 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "PASS: PQA S01.4.3 entrada": "2026-12-28T17:39:31.2628236Z PASS: PQA S01.4.3 entrada; alcance producto exacto e históricos protegidos",
+        "PASS: PQA S01.4.3 salida": "2026-12-28T17:43:32.9269633Z PASS: PQA S01.4.3 salida; alcance producto exacto e históricos protegidos",
+        "PASS: 87 identidades de producto históricas + 6 pruebas": "2026-12-28T17:43:09.6792186Z PASS: 87 identidades de producto históricas + 6 pruebas T04-01/03/05–08",
+        "Ran 93 tests": "2026-12-28T17:43:18.7532244Z Ran 93 tests in 8.766s",
+        "PASS: secuencia CI S01.4.3 integral": "2026-12-28T17:43:35.5626946Z PASS: secuencia CI S01.4.3 integral"
+      },
+      "conteos": [
+        8,
+        10,
+        7,
+        7,
+        7,
+        7,
+        7,
+        9,
+        93,
+        13,
+        9,
+        9,
+        12,
+        15,
+        9,
+        11,
+        11,
+        11
+      ]
+    }
+  ]
+}

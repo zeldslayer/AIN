@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-4-PLAN",
+  "origen": "Respuesta literal del propietario, 2026-12-28 Lima; ID mensaje desconocido. DP01 Sí, DP02 A, DP03 A y DP04 Sí. Ratificación de diseño y frontera TDD, no ejecución de producto.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-4_PLAN_RESPUESTA.md",
+    "sha256": "3a60503979acfc35e88a229987305503a6463dcaabbda074f5f9689b0aa475c8",
+    "desde": 1,
+    "hasta": 4
+  },
+  "texto_respuesta": "**S01.4-DP01**  Si\n**S01.4-DP02**  A\n**S01.4-DP03 A**\n**S01.4-DP04 Si**",
+  "resultados": [
+    {
+      "id": "S01.4-DP01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-4_PLAN_RESPUESTA.md",
+        "sha256": "3a60503979acfc35e88a229987305503a6463dcaabbda074f5f9689b0aa475c8",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01.4-DP02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-4_PLAN_RESPUESTA.md",
+        "sha256": "3a60503979acfc35e88a229987305503a6463dcaabbda074f5f9689b0aa475c8",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "S01.4-DP03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-4_PLAN_RESPUESTA.md",
+        "sha256": "3a60503979acfc35e88a229987305503a6463dcaabbda074f5f9689b0aa475c8",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "S01.4-DP04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-4_PLAN_RESPUESTA.md",
+        "sha256": "3a60503979acfc35e88a229987305503a6463dcaabbda074f5f9689b0aa475c8",
+        "desde": 4,
+        "hasta": 4
+      }
+    }
+  ]
+}

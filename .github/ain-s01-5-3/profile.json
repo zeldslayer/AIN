@@ -1,0 +1,48 @@
+{
+  "version": "AIN-S01-GIT-V3-S01.5.3",
+  "base_commit": "26fe01e9f5243cb23bdfda88b0557136720a48b6",
+  "main_commit": "8384da7553d05330968fdac4b0363359edbb6fca",
+  "adiciones": [
+    ".github/ain-s01-5-3/ALCANCE.md",
+    ".github/ain-s01-5-3/README.md",
+    ".github/ain-s01-5-3/REGISTRO_REVISION.json",
+    ".github/ain-s01-5-3/REGRESION_LOCAL.txt",
+    ".github/ain-s01-5-3/TDD.txt",
+    ".github/ain-s01-5-3/gate.py",
+    ".github/ain-s01-5-3/profile.json",
+    ".github/ain-s01-5-3/run_ci.py",
+    ".github/ain-s01-5-3/test_gate.py",
+    ".github/workflows/ain-s01-5-3.yml",
+    "codigo/tests/test_s01_5_3.py",
+    "continuidad/cierres/AIN-S01-5-3.json",
+    "continuidad/fuentes/AIN-S01-5-3_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S01-5-3_RESPUESTA.md",
+    "continuidad/planes/AIN-S01-5-3.json",
+    "especificacion/ux/AIN-S01_5_3.md"
+  ],
+  "modificaciones": [
+    "INICIO_SIGUIENTE_CHAT.md",
+    "codigo/ain/common_query.py",
+    "codigo/tests/test_s01_5_2.py"
+  ],
+  "sha256_overlay": {
+    ".github/ain-s01-5-3/ALCANCE.md": "61b78737ca1bfc9dbbdb0dfb9a72c716cee75005add93442286f6382f7993191",
+    ".github/ain-s01-5-3/README.md": "23a6a4ddcebf275f49c9cc47a2197561d52ff37ff281feecd0f3e45a22bb6488",
+    ".github/ain-s01-5-3/REGISTRO_REVISION.json": "c0a597f9a42f6ff39f1eaea96bad5eb31804ce7742307ad2206a2494c141d276",
+    ".github/ain-s01-5-3/REGRESION_LOCAL.txt": "96ede8df8883af51265f17d068c009519f7ae94682281dd0fe4e96a830dec9dc",
+    ".github/ain-s01-5-3/TDD.txt": "f3409f0b60ab99d70d304495c93dcb1d1d8cc79a3abf2cc4565cd56b4373a488",
+    ".github/ain-s01-5-3/gate.py": "811133754346950fd232d13680f076da12a641a9ab578160f28276fa0601b645",
+    ".github/ain-s01-5-3/run_ci.py": "60c5fcda4bdfc1d72c6755d297915c204c31603d2bef711020bf710c06697975",
+    ".github/ain-s01-5-3/test_gate.py": "46afa66bc9af959e012bbfb33cdfa80ceb456c13fcd591f2bf000952d130d61d",
+    ".github/workflows/ain-s01-5-3.yml": "fae75cd1c067380c854df0a66e787c407c19994807be8ffce35cb30174eba91f",
+    "INICIO_SIGUIENTE_CHAT.md": "d6f9d8628bf7012fe3205275e13b30604e18c223799d4a377c47a5e804275d8c",
+    "codigo/ain/common_query.py": "682a84df52ae5a48b030ce623d8a5901c180fa75e2392ab0ce313f66f94c5283",
+    "codigo/tests/test_s01_5_2.py": "6ffdc7be67e453aea72d9e351a9fe83591e73f9caf4fb4b7a800252e38d967d1",
+    "codigo/tests/test_s01_5_3.py": "d66d4a6187f1cf6ed840717f4a317fc73440a149ad38dff75c5f05e03fe38c52",
+    "continuidad/cierres/AIN-S01-5-3.json": "ac62429ab226589ad669ed639efa64582e35e4edfa0786a78a727cf68384b93b",
+    "continuidad/fuentes/AIN-S01-5-3_PROPUESTA.md": "18969769a797f3036036910ff78967cb0c0181c512d4986497979981affa054a",
+    "continuidad/fuentes/AIN-S01-5-3_RESPUESTA.md": "c9779385b8f6a774cacb40b7b6f088808d5a180fe35b2b2197e3608cdb3c99d7",
+    "continuidad/planes/AIN-S01-5-3.json": "8f1762b4c37e66d133df3c0d6d7c5f37d90359d07dfbe7a5a0932c1a8b44a4f7",
+    "especificacion/ux/AIN-S01_5_3.md": "45d2e422a348ada6e23ca225c15e31ec92a4c899565f4f3159a5070dc02dfcc0"
+  }
+}

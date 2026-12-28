@@ -1,0 +1,104 @@
+Controles documentales sucesores: RED sobre gate anterior (rechaza inventario/C01 nuevo; no existe función de auditoría); GREEN con cambio mínimo de perfil. Los tests de producto se preservan sin modificaciones.
+=== RED ===
+test_approved_workflow_bytes (test_gate.GateTests.test_approved_workflow_bytes) ... ERROR
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+test_evidence_missing_job_or_test_or_marker_rejected (test_gate.GateTests.test_evidence_missing_job_or_test_or_marker_rejected) ... ERROR
+test_exact_diff (test_gate.GateTests.test_exact_diff) ... ERROR
+test_matrix_and_evidence_valid (test_gate.GateTests.test_matrix_and_evidence_valid) ... ERROR
+test_matrix_missing_or_wrong_case_rejected (test_gate.GateTests.test_matrix_missing_or_wrong_case_rejected) ... ERROR
+test_persistence_protected (test_gate.GateTests.test_persistence_protected) ... ok
+test_population (test_gate.GateTests.test_population) ... ERROR
+test_pr_base_and_head (test_gate.GateTests.test_pr_base_and_head) ... ok
+test_pr_route (test_gate.GateTests.test_pr_route) ... ok
+test_previous_profile_and_product_tests_protected (test_gate.GateTests.test_previous_profile_and_product_tests_protected) ... ok
+test_product_domain_protected (test_gate.GateTests.test_product_domain_protected) ... ok
+test_push_route (test_gate.GateTests.test_push_route) ... ok
+test_unknown_or_missing_or_mode (test_gate.GateTests.test_unknown_or_missing_or_mode) ... ok
+test_workflow_hashes (test_gate.GateTests.test_workflow_hashes) ... ok
+
+======================================================================
+ERROR: test_approved_workflow_bytes (test_gate.GateTests.test_approved_workflow_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/test_gate.py", line 74, in test_approved_workflow_bytes
+    validate_workflows(blob('.github/workflows/ain-ci.yml'),
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/gate.py", line 56, in validate_workflows
+    require(hashlib.sha256(pr_workflow).hexdigest() ==
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/gate.py", line 26, in require
+    raise ValueError(message)
+ValueError: enrutamiento aprobado alterado
+
+======================================================================
+ERROR: test_evidence_missing_job_or_test_or_marker_rejected (test_gate.GateTests.test_evidence_missing_job_or_test_or_marker_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/test_gate.py", line 110, in test_evidence_missing_job_or_test_or_marker_rejected
+    from gate import validate_audit
+ImportError: cannot import name 'validate_audit' from 'gate' (/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/gate.py). Did you mean: 'validate_diff'?
+
+======================================================================
+ERROR: test_exact_diff (test_gate.GateTests.test_exact_diff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/test_gate.py", line 22, in test_exact_diff
+    validate_diff(self.base,self.current)
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/gate.py", line 29, in validate_diff
+    require(set(candidate)==set(base)|ADDED, 'inventario no exacto')
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/gate.py", line 26, in require
+    raise ValueError(message)
+ValueError: inventario no exacto
+
+======================================================================
+ERROR: test_matrix_and_evidence_valid (test_gate.GateTests.test_matrix_and_evidence_valid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/test_gate.py", line 85, in test_matrix_and_evidence_valid
+    from gate import validate_audit
+ImportError: cannot import name 'validate_audit' from 'gate' (/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/gate.py). Did you mean: 'validate_diff'?
+
+======================================================================
+ERROR: test_matrix_missing_or_wrong_case_rejected (test_gate.GateTests.test_matrix_missing_or_wrong_case_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/test_gate.py", line 94, in test_matrix_missing_or_wrong_case_rejected
+    from gate import validate_audit
+ImportError: cannot import name 'validate_audit' from 'gate' (/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/gate.py). Did you mean: 'validate_diff'?
+
+======================================================================
+ERROR: test_population (test_gate.GateTests.test_population)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/test_gate.py", line 47, in test_population
+    validate_population('PASS: C01 — 71 lotes, 357 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)','salida')
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/gate.py", line 64, in validate_population
+    require('PASS: C01 — '+expected+'; DO 115/115 (85 explícitos, 30 contextuales)' in s.splitlines(), 'población C01 incorrecta')
+  File "/workspace/scratch/7fbffad8cc5e/s013c/overlay/.github/ain-s01-3-cierre/gate.py", line 26, in require
+    raise ValueError(message)
+ValueError: población C01 incorrecta
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.005s
+
+FAILED (errors=6)
+
+=== GREEN ===
+test_approved_workflow_bytes (test_gate.GateTests.test_approved_workflow_bytes) ... ok
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+test_evidence_missing_job_or_test_or_marker_rejected (test_gate.GateTests.test_evidence_missing_job_or_test_or_marker_rejected) ... ok
+test_exact_diff (test_gate.GateTests.test_exact_diff) ... ok
+test_matrix_and_evidence_valid (test_gate.GateTests.test_matrix_and_evidence_valid) ... ok
+test_matrix_missing_or_wrong_case_rejected (test_gate.GateTests.test_matrix_missing_or_wrong_case_rejected) ... ok
+test_persistence_protected (test_gate.GateTests.test_persistence_protected) ... ok
+test_population (test_gate.GateTests.test_population) ... ok
+test_pr_base_and_head (test_gate.GateTests.test_pr_base_and_head) ... ok
+test_pr_route (test_gate.GateTests.test_pr_route) ... ok
+test_previous_profile_and_product_tests_protected (test_gate.GateTests.test_previous_profile_and_product_tests_protected) ... ok
+test_product_domain_protected (test_gate.GateTests.test_product_domain_protected) ... ok
+test_push_route (test_gate.GateTests.test_push_route) ... ok
+test_unknown_or_missing_or_mode (test_gate.GateTests.test_unknown_or_missing_or_mode) ... ok
+test_workflow_hashes (test_gate.GateTests.test_workflow_hashes) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.005s
+
+OK

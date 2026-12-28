@@ -1,0 +1,12 @@
+Extracto histórico (no log íntegro); fuente GitHub Actions del candidato original, no resultado F01.
+
+Fuente: [log Windows](https://github.com/zeldslayer/AIN/actions/runs/52373160266/job/161994331417). Extracto señal (sin ruta absoluta):
+```
+test_five_assets_historical_queries_preserve_real_publication_references ... ERROR
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: ...synthetic.sqlite3
+Ran 107 tests in 10.298s
+FAILED (errors=1)
+```
+La prueba `codigo/tests/test_s01_5_3.py` (blob ebdf1a851d8174fbe86f5f472164faddddfa7551) abre `with sqlite3.connect(self.path) as db:` al sembrar referencias de publicación. El contexto de Connection confirma/revierte, no cierra. Catalog usa su propio __exit__ que cierra la conexión. Hipótesis principal: conexión de siembra abierta; alternativas (bloqueo ajeno o Catalog no cerrado) no confirmadas; el probe aísla la primera causa. La señal Windows exacta es la del runner, no se reproduce WinError 32 en Linux. Probe temporal Linux: después de salir de context manager transaccional, `db.execute('SELECT 1')` funciona (RED, conexión abierta). Usando closing más contexto transaccional anidado, ejecutar SQL tras salir levanta ProgrammingError "Cannot operate on a closed database." (GREEN del probe, no de la prueba corregida); las filas confirmadas son [(1,), (2,)]. Suite focalizada original Linux siete pruebas PASS, sin modificar archivos de producto o pruebas. No se ha ejecutado corrección Windows.
+
+Fuente: https://github.com/zeldslayer/AIN/actions/runs/52373160266/job/161994331417

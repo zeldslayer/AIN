@@ -1,0 +1,68 @@
+{
+  "base_commit": "8384da7553d05330968fdac4b0363359edbb6fca",
+  "cambios": {
+    ".github/ain-s01-3-plan/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Controles, pruebas, perfil o registro de la preparación PQA autorizada"
+    },
+    ".github/ain-s01-3-plan/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Controles, pruebas, perfil o registro de la preparación PQA autorizada"
+    },
+    ".github/ain-s01-3-plan/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Controles, pruebas, perfil o registro de la preparación PQA autorizada"
+    },
+    ".github/ain-s01-3-plan/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Controles, pruebas, perfil o registro de la preparación PQA autorizada"
+    },
+    ".github/ain-s01-3-plan/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Controles, pruebas, perfil o registro de la preparación PQA autorizada"
+    },
+    ".github/ain-s01-3-plan/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Controles, pruebas, perfil o registro de la preparación PQA autorizada"
+    },
+    ".github/ain-s01-3-plan/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Controles, pruebas, perfil o registro de la preparación PQA autorizada"
+    },
+    ".github/workflows/ain-s01-3-plan.yml": {
+      "accion": "nuevo",
+      "justificacion": "Controles, pruebas, perfil o registro de la preparación PQA autorizada"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente aditivo, preserva antecedente literal"
+    },
+    "continuidad/cierres/AIN-S01-3-PLAN.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia prospectiva y ratificación C01"
+    },
+    "continuidad/fuentes/AIN-S01-3_PLAN_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia prospectiva y ratificación C01"
+    },
+    "continuidad/fuentes/AIN-S01-3_PLAN_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia prospectiva y ratificación C01"
+    },
+    "continuidad/planes/AIN-S01-3-PLAN.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia prospectiva y ratificación C01"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión local del diff proyectado: base fija, inventario y modos exactos, hash del overlay, ruta push restringida, runner histórico fijado, 9 pruebas del control PASS. No acredita CI ni revisión independiente adicional.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "DP01/DP02-A/DP03 incorporados literalmente; implementación, DDL, UI, producto, tests históricos y fusión fuera de alcance. Gate preparatorio estricto; ejecución funcional/PR separados.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "Implementación CA08, S01.4 y AIN-04"
+}

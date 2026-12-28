@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-5-3",
+  "origen": "Autorización literal propietario 2026-12-28 Lima; ID mensaje desconocido",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-5-3_RESPUESTA.md",
+    "sha256": "c9779385b8f6a774cacb40b7b6f088808d5a180fe35b2b2197e3608cdb3c99d7",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa\nAIN-S01.5.3 — Implementación mediante TDD de SC03, SC04 y SC05, extensión de la consulta común a las cinco familias e integración de los criterios T05 restantes, conforme a CA06 y CA09.",
+  "resultados": [
+    {
+      "id": "AIN-S01.5.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-5-3_RESPUESTA.md",
+        "sha256": "c9779385b8f6a774cacb40b7b6f088808d5a180fe35b2b2197e3608cdb3c99d7",
+        "desde": 2,
+        "hasta": 2
+      }
+    }
+  ]
+}

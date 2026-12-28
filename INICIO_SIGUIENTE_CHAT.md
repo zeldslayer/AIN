@@ -1,3 +1,103 @@
+# AIN-S01.7 — candidato definitivo, 2026-12-28 Lima
+
+Leer [acta](especificacion/ux/AIN-S01_CIERRE.md), [matriz S01.6](.github/ain-s01-6-cierre/MATRIZ_ACEPTACION.json) y [perfil sucesor](.github/ain-s01-7/profile.json). R3 5286ffcb448f05fe376f76c9f61674e46601158b CI 52404829269 bilateral PASS. S01.7 autorizado; C01 esperado 88 lotes/388 registros/0 pendientes. Estado cerrado en árbol candidato condicionado a PQA sucesor Windows/Ubuntu sobre SHA exacto y fusión expresamente autorizada; main e Issue #4 intactos hasta entonces. No iniciar AIN-04 ni dependientes.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.6-CIERRE-R3 — candidato documental (2026-12-28 Lima)
+Leer [acta](especificacion/ux/AIN-S01_6_CIERRE.md) y [matriz](.github/ain-s01-6-cierre/MATRIZ_ACEPTACION.json). Base F01 c6493ae2bf84e78bca260106033a60d1ba7d0b2b; verificar PQA sucesor Windows/Ubuntu del SHA exacto antes de declarar S01.6 cerrado. R2 corrigió longitud de ruta Windows; R3 corrige lectura de fixture Git tras run 52403547455; CA01–10 suficientes, 8 PASS y 1 NO_OBSERVABLE_UI, RD01–04 aceptadas. C01 esperado 87/387/0. S01 e Issue #4 abiertos; esperar aprobación puntual S01.7; no integrar main, no iniciar S01.7 ni AIN-04.
+ 
+## Antecedentes preservados (no operativos)
+ 
+# Continuidad S01.6-F01
+Candidato: rama ain-s01/s01-6-f01; T04-09 y ocho VM pendientes. Ver .github/ain-s01-6-f01/INFORME.md y VALIDACION_WINDOWS.md. No fusionar ni iniciar S01.7 o AIN-04.
+
+# AIN-S01.6 — checkpoint de espera, auditoría transversal
+CI R2 365/365 en Ubuntu y Windows; leer especificacion/ux/AIN-S01_6_AUDITORIA.md y .github/ain-s01-6/VALIDACION_WINDOWS.md. Verificar CI sucesora; T04-09 y VM candidatas pendientes Windows real. Recibir evidencia antes de avanzar; si FAIL, formular correctivo. S01.6 y S01 abiertos, Issue #4 abierto, PR #7 borrador, no S01.7 ni AIN-04 ni fusión.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.5-CIERRE-R2 — candidato documental
+Base 9d8cfd4d3a9a53130ab62dd1061dd1289df45013. F01 CI PASS ambas plataformas. Leer especificacion/ux/AIN-S01_5_CIERRE_R2.md; comprobar CI sucesora exacta antes de habilitar cierre. T04-09 manual reservado S01.6, F03 no bloqueante. S01 abierto; no S01.6/AIN-04/PR/fusión/cierre Issue #4.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.5.3-F01 — candidato corrección fixture (2026-12-28 Lima)
+Base 8169033308d5aa56aa3d0b147d24e730bb29915e. Leer especificacion/ux/AIN-S01_5_3_F01.md. 108 producto; exigir CI Ubuntu/Windows exacta antes de S01.5-CIERRE. T04-09 manual reservado S01.6. PR #7 borrador, Issue #4 abierto. No S01.6/AIN-04 ni main.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.5.3 — candidato SC03–SC05 (2026-12-28 Lima)
+Base 26fe01e9f5243cb23bdfda88b0557136720a48b6. Leer especificacion/ux/AIN-S01_5_3.md; validar PQA-01 sobre SHA exacto Ubuntu/Windows; 107 producto. Esperar autorización puntual S01.5-CIERRE. T04-09 manual reservado S01.6; Issue #4 abierto, PR #7 borrador; no S01.6/AIN-04/PR/fusión.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.5.2 — candidato primera vertical SC01/SC02 (2026-12-28 Lima)
+Base RAT 4dc233090c612610c85b25125af9e1b1749bc316. Consultar especificacion/ux/AIN-S01_5_2.md; siete pruebas nuevas, 100 producto. Verificar CI exacta Ubuntu/Windows del perfil sucesor y esperar autorización puntual del propietario antes de S01.5.3. SC03–05 y tres familias pendientes; T04-09 manual S01.6. S01/Issue #4 abiertos, PR #7 borrador sin cambios; no S01.5.3/S01.6/AIN-04/PR/fusión.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.5.1-RAT — ratificación documental (2026-12-28 Lima)
+Base d949011a5565d0e43003c0d18667862f00971711. DP01 Sí, DP02 A, DP03 A, DP04 Sí; leer especificacion/ux/AIN-S01_5_RATIFICACION.md y continuidad/cierres/AIN-S01-5-PLAN.json. Verificar PQA-01 del SHA exacto. Esperar autorización puntual S01.5.2; T04-09 reservado S01.6, S01 e Issue #4 abiertos, PR #7 borrador. No S01.5.2, AIN-04, PR ni fusión.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.5.1-F01 — candidato de corrección CI (2026-12-28 Lima)
+Base 782dfc2e041c6441f124bbbb207dedf5fd1e81ce. Leer .github/ain-s01-5-f01/README.md y TDD.txt. CI exacta Windows y Ubuntu requerida; mantener cuatro DP pendientes y T04-09 manual S01.6. No S01.5.2/AIN-04/PR/fusión. S01 e Issue #4 abiertos.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.5.1 — auditoría y planificación en espera de DP (2026-12-28 Lima)
+Base faca3c637247439d1016910973b94c13003e91cf. Leer especificacion/ux/AIN-S01_5_PLAN.md y continuidad/planes/AIN-S01-5-PLAN.json. Verificar PQA-01 del SHA exacto. Cuatro DP pendientes; no implementación hasta ratificación y autorización puntual posterior. S01.4 cerrado con reserva T04-09 manual S01.6; S01 e Issue #4 abiertos, PR #7 borrador. Sin S01.6/AIN-04/PR/fusión.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.4-CIERRE — cierre documental con reserva (2026-12-28 Lima)
+Base 7997459115033d7547cbd9fdb81fd22e22292bd4. Verificar PQA-01 del SHA candidato antes de considerar cierre efectivo. Leer especificacion/ux/AIN-S01_4_CIERRE.md y .github/ain-s01-4-cierre/MATRIZ_T04.json. T04-01–08 PASS; T04-09 pendiente manual S01.6, señal Linux offscreen 1100×711 frente a 1100×650. S01 y Issue #4 abiertos, PR #7 borrador. Esperar autorización expresa para S01.5; no S01.6, AIN-04, PR nuevo ni fusión.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.4.3 — integración de las cinco familias (2026-12-28 Lima)
+Base ed974b4642bc30d8f26f1ceefc6e312d17828a98. Autorización puntual T04-01/03/05–08; leer especificacion/ux/AIN-S01_4_3.md. Verificar PQA-01 del SHA exacto; no declarar cierre de S01.4 ni iniciar S01.5, AIN-04 o fusionar. T04-09 manual permanece S01.6. Issue #4 abierto, PR #7 borrador.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.4.2 — primera vertical de UI candidata (2026-12-28 Lima)
+Base ratificada 4be2bd2f4b814fd7c3acacb3de65009fca65161c. Autorización puntual T04-02 y T04-04; consultar especificacion/ux/AIN-S01_4_2.md. PQA sucesor sobre SHA exacto; no iniciar S01.4.3, S01.5, AIN-04 ni fusión. S01 y S01.4 abiertos; Issue #4 abierto, PR #7 borrador.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.4 — ratificación documental DP01–DP04 (2026-12-28 Lima)
+Base b8d7696251154863d27dd1dbf3d14056b36e057b. DP01 Sí, DP02 A, DP03 A, DP04 Sí. Leer especificacion/ux/AIN-S01_4_RATIFICACION.md y continuidad/cierres/AIN-S01-4-PLAN.json. Verificar PQA-01 del checkpoint exacto. Esperar autorización expresa S01.4.2; no implementación, S01.5, AIN-04, fusión ni cierre Issue #4. PR #7 permanece borrador.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.4.1 — planificación documental y espera DP (2026-12-28 Lima)
+Base S01.3-CIERRE 9f003800b40be2a495c2cd0a46ef0a1a12b77147. Consultar especificacion/ux/AIN-S01_4_PLAN.md y continuidad/planes/AIN-S01-4-PLAN.json. Verificar PQA-01 del candidato; 4 DP pendientes no equivalen a aprobación. S01.4.2, S01.5, AIN-04, fusión no autorizados. Issue #4 abierto, PR #7 borrador preservado.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.3-CIERRE — candidato documental (2026-12-28 Lima)
+Base 9a907c7a67a1e7bb587181007f77e47262c2c18c; CA08 7/7 casos conciliados dentro de DP01–DP03 (DP02 A). S01.3 cierre documental condicionado a PQA-01/CI del candidato; consultar [informe](especificacion/ux/AIN-S01_3_CIERRE.md) y [.github/ain-s01-3-cierre/README.md](.github/ain-s01-3-cierre/README.md). S01 continúa abierto, PR #7 borrador, Issue #4 abierto; no S01.4 ni AIN-04, no fusión. No nueva implementación.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.3.4 — candidato de ejecución (2026-12-28 Lima)
+Base 2fcbe3377d4ce1056f944a812d49ef2dedd14e3b; S01.3.3 CI 4/4 PASS. Autorización puntual de dominio T08-04/05 en continuidad/cierres/AIN-S01-3-4.json. Validación de estados independientes y declaración N/S/W por revisión y contexto/regla sin persistencia ni inferencias. Consultar .github/ain-s01-3-4/README.md; esperar PQA-01 CI exacta. Issue #4 abierto, PR #7 borrador, main intacto; S01.4 y AIN-04 no iniciados. No fusión ni nueva fase sin autorización.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.3.3 — candidato de ejecución (2026-12-28 Lima)
+Autorización puntual de dominio CA08, DP01–DP03, base PREP a26598b025508234f9bd9067ccd5b67a5316a3d0, main 8384da7553d05330968fdac4b0363359edbb6fca. VariantDescriptor y VariantDeclarations, siete pruebas nuevas, sin modificación de payload/Catalog/SQLite, estados completos y N/S/W quedan en S01.3.4. Esperar CI push/PR exacta, no fusión ni nueva fase. Issue #4 abierto; consultar .github/ain-s01-3/README.md.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.3 — preparación PQA ratificada (2026-12-28 Lima)
+
+DP01 Sí, DP02 A, DP03 Sí. Base main 8384da7553d05330968fdac4b0363359edbb6fca. Contrato de dominio primero, sin persistencia ni código de producto autorizado. Rama documental ain-s01/s01-3-plan; verificar CI de preparación y pedir autorización separada para implementar CA08. S01.4 y AIN-04 no iniciados; no integrar main. Ver .github/ain-s01-3-plan/README.md y continuidad/cierres/AIN-S01-3-PLAN.json. El gate PREP permite únicamente el overlay documental/infra de esta rama; el perfil de ejecución funcional requiere autorización con inventario exacto y ruta push/PR aparte.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.2-F03 — candidato CI (2026-12-28)
 
 Base F02 a2166fc2989cbf53523bdfec9d8bdb7afd09f5a0. Corrección de enrutamiento PR; CI exacta push y pull_request obligatoria, aceptación separada. 71 pruebas y SQLite 2 intactos; no S01.3, AIN-04 ni fusión. Ver .github/ain-s01-2-f03/README.md y TDD.txt.

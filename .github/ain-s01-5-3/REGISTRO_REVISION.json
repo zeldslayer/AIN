@@ -1,0 +1,103 @@
+{
+  "base_commit": "26fe01e9f5243cb23bdfda88b0557136720a48b6",
+  "base_tree": "61e4bbb380c7668ab46bb8f7933c7b19b6ed0797",
+  "cambios": {
+    ".github/ain-s01-5-3/ALCANCE.md": {
+      "accion": "nuevo",
+      "justificacion": "Control sucesor, registro o evidencia S01.5.3"
+    },
+    ".github/ain-s01-5-3/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Control sucesor, registro o evidencia S01.5.3"
+    },
+    ".github/ain-s01-5-3/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Control sucesor, registro o evidencia S01.5.3"
+    },
+    ".github/ain-s01-5-3/REGRESION_LOCAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Control sucesor, registro o evidencia S01.5.3"
+    },
+    ".github/ain-s01-5-3/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Control sucesor, registro o evidencia S01.5.3"
+    },
+    ".github/ain-s01-5-3/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control sucesor, registro o evidencia S01.5.3"
+    },
+    ".github/ain-s01-5-3/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Control sucesor, registro o evidencia S01.5.3"
+    },
+    ".github/ain-s01-5-3/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Control sucesor, registro o evidencia S01.5.3"
+    },
+    ".github/ain-s01-5-3/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control sucesor, registro o evidencia S01.5.3"
+    },
+    ".github/workflows/ain-s01-5-3.yml": {
+      "accion": "nuevo",
+      "justificacion": "Control sucesor, registro o evidencia S01.5.3"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar apuntador con historia íntegra"
+    },
+    "codigo/ain/common_query.py": {
+      "accion": "modificado",
+      "justificacion": "SC03–SC05 y cinco familias conforme DP"
+    },
+    "codigo/tests/test_s01_5_2.py": {
+      "accion": "modificado",
+      "justificacion": "Supersesión exacta temporal de tres contextos ahora permitidos; replay histórico intacto"
+    },
+    "codigo/tests/test_s01_5_3.py": {
+      "accion": "nuevo",
+      "justificacion": "Siete pruebas públicas, T05 casos restantes y preservación"
+    },
+    "continuidad/cierres/AIN-S01-5-3.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice y autorización puntual C01, ratificación literal y alcance previo"
+    },
+    "continuidad/fuentes/AIN-S01-5-3_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Índice y autorización puntual C01, ratificación literal y alcance previo"
+    },
+    "continuidad/fuentes/AIN-S01-5-3_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Índice y autorización puntual C01, ratificación literal y alcance previo"
+    },
+    "continuidad/planes/AIN-S01-5-3.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice y autorización puntual C01, ratificación literal y alcance previo"
+    },
+    "especificacion/ux/AIN-S01_5_3.md": {
+      "accion": "nuevo",
+      "justificacion": "Matriz T05 y contrato público implementado"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente f7c2f15, revalidación e0a94c4: H01 oráculo literal y H02 docstring resueltos; H03 espacio original de stdout preservado como reserva no bloqueante. 107/107 local y 13/13 controles sucesor local.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente f7c2f15, revalidación e0a94c4: T05-06, T05-07 y T05-09 ampliados con estados AI, familia no acreditada y destinos exactos; no expansión funcional.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "T04-09 Windows manual S01.6",
+    "F03 histórica no bloqueante",
+    "CI exacta pendiente al sellar; no aceptación global",
+    "H03 espacio original en stdout TDD"
+  ],
+  "fase_no_iniciada": [
+    "S01.5-CIERRE",
+    "S01.6",
+    "AIN-04"
+  ]
+}

@@ -1,0 +1,1 @@
+PySide6-Essentials 6.12.1, QT_QPA_PLATFORM=offscreen. Tres ejecuciones completas unittest: 93/93 PASS cada una, sin skips. T04-01/03/05–08: 6/6 PASS. CI Windows/Ubuntu exacta requerida para salida acumulativa. Advertencias offscreen no equivalen a fallo; validación manual T04-09 reservada.

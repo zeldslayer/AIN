@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-5-3-F01",
+  "origen": "Autorización literal propietario 2026-12-28 Lima; ID mensaje desconocido",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-5-3-F01_RESPUESTA.md",
+    "sha256": "57ac463765eb34705ce5e2333dc6a198e678ab5ab8f8dd298a3beecebc381dde",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo AIN-S01.5.3-F01, F01.1–F01.7. Ejecuta mediante Diagnosing Bugs, TDD, Code Review, C01, PQA-01 y regresión integral. Preserva las 107 pruebas y el código funcional. No integres en main ni inicies S01.6 o AIN-04.",
+  "resultados": [
+    {
+      "id": "AIN-S01.5.3-F01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-5-3-F01_RESPUESTA.md",
+        "sha256": "57ac463765eb34705ce5e2333dc6a198e678ab5ab8f8dd298a3beecebc381dde",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

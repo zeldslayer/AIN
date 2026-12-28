@@ -1,0 +1,114 @@
+{
+  "base_commit": "4dc233090c612610c85b25125af9e1b1749bc316",
+  "cambios": {
+    ".github/ain-s01-5-2/ALCANCE.md": {
+      "accion": "nuevo",
+      "justificacion": "Frontera ratificada y límites de la vertical."
+    },
+    ".github/ain-s01-5-2/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Perfil de ejecución y población acumulativa."
+    },
+    ".github/ain-s01-5-2/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de los dos ejes, incidencias y disposición."
+    },
+    ".github/ain-s01-5-2/REGRESION_LOCAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Resultado efectivo de 100 pruebas Linux local."
+    },
+    ".github/ain-s01-5-2/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Seis ciclos producto, dos verificaciones adicionales y corrección CRLF; señales reales."
+    },
+    ".github/ain-s01-5-2/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Validación de inventario, base, autorización, C01, perfil y revisión."
+    },
+    ".github/ain-s01-5-2/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y huellas exactas de overlay autorizado."
+    },
+    ".github/ain-s01-5-2/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay RAT íntegro, identidades y conteos exactos sin omisiones, salida."
+    },
+    ".github/ain-s01-5-2/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Doce pruebas positivas/negativas del perfil sucesor; fixtures de blobs Git."
+    },
+    ".github/workflows/ain-s01-5-2.yml": {
+      "accion": "nuevo",
+      "justificacion": "CI push aislada Ubuntu/Windows sin fusión."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador aditivo con historia íntegra, espera CI y aprobación puntual."
+    },
+    "codigo/ain/common_query.py": {
+      "accion": "nuevo",
+      "justificacion": "Única interfaz pública de consulta SC01/SC02, sin modificar código existente."
+    },
+    "codigo/tests/test_s01_5_2.py": {
+      "accion": "nuevo",
+      "justificacion": "Siete pruebas públicas sobre SQLite temporal real y oráculos literales."
+    },
+    "continuidad/cierres/AIN-S01-5-2.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan/cierre del único ID de autorización puntual, referencia literal y hash."
+    },
+    "continuidad/fuentes/AIN-S01-5-2_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo de propuesta puntual ya contenida en plan sellado RAT."
+    },
+    "continuidad/fuentes/AIN-S01-5-2_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Respuesta literal del propietario."
+    },
+    "continuidad/planes/AIN-S01-5-2.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan/cierre del único ID de autorización puntual, referencia literal y hash."
+    },
+    "especificacion/ux/AIN-S01_5_2.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato ejecutado, matriz de cobertura parcial y reservas."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente en dos pasadas: CRLF identificado, reproducido y corregido con fixture por blob HEAD (TDD.txt); 12/12 gate, 7/7 producto por revisor, 100/100 suite local. Sin defectos materiales abiertos; CI exacta pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente reiterada: SC01/02 Roads/Quays sin persistir, revisión explícita, Ground contextual; OverflowError corregido mediante rojo/verde; límites T05/CA06/09 y reservas explícitos. S01.5.3 requiere autorización puntual.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "incidentes": [
+    {
+      "id": "S01.5.2-H01",
+      "sintoma": "Fixture C01 en checkout CRLF falla hash RAT",
+      "causa": "Lectura de bytes del worktree en lugar de blobs Git",
+      "autoridad": "PQA-01 §2/§5, F01",
+      "prueba_roja": "TDD.txt REVISIÓN CI",
+      "correccion": "git show HEAD:path; sin cambiar oráculos",
+      "resultado_verde": "test_authorization CRLF PASS, 12/12 gate local",
+      "riesgo_residual": "CI Windows exacta pendiente"
+    },
+    {
+      "id": "S01.5.2-H02",
+      "sintoma": "Selección fuera de INTEGER SQLite lanza OverflowError no documentado",
+      "causa": "Binding de entero fuera de rango en Catalog.get",
+      "autoridad": "DP02 A, interfaz rechazo explícito",
+      "prueba_roja": "TDD.txt REVISIÓN SPEC",
+      "correccion": "Traducir OverflowError a ValueError en interfaz nueva sin cambiar Catalog",
+      "resultado_verde": "7/7, 100/100 regresión local",
+      "riesgo_residual": "CI exacta pendiente"
+    }
+  ],
+  "reservas": [
+    "T05-01/05/08/10 parciales; publication_references comparadas vacías, caso no vacío pendiente S01.5.3.",
+    "C01 autorización puntual indexada retrospectivamente a partir de secuencia prospectiva ratificada, no presellado de mensaje literal.",
+    "T04-09 manual S01.6 y F03 preservadas; no aceptación funcional global."
+  ]
+}
