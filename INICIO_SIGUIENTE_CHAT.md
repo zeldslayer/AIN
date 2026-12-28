@@ -1,3 +1,9 @@
+# Estado documental candidato — AIN-S01 / v1.103.4
+
+AIN-03 cerrado en main (merge PR #3). D01–D03 y S01-CA01–10 ratificados; AIN-S01 no iniciado ni autorizado para implementación. Consultar [contrato y plan](especificacion/ux/AIN-S01_CONTRATO_PLAN.md), [Issue #4](https://github.com/zeldslayer/AIN/issues/4), [PQA-01 Git V3 documental](.github/ain-s01/README.md). Este overlay no cambia versión, grafo, código ni pruebas de producto. Validar la rama y esperar aprobación expresa antes de integrar o iniciar ejecución. AIN-04 no iniciado; F03 preservada.
+
+## Antecedentes preservados (no operativos en este candidato)
+
 # Estado operativo — AIN-03-CIERRE / v1.103.4 (candidato Git)
 
 En esta revisión de cierre, AA01 PASS y AIN-03 aceptado expresamente por el propietario. Cierre documental candidato, pendiente de PQA-01 V2 y fusión expresamente autorizada. En main sigue vigente el estado anterior hasta integrar el PR. AIN-01/02/03 cerrados en el candidato; 61 unidades no iniciadas, 9 agregadores. F03 reserva técnica no bloqueante. AIN-04 y cualquier nueva unidad no autorizados.

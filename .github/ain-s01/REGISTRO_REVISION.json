@@ -1,0 +1,69 @@
+{
+  "base_commit": "4b14d4bc2229e8568bd3cdb4ca4641c985d33415",
+  "base_tree": "e82cc0a06282a688fdc149a124d3c08b62a0c15f",
+  "cambios": {
+    ".github/ain-s01/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Comandos y límites del perfil."
+    },
+    ".github/ain-s01/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Revisión de estándares y especificación."
+    },
+    ".github/ain-s01/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Puerta sucesora de planificación, protegida por inventario exacto."
+    },
+    ".github/ain-s01/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Base, diff y huellas exactas excluyendo autorreferencia."
+    },
+    ".github/ain-s01/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Seis regresiones adicionales de integridad documental."
+    },
+    ".github/workflows/ain-s01-documental.yml": {
+      "accion": "nuevo",
+      "justificacion": "CI limitada a rama documental; no altera CI V2."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntar ratificación y plan sin cambiar estado/autorización."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Nuevo apuntador documental; historia previa íntegra."
+    },
+    "continuidad/cierres/AIN-S01-RATIFICACION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro literal de ratificación C01; añadir sin modificar registros anteriores."
+    },
+    "continuidad/fuentes/AIN-S01-RATIFICACION_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro literal de ratificación C01; añadir sin modificar registros anteriores."
+    },
+    "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro literal de ratificación C01; añadir sin modificar registros anteriores."
+    },
+    "continuidad/planes/AIN-S01-RATIFICACION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro literal de ratificación C01; añadir sin modificar registros anteriores."
+    },
+    "especificacion/ux/AIN-S01_CONTRATO_PLAN.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato local, secuencia y fronteras candidatas; sin implementación."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Cotejo estático de 13 rutas, 13 anclajes C01, enlaces, población y límites. Seis controles locales de inventario ejecutados. Sin afirmar CI ejecutada.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Correspondencia literal D01 Sí, D02 A, D03 Sí y CA01–10. Plan y perfil documental no autorizan ejecución; grafo y producto fuera de diff. AIN-04 no iniciado.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "AIN-S01 implementación y AIN-04"
+}

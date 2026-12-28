@@ -84,3 +84,7 @@ Las condiciones se aplican solo al criterio/Scope del propietario ya existente; 
 
 - **Capacidad sin ID S01 — AIN-S01; R9 P, Parcial.** P54–56/P136: conservar cuatro divisiones y cinco editores, contratos familia/AI antes de geometría auxiliar; mantener AI y shader independientes. Comprobar que seleccionar otra familia no reutiliza sus cálculos ni modifica recursos ajenos. **Estado:** Residuo documental dispuesto como obligación vigente, sin certificación funcional. Obligación original vigente; caso no autónomo. [Disposición y evidencia](../../../../especificacion/ux/RI11_S1_5_DISPOSICION_CONSOLIDADA.md#capacidad-sin-id-s01).
 
+
+## Ratificación del contrato S01 (2026-12-28)
+
+D01 Sí, D02 A, D03 Sí y S01-CA01–10 aprobados en el [Issue #4](https://github.com/zeldslayer/AIN/issues/4). Véase [contrato y plan](../../../../especificacion/ux/AIN-S01_CONTRATO_PLAN.md). Criterios locales del Scope, sin IDs US/AT nuevos. Estado y autorización permanecen not-started / not-authorized; no iniciar código sin aprobación expresa posterior.
