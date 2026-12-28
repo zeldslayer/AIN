@@ -20,7 +20,7 @@
     },
     ".github/ain-s01/test_gate.py": {
       "accion": "nuevo",
-      "justificacion": "Seis regresiones adicionales de integridad documental."
+      "justificacion": "Siete regresiones adicionales de integridad documental."
     },
     ".github/workflows/ain-s01-documental.yml": {
       "accion": "nuevo",
@@ -57,7 +57,7 @@
   },
   "revision_estandares": {
     "estado": "PASS",
-    "evidencia": "Cotejo estático de 13 rutas, 13 anclajes C01, enlaces, población y límites. Seis controles locales de inventario ejecutados. Sin afirmar CI ejecutada.",
+    "evidencia": "Cotejo estático de 13 rutas, 13 anclajes C01, enlaces, población y límites. Siete controles locales ejecutados. V3-DOC-F01: prueba roja autocrlf y verde tras fijar configuración Git. CI anterior Linux PASS, Windows FAIL de exportación; nueva CI pendiente.",
     "hallazgos_materiales_abiertos": []
   },
   "revision_especificacion": {

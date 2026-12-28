@@ -30,7 +30,7 @@ def require(ok, message):
         raise ValueError(message)
 
 def git(repo, *args):
-    return subprocess.check_output(['git','-C',str(repo),*args])
+    return subprocess.check_output(['git','-C',str(repo),'-c','core.autocrlf=false','-c','core.eol=lf',*args])
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()

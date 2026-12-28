@@ -20,10 +20,10 @@
     "especificacion/ux/AIN-S01_CONTRATO_PLAN.md"
   ],
   "sha256_overlay": {
-    ".github/ain-s01/README.md": "af8d6a0644f5d6838bfdf2d98ad63d3f90c95864cdce3cc344f813b75d72f72b",
-    ".github/ain-s01/REGISTRO_REVISION.json": "98a6dc22df998b3cd5225e6d4702e719d9616ffb63ac2304bc0dcb2dbe4332a0",
-    ".github/ain-s01/gate.py": "af3d0bc8d447cf4935f97aa7c56de5c3a648ba37290892b5a85c898058cdd04d",
-    ".github/ain-s01/test_gate.py": "7d35b9c0ddfb8caf25dcc6c58679b46dd5731ac42504d269e4c870172371228d",
+    ".github/ain-s01/README.md": "a946195d096c7540829daaf38b5fb04064e131f611f43bca707c662930aa5954",
+    ".github/ain-s01/REGISTRO_REVISION.json": "99a3df92d803fa7bdd4616d0b92a36468cf57ca59b5cf5bce82d35e598133e47",
+    ".github/ain-s01/gate.py": "a102b93a3a9e38c7f7c9c7ba42eb4a0f59c205f29f871fa02acc4308f9df6a06",
+    ".github/ain-s01/test_gate.py": "6456eb42fdfecd842f8b6480ff4cde6a7507d0ecca01dbae2890b709198ffa48",
     ".github/workflows/ain-s01-documental.yml": "22789f2d320c82c83567dc400875427ded6b44ea8607e13de116a9ea4fc9540b",
     ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md": "88cc5f76336699d5da24b1bc18aeb85842689687f82b06dc9fc16b7eb0db10d9",
     "INICIO_SIGUIENTE_CHAT.md": "7421929db58874501a362452be6262c11bd6115fe4ff0c6cce824446a9e92a8d",
