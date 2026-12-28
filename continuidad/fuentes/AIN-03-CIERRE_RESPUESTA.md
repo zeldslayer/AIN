@@ -1,0 +1,1 @@
+AA01: PASS. Apruebo AIN-03-CIERRE. Ejecuta el cierre formal desde GitHub, aplica C01, PQA-01 de entrada y salida y el perfil de validación sucesor. No inicies AIN-04 ni integres en main sin mi aprobación expresa.

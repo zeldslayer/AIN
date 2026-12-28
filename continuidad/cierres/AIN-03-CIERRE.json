@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "lote": "AIN-03-CIERRE",
+  "origen": "Respuesta literal del propietario, 2026-12-28 Lima; ID de mensaje no disponible. AA01 PASS y autorización de cierre; sin autorización de fusión ni nuevas unidades.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-03-CIERRE_RESPUESTA.md",
+    "sha256": "48a872ea24781b354f4c756ce12d598bb7a05b4de8e169d3ed12f9741de76edd",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "AA01: PASS. Apruebo AIN-03-CIERRE. Ejecuta el cierre formal desde GitHub, aplica C01, PQA-01 de entrada y salida y el perfil de validación sucesor. No inicies AIN-04 ni integres en main sin mi aprobación expresa.",
+  "resultados": [
+    {
+      "id": "AA01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-03-CIERRE_RESPUESTA.md",
+        "sha256": "48a872ea24781b354f4c756ce12d598bb7a05b4de8e169d3ed12f9741de76edd",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "AIN-03-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-03-CIERRE_RESPUESTA.md",
+        "sha256": "48a872ea24781b354f4c756ce12d598bb7a05b4de8e169d3ed12f9741de76edd",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

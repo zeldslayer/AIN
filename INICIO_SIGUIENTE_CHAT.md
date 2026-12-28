@@ -1,3 +1,13 @@
+# Estado operativo — AIN-03-CIERRE / v1.103.4 (candidato Git)
+
+En esta revisión de cierre, AA01 PASS y AIN-03 aceptado expresamente por el propietario. Cierre documental candidato, pendiente de PQA-01 V2 y fusión expresamente autorizada. En main sigue vigente el estado anterior hasta integrar el PR. AIN-01/02/03 cerrados en el candidato; 61 unidades no iniciadas, 9 agregadores. F03 reserva técnica no bloqueante. AIN-04 y cualquier nueva unidad no autorizados.
+
+- Dictamen y autorización: [AIN-03-CIERRE](codigo/evidencia/AIN03_CIERRE_v1.103.4.md), [Issue #2](https://github.com/zeldslayer/AIN/issues/2).
+- Reanudar: validar commit y árbol Git, ejecutar `python -B .github/ain-cierre/gate.py entrada` y `python -B .github/ain-cierre/gate.py salida`; revisar CI Linux/Windows para el SHA exacto. [Perfil V2](.github/ain-cierre/README.md). No fusionar ni empezar otra unidad sin autorización expresa independiente.
+- Tracker vigente del candidato: [.scratch/ain-vanilla-edition/revision_ux/INDICE.md](.scratch/ain-vanilla-edition/revision_ux/INDICE.md). El manifiesto ZIP V1 y los archivos protegidos históricos se conservan; el perfil Git V2 toma el commit de main fijado como base.
+
+## Estado anterior preservado (histórico, no operativo)
+
 # RI-11 — estado operativo único (AIN-03 / REV-12-CIERRE / v1.103.4)
 
 REV-12 cerrado formalmente con F03 reserva no bloqueante; 49/49 Windows y Linux, 45/45 documental; 55 aprobaciones manuales acumuladas (31 + 20 + 4), 14 criterios anteriores cubiertos sin doble recuento. AIN-03 continúa abierto. WF-INFRA-01 autorizado como etapa siguiente; no iniciar AIN-04 sin aceptación AIN-03. Leer codigo/evidencia/REV12_CIERRE_v1.103.4.md. Verificar SHA externo y ejecutar python herramientas_documentales/validar_checkpoint_ain03_rev12_cierre.py entrada.

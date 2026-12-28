@@ -1,0 +1,40 @@
+{
+  "version": "AIN-03-CIERRE-GIT-V2",
+  "base_commit": "6e124bfa5db8540fc75d47920dc55406dd79fac0",
+  "base_tree": "fe24ad4a5ae5790d45b778597f35b7e5991aada2",
+  "modificaciones": [
+    ".github/workflows/ain-ci.yml",
+    ".scratch/ain-vanilla-edition/revision_ux/DEPENDENCIAS.json",
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md",
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-03.md",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "adiciones": [
+    ".github/ain-cierre/README.md",
+    ".github/ain-cierre/REGISTRO_REVISION.json",
+    ".github/ain-cierre/gate.py",
+    ".github/ain-cierre/profile.json",
+    ".github/ain-cierre/test_gate.py",
+    "codigo/evidencia/AIN03_CIERRE_v1.103.4.md",
+    "continuidad/cierres/AIN-03-CIERRE.json",
+    "continuidad/fuentes/AIN-03-CIERRE_PROPUESTA.md",
+    "continuidad/fuentes/AIN-03-CIERRE_RESPUESTA.md",
+    "continuidad/planes/AIN-03-CIERRE.json"
+  ],
+  "sha256_overlay": {
+    ".github/ain-cierre/README.md": "736a5a2f47c30979473fe595da7674e9abf57bc42bd4e61475d86efcdc33b0a2",
+    ".github/ain-cierre/REGISTRO_REVISION.json": "e81a0be68e9a7221e5aded5a001eea15f025eaa3fe587a1d5261de4f5722ab8b",
+    ".github/ain-cierre/gate.py": "90a55c13ff2f6d1fd7c1cc60a779842728dff812958f8efbda3b13457848fa06",
+    ".github/ain-cierre/test_gate.py": "c1809562c7357b20d5e6c82ac086b58ad1e07b5867188efaa5ea812f4e33dd9b",
+    ".github/workflows/ain-ci.yml": "7a8d442a6413f0cf63834d886869c88ba9a6177b156f766d90a22d550f4a3ad3",
+    ".scratch/ain-vanilla-edition/revision_ux/DEPENDENCIAS.json": "8037c718c5c9fc71796b10f65e0cf9fc264f26f3c3aafeb905f75c22d79a9897",
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": "2725968ccebf2446ec1bc30312dec6e867494cd030590ead5899d85e9c99c053",
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-03.md": "f8082ace6eb70e2be998c1df8bb6334e80a7182c578925799d398c584e406268",
+    "INICIO_SIGUIENTE_CHAT.md": "1e89a7f770e890aa4cc37e2013ea6ec0938595b1c213fd4e7926f19b323b1183",
+    "codigo/evidencia/AIN03_CIERRE_v1.103.4.md": "224757efb2c5b1e53908675a690057e5311bbd935a1f692afe65ee3105e30e92",
+    "continuidad/cierres/AIN-03-CIERRE.json": "6d232b4de361e0174ff785544aa9e346f53b7b0101fceeae46b128d82bcd49ef",
+    "continuidad/fuentes/AIN-03-CIERRE_PROPUESTA.md": "9fc8dadf8258dfc0a8cf27a4dc8b60d89c34004d78352aa3653c15870fe1a209",
+    "continuidad/fuentes/AIN-03-CIERRE_RESPUESTA.md": "48a872ea24781b354f4c756ce12d598bb7a05b4de8e169d3ed12f9741de76edd",
+    "continuidad/planes/AIN-03-CIERRE.json": "338247cbc817e9bbb2c310d50c8a1dc0dce693f600fc0631061478077a4448c6"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "lote": "AIN-03-CIERRE",
+  "espacio": "AIN/AIN-03/ACEPTACION",
+  "origen": "Issue #2, persistido antes de la respuesta; JSON formal retrospectivo indexado a la fuente literal, sin afirmar presellado individual.",
+  "ids_esperados": [
+    "AA01",
+    "AIN-03-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AA01",
+      "referencia": "Issue #2: auditoría de aceptación y propuesta",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-03-CIERRE_PROPUESTA.md",
+        "sha256": "9fc8dadf8258dfc0a8cf27a4dc8b60d89c34004d78352aa3653c15870fe1a209",
+        "desde": 31,
+        "hasta": 32
+      },
+      "ancla": "AA01"
+    },
+    {
+      "id": "AIN-03-CIERRE",
+      "referencia": "Issue #2: auditoría de aceptación y propuesta",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-03-CIERRE_PROPUESTA.md",
+        "sha256": "9fc8dadf8258dfc0a8cf27a4dc8b60d89c34004d78352aa3653c15870fe1a209",
+        "desde": 34,
+        "hasta": 34
+      },
+      "ancla": "AIN-03-CIERRE"
+    }
+  ]
+}

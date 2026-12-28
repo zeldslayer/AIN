@@ -1,0 +1,7 @@
+# PQA-01 Git V2 — AIN-03-CIERRE
+
+Base fija: 6e124bfa5db8540fc75d47920dc55406dd79fac0 / fe24ad4a5ae5790d45b778597f35b7e5991aada2. V1 queda intacto en su ruta y en la base; la única modificación de infraestructura previa es el workflow, que ejecuta las regresiones V1 desde un worktree de la base y regresiones V2 sobre el candidato. El manifiesto ZIP histórico conserva su significado original; no se usa para fingir que contiene el overlay Git. No se modifica el ZIP original ni se crea un tag nuevo de producto.
+
+Entrada: `python -B .github/ain-cierre/gate.py entrada` ejecuta V1 completa sobre la base. Salida: `python -B .github/ain-cierre/gate.py salida` repite V1, comprueba diff y exportación exactos (sin borrados / cambios de modo), huellas de overlay, grafo (solo estado/autorización AIN-03), revisión y C01 acumulativo 60 lotes/330 registros/0 pendientes. V1 comprueba el producto y la regresión documental en la proyección histórica exacta; los archivos de producto y tests se comprueban idénticos en V2. Se ejecuta C01 original sobre la proyección completa del candidato. La salida no pretende reproducir el SHA-256 de un ZIP anterior ausente. El perfil sólo autoriza este cierre; cambios posteriores requieren perfil expreso.
+
+CI: ambos jobs exitosos para SHA exacto, revisar diff y main inmóvil; fusión Merge Commit sólo después de aprobación expresa. AIN-04 no iniciado. `--integrity-only` es prueba negativa, no aceptación. F03 no bloqueante permanece.
