@@ -1,3 +1,7 @@
+# Continuidad — corte candidato AIN-S01.1 (2026-12-28)
+
+Rama `ain-s01/s01-1`, base S01.0 `1475a60d13c725812c01c7912074b2d31f76c315`. Implementado contrato de familias (CA01/05/06, alcance dominio); 6 pruebas TDD locales PASS, PQA/regresión remota exigidas antes del siguiente corte. No se ha integrado en main. S01.2 requiere aprobación; AIN-04 no iniciado. Evidencia: `codigo/evidencia/AIN-S01.1.md`. Histórico íntegro a continuación.
+
 # AIN-S01.0 — preparación de ejecución (candidato, v1.103.4)
 
 Main integrado PR #5 en b3a192d5d834db43a26db4cd9cd06b67527516f3. S01.0 autorizado en alcance preparatorio; producto, grafo y estados intactos. Consultar [base y alcance](especificacion/ux/AIN-S01_0_BASE_EJECUCION.md) y [PQA V3 EXEC](.github/ain-s01-exec/README.md). Esperar CI del SHA exacto y autorización aparte para S01.1; no iniciar S01.1–7 ni AIN-04. No integrar main sin aprobación expresa. F03 preservada.

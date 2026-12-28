@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-1",
+  "origen": "Solicitud literal propietario 2026-12-28 Lima; ID mensaje desconocido.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-1_RESPUESTA.md",
+    "sha256": "a507277177b59113dadcdf9f257ec742d8d562d3b3b49442bdd48a8d438ea500",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente etapa — AIN-S01.1**\n\n**Implementación del contrato de familias**, correspondiente a CA01, CA05 y CA06.",
+  "resultados": [
+    {
+      "id": "S01.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-1_RESPUESTA.md",
+        "sha256": "a507277177b59113dadcdf9f257ec742d8d562d3b3b49442bdd48a8d438ea500",
+        "desde": 1,
+        "hasta": 3
+      }
+    }
+  ]
+}

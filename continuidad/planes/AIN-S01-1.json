@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-1",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Propuesta literal del mensaje previo (título y alcance); índice retrospectivo, no presellado.",
+  "ids_esperados": [
+    "S01.1"
+  ],
+  "decisiones": [
+    {
+      "id": "S01.1",
+      "referencia": "Plan ratificado S01.0–S01.7, CA01/05/06; dos archivos producto.",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-1_PROPUESTA.md",
+        "sha256": "a5c161502522bec9666684b339aafff87b5fb152b1e2dfb1e585c47929312b4e",
+        "desde": 1,
+        "hasta": 3
+      },
+      "ancla": "AIN-S01.1"
+    }
+  ]
+}
