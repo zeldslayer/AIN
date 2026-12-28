@@ -1,4 +1,4 @@
-name: AIN PQA-01 S01.3.3
+name: AIN PQA-01 S01.3.4
 on:
   push:
     branches: [ain-s01/s01-3]
@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   pqa:
-    name: PQA S01.3.3 (${{ matrix.os }})
+    name: PQA S01.3.4 (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     strategy:
@@ -34,5 +34,5 @@ jobs:
           sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libfontconfig1 fonts-dejavu-core
       - name: Qt fijado
         run: python -m pip install PySide6-Essentials==6.12.1
-      - name: PQA sucesor preparación
-        run: python -B .github/ain-s01-3/run_ci.py
+      - name: PQA sucesor S01.3.4
+        run: python -B .github/ain-s01-3-4/run_ci.py

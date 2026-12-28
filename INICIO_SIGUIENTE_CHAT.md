@@ -1,3 +1,8 @@
+# AIN-S01.3.4 — candidato de ejecución (2026-12-28 Lima)
+Base 2fcbe3377d4ce1056f944a812d49ef2dedd14e3b; S01.3.3 CI 4/4 PASS. Autorización puntual de dominio T08-04/05 en continuidad/cierres/AIN-S01-3-4.json. Validación de estados independientes y declaración N/S/W por revisión y contexto/regla sin persistencia ni inferencias. Consultar .github/ain-s01-3-4/README.md; esperar PQA-01 CI exacta. Issue #4 abierto, PR #7 borrador, main intacto; S01.4 y AIN-04 no iniciados. No fusión ni nueva fase sin autorización.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.3.3 — candidato de ejecución (2026-12-28 Lima)
 Autorización puntual de dominio CA08, DP01–DP03, base PREP a26598b025508234f9bd9067ccd5b67a5316a3d0, main 8384da7553d05330968fdac4b0363359edbb6fca. VariantDescriptor y VariantDeclarations, siete pruebas nuevas, sin modificación de payload/Catalog/SQLite, estados completos y N/S/W quedan en S01.3.4. Esperar CI push/PR exacta, no fusión ni nueva fase. Issue #4 abierto; consultar .github/ain-s01-3/README.md.
 

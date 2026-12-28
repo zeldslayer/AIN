@@ -1,0 +1,91 @@
+{
+  "base_commit": "2fcbe3377d4ce1056f944a812d49ef2dedd14e3b",
+  "base_tree": "46896ba793b34159652594f25cda9034199568d5",
+  "cambios": {
+    ".github/ain-s01-3-4/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, alcance y reservas operativas, evidencias base y criterios CI."
+    },
+    ".github/ain-s01-3-4/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de diff y ambos ejes de revisión."
+    },
+    ".github/ain-s01-3-4/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Logs causales y regresión local, correcciones de revisión."
+    },
+    ".github/ain-s01-3-4/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Inventario exacto, historia, autorización literal, C01, evento, huellas workflows y revisión."
+    },
+    ".github/ain-s01-3-4/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas SHA-256 de overlay, base y main."
+    },
+    ".github/ain-s01-3-4/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresión acumulativa de 85 producto y 105 controles; bases congeladas, dos OS/eventos."
+    },
+    ".github/ain-s01-3-4/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Doce controles negativos/positivos de integridad y enrutamiento."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Redirigir solo ruta PR S01.3 interna al sucesor, sin otros cambios."
+    },
+    ".github/workflows/ain-s01-3.yml": {
+      "accion": "modificado",
+      "justificacion": "Redirigir push S01.3 al sucesor, conservar checkout, entorno y permisos."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente candidato; histórico previo íntegro como sufijo."
+    },
+    "codigo/ain/domain.py": {
+      "accion": "modificado",
+      "justificacion": "NSWApplicability explícita y única corrección de marcador de ausencia en VariantDescriptor; Candidate/Revision/Datum intactos."
+    },
+    "codigo/tests/test_s01_nsw.py": {
+      "accion": "nuevo",
+      "justificacion": "Siete pruebas de frontera aprobada T08-04/05, 16 pares y regresión de ausencia."
+    },
+    "continuidad/cierres/AIN-S01-3-4.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: cierre con respuesta literal y anclas"
+    },
+    "continuidad/fuentes/AIN-S01-3-4_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal de autorización o recomendación anterior"
+    },
+    "continuidad/fuentes/AIN-S01-3-4_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal de autorización o recomendación anterior"
+    },
+    "continuidad/planes/AIN-S01-3-4.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: índice de plan retrospectivo"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente Standards: 14/14 producto local, 12/12 gate; riesgo CRLF corregido, bytes Git en CI; identidad 85+105 y protección histórica verificadas, C01 anclas/hash. 0 materiales abiertos. CI remota pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente Spec: T08-04/05 completos en frontera dominio; marcador histórico reproducido (RED6 tres fallos) y corregido en ambos contratos, GREEN6 y regresión independiente 14/14 +12/12. 0 materiales abiertos. Sin persistencia/curaduría. CI remota pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "S01.4",
+    "AIN-04",
+    "fusión main"
+  ],
+  "reservas": [
+    "Validación nativa no ejecutada; referencias contextuales no son acreditación normativa.",
+    "C01 puntual retrospectivo.",
+    "Protección nativa de rama no acreditada.",
+    "CI remota requerida."
+  ]
+}

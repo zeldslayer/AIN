@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-3-4",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Índice retrospectivo de autorización puntual; antecedentes prospectivos en AIN-S01-3-PLAN; recomendación anterior registrada",
+  "ids_esperados": [
+    "AIN-S01.3.4"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.3.4",
+      "referencia": "DP01–DP03 / CA08 / T08-04 / T08-05 / Issue #4",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-3-4_PROPUESTA.md",
+        "sha256": "2a101915ea3a85d7dbae856dd0806e4c569b405fd46a4506599a67ae9288b0ea",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "AIN-S01.3.4"
+    }
+  ]
+}

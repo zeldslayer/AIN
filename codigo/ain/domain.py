@@ -205,7 +205,7 @@ class VariantDescriptor:
 
     def __post_init__(self):
         for datum in (self.variant, self.elevation):
-            if not isinstance(datum, Datum) or not isinstance(datum.reason, str):
+            if not isinstance(datum, Datum) or isinstance(datum, _AbsentClassification) or not isinstance(datum.reason, str):
                 raise ValueError("La declaración requiere Datum explícito y motivo textual")
             if datum.state == "conocido" and (
                     not isinstance(datum.value, str) or not datum.value.strip()):
@@ -234,3 +234,37 @@ class VariantDeclarations:
                       if item.elevation.state == 'conocido'}
             if len(levels) > 1:
                 raise ValueError("La red auxiliar admite un único nivel declarado")
+
+
+@dataclass(frozen=True)
+class NSWApplicability:
+    """Explicit N/S/W assessment of a design revision against one context/rule."""
+    revision: Revision
+    context_reference: str
+    applicability: str
+    classification: Datum
+
+    def __post_init__(self):
+        if not isinstance(self.revision, Revision):
+            raise ValueError('N/S/W requiere revisión explícita')
+        if not isinstance(self.context_reference, str) or not self.context_reference.strip():
+            raise ValueError('N/S/W requiere referencia de contexto o regla explícita')
+        datum = self.classification
+        if not isinstance(datum, Datum) or isinstance(datum, _AbsentClassification) or not isinstance(datum.reason, str):
+            raise ValueError('N/S/W requiere Datum explícito y motivo textual')
+        if datum.state == 'conocido' and datum.value not in ('N', 'S', 'W'):
+            raise ValueError('Clase contextual N/S/W inválida')
+        if datum.state == 'pendiente' and datum.candidate is not None and datum.candidate not in ('N', 'S', 'W'):
+            raise ValueError('Candidato contextual N/S/W inválido')
+        allowed_states = {
+            'applicable': ('conocido', 'desconocido', 'pendiente'),
+            'unknown': ('desconocido', 'pendiente'),
+            'not_applicable': ('no aplicable',),
+        }
+        if not isinstance(self.applicability, str) or self.applicability not in allowed_states:
+            raise ValueError('Aplicabilidad contextual inválida')
+        if datum.state not in allowed_states[self.applicability]:
+            raise ValueError('Aplicabilidad y estado de dato incompatibles')
+        if self.revision.candidate.division != 'Roads' and (
+                self.applicability == 'applicable' or datum.candidate is not None):
+            raise ValueError('La clasificación N/S/W vehicular solo corresponde a diseños viales')

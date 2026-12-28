@@ -45,9 +45,9 @@ jobs:
       - name: Rechazar ruta no autorizada
         if: env.LEGACY != 'true' && env.S01_PREPARACION != 'true' && env.S01_F03 != 'true' && env.S01_3 != 'true'
         run: python -c "raise SystemExit('Ruta CI no autorizada')"
-      - name: PQA-01 S01.3.3 integral
+      - name: PQA-01 S01.3.4 integral
         if: env.S01_3 == 'true'
-        run: python -B .github/ain-s01-3/run_ci.py
+        run: python -B .github/ain-s01-3-4/run_ci.py
       - name: PQA-01 F03 integral
         if: env.S01_F03 == 'true'
         run: python -B .github/ain-s01-2-f03/run_ci.py

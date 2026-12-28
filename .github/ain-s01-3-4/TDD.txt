@@ -1,0 +1,647 @@
+Evidencia TDD local, proyección de dominio verificada por blob Git; dos casos de cobertura de estados ya verdes desde la base, cinco ciclos causales N/S/W y corrección causal del marcador de omisión durante revisión. Validación de workflows por blobs Git en CI, no checkout CRLF. Suite completa exigida en CI.
+
+=== red1.txt ===
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ERROR
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+======================================================================
+ERROR: test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 43, in test_same_design_distinct_contexts_without_identity_or_classification_changes
+    narrow = d.NSWApplicability(self.rev, 'PE/local/rule-1', 'applicable', d.Datum('conocido', 'N'))
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: module 'ain.domain' has no attribute 'NSWApplicability'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+FAILED (errors=1)
+
+=== green1.txt ===
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK
+
+=== red2.txt ===
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... 
+  test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) (context=None) ... FAIL
+  test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) (context='') ... FAIL
+  test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) (context='  ') ... FAIL
+  test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) (context=1) ... FAIL
+  test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) (context=['PE']) ... FAIL
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... FAIL
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+======================================================================
+FAIL: test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) (context=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 58, in test_context_and_revision_must_be_explicit
+    with self.subTest(context=context), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) (context='')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 58, in test_context_and_revision_must_be_explicit
+    with self.subTest(context=context), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) (context='  ')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 58, in test_context_and_revision_must_be_explicit
+    with self.subTest(context=context), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) (context=1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 58, in test_context_and_revision_must_be_explicit
+    with self.subTest(context=context), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) (context=['PE'])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 58, in test_context_and_revision_must_be_explicit
+    with self.subTest(context=context), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 60, in test_context_and_revision_must_be_explicit
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.003s
+
+FAILED (failures=6)
+
+=== green2.txt ===
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... ok
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+
+=== red3.txt ===
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... ok
+test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) ... 
+  test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=None) ... FAIL
+  test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad='N') ... FAIL
+  test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='conocido', value='Wide', reason='', candidate=None)) ... FAIL
+  test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='conocido', value='n', reason='', candidate=None)) ... FAIL
+  test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='conocido', value=8, reason='', candidate=None)) ... FAIL
+  test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='conocido', value='N', reason=[], candidate=None)) ... FAIL
+  test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='pendiente', value=None, reason='r', candidate='X')) ... FAIL
+  test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='pendiente', value=None, reason='r', candidate=['N'])) ... FAIL
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+======================================================================
+FAIL: test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 68, in test_only_nsw_literals_or_unresolved_explicit_datum
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad='N')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 68, in test_only_nsw_literals_or_unresolved_explicit_datum
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='conocido', value='Wide', reason='', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 68, in test_only_nsw_literals_or_unresolved_explicit_datum
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='conocido', value='n', reason='', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 68, in test_only_nsw_literals_or_unresolved_explicit_datum
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='conocido', value=8, reason='', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 68, in test_only_nsw_literals_or_unresolved_explicit_datum
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='conocido', value='N', reason=[], candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 68, in test_only_nsw_literals_or_unresolved_explicit_datum
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='pendiente', value=None, reason='r', candidate='X'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 68, in test_only_nsw_literals_or_unresolved_explicit_datum
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=Datum(state='pendiente', value=None, reason='r', candidate=['N']))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 68, in test_only_nsw_literals_or_unresolved_explicit_datum
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+FAILED (failures=8)
+
+=== green3.txt ===
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... ok
+test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) ... ok
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
+
+=== red4.txt ===
+test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) ... 
+  test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='bogus', state='desconocido') ... FAIL
+  test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability=None, state='desconocido') ... FAIL
+  test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='raw_only', state='desconocido') ... FAIL
+  test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='unknown', state='conocido') ... FAIL
+  test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='unknown', state='no aplicable') ... FAIL
+  test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='applicable', state='no aplicable') ... FAIL
+  test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='not_applicable', state='conocido') ... FAIL
+  test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='not_applicable', state='desconocido') ... FAIL
+  test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='not_applicable', state='pendiente') ... FAIL
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... ok
+test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) ... ok
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+======================================================================
+FAIL: test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='bogus', state='desconocido')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 90, in test_applicability_and_datum_are_distinct_and_consistent
+    with self.subTest(applicability=applicability, state=datum.state), self.assertRaises(ValueError):
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability=None, state='desconocido')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 90, in test_applicability_and_datum_are_distinct_and_consistent
+    with self.subTest(applicability=applicability, state=datum.state), self.assertRaises(ValueError):
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='raw_only', state='desconocido')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 90, in test_applicability_and_datum_are_distinct_and_consistent
+    with self.subTest(applicability=applicability, state=datum.state), self.assertRaises(ValueError):
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='unknown', state='conocido')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 90, in test_applicability_and_datum_are_distinct_and_consistent
+    with self.subTest(applicability=applicability, state=datum.state), self.assertRaises(ValueError):
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='unknown', state='no aplicable')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 90, in test_applicability_and_datum_are_distinct_and_consistent
+    with self.subTest(applicability=applicability, state=datum.state), self.assertRaises(ValueError):
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='applicable', state='no aplicable')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 90, in test_applicability_and_datum_are_distinct_and_consistent
+    with self.subTest(applicability=applicability, state=datum.state), self.assertRaises(ValueError):
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='not_applicable', state='conocido')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 90, in test_applicability_and_datum_are_distinct_and_consistent
+    with self.subTest(applicability=applicability, state=datum.state), self.assertRaises(ValueError):
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='not_applicable', state='desconocido')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 90, in test_applicability_and_datum_are_distinct_and_consistent
+    with self.subTest(applicability=applicability, state=datum.state), self.assertRaises(ValueError):
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) (applicability='not_applicable', state='pendiente')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 90, in test_applicability_and_datum_are_distinct_and_consistent
+    with self.subTest(applicability=applicability, state=datum.state), self.assertRaises(ValueError):
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+FAILED (failures=9)
+
+=== green4.txt ===
+test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) ... ok
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... ok
+test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) ... ok
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
+
+=== red5.txt ===
+test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) ... ok
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... ok
+test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) ... 
+  test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Auxiliary Networks', data=Datum(state='conocido', value='W', reason='', candidate=None)) ... FAIL
+  test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Auxiliary Networks', data=Datum(state='desconocido', value=None, reason='sin evidencia', candidate=None)) ... FAIL
+  test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Auxiliary Networks', data=Datum(state='pendiente', value=None, reason='r', candidate='N')) ... FAIL
+  test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Props', data=Datum(state='conocido', value='W', reason='', candidate=None)) ... FAIL
+  test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Props', data=Datum(state='desconocido', value=None, reason='sin evidencia', candidate=None)) ... FAIL
+  test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Props', data=Datum(state='pendiente', value=None, reason='r', candidate='N')) ... FAIL
+  test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Decals', data=Datum(state='conocido', value='W', reason='', candidate=None)) ... FAIL
+  test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Decals', data=Datum(state='desconocido', value=None, reason='sin evidencia', candidate=None)) ... FAIL
+  test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Decals', data=Datum(state='pendiente', value=None, reason='r', candidate='N')) ... FAIL
+test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) ... ok
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+======================================================================
+FAIL: test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Auxiliary Networks', data=Datum(state='conocido', value='W', reason='', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 103, in test_nonroad_does_not_claim_road_width_class
+    with self.subTest(division=division, data=datum), self.assertRaises(ValueError):
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Auxiliary Networks', data=Datum(state='desconocido', value=None, reason='sin evidencia', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 103, in test_nonroad_does_not_claim_road_width_class
+    with self.subTest(division=division, data=datum), self.assertRaises(ValueError):
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Auxiliary Networks', data=Datum(state='pendiente', value=None, reason='r', candidate='N'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 103, in test_nonroad_does_not_claim_road_width_class
+    with self.subTest(division=division, data=datum), self.assertRaises(ValueError):
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Props', data=Datum(state='conocido', value='W', reason='', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 103, in test_nonroad_does_not_claim_road_width_class
+    with self.subTest(division=division, data=datum), self.assertRaises(ValueError):
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Props', data=Datum(state='desconocido', value=None, reason='sin evidencia', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 103, in test_nonroad_does_not_claim_road_width_class
+    with self.subTest(division=division, data=datum), self.assertRaises(ValueError):
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Props', data=Datum(state='pendiente', value=None, reason='r', candidate='N'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 103, in test_nonroad_does_not_claim_road_width_class
+    with self.subTest(division=division, data=datum), self.assertRaises(ValueError):
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Decals', data=Datum(state='conocido', value='W', reason='', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 103, in test_nonroad_does_not_claim_road_width_class
+    with self.subTest(division=division, data=datum), self.assertRaises(ValueError):
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Decals', data=Datum(state='desconocido', value=None, reason='sin evidencia', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 103, in test_nonroad_does_not_claim_road_width_class
+    with self.subTest(division=division, data=datum), self.assertRaises(ValueError):
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) (division='Decals', data=Datum(state='pendiente', value=None, reason='r', candidate='N'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 103, in test_nonroad_does_not_claim_road_width_class
+    with self.subTest(division=division, data=datum), self.assertRaises(ValueError):
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.007s
+
+FAILED (failures=9)
+
+=== green5.txt ===
+test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) ... ok
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... ok
+test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) ... ok
+test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) ... ok
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
+
+=== red6.txt ===
+test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) ... ok
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... ok
+test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) ... ok
+test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) ... 
+  test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None)) ... FAIL
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... 
+  test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) (bad=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None)) ... FAIL
+  test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) (bad=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None)) ... FAIL
+
+======================================================================
+FAIL: test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) (bad=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 70, in test_only_nsw_literals_or_unresolved_explicit_datum
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) (bad=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 31, in test_pending_without_candidate_and_reject_malformed_literals
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) (bad=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/codigo/tests/test_s01_nsw.py", line 33, in test_pending_without_candidate_and_reject_malformed_literals
+    with self.subTest(bad=bad), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+FAILED (failures=3)
+
+=== green6.txt ===
+test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) ... ok
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... ok
+test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) ... ok
+test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) ... ok
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
+
+=== regression.txt ===
+test_applicability_and_datum_are_distinct_and_consistent (test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent) ... ok
+test_context_and_revision_must_be_explicit (test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit) ... ok
+test_nonroad_does_not_claim_road_width_class (test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class) ... ok
+test_only_nsw_literals_or_unresolved_explicit_datum (test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum) ... ok
+test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok
+test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok
+test_pending_without_candidate_and_reject_malformed_literals (test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals) ... ok
+test_auxiliary_cannot_declare_two_distinct_known_levels (test_s01_variant.VariantContractTests.test_auxiliary_cannot_declare_two_distinct_known_levels) ... ok
+test_auxiliary_unknown_and_explicit_levels_no_inference (test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference) ... ok
+test_collection_requires_explicit_revision_and_immutable_descriptors (test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors) ... ok
+test_descriptor_rejects_implicit_or_untyped_inputs (test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs) ... ok
+test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok
+test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... ok
+test_road_only_declared_levels (test_s01_variant.VariantContractTests.test_road_only_declared_levels) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.003s
+
+OK
+
+=== red_gate.txt ===
+test_approved_workflow_bytes (test_gate.GateTests.test_approved_workflow_bytes) ... ERROR
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+test_exact_diff (test_gate.GateTests.test_exact_diff) ... ERROR
+test_persistence_protected (test_gate.GateTests.test_persistence_protected) ... ok
+test_population (test_gate.GateTests.test_population) ... ERROR
+test_pr_base_and_head (test_gate.GateTests.test_pr_base_and_head) ... ok
+test_pr_route (test_gate.GateTests.test_pr_route) ... ok
+test_previous_profile_and_product_tests_protected (test_gate.GateTests.test_previous_profile_and_product_tests_protected) ... ok
+test_push_route (test_gate.GateTests.test_push_route) ... ok
+test_unknown_or_missing_or_mode (test_gate.GateTests.test_unknown_or_missing_or_mode) ... ok
+test_workflow_hashes (test_gate.GateTests.test_workflow_hashes) ... ok
+
+======================================================================
+ERROR: test_approved_workflow_bytes (test_gate.GateTests.test_approved_workflow_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/test_gate.py", line 67, in test_approved_workflow_bytes
+    validate_workflows((root/'.github/workflows/ain-ci.yml').read_bytes(),
+  File "/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/gate.py", line 49, in validate_workflows
+    require(hashlib.sha256(pr_workflow).hexdigest() ==
+  File "/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/gate.py", line 26, in require
+    raise ValueError(message)
+ValueError: enrutamiento aprobado alterado
+
+======================================================================
+ERROR: test_exact_diff (test_gate.GateTests.test_exact_diff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/test_gate.py", line 21, in test_exact_diff
+    validate_diff(self.base,self.current)
+  File "/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/gate.py", line 29, in validate_diff
+    require(set(candidate)==set(base)|ADDED, 'inventario no exacto')
+  File "/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/gate.py", line 26, in require
+    raise ValueError(message)
+ValueError: inventario no exacto
+
+======================================================================
+ERROR: test_population (test_gate.GateTests.test_population)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/test_gate.py", line 46, in test_population
+    validate_population('PASS: C01 — 70 lotes, 356 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)','salida')
+  File "/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/gate.py", line 57, in validate_population
+    require('PASS: C01 — '+expected+'; DO 115/115 (85 explícitos, 30 contextuales)' in s.splitlines(), 'población C01 incorrecta')
+  File "/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/gate.py", line 26, in require
+    raise ValueError(message)
+ValueError: población C01 incorrecta
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+FAILED (errors=3)
+
+=== green_gate.txt ===
+test_approved_workflow_bytes (test_gate.GateTests.test_approved_workflow_bytes) ... ok
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+test_exact_diff (test_gate.GateTests.test_exact_diff) ... ok
+test_persistence_protected (test_gate.GateTests.test_persistence_protected) ... ok
+test_population (test_gate.GateTests.test_population) ... ok
+test_pr_base_and_head (test_gate.GateTests.test_pr_base_and_head) ... ok
+test_pr_route (test_gate.GateTests.test_pr_route) ... ok
+test_previous_profile_and_product_tests_protected (test_gate.GateTests.test_previous_profile_and_product_tests_protected) ... ok
+test_push_route (test_gate.GateTests.test_push_route) ... ok
+test_unknown_or_missing_or_mode (test_gate.GateTests.test_unknown_or_missing_or_mode) ... ok
+test_workflow_hashes (test_gate.GateTests.test_workflow_hashes) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.000s
+
+OK
+
+=== red_gate2.txt ===
+test_approved_workflow_bytes (test_gate.GateTests.test_approved_workflow_bytes) ... ok
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+test_domain_history_only_corrects_omission_marker (test_gate.GateTests.test_domain_history_only_corrects_omission_marker) ... ERROR
+test_exact_diff (test_gate.GateTests.test_exact_diff) ... ok
+test_persistence_protected (test_gate.GateTests.test_persistence_protected) ... ok
+test_population (test_gate.GateTests.test_population) ... ok
+test_pr_base_and_head (test_gate.GateTests.test_pr_base_and_head) ... ok
+test_pr_route (test_gate.GateTests.test_pr_route) ... ok
+test_previous_profile_and_product_tests_protected (test_gate.GateTests.test_previous_profile_and_product_tests_protected) ... ok
+test_push_route (test_gate.GateTests.test_push_route) ... ok
+test_unknown_or_missing_or_mode (test_gate.GateTests.test_unknown_or_missing_or_mode) ... ok
+test_workflow_hashes (test_gate.GateTests.test_workflow_hashes) ... ok
+
+======================================================================
+ERROR: test_domain_history_only_corrects_omission_marker (test_gate.GateTests.test_domain_history_only_corrects_omission_marker)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/test_gate.py", line 77, in test_domain_history_only_corrects_omission_marker
+    from gate import validate_domain_history
+ImportError: cannot import name 'validate_domain_history' from 'gate' (/workspace/scratch/7fbffad8cc5e/s0134/overlay/.github/ain-s01-3-4/gate.py)
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.003s
+
+FAILED (errors=1)
+
+=== green_gate2.txt ===
+test_approved_workflow_bytes (test_gate.GateTests.test_approved_workflow_bytes) ... ok
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+test_domain_history_only_corrects_omission_marker (test_gate.GateTests.test_domain_history_only_corrects_omission_marker) ... ok
+test_exact_diff (test_gate.GateTests.test_exact_diff) ... ok
+test_persistence_protected (test_gate.GateTests.test_persistence_protected) ... ok
+test_population (test_gate.GateTests.test_population) ... ok
+test_pr_base_and_head (test_gate.GateTests.test_pr_base_and_head) ... ok
+test_pr_route (test_gate.GateTests.test_pr_route) ... ok
+test_previous_profile_and_product_tests_protected (test_gate.GateTests.test_previous_profile_and_product_tests_protected) ... ok
+test_push_route (test_gate.GateTests.test_push_route) ... ok
+test_unknown_or_missing_or_mode (test_gate.GateTests.test_unknown_or_missing_or_mode) ... ok
+test_workflow_hashes (test_gate.GateTests.test_workflow_hashes) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.003s
+
+OK
