@@ -1,3 +1,9 @@
+# AIN-S01.7 — candidato definitivo, 2026-12-28 Lima
+
+Leer [acta](especificacion/ux/AIN-S01_CIERRE.md), [matriz S01.6](.github/ain-s01-6-cierre/MATRIZ_ACEPTACION.json) y [perfil sucesor](.github/ain-s01-7/profile.json). R3 5286ffcb448f05fe376f76c9f61674e46601158b CI 52404829269 bilateral PASS. S01.7 autorizado; C01 esperado 88 lotes/388 registros/0 pendientes. Estado cerrado en árbol candidato condicionado a PQA sucesor Windows/Ubuntu sobre SHA exacto y fusión expresamente autorizada; main e Issue #4 intactos hasta entonces. No iniciar AIN-04 ni dependientes.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.6-CIERRE-R3 — candidato documental (2026-12-28 Lima)
 Leer [acta](especificacion/ux/AIN-S01_6_CIERRE.md) y [matriz](.github/ain-s01-6-cierre/MATRIZ_ACEPTACION.json). Base F01 c6493ae2bf84e78bca260106033a60d1ba7d0b2b; verificar PQA sucesor Windows/Ubuntu del SHA exacto antes de declarar S01.6 cerrado. R2 corrigió longitud de ruta Windows; R3 corrige lectura de fixture Git tras run 52403547455; CA01–10 suficientes, 8 PASS y 1 NO_OBSERVABLE_UI, RD01–04 aceptadas. C01 esperado 87/387/0. S01 e Issue #4 abiertos; esperar aprobación puntual S01.7; no integrar main, no iniciar S01.7 ni AIN-04.
  

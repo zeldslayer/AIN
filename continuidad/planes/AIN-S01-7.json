@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-7",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Orden de ejecutar paso S01.7 del plan ratificado, no nueva ronda de decisiones. Se conserva literalmente la sección final de propuesta comunicada; índice puntual retrospectivo, no acredita presellado JSON ni autenticidad",
+  "ids_esperados": [
+    "AIN-S01.7"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.7",
+      "referencia": "especificacion/ux/AIN-S01_CONTRATO_PLAN.md: S01.7; CA01–CA10",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-7_PROPUESTA.md",
+        "sha256": "217b03b6fe465edcefe4972c36552eda4c0ca4c796107622dd03bf69fd9688fb",
+        "desde": 1,
+        "hasta": 5
+      },
+      "ancla": "AIN-S01.7"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "base_commit": "5286ffcb448f05fe376f76c9f61674e46601158b",
+  "base_tree": "6c70b4035383fddfd41966ae77ab9cf055cb85d9",
+  "cambios": {
+    ".github/ain-s01-7/EVIDENCIA_ENTRADA.json": {
+      "accion": "nuevo",
+      "justificacion": "CI R3 exacta verificada en ambos sistemas; población C01."
+    },
+    ".github/ain-s01-7/PRUEBAS_LOCALES.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia RED por mutación y GREEN local 10/10; no afirma replay local."
+    },
+    ".github/ain-s01-7/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y revisión independiente de dos ejes."
+    },
+    ".github/ain-s01-7/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Puerta sucesora de inventario, autoridad, grafo, C01 y ruta PR."
+    },
+    ".github/ain-s01-7/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sellado sucesor, hashes de todo overlay salvo autorreferencia."
+    },
+    ".github/ain-s01-7/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay exacto R3 y controles nuevos, sin reducción."
+    },
+    ".github/ain-s01-7/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Diez controles positivos/negativos de aceptación/aislamiento y ruta."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta PR específica y exclusiva, rutas largas Windows; no debilita rutas previas."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/DEPENDENCIAS.json": {
+      "accion": "modificado",
+      "justificacion": "Únicamente estado/autorización AIN-S01, ninguna arista."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": {
+      "accion": "modificado",
+      "justificacion": "Balance candidato, fila S01 y etiquetas de antecedentes."
+    },
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md": {
+      "accion": "modificado",
+      "justificacion": "Estado candidato condicionado; alcance previo y obligaciones preservados."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente condicionado, historia íntegra."
+    },
+    "continuidad/cierres/AIN-S01-7.json": {
+      "accion": "nuevo",
+      "justificacion": "Recepción y disposición literal C01."
+    },
+    "continuidad/fuentes/AIN-S01-7_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Sección literal propuesta de paso previamente ratificado."
+    },
+    "continuidad/fuentes/AIN-S01-7_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Orden literal propietario; sin permiso de fusión."
+    },
+    "continuidad/planes/AIN-S01-7.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo puntual, limitación explícita."
+    },
+    "especificacion/ux/AIN-S01_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta candidata integral y alcance/reservas de aceptación."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente prepublicación, segunda pasada: C01 paso previamente ratificado e índice puntual retrospectivo explícito, fuente literal 1–5, RED causal sobre estado ajeno, GREEN 10/10, rutas CI y replay correctos, historia conservada. Pendiente comprobación CI bilateral exacta.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente prepublicación: alcance S01.7 CA01–CA10, reservas RD01–04/VM03/F03, no motores/producción, 73 registros/159 bloqueos/5 integraciones sin cambios salvo estado S01. Encabezados históricos aclarados. Pendiente comprobación diff remoto y CI.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "AIN-04 y dependientes; no integración main"
+}

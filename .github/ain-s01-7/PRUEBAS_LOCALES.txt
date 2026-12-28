@@ -1,0 +1,36 @@
+Ensayo de mutación RED posterior a escritura: cerrar AIN-04 en fixture provoca fallo de la prueba positiva; restaurado sin cambio de producto. No se afirma TDD cronológico.
+test_exact_acceptance (test_gate.GateTests.test_exact_acceptance) ... ERROR
+
+======================================================================
+ERROR: test_exact_acceptance (test_gate.GateTests.test_exact_acceptance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/s017/out/.github/ain-s01-7/test_gate.py", line 27, in test_exact_acceptance
+    g.semantics(self.before,self.data)
+  File "/tmp/s017/out/.github/ain-s01-7/gate.py", line 58, in semantics
+    require(graph==json.loads(data[G]), "grafo distinto fuera de S01")
+  File "/tmp/s017/out/.github/ain-s01-7/gate.py", line 38, in require
+    raise ValueError(message)
+ValueError: grafo distinto fuera de S01
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)
+
+GREEN local con fixtures R3 recuperados y overlay restaurado; no equivale a CI integral ni C01 global.
+test_dependency_not_removed (test_gate.GateTests.test_dependency_not_removed) ... ok
+test_exact_acceptance (test_gate.GateTests.test_exact_acceptance) ... ok
+test_history_preserved (test_gate.GateTests.test_history_preserved) ... ok
+test_immutable_product_and_inventory (test_gate.GateTests.test_immutable_product_and_inventory) ... ok
+test_no_ci_failure_promoted (test_gate.GateTests.test_no_ci_failure_promoted) ... ok
+test_no_false_manual_pass (test_gate.GateTests.test_no_false_manual_pass) ... ok
+test_other_ticket_not_closed (test_gate.GateTests.test_other_ticket_not_closed) ... ok
+test_owner_authorization (test_gate.GateTests.test_owner_authorization) ... ok
+test_route_exact (test_gate.GateTests.test_route_exact) ... ok
+test_unexpected_new_file (test_gate.GateTests.test_unexpected_new_file) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.006s
+
+OK

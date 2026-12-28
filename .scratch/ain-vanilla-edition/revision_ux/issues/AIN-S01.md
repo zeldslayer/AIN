@@ -3,8 +3,8 @@
 
 ID: AIN-S01  
 Parent: SPEC-001  
-Status: not-started  
-Authorization: not-authorized  
+Status: closed  
+Authorization: owner-accepted-AIN-S01.7-no-new-execution  
 Dependencies: AIN-03
 
 ## Objective / Scope
@@ -88,3 +88,7 @@ Las condiciones se aplican solo al criterio/Scope del propietario ya existente; 
 ## Ratificación del contrato S01 (2026-12-28)
 
 D01 Sí, D02 A, D03 Sí y S01-CA01–10 aprobados en el [Issue #4](https://github.com/zeldslayer/AIN/issues/4). Véase [contrato y plan](../../../../especificacion/ux/AIN-S01_CONTRATO_PLAN.md). Criterios locales del Scope, sin IDs US/AT nuevos. Estado y autorización permanecen not-started / not-authorized; no iniciar código sin aprobación expresa posterior.
+
+## AIN-S01.7 — cierre integral candidato
+
+Aceptación expresa del propietario; CA01–CA10 en el alcance ratificado y con las reservas RD01–RD04, VM-S01.03 NO_OBSERVABLE_UI y F03 preservadas. Véase [acta](../../../../especificacion/ux/AIN-S01_CIERRE.md). El estado closed del árbol candidato sólo es operativo tras PQA sucesor PASS en ambos sistemas y fusión autorizada. No certifica CS1 ni editores/producción posteriores. AIN-04 no iniciado; no se autorizan dependientes. Los estados de planificación anteriores son históricos.
