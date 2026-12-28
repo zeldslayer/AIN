@@ -1,0 +1,8 @@
+# AIN-S01.6-F01 — candidato de corrección, no cierre
+Base 39b8eea641c27dec50ce56fce276e01fc891c41d; autorización F01.1–F01.7 en C01. T04-09 falla objetivamente en Windows: 1100×689 en lugar de 1100×650, mínimo 532×689. No se ratifica manualmente ninguna de las nueve decisiones pendientes.
+- Diagnóstico: en reproducción offscreen Linux, 1100×711, raíz mínimo 464×711, formulario 446×562, reglas 68 y geometría 70 px. Ocultar reglas reduce mínimo a 660; quitar márgenes a 693; ocultar geometría a 658. Es acumulación de mínimos verticales, no una sola fuente. Causa coherente con Windows, pendiente corroboración posterior nativa.
+- TDD: rojo seis subcasos; verde 110 pruebas locales, dos nuevas, 108 intactas. Scroll vertical del formulario y confirmación fija. No hay cambios al dominio, persistencia, Noto Sans, ni contratos.
+- Code Review independiente en especificación y estándares: se reforzó población literal de selector, client/central, región visible íntegra, edición Ground 8→9 y conservación del borrador, lanzador sucesor. Revisión final de cambios de prueba por agente principal.
+- PQA: se preserva el replay de 371 controles del commit base (108 producto + 263 históricos); se ejecuta adicionalmente suite candidata de 110. No se suman suites duplicadas como controles únicos. PQA entrada/salida y C01 completos pendientes de ejecución en checkout completo. C01 esperado 86 lotes, 386 registros, 9 pendientes; entrada 85/385/9.
+- Limitaciones: espejo local parcial, fuente Noto Sans presente pero archivo de licencia omitido del espejo; blobs remotos no alterados. Sin CI nueva acreditada. Evidencias originales de capturas no se copian al repositorio; hashes y observaciones conservados.
+- No integrar main, no iniciar S01.7 ni AIN-04.

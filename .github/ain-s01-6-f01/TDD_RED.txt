@@ -1,0 +1,105 @@
+test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) ... This plugin does not support propagateSizeHints()
+
+  test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Sin contrato seleccionado') ... FAIL
+This plugin does not support propagateSizeHints()
+  test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Roads') ... FAIL
+This plugin does not support propagateSizeHints()
+  test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Quays') ... FAIL
+  test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Flood Walls') ... FAIL
+  test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Canals') ... FAIL
+  test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Fences') ... FAIL
+
+======================================================================
+FAIL: test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Sin contrato seleccionado')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153f01/codigo/tests/test_s01_6_f01.py", line 39, in test_target_client_size_all_contexts
+    self.assertEqual((w.size().width(), w.size().height()), (1100, 650))
+AssertionError: Tuples differ: (1100, 711) != (1100, 650)
+
+First differing element 1:
+711
+650
+
+- (1100, 711)
++ (1100, 650)
+
+======================================================================
+FAIL: test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Roads')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153f01/codigo/tests/test_s01_6_f01.py", line 39, in test_target_client_size_all_contexts
+    self.assertEqual((w.size().width(), w.size().height()), (1100, 650))
+AssertionError: Tuples differ: (1100, 711) != (1100, 650)
+
+First differing element 1:
+711
+650
+
+- (1100, 711)
++ (1100, 650)
+
+======================================================================
+FAIL: test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Quays')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153f01/codigo/tests/test_s01_6_f01.py", line 39, in test_target_client_size_all_contexts
+    self.assertEqual((w.size().width(), w.size().height()), (1100, 650))
+AssertionError: Tuples differ: (1100, 711) != (1100, 650)
+
+First differing element 1:
+711
+650
+
+- (1100, 711)
++ (1100, 650)
+
+======================================================================
+FAIL: test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Flood Walls')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153f01/codigo/tests/test_s01_6_f01.py", line 39, in test_target_client_size_all_contexts
+    self.assertEqual((w.size().width(), w.size().height()), (1100, 650))
+AssertionError: Tuples differ: (1100, 711) != (1100, 650)
+
+First differing element 1:
+711
+650
+
+- (1100, 711)
++ (1100, 650)
+
+======================================================================
+FAIL: test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Canals')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153f01/codigo/tests/test_s01_6_f01.py", line 39, in test_target_client_size_all_contexts
+    self.assertEqual((w.size().width(), w.size().height()), (1100, 650))
+AssertionError: Tuples differ: (1100, 711) != (1100, 650)
+
+First differing element 1:
+711
+650
+
+- (1100, 711)
++ (1100, 650)
+
+======================================================================
+FAIL: test_target_client_size_all_contexts (test_s01_6_f01.CompactWindowTests.test_target_client_size_all_contexts) (context='Fences')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153f01/codigo/tests/test_s01_6_f01.py", line 39, in test_target_client_size_all_contexts
+    self.assertEqual((w.size().width(), w.size().height()), (1100, 650))
+AssertionError: Tuples differ: (1100, 711) != (1100, 650)
+
+First differing element 1:
+711
+650
+
+- (1100, 711)
++ (1100, 650)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.487s
+
+FAILED (failures=6)

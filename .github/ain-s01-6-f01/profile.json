@@ -1,0 +1,43 @@
+{
+  "base_commit": "39b8eea641c27dec50ce56fce276e01fc891c41d",
+  "base_tree": "eae52faa0a78e9822a04954fec6de39bf9297e1d",
+  "added": [
+    ".github/ain-s01-6-f01/EVIDENCIA_WINDOWS.json",
+    ".github/ain-s01-6-f01/INFORME.md",
+    ".github/ain-s01-6-f01/REGRESION_LOCAL.txt",
+    ".github/ain-s01-6-f01/TDD_RED.txt",
+    ".github/ain-s01-6-f01/VALIDACION_WINDOWS.md",
+    ".github/ain-s01-6-f01/gate.py",
+    ".github/ain-s01-6-f01/manual_windows.py",
+    ".github/ain-s01-6-f01/profile.json",
+    ".github/ain-s01-6-f01/run_ci.py",
+    ".github/workflows/ain-s01-6-f01.yml",
+    "codigo/tests/test_s01_6_f01.py",
+    "continuidad/cierres/AIN-S01-6-F01.json",
+    "continuidad/fuentes/AIN-S01-6-F01_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S01-6-F01_RESPUESTA.md",
+    "continuidad/planes/AIN-S01-6-F01.json"
+  ],
+  "modified": [
+    "codigo/ain/gui.py",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s01-6-f01/EVIDENCIA_WINDOWS.json": "6a3fd8c9fcd9df4e3455d9ea366aedd2615e3f3e5040d590f65755a7dafc3425",
+    ".github/ain-s01-6-f01/INFORME.md": "e4bdb1d7bfcfecbd5ad70b295d7fcc468333efd376d59f3f0ca3e108cd74d943",
+    ".github/ain-s01-6-f01/REGRESION_LOCAL.txt": "187cac424d5bf3a16b14edcae251f61af70eccc22ed6e306b190caaf7cdb2ee5",
+    ".github/ain-s01-6-f01/TDD_RED.txt": "b3378fcd850c941be7e7ad2e437e9129d4cd181026f741502eb761c5c1a044a9",
+    ".github/ain-s01-6-f01/VALIDACION_WINDOWS.md": "9f1271b62f32950998bc54cd8ece288431e6a6e42db9b9f7d0dc276fff847a17",
+    ".github/ain-s01-6-f01/gate.py": "39c2b11c887c3b25e02f0ed65a18bd8aef93980d356c710def2882cf1d944e2b",
+    ".github/ain-s01-6-f01/manual_windows.py": "208ad6ae50a272d153e45d2f98146114769e511069837812cb1d1c558781b123",
+    ".github/ain-s01-6-f01/run_ci.py": "a5112b8edd18ddbde9dfb6b7db4e5752c21d99653fa70dbbadc8961eae5126d8",
+    ".github/workflows/ain-s01-6-f01.yml": "a61e87b3c31799071fc4a2014748bbc333c6c32a1da93493399d594e9f8ce8b4",
+    "INICIO_SIGUIENTE_CHAT.md": "06f1b04295159b663382e7bf592b3a9b02f1188782475b9d1a3e8a9574d4f4bd",
+    "codigo/ain/gui.py": "bc8b1ccf7bac7414edbd50fda9a41b0be83fff635dfed315596d41c67cce05ea",
+    "codigo/tests/test_s01_6_f01.py": "681fdaaa129743699b2de0eaf0cc65a9d9bd0ebab222c9b9ef6bb55a96b11c4a",
+    "continuidad/cierres/AIN-S01-6-F01.json": "00b189493004c344ed1fa6ace8b9e0987d4dd8d0bca5c66121b43275e657079d",
+    "continuidad/fuentes/AIN-S01-6-F01_PROPUESTA.md": "8ca22ac3b428ebcb37e1907886296bf46cb978b6933b40f01c35c0b2e0778cf7",
+    "continuidad/fuentes/AIN-S01-6-F01_RESPUESTA.md": "53712ad92f222c8cef323cb8846f0b6b768ad058c4d1e90016a58f1520637dd2",
+    "continuidad/planes/AIN-S01-6-F01.json": "e6992e567bbfc4fa1552a5f07e81bd0d55ec42b6db1cf30a3791beed062f9b99"
+  }
+}

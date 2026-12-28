@@ -1,0 +1,1 @@
+Apruebo AIN-S01.6-F01, F01.1–F01.7. Ejecuta Diagnosing Bugs, TDD, Code Review, regresión integral, C01 y PQA-01. Preserva Noto Sans, los 371 controles y los contratos funcionales. No integres en main ni inicies S01.7 o AIN-04.

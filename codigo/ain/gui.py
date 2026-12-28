@@ -2,7 +2,7 @@
 import json
 import sqlite3
 from PySide6.QtWidgets import (QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
-    QFormLayout, QLineEdit, QComboBox, QPushButton, QLabel, QMessageBox, QTextEdit)
+    QFormLayout, QLineEdit, QComboBox, QPushButton, QLabel, QMessageBox, QTextEdit, QScrollArea)
 from PySide6.QtCore import Qt
 from .domain import Candidate, Datum, STATES
 from .families import contract_for, families_for_division
@@ -68,7 +68,8 @@ class MainWindow(QMainWindow):
         layout.addLayout(toolbar)
         self.identity = QLabel()
         layout.addWidget(self.identity)
-        form = QFormLayout()
+        form_body = QWidget()
+        form = QFormLayout(form_body)
         self.division = QComboBox()
         self.division.addItems(catalog.divisions())
         form.addRow('División', self.division)
@@ -110,7 +111,10 @@ class MainWindow(QMainWindow):
         form.addRow('Sección vial', self.ground_button)
         self.division.currentTextChanged.connect(self._division_changed)
         self.family_context.currentTextChanged.connect(self.update_ground_controls)
-        layout.addLayout(form)
+        form_scroll = QScrollArea()
+        form_scroll.setWidgetResizable(True)
+        form_scroll.setWidget(form_body)
+        layout.addWidget(form_scroll, 1)
         self.save_button = QPushButton('Confirmar revisión')
         self.save_button.clicked.connect(self.confirm)
         layout.addWidget(self.save_button)

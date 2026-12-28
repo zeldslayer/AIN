@@ -1,3 +1,6 @@
+# Continuidad S01.6-F01
+Candidato: rama ain-s01/s01-6-f01; T04-09 y ocho VM pendientes. Ver .github/ain-s01-6-f01/INFORME.md y VALIDACION_WINDOWS.md. No fusionar ni iniciar S01.7 o AIN-04.
+
 # AIN-S01.6 — checkpoint de espera, auditoría transversal
 CI R2 365/365 en Ubuntu y Windows; leer especificacion/ux/AIN-S01_6_AUDITORIA.md y .github/ain-s01-6/VALIDACION_WINDOWS.md. Verificar CI sucesora; T04-09 y VM candidatas pendientes Windows real. Recibir evidencia antes de avanzar; si FAIL, formular correctivo. S01.6 y S01 abiertos, Issue #4 abierto, PR #7 borrador, no S01.7 ni AIN-04 ni fusión.
 
