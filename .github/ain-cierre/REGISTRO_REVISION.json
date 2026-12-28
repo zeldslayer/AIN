@@ -66,7 +66,7 @@
   },
   "revision_estandares": {
     "estado": "PASS",
-    "evidencia": "Revisión estática: rutas enumeradas, referencias de línea y huellas de fuentes; V1 preservada, V2 exige diff exacto, CRC/bytes y regresiones positivas y negativas. Ejecución CI es puerta separada, no se anticipa resultado.",
+    "evidencia": "Revisión estática: rutas enumeradas, referencias de línea y huellas de fuentes; V1 preservada, V2 exige diff exacto, CRC/bytes y regresiones positivas y negativas. Ejecución CI es puerta separada, no se anticipa resultado. Incidente de fixture V2: se reprodujo en repositorio temporal que git update-index --cacheinfo para ruta nueva falla con estado 128 sin --add; con --add éxito. Se corrigió sólo el constructor de árbol de prueba, conservando la aserción de rechazo de ruta extra.",
     "hallazgos_materiales_abiertos": []
   },
   "revision_especificacion": {

@@ -24,7 +24,7 @@ def altered(*args):
         return git('write-tree',env=env)
 def changed(path):
     blob=git('hash-object','-w','--stdin',data=b'alterado\n')
-    return altered('--cacheinfo',f'100644,{blob},{path}')
+    return altered('--add','--cacheinfo',f'100644,{blob},{path}')
 
 class GateV2Tests(unittest.TestCase):
     def test_exact_candidate(self):

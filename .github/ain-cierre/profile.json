@@ -23,9 +23,9 @@
   ],
   "sha256_overlay": {
     ".github/ain-cierre/README.md": "736a5a2f47c30979473fe595da7674e9abf57bc42bd4e61475d86efcdc33b0a2",
-    ".github/ain-cierre/REGISTRO_REVISION.json": "e81a0be68e9a7221e5aded5a001eea15f025eaa3fe587a1d5261de4f5722ab8b",
+    ".github/ain-cierre/REGISTRO_REVISION.json": "66b80873e36849a65a18ae826e77947d1bce35a68fe2455ea55f4bf3e1092a29",
     ".github/ain-cierre/gate.py": "90a55c13ff2f6d1fd7c1cc60a779842728dff812958f8efbda3b13457848fa06",
-    ".github/ain-cierre/test_gate.py": "c1809562c7357b20d5e6c82ac086b58ad1e07b5867188efaa5ea812f4e33dd9b",
+    ".github/ain-cierre/test_gate.py": "eed1bf37ea082e9c558fef1f2b1436337961899380bbfd2f21d8775f741f337a",
     ".github/workflows/ain-ci.yml": "7a8d442a6413f0cf63834d886869c88ba9a6177b156f766d90a22d550f4a3ad3",
     ".scratch/ain-vanilla-edition/revision_ux/DEPENDENCIAS.json": "8037c718c5c9fc71796b10f65e0cf9fc264f26f3c3aafeb905f75c22d79a9897",
     ".scratch/ain-vanilla-edition/revision_ux/INDICE.md": "2725968ccebf2446ec1bc30312dec6e867494cd030590ead5899d85e9c99c053",
