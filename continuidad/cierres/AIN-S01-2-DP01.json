@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-2-DP01",
+  "origen": "Respuesta literal propietario 2026-12-28 Lima; ID mensaje desconocido. Propuesta y plan prospectivos en commit 99c9c68ae8bf4d50185387348b902374be0a326b.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-2-DP01_RESPUESTA.md",
+    "sha256": "db5c70fe8626f077886e23a8509bce57c531882d33e896392b9202e2d1375d30",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "[$mattpocock-skills](app://Plugin_a0c3a02aaba88191b9e13b5f5bb2ce75)  Apruebo S01.2-DP01, DP01.1–DP01.7. Ejecuta íntegramente AIN-S01.2 con payload aditivo, sin migración DDL, mediante TDD, regresión integral, C01 y PQA-01. No inicies S01.3 ni AIN-04 ni integres en main.",
+  "resultados": [
+    {
+      "id": "S01.2-DP01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-2-DP01_RESPUESTA.md",
+        "sha256": "db5c70fe8626f077886e23a8509bce57c531882d33e896392b9202e2d1375d30",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

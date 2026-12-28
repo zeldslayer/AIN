@@ -1,3 +1,7 @@
+# Continuidad — corte candidato AIN-S01.2 (2026-12-28)
+
+Rama `ain-s01/s01-2`, base S01.1 `32a5f8e726762632b0830c2fe8e04b1848368399`, DP01 aprobado (plan prospectivo 99c9c68ae8bf4d50185387348b902374be0a326b). Persistencia aditiva CA02/03/04, SQLite v2 sin DDL; 9 pruebas nuevas PASS local, CI integral requerida. No integrar main, no S01.3 ni AIN-04. Evidencia: `codigo/evidencia/AIN-S01.2.md`. Histórico íntegro a continuación.
+
 # Continuidad — corte candidato AIN-S01.1 (2026-12-28)
 
 Rama `ain-s01/s01-1`, base S01.0 `1475a60d13c725812c01c7912074b2d31f76c315`. Implementado contrato de familias (CA01/05/06, alcance dominio); 6 pruebas TDD locales PASS, PQA/regresión remota exigidas antes del siguiente corte. No se ha integrado en main. S01.2 requiere aprobación; AIN-04 no iniciado. Evidencia: `codigo/evidencia/AIN-S01.1.md`. Histórico íntegro a continuación.

@@ -1,0 +1,1 @@
+[$mattpocock-skills](app://Plugin_a0c3a02aaba88191b9e13b5f5bb2ce75)  Apruebo S01.2-DP01, DP01.1–DP01.7. Ejecuta íntegramente AIN-S01.2 con payload aditivo, sin migración DDL, mediante TDD, regresión integral, C01 y PQA-01. No inicies S01.3 ni AIN-04 ni integres en main.
