@@ -1,3 +1,8 @@
+# AIN-S01.3.3 — candidato de ejecución (2026-12-28 Lima)
+Autorización puntual de dominio CA08, DP01–DP03, base PREP a26598b025508234f9bd9067ccd5b67a5316a3d0, main 8384da7553d05330968fdac4b0363359edbb6fca. VariantDescriptor y VariantDeclarations, siete pruebas nuevas, sin modificación de payload/Catalog/SQLite, estados completos y N/S/W quedan en S01.3.4. Esperar CI push/PR exacta, no fusión ni nueva fase. Issue #4 abierto; consultar .github/ain-s01-3/README.md.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.3 — preparación PQA ratificada (2026-12-28 Lima)
 
 DP01 Sí, DP02 A, DP03 Sí. Base main 8384da7553d05330968fdac4b0363359edbb6fca. Contrato de dominio primero, sin persistencia ni código de producto autorizado. Rama documental ain-s01/s01-3-plan; verificar CI de preparación y pedir autorización separada para implementar CA08. S01.4 y AIN-04 no iniciados; no integrar main. Ver .github/ain-s01-3-plan/README.md y continuidad/cierres/AIN-S01-3-PLAN.json. El gate PREP permite únicamente el overlay documental/infra de esta rama; el perfil de ejecución funcional requiere autorización con inventario exacto y ruta push/PR aparte.
