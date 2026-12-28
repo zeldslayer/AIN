@@ -205,8 +205,8 @@ class VariantDescriptor:
 
     def __post_init__(self):
         for datum in (self.variant, self.elevation):
-            if not isinstance(datum, Datum):
-                raise ValueError("La declaración requiere Datum explícito")
+            if not isinstance(datum, Datum) or not isinstance(datum.reason, str):
+                raise ValueError("La declaración requiere Datum explícito y motivo textual")
             if datum.state == "conocido" and (
                     not isinstance(datum.value, str) or not datum.value.strip()):
                 raise ValueError("Una declaración conocida requiere literal no vacío")
