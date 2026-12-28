@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-3-PLAN",
+  "origen": "Respuesta literal del propietario 2026-12-28 Lima; ID de mensaje desconocido. DP01 Sí, DP02 A y DP03 Sí; solo contrato y preparación/validación de PQA, no código de producto, S01.4 ni AIN-04.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-3_PLAN_RESPUESTA.md",
+    "sha256": "bd4822dfae24f7a2eb3d473d1717f1a128d9108b458cc01fa4ec9941fef7bc74",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "**S01.3-DP01**  Si\n**S01.3-DP02**  A\n**S01.3-DP03**  Si",
+  "resultados": [
+    {
+      "id": "S01.3-DP01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-3_PLAN_RESPUESTA.md",
+        "sha256": "bd4822dfae24f7a2eb3d473d1717f1a128d9108b458cc01fa4ec9941fef7bc74",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01.3-DP02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-3_PLAN_RESPUESTA.md",
+        "sha256": "bd4822dfae24f7a2eb3d473d1717f1a128d9108b458cc01fa4ec9941fef7bc74",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "S01.3-DP03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-3_PLAN_RESPUESTA.md",
+        "sha256": "bd4822dfae24f7a2eb3d473d1717f1a128d9108b458cc01fa4ec9941fef7bc74",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}
