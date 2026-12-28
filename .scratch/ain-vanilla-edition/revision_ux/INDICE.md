@@ -1,16 +1,18 @@
 # Tracker revisado — 73 registros / 64 unidades
 
+> **Estado del candidato AIN-03-CIERRE:** AIN-01/02/03 cerrados; 61 unidades no iniciadas, 9 agregadores. AA01 PASS y aceptación expresa del propietario. Pendiente PQA-01 V2 e integración autorizada. No iniciar AIN-04 ni otra unidad. Los balances anteriores son históricos de planificación; los 159 bloqueos estructurales permanecen intactos.
+
 > **Estado vigente:** WF-UX-08 cerrado exclusivamente en planificación por WF-UX-08-CIERRE. RI-14 y RI-11/13 cerrados documentalmente; RI-06/07 con reservas históricas ratificadas; M04 preservada. SPEC-001 v1.1 definitiva para planificación. 129 obligaciones funcionales vigentes, 0 aceptaciones funcionales de esas obligaciones. 73 registros, 64 ejecutables, 9 agregadores, 159 bloqueos y 5 integraciones intactos. AIN-01/02 cerrados, AIN-03 protegido; ninguna nueva ejecución autorizada. Consultar `INICIO_SIGUIENTE_CHAT.md` (desde raíz). Los estados de fase anteriores son históricos; las obligaciones no sustituidas permanecen vigentes.
 
 > RI-14: cerrado documentalmente por RI14-CIERRE; estado operativo en `INICIO_SIGUIENTE_CHAT.md` (desde raíz). RI-11 y RI-13 cerrados; las cláusulas de estado de fase anteriores son históricas. Sin cambios de criterios funcionales ni autorización.
 
-Vigencia G6 y cierre documental RI-11: consultar [propagación final](../../../especificacion/ux/RI11_PROPAGACION_FINAL_G2_G6.md) y [registro vigente G6](../../../especificacion/ux/RI11_G6_01_VIGENTE.json). Grafo ratificado R1–R5; cierre documental y autorización de ejecución independientes. Los nueve padres no son ejecutables. 2 cerrados, 1 en curso, 61 no iniciados.
+Vigencia G6 y cierre documental RI-11: consultar [propagación final](../../../especificacion/ux/RI11_PROPAGACION_FINAL_G2_G6.md) y [registro vigente G6](../../../especificacion/ux/RI11_G6_01_VIGENTE.json). Grafo ratificado R1–R5; cierre documental y autorización de ejecución independientes. Los nueve padres no son ejecutables. Balance histórico: 2 cerrados, 1 en curso, 61 no iniciados.
 
 | Unidad | Título | Bloqueos | Estado |
 |---|---|---|---|
 | [AIN-01](issues/AIN-01.md) | Primer candidato local y reapertura | — | closed |
 | [AIN-02](issues/AIN-02.md) | Evidencia y medidas exactas | AIN-01 | closed |
-| [AIN-03](issues/AIN-03.md) | Editar una sección Ground y sus cotas | AIN-02 | in-progress |
+| [AIN-03](issues/AIN-03.md) | Editar una sección Ground y sus cotas | AIN-02 | closed |
 | [AIN-04](issues/AIN-04.md) | Ground zonable, gravel y W8 | AIN-03, AIN-S01, AIN-S04 | not-started |
 | [AIN-05](issues/AIN-05.md) | Secciones no zonables, rampas y uniformidad | AIN-03, AIN-S01, AIN-S04 | not-started |
 | [AIN-06](issues/AIN-06.md) | Tipologías, superficies, bordillos y Y local | AIN-03, AIN-S01 | not-started |

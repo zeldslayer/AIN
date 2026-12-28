@@ -2,8 +2,8 @@
 
 ID: AIN-03  
 Parent: SPEC-001  
-Status: in-progress  
-Authorization: existing-authorization-only-no-execution-this-session  
+Status: closed  
+Authorization: owner-accepted-AA01-AIN-03-CIERRE-no-new-execution  
 Dependencies: AIN-02
 
 ## Objective / Scope
@@ -30,3 +30,7 @@ Historial y evidencia de código existentes se conservan. Ver codigo/evidencia y
 
 ## Gate protegido
 Windows v1.100 30/30, manual REV07–09 según evidencia y cotejo de nomenclatura REV10–12 del traspaso; no implementar nuevas capacidades. Cierre requiere aceptación expresa. Linux histórico 21 aprobadas/9 omitidas/0 fallos.
+
+## AIN-03-CIERRE — aceptación expresa (2026-12-28)
+
+AA01 PASS; cinco CA propios conformes. Aceptación del propietario: [fuente literal](../../../../continuidad/fuentes/AIN-03-CIERRE_RESPUESTA.md). [Dictamen de cierre](../../../../codigo/evidencia/AIN03_CIERRE_v1.103.4.md). Cierre en candidato documental sujeto a PQA y autorización de integración. F03 no bloqueante, no resuelta causalmente. No se certifican AT integrados, CS1 ni nuevas capacidades. AIN-04 no iniciado ni autorizado.

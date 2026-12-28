@@ -1,7 +1,7 @@
 name: AIN PQA-01
 on:
   push:
-    branches: [wf-infra-01/ci-v1.103.4]
+    branches: [wf-infra-01/ci-v1.103.4, ain-03/cierre-v1.103.4]
   pull_request:
     branches: [main]
 permissions:
@@ -39,8 +39,14 @@ jobs:
       - name: Diagnóstico Qt offscreen
         run: python -c "from PySide6.QtWidgets import QApplication; app=QApplication([]); print(app.platformName())"
       - name: Precedencia de la base sellada
-        run: git merge-base --is-ancestor 58f386cacf07464d3ae6057db85c3256a1298756 HEAD
-      - name: Regresión del gate Git
-        run: python -B -m unittest discover -s .github/ain-infra -p test_gate.py -v
-      - name: PQA-01 y C01 sobre el candidato
-        run: python -B .github/ain-infra/gate.py
+        run: git merge-base --is-ancestor 6e124bfa5db8540fc75d47920dc55406dd79fac0 HEAD
+      - name: PQA-01 entrada
+        run: python -B .github/ain-cierre/gate.py entrada
+      - name: Regresión del gate Git V1 en base exacta
+        run: |
+          git worktree add --detach ../ain-v1-base 6e124bfa5db8540fc75d47920dc55406dd79fac0
+          python -B -m unittest discover -s ../ain-v1-base/.github/ain-infra -p test_gate.py -v
+      - name: Regresión del gate Git V2
+        run: python -B -m unittest discover -s .github/ain-cierre -p test_gate.py -v
+      - name: PQA-01 salida y C01 acumulativo
+        run: python -B .github/ain-cierre/gate.py salida

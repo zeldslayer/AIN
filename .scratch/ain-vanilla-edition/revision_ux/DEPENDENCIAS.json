@@ -57,8 +57,8 @@
       "p101": [],
       "wave": 3,
       "parent": "SPEC-001",
-      "status": "in-progress",
-      "authorization": "existing-authorization-only-no-execution-this-session"
+      "status": "closed",
+      "authorization": "owner-accepted-AA01-AIN-03-CIERRE-no-new-execution"
     },
     {
       "id": "AIN-04",
