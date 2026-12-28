@@ -1,3 +1,8 @@
+# AIN-S01.5.1-F01 — candidato de corrección CI (2026-12-28 Lima)
+Base 782dfc2e041c6441f124bbbb207dedf5fd1e81ce. Leer .github/ain-s01-5-f01/README.md y TDD.txt. CI exacta Windows y Ubuntu requerida; mantener cuatro DP pendientes y T04-09 manual S01.6. No S01.5.2/AIN-04/PR/fusión. S01 e Issue #4 abiertos.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.5.1 — auditoría y planificación en espera de DP (2026-12-28 Lima)
 Base faca3c637247439d1016910973b94c13003e91cf. Leer especificacion/ux/AIN-S01_5_PLAN.md y continuidad/planes/AIN-S01-5-PLAN.json. Verificar PQA-01 del SHA exacto. Cuatro DP pendientes; no implementación hasta ratificación y autorización puntual posterior. S01.4 cerrado con reserva T04-09 manual S01.6; S01 e Issue #4 abiertos, PR #7 borrador. Sin S01.6/AIN-04/PR/fusión.
 

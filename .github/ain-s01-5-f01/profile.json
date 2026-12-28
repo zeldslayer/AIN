@@ -1,0 +1,38 @@
+{
+  "version": "AIN-S01-GIT-V3-S01.5-PLAN-F01",
+  "base_commit": "782dfc2e041c6441f124bbbb207dedf5fd1e81ce",
+  "main_commit": "8384da7553d05330968fdac4b0363359edbb6fca",
+  "adiciones": [
+    ".github/ain-s01-5-f01/README.md",
+    ".github/ain-s01-5-f01/REGISTRO_REVISION.json",
+    ".github/ain-s01-5-f01/TDD.txt",
+    ".github/ain-s01-5-f01/gate.py",
+    ".github/ain-s01-5-f01/profile.json",
+    ".github/ain-s01-5-f01/replay.py",
+    ".github/ain-s01-5-f01/run_ci.py",
+    ".github/ain-s01-5-f01/test_replay.py",
+    ".github/workflows/ain-s01-5-f01.yml",
+    "continuidad/cierres/AIN-S01-5-1-F01.json",
+    "continuidad/fuentes/AIN-S01-5-1-F01_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S01-5-1-F01_RESPUESTA.md",
+    "continuidad/planes/AIN-S01-5-1-F01.json"
+  ],
+  "modificaciones": [
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "sha256_overlay": {
+    ".github/ain-s01-5-f01/README.md": "54364478961367dad67e89538208df2b77fb8aae5eecb3778200fdd6cac6763f",
+    ".github/ain-s01-5-f01/REGISTRO_REVISION.json": "fe6c1b31d8d7426a7069a489a054381f8feff707a66c66f02361255ab98201f2",
+    ".github/ain-s01-5-f01/TDD.txt": "e39c4551908778aeccebc79e721f3e66f3a839afaa79856902e3e0df15ae770e",
+    ".github/ain-s01-5-f01/gate.py": "ceedbcd8613429e10b4ec45aaf559bc7334033c74726dbe314e2ac7c8dd23e5c",
+    ".github/ain-s01-5-f01/replay.py": "242b841f7472fccbb7322d9e137f7274c9b5f3dba95f2989432e9ccc6cb4ac12",
+    ".github/ain-s01-5-f01/run_ci.py": "8b8b50642061128e4fbd22a1a88117a73502ece543ebf7affd7b885133b38909",
+    ".github/ain-s01-5-f01/test_replay.py": "8a3d7cfb72cf77a01fdb0aee7532d250335856ad3cf51eb1426a4f22df7adce4",
+    ".github/workflows/ain-s01-5-f01.yml": "b70e8d5644c66373782831ccb2d995cf2bd685fb1db0a0ca58886b5a0319034a",
+    "INICIO_SIGUIENTE_CHAT.md": "71f443b85ba97b256772a395f5cfc6d96f18ff0489bbcb9aa886c6a5306457c5",
+    "continuidad/cierres/AIN-S01-5-1-F01.json": "0c2b0e51bc46a8453a636e5a155ca9eb4db68c33c66abca631f5a12bfd79bffb",
+    "continuidad/fuentes/AIN-S01-5-1-F01_PROPUESTA.md": "0ca08ca3b06b0f2c7d5dcaa0180648e44345f3262f6e572fb6431aa08a208a5c",
+    "continuidad/fuentes/AIN-S01-5-1-F01_RESPUESTA.md": "94f97161c0ada128b573a47f31050491dd13f775dcdd16662c35dfb4798de1d8",
+    "continuidad/planes/AIN-S01-5-1-F01.json": "9ca2d646d1256751cc8abc937f9a835ce17d1e936d71fc31a806021d23a4a693"
+  }
+}

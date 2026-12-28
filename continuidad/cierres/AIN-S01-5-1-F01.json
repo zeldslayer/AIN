@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-5-1-F01",
+  "origen": "Respuesta literal propietario, 2026-12-28 Lima; ID mensaje desconocido",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-5-1-F01_RESPUESTA.md",
+    "sha256": "94f97161c0ada128b573a47f31050491dd13f775dcdd16662c35dfb4798de1d8",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo AIN-S01.5.1-F01. Ejecuta el diagnóstico y corrección de PQA-01 en Windows mediante Diagnosing Bugs, TDD, Code Review, regresión integral y C01. Preserva las 93 pruebas. No integres en main ni inicies S01.5.2 o AIN-04.",
+  "resultados": [
+    {
+      "id": "AIN-S01.5.1-F01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-5-1-F01_RESPUESTA.md",
+        "sha256": "94f97161c0ada128b573a47f31050491dd13f775dcdd16662c35dfb4798de1d8",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}
