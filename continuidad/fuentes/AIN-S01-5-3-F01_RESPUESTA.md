@@ -1,0 +1,1 @@
+Apruebo AIN-S01.5.3-F01, F01.1–F01.7. Ejecuta mediante Diagnosing Bugs, TDD, Code Review, C01, PQA-01 y regresión integral. Preserva las 107 pruebas y el código funcional. No integres en main ni inicies S01.6 o AIN-04.

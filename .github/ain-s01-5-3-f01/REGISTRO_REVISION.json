@@ -1,0 +1,96 @@
+{
+  "base_commit": "8169033308d5aa56aa3d0b147d24e730bb29915e",
+  "base_tree": "d5fc030150d12a32420d5253228b56969d7c1600",
+  "cambios": {
+    ".github/ain-s01-5-3-f01/ALCANCE.md": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    ".github/ain-s01-5-3-f01/EVIDENCIA_WINDOWS_ROJA.txt": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    ".github/ain-s01-5-3-f01/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    ".github/ain-s01-5-3-f01/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    ".github/ain-s01-5-3-f01/REGRESION_LOCAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    ".github/ain-s01-5-3-f01/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    ".github/ain-s01-5-3-f01/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    ".github/ain-s01-5-3-f01/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    ".github/ain-s01-5-3-f01/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    ".github/ain-s01-5-3-f01/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    ".github/workflows/ain-s01-5-3-f01.yml": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador sucesor, historia íntegra"
+    },
+    "codigo/tests/test_s01_5_3.py": {
+      "accion": "modificado",
+      "justificacion": "Delta exacto ciclo de vida de conexión; conserva SQL y aserciones"
+    },
+    "codigo/tests/test_s01_5_3_f01.py": {
+      "accion": "nuevo",
+      "justificacion": "Prueba adicional real de cierre/commit/rollback y cleanup seguro"
+    },
+    "continuidad/cierres/AIN-S01-5-3-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    "continuidad/fuentes/AIN-S01-5-3-F01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    "continuidad/fuentes/AIN-S01-5-3-F01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    "continuidad/planes/AIN-S01-5-3-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    },
+    "especificacion/ux/AIN-S01_5_3_F01.md": {
+      "accion": "nuevo",
+      "justificacion": "Control, trazabilidad o evidencia autorizada F01"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente: hallazgo de limpieza en fallo inesperado resuelto con ExitStack, callbacks antes de aserciones de cierre; revalidación RED/GREEN y 108 PASS, sin hallazgos materiales abiertos. Dictamen estático, CI integral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente de F01.1–F01.7: delta fixture exacto, 107 identidades y aserciones, SQL de siembra y funcionalidad intactos; autorización literal y propuesta histórica cotejadas; una tabla efímera exclusiva de la prueba, sin DDL de producto ni migración. Aceptación condicionada a CI Ubuntu y Windows.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "excepciones": [
+    "El extracto de la evidencia Windows roja referencia el log GitHub original, no copia integral.",
+    "C01 y PQA integral requieren checkout de repositorio completo en CI."
+  ]
+}

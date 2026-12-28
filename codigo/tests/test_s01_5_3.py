@@ -1,4 +1,5 @@
 """S01.5.3: public integrated query; synthetic SQLite fixtures only."""
+from contextlib import closing, contextmanager
 from dataclasses import replace
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -13,6 +14,12 @@ from ain.ground import Ground, Strip
 
 FAMILIES = ('Roads', 'Quays', 'Flood Walls', 'Canals', 'Fences')
 SOURCE = Source('fixture', 'Synthetic', '1', 'row', 'fixture', '2026-12-28')
+
+
+@contextmanager
+def _fixture_transaction(path):
+    with closing(sqlite3.connect(path)) as db, db:
+        yield db
 
 
 class IntegratedQueryTests(unittest.TestCase):
@@ -200,7 +207,7 @@ class IntegratedQueryTests(unittest.TestCase):
                 ai=Datum('conocido', 'AI-' + family), shader=Datum('conocido', 'shader-fixture')))
             revisions.extend((first, latest))
         # SQL only seeds a fixture for a legacy publication reference; public Catalog is the oracle.
-        with sqlite3.connect(self.path) as db:
+        with _fixture_transaction(self.path) as db:
             for first in revisions[::2]:
                 db.execute('INSERT INTO publication_refs(asset_id,revision,reference) VALUES (?,?,?)',
                            (int(first.as_id.split('-')[1]), 1, 'fixture-publication'))

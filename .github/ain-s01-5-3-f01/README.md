@@ -1,0 +1,2 @@
+# PQA-01 S01.5.3-F01
+Entrada/salida verifican padre, árbol, evento, inventario, delta byte a byte del fixture, C01 y manifiesto. Replay último ancestro verde S01.5.2 (217 controles históricos); del candidato fallido se reproducen controles documentales y 13 tests del gate, no su suite Windows fallida como requisito de éxito. 108 pruebas de producto actuales y 13 controles nuevos: total 351 (sin contar los controles de entrada/salida fuera de unittest). El error histórico permanece explícito. No filtrar fallos, skips ni warnings. CI es autoridad para Windows.

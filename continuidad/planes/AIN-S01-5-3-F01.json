@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-5-3-F01",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Propuesta literal de auditoría parcial 78b7aa4f04952675c28403654bb3c0a7a4f171da; índice retrospectivo de autorización puntual",
+  "ids_esperados": [
+    "AIN-S01.5.3-F01"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.5.3-F01",
+      "referencia": "H01 / F01.1–F01.7",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-5-3-F01_PROPUESTA.md",
+        "sha256": "6eb79bafee20a4e1e113b776b698a20c63d4eb7e4bafdb5c366eb8b12b8afae2",
+        "desde": 38,
+        "hasta": 46
+      },
+      "ancla": "F01.1"
+    }
+  ]
+}

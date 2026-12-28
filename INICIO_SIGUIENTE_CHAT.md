@@ -1,3 +1,8 @@
+# AIN-S01.5.3-F01 — candidato corrección fixture (2026-12-28 Lima)
+Base 8169033308d5aa56aa3d0b147d24e730bb29915e. Leer especificacion/ux/AIN-S01_5_3_F01.md. 108 producto; exigir CI Ubuntu/Windows exacta antes de S01.5-CIERRE. T04-09 manual reservado S01.6. PR #7 borrador, Issue #4 abierto. No S01.6/AIN-04 ni main.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.5.3 — candidato SC03–SC05 (2026-12-28 Lima)
 Base 26fe01e9f5243cb23bdfda88b0557136720a48b6. Leer especificacion/ux/AIN-S01_5_3.md; validar PQA-01 sobre SHA exacto Ubuntu/Windows; 107 producto. Esperar autorización puntual S01.5-CIERRE. T04-09 manual reservado S01.6; Issue #4 abierto, PR #7 borrador; no S01.6/AIN-04/PR/fusión.
 
