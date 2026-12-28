@@ -1,0 +1,36 @@
+{
+  "version": "AIN-S01-GIT-V3-DOC",
+  "base_commit": "4b14d4bc2229e8568bd3cdb4ca4641c985d33415",
+  "base_tree": "e82cc0a06282a688fdc149a124d3c08b62a0c15f",
+  "modificaciones": [
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "adiciones": [
+    ".github/ain-s01/README.md",
+    ".github/ain-s01/REGISTRO_REVISION.json",
+    ".github/ain-s01/gate.py",
+    ".github/ain-s01/profile.json",
+    ".github/ain-s01/test_gate.py",
+    ".github/workflows/ain-s01-documental.yml",
+    "continuidad/cierres/AIN-S01-RATIFICACION.json",
+    "continuidad/fuentes/AIN-S01-RATIFICACION_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+    "continuidad/planes/AIN-S01-RATIFICACION.json",
+    "especificacion/ux/AIN-S01_CONTRATO_PLAN.md"
+  ],
+  "sha256_overlay": {
+    ".github/ain-s01/README.md": "a946195d096c7540829daaf38b5fb04064e131f611f43bca707c662930aa5954",
+    ".github/ain-s01/REGISTRO_REVISION.json": "99a3df92d803fa7bdd4616d0b92a36468cf57ca59b5cf5bce82d35e598133e47",
+    ".github/ain-s01/gate.py": "a102b93a3a9e38c7f7c9c7ba42eb4a0f59c205f29f871fa02acc4308f9df6a06",
+    ".github/ain-s01/test_gate.py": "6456eb42fdfecd842f8b6480ff4cde6a7507d0ecca01dbae2890b709198ffa48",
+    ".github/workflows/ain-s01-documental.yml": "22789f2d320c82c83567dc400875427ded6b44ea8607e13de116a9ea4fc9540b",
+    ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S01.md": "88cc5f76336699d5da24b1bc18aeb85842689687f82b06dc9fc16b7eb0db10d9",
+    "INICIO_SIGUIENTE_CHAT.md": "7421929db58874501a362452be6262c11bd6115fe4ff0c6cce824446a9e92a8d",
+    "continuidad/cierres/AIN-S01-RATIFICACION.json": "b299e4159e100cb9e45af5fadd41b2266f3bcfd2f8e4175a4dc5dbca9b698b18",
+    "continuidad/fuentes/AIN-S01-RATIFICACION_PROPUESTA.md": "f6fb3161477cfc44bfc80be47f4d640664d565c24e7d8841a2139c0558ad7f3e",
+    "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+    "continuidad/planes/AIN-S01-RATIFICACION.json": "b5e60ddbc403936b2a6d5e3b84d23a7ad473f2f9baba40eda4423de8b9bfe9cb",
+    "especificacion/ux/AIN-S01_CONTRATO_PLAN.md": "067674ec9c3db170603cd9439039c805346583acd4056085643684dad6670c55"
+  }
+}

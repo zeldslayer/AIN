@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-RATIFICACION",
+  "origen": "Respuesta literal del propietario 2026-12-28 Lima; ID de mensaje no disponible. D02 A; CA01–10 en bloque. Ratificación documental, no autorización de código.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+    "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ratifico AIN-S01: D01 Sí, D02 A, D03 Sí y CA01–10 aprobados. Formaliza las decisiones, prepara el plan de implementación y el perfil sucesor PQA-01 desde GitHub. No inicies implementación ni AIN-04.",
+  "resultados": [
+    {
+      "id": "D01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "D02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "D03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01-CA01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01-CA02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01-CA03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01-CA04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01-CA05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01-CA06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01-CA07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01-CA08",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01-CA09",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S01-CA10",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-RATIFICACION_RESPUESTA.md",
+        "sha256": "77b4f61dc866bb18b8e89274d11a354ebc6c3f18a029124fa7c7699ae170017c",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}
