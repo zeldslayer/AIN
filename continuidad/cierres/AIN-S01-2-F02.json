@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-2-F02",
+  "origen": "Respuesta literal propietario 2026-12-28 Lima; ID del mensaje desconocido. Autorización explícita de F02.1–F02.7, sin fusión ni fases posteriores.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-2-F02_RESPUESTA.md",
+    "sha256": "c72f46cc5fe0e88a3a541ef12b67d77a70d96099e4dfe250b5359d845211e399",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo AIN-S01.2-F02, F02.1–F02.7. Corrige H01–H03 sobre el commit a87ec435381a331e005355a31ce35f03839f8732 mediante Diagnosing Bugs, TDD, Code Review, regresión integral, C01 y PQA-01. Preserva las 64 pruebas existentes, DP01 y el esquema SQLite 2 sin migración DDL. Actualiza el PR #6. No integres en main ni inicies S01.3 o AIN-04.",
+  "resultados": [
+    {
+      "id": "AIN-S01.2-F02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-2-F02_RESPUESTA.md",
+        "sha256": "c72f46cc5fe0e88a3a541ef12b67d77a70d96099e4dfe250b5359d845211e399",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

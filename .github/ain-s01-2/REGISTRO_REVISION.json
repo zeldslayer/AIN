@@ -1,0 +1,80 @@
+{
+  "base_commit": "32a5f8e726762632b0830c2fe8e04b1848368399",
+  "base_tree": "a9fa78c3fa60c68a7388afaa886d5551f200d902",
+  "cambios": {
+    ".github/ain-s01-2/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    ".github/ain-s01-2/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    ".github/ain-s01-2/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    ".github/ain-s01-2/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    ".github/ain-s01-2/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    ".github/workflows/ain-s01-2.yml": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    "codigo/evidencia/AIN-S01.2-TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia ejecución"
+    },
+    "codigo/evidencia/AIN-S01.2.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia ejecución"
+    },
+    "codigo/tests/test_s01_persistence.py": {
+      "accion": "nuevo",
+      "justificacion": "Pruebas públicas TDD y regresiones"
+    },
+    "continuidad/cierres/AIN-S01-2-DP01.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad C01; plan prospectivo íntegro"
+    },
+    "continuidad/fuentes/AIN-S01-2-DP01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad C01; plan prospectivo íntegro"
+    },
+    "continuidad/fuentes/AIN-S01-2-DP01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad C01; plan prospectivo íntegro"
+    },
+    "continuidad/planes/AIN-S01-2-DP01.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad C01; plan prospectivo íntegro"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad por prefijo, historia intacta"
+    },
+    "codigo/ain/catalog.py": {
+      "accion": "modificado",
+      "justificacion": "Persistencia aditiva DP01 CA02/03/04"
+    },
+    "codigo/ain/domain.py": {
+      "accion": "modificado",
+      "justificacion": "Persistencia aditiva DP01 CA02/03/04"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión local de diff: interfaz Catalog/Candidate, compatibilidad por omisión, pruebas públicas, tipos de clasificación y observación separados; 23 pruebas locales PASS. CI integral pendiente de publicación. F01: fallo Windows de limpieza de fixture reproducido con dos manejadores abiertos; cierre explícito 0, mismas aserciones; código de producto intacto respecto del primer candidato.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "DP01.1–7 y CA02–04 alcance persistencia; DDL sin cambio, bloqueo de reclasificación, fuente/observación independiente, históricos y no-op protegidos. Reserva lector anterior, sin base real ni UI. F01 limitado a conexiones de prueba; no nuevo alcance ni migración.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

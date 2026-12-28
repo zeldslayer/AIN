@@ -1,0 +1,303 @@
+=== RED 1 ===
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ERROR
+
+======================================================================
+ERROR: test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s012-work/tests/test_s01_persistence.py", line 40, in test_historical_absence_and_noop_preserve_bytes
+    datum = getattr(old.candidate, field)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Candidate' object has no attribute 'family'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (errors=1)
+=== GREEN 1 ===
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK
+=== RED 2 ===
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ERROR
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+
+======================================================================
+ERROR: test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s012-work/tests/test_s01_persistence.py", line 59, in test_first_assignment_requires_reference_and_compatible_family
+    replace(old.candidate, family=family, family_reference=ref)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/dataclasses.py", line 1588, in replace
+    return obj.__class__(**changes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Candidate.__init__() got an unexpected keyword argument 'family_reference'
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.003s
+
+FAILED (errors=1)
+=== GREEN 2 ===
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.005s
+
+OK
+=== RED 3 ===
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... FAIL
+
+======================================================================
+FAIL: test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s012-work/tests/test_s01_persistence.py", line 76, in test_reject_family_reclassification_and_explicit_downgrade
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+FAILED (failures=1)
+=== GREEN 3 ===
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
+=== RED 4 ===
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ERROR
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+
+======================================================================
+ERROR: test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s012-work/tests/test_s01_persistence.py", line 90, in test_legacy_writer_omissions_preserve_independent_classification
+    b = catalog.confirm(a.as_id, 1, legacy_edit)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s012-work/ain/catalog.py", line 97, in confirm
+    raise ValueError('La familia conocida no se reclasifica en S01')
+ValueError: La familia conocida no se reclasifica en S01
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.008s
+
+FAILED (errors=1)
+=== GREEN 4 ===
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK
+=== RED 5 ===
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ERROR
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+
+======================================================================
+ERROR: test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s012-work/tests/test_s01_persistence.py", line 106, in test_observed_donors_are_separate_from_proposed_classification
+    from ain.domain import AIObservation
+ImportError: cannot import name 'AIObservation' from 'ain.domain' (/tmp/ain-s012-work/ain/domain.py)
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.010s
+
+FAILED (errors=1)
+=== GREEN 5 ===
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.010s
+
+OK
+=== RED 6 ===
+test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit) ... FAIL
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+
+======================================================================
+FAIL: test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s012-work/tests/test_s01_persistence.py", line 148, in test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit
+    self.assertEqual(b.candidate.observations, (observation,))
+AssertionError: None != (AIObservation(prefab='fixture', ai=Datum[222 chars]ue),)
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+FAILED (failures=1)
+=== GREEN 6 ===
+test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit) ... ok
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK
+=== RED 7 ===
+test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit) ... ok
+test_copy_of_historical_draft_does_not_materialize_absent_fields (test_s01_persistence.PersistenceTests.test_copy_of_historical_draft_does_not_materialize_absent_fields) ... FAIL
+test_explicit_unknown_and_independent_shader_revision_and_stale_write (test_s01_persistence.PersistenceTests.test_explicit_unknown_and_independent_shader_revision_and_stale_write) ... ok
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+test_rollback_preserves_prior_revision_with_extended_payload (test_s01_persistence.PersistenceTests.test_rollback_preserves_prior_revision_with_extended_payload) ... ok
+
+======================================================================
+FAIL: test_copy_of_historical_draft_does_not_materialize_absent_fields (test_s01_persistence.PersistenceTests.test_copy_of_historical_draft_does_not_materialize_absent_fields)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s012-work/tests/test_s01_persistence.py", line 200, in test_copy_of_historical_draft_does_not_materialize_absent_fields
+    self.assertTrue(copied.classification_field_absent('family'))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.013s
+
+FAILED (failures=1)
+=== GREEN 7 ===
+test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit) ... ok
+test_copy_of_historical_draft_does_not_materialize_absent_fields (test_s01_persistence.PersistenceTests.test_copy_of_historical_draft_does_not_materialize_absent_fields) ... ok
+test_explicit_unknown_and_independent_shader_revision_and_stale_write (test_s01_persistence.PersistenceTests.test_explicit_unknown_and_independent_shader_revision_and_stale_write) ... ok
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+test_rollback_preserves_prior_revision_with_extended_payload (test_s01_persistence.PersistenceTests.test_rollback_preserves_prior_revision_with_extended_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.013s
+
+OK
+=== LOCAL REGRESSION ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_evidence_revision_reopens_with_raw_and_source (test_evidence.EvidenceTests.test_evidence_revision_reopens_with_raw_and_source) ... ok
+test_exact_conversion_and_non_nominal_values (test_evidence.EvidenceTests.test_exact_conversion_and_non_nominal_values) ... ok
+test_nominal_and_derived_at01 (test_evidence.EvidenceTests.test_nominal_and_derived_at01) ... ok
+test_family_catalog_keeps_four_divisions_and_five_network_families (test_s01_families.FamilyContractTests.test_family_catalog_keeps_four_divisions_and_five_network_families) ... ok
+test_flood_walls_canals_and_fences_do_not_inherit_road_rules (test_s01_families.FamilyContractTests.test_flood_walls_canals_and_fences_do_not_inherit_road_rules) ... ok
+test_parameter_validation_rejects_inapplicable_and_unobserved_fields (test_s01_families.FamilyContractTests.test_parameter_validation_rejects_inapplicable_and_unobserved_fields) ... ok
+test_road_and_quay_have_distinct_divisions (test_s01_families.FamilyContractTests.test_road_and_quay_have_distinct_divisions) ... ok
+test_road_quay_applicability_and_contextual_half_width (test_s01_families.FamilyContractTests.test_road_quay_applicability_and_contextual_half_width) ... ok
+test_road_rule_dispatch_rejects_all_auxiliary_families (test_s01_families.FamilyContractTests.test_road_rule_dispatch_rejects_all_auxiliary_families) ... ok
+test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit) ... ok
+test_copy_of_historical_draft_does_not_materialize_absent_fields (test_s01_persistence.PersistenceTests.test_copy_of_historical_draft_does_not_materialize_absent_fields) ... ok
+test_explicit_unknown_and_independent_shader_revision_and_stale_write (test_s01_persistence.PersistenceTests.test_explicit_unknown_and_independent_shader_revision_and_stale_write) ... ok
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+test_rollback_preserves_prior_revision_with_extended_payload (test_s01_persistence.PersistenceTests.test_rollback_preserves_prior_revision_with_extended_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.019s
+
+OK
+
+=== F01 Windows RED (CI 52313777310; extracto) ===
+2026-12-28T14:23:25.5857648Z ERROR: test_copy_of_historical_draft_does_not_materialize_absent_fields (test_s01_persistence.PersistenceTests.test_copy_of_historical_draft_does_not_materialize_absent_fields)
+2026-12-28T14:23:25.5880718Z ERROR: test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family)
+2026-12-28T14:23:25.5896272Z ERROR: test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes)
+2026-12-28T14:23:25.5911232Z Ran 64 tests in 7.027s
+=== Probe script (Linux, diagnóstico de manejadores) ===
+import os, sys
+sys.path[:0] = ['/tmp/ain-s012-work', '/tmp/ain-s012-work/tests']
+from test_s01_persistence import PersistenceTests
+case = PersistenceTests('test_historical_absence_and_noop_preserve_bytes')
+case.setUp()
+try:
+    case.historical()
+    case.historical_payload()
+    path = str(case.path)
+    opened = []
+    for fd in os.listdir('/proc/self/fd'):
+        try:
+            dest = os.readlink('/proc/self/fd/'+fd)
+        except OSError:
+            continue
+        if dest == path:
+            opened.append(fd)
+    print('SQLite fixture: handles still open:', len(opened))
+    assert not opened, 'fixture leaked handles'
+finally:
+    case.doCleanups()
+=== RED ===
+SQLite fixture: handles still open: 2
+Traceback (most recent call last):
+  File "/tmp/s012-handle-probe.py", line 19, in <module>
+    assert not opened, 'fixture leaked handles'
+           ^^^^^^^^^^
+AssertionError: fixture leaked handles
+=== GREEN ===
+SQLite fixture: handles still open: 0
+=== LOCAL REGRESSION ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_evidence_revision_reopens_with_raw_and_source (test_evidence.EvidenceTests.test_evidence_revision_reopens_with_raw_and_source) ... ok
+test_exact_conversion_and_non_nominal_values (test_evidence.EvidenceTests.test_exact_conversion_and_non_nominal_values) ... ok
+test_nominal_and_derived_at01 (test_evidence.EvidenceTests.test_nominal_and_derived_at01) ... ok
+test_family_catalog_keeps_four_divisions_and_five_network_families (test_s01_families.FamilyContractTests.test_family_catalog_keeps_four_divisions_and_five_network_families) ... ok
+test_flood_walls_canals_and_fences_do_not_inherit_road_rules (test_s01_families.FamilyContractTests.test_flood_walls_canals_and_fences_do_not_inherit_road_rules) ... ok
+test_parameter_validation_rejects_inapplicable_and_unobserved_fields (test_s01_families.FamilyContractTests.test_parameter_validation_rejects_inapplicable_and_unobserved_fields) ... ok
+test_road_and_quay_have_distinct_divisions (test_s01_families.FamilyContractTests.test_road_and_quay_have_distinct_divisions) ... ok
+test_road_quay_applicability_and_contextual_half_width (test_s01_families.FamilyContractTests.test_road_quay_applicability_and_contextual_half_width) ... ok
+test_road_rule_dispatch_rejects_all_auxiliary_families (test_s01_families.FamilyContractTests.test_road_rule_dispatch_rejects_all_auxiliary_families) ... ok
+test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit) ... ok
+test_copy_of_historical_draft_does_not_materialize_absent_fields (test_s01_persistence.PersistenceTests.test_copy_of_historical_draft_does_not_materialize_absent_fields) ... ok
+test_explicit_unknown_and_independent_shader_revision_and_stale_write (test_s01_persistence.PersistenceTests.test_explicit_unknown_and_independent_shader_revision_and_stale_write) ... ok
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+test_rollback_preserves_prior_revision_with_extended_payload (test_s01_persistence.PersistenceTests.test_rollback_preserves_prior_revision_with_extended_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.032s
+
+OK

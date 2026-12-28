@@ -1,0 +1,382 @@
+
+--- red1 ---
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... FAIL
+
+======================================================================
+FAIL: test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture]/tests/test_s01_persistence_f02.py", line 25, in test_explicit_edit_of_absent_datum_roundtrips
+    self.assertEqual(saved.revision, current.revision + 1)
+AssertionError: 1 != 2
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=1)
+
+--- red1b ---
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ERROR
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... FAIL
+
+======================================================================
+ERROR: test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture]/tests/test_s01_persistence_f02.py", line 39, in test_create_with_explicit_family_edit_is_readable
+    saved = catalog.create(changed)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture]/ain/catalog.py", line 73, in create
+    return self.get(f'AS-{asset_id:06d}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture]/ain/catalog.py", line 84, in get
+    return Revision(as_id, row[1], Candidate.from_payload(row[0], json.loads(row[2])), row[3])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture]/ain/domain.py", line 184, in from_payload
+    return cls(division=division, **fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "[fixture]/ain/domain.py", line 138, in __post_init__
+    raise ValueError('Referencia de asignación requiere familia conocida')
+ValueError: Referencia de asignación requiere familia conocida
+
+======================================================================
+FAIL: test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture]/tests/test_s01_persistence_f02.py", line 25, in test_explicit_edit_of_absent_datum_roundtrips
+    self.assertEqual(saved.revision, current.revision + 1)
+AssertionError: 1 != 2
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.005s
+
+FAILED (failures=1, errors=1)
+
+--- green1 ---
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ok
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... FAIL
+
+======================================================================
+FAIL: test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture]/tests/test_s01_persistence_f02.py", line 26, in test_explicit_edit_of_absent_datum_roundtrips
+    self.assertEqual(getattr(saved.candidate, field), Datum('conocido', literal))
+AssertionError: Datum[36 chars]eason='Campo ausente en la revisión histórica', candidate=None) != Datum[36 chars]eason='', candidate=None)
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.005s
+
+FAILED (failures=1)
+
+--- green1-corrected ---
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ok
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK
+
+--- red2 ---
+test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened) ... ERROR
+test_create_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_create_rolls_back_when_payload_cannot_be_reopened) ... ERROR
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ok
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... ok
+
+======================================================================
+ERROR: test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture]/tests/test_s01_persistence_f02.py", line 67, in test_confirm_rolls_back_when_payload_cannot_be_reopened
+    self.assertEqual(catalog.get(original.as_id), original)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture]/ain/catalog.py", line 84, in get
+    return Revision(as_id, row[1], Candidate.from_payload(row[0], json.loads(row[2])), row[3])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture]/ain/domain.py", line 189, in from_payload
+    return cls(division=division, **fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "[fixture]/ain/domain.py", line 143, in __post_init__
+    raise ValueError('Referencia de asignación requiere familia conocida')
+ValueError: Referencia de asignación requiere familia conocida
+
+======================================================================
+ERROR: test_create_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_create_rolls_back_when_payload_cannot_be_reopened)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture]/tests/test_s01_persistence_f02.py", line 53, in test_create_rolls_back_when_payload_cannot_be_reopened
+    self.assertEqual(catalog.active(), ())
+                     ^^^^^^^^^^^^^^^^
+  File "[fixture]/ain/catalog.py", line 119, in active
+    return tuple(self.get(f'AS-{row[0]:06d}') for row in self.db.execute('SELECT id FROM assets WHERE retired=0 ORDER BY id'))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture]/ain/catalog.py", line 119, in <genexpr>
+    return tuple(self.get(f'AS-{row[0]:06d}') for row in self.db.execute('SELECT id FROM assets WHERE retired=0 ORDER BY id'))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture]/ain/catalog.py", line 84, in get
+    return Revision(as_id, row[1], Candidate.from_payload(row[0], json.loads(row[2])), row[3])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture]/ain/domain.py", line 189, in from_payload
+    return cls(division=division, **fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "[fixture]/ain/domain.py", line 143, in __post_init__
+    raise ValueError('Referencia de asignación requiere familia conocida')
+ValueError: Referencia de asignación requiere familia conocida
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+FAILED (errors=2)
+
+--- green2 ---
+test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_create_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ok
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+OK
+
+--- red3 ---
+test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_create_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ok
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... ok
+test_observation_requires_literal_or_explicit_field_absent (test_s01_persistence_f02.PersistenceF02Tests.test_observation_requires_literal_or_explicit_field_absent) ... FAIL
+
+======================================================================
+FAIL: test_observation_requires_literal_or_explicit_field_absent (test_s01_persistence_f02.PersistenceF02Tests.test_observation_requires_literal_or_explicit_field_absent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture]/tests/test_s01_persistence_f02.py", line 74, in test_observation_requires_literal_or_explicit_field_absent
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.006s
+
+FAILED (failures=1)
+
+--- green3 ---
+test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_create_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ok
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... ok
+test_observation_requires_literal_or_explicit_field_absent (test_s01_persistence_f02.PersistenceF02Tests.test_observation_requires_literal_or_explicit_field_absent) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.008s
+
+OK
+
+--- red4 ---
+test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_create_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ok
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... ok
+test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) ... 
+  test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) (state='no aplicable') ... FAIL
+  test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) (state='pendiente') ... FAIL
+test_observation_requires_literal_or_explicit_field_absent (test_s01_persistence_f02.PersistenceF02Tests.test_observation_requires_literal_or_explicit_field_absent) ... ok
+
+======================================================================
+FAIL: test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) (state='no aplicable')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture]/tests/test_s01_persistence_f02.py", line 92, in test_first_family_assignment_requires_previous_unknown
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) (state='pendiente')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture]/tests/test_s01_persistence_f02.py", line 92, in test_first_family_assignment_requires_previous_unknown
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.009s
+
+FAILED (failures=2)
+
+--- green4 ---
+test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_create_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ok
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... ok
+test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) ... ok
+test_observation_requires_literal_or_explicit_field_absent (test_s01_persistence_f02.PersistenceF02Tests.test_observation_requires_literal_or_explicit_field_absent) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.008s
+
+OK
+
+--- local ---
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_evidence_revision_reopens_with_raw_and_source (test_evidence.EvidenceTests.test_evidence_revision_reopens_with_raw_and_source) ... ok
+test_exact_conversion_and_non_nominal_values (test_evidence.EvidenceTests.test_exact_conversion_and_non_nominal_values) ... ok
+test_nominal_and_derived_at01 (test_evidence.EvidenceTests.test_nominal_and_derived_at01) ... ok
+test_family_catalog_keeps_four_divisions_and_five_network_families (test_s01_families.FamilyContractTests.test_family_catalog_keeps_four_divisions_and_five_network_families) ... ok
+test_flood_walls_canals_and_fences_do_not_inherit_road_rules (test_s01_families.FamilyContractTests.test_flood_walls_canals_and_fences_do_not_inherit_road_rules) ... ok
+test_parameter_validation_rejects_inapplicable_and_unobserved_fields (test_s01_families.FamilyContractTests.test_parameter_validation_rejects_inapplicable_and_unobserved_fields) ... ok
+test_road_and_quay_have_distinct_divisions (test_s01_families.FamilyContractTests.test_road_and_quay_have_distinct_divisions) ... ok
+test_road_quay_applicability_and_contextual_half_width (test_s01_families.FamilyContractTests.test_road_quay_applicability_and_contextual_half_width) ... ok
+test_road_rule_dispatch_rejects_all_auxiliary_families (test_s01_families.FamilyContractTests.test_road_rule_dispatch_rejects_all_auxiliary_families) ... ok
+test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit) ... ok
+test_copy_of_historical_draft_does_not_materialize_absent_fields (test_s01_persistence.PersistenceTests.test_copy_of_historical_draft_does_not_materialize_absent_fields) ... ok
+test_explicit_unknown_and_independent_shader_revision_and_stale_write (test_s01_persistence.PersistenceTests.test_explicit_unknown_and_independent_shader_revision_and_stale_write) ... ok
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+test_rollback_preserves_prior_revision_with_extended_payload (test_s01_persistence.PersistenceTests.test_rollback_preserves_prior_revision_with_extended_payload) ... ok
+test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_create_rolls_back_when_payload_cannot_be_reopened) ... ok
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ok
+test_edit_of_absent_reason_is_explicit_but_unedited_copy_is_not (test_s01_persistence_f02.PersistenceF02Tests.test_edit_of_absent_reason_is_explicit_but_unedited_copy_is_not) ... ok
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... ok
+test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) ... ok
+test_observation_requires_literal_or_explicit_field_absent (test_s01_persistence_f02.PersistenceF02Tests.test_observation_requires_literal_or_explicit_field_absent) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.027s
+
+OK
+
+--- RED final sobre base íntegra (suite definitiva) ---
+test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened) ... ERROR
+test_create_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_create_rolls_back_when_payload_cannot_be_reopened) ... ERROR
+test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable) ... ERROR
+test_edit_of_absent_reason_is_explicit_but_unedited_copy_is_not (test_s01_persistence_f02.PersistenceF02Tests.test_edit_of_absent_reason_is_explicit_but_unedited_copy_is_not) ... FAIL
+test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... FAIL
+test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) ... 
+  test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) (state='no aplicable') ... FAIL
+  test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) (state='pendiente') ... FAIL
+test_observation_requires_literal_or_explicit_field_absent (test_s01_persistence_f02.PersistenceF02Tests.test_observation_requires_literal_or_explicit_field_absent) ... FAIL
+
+======================================================================
+ERROR: test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture-base]/tests/test_s01_persistence_f02.py", line 67, in test_confirm_rolls_back_when_payload_cannot_be_reopened
+    self.assertEqual(catalog.get(original.as_id), original)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture-base]/ain/catalog.py", line 84, in get
+    return Revision(as_id, row[1], Candidate.from_payload(row[0], json.loads(row[2])), row[3])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture-base]/ain/domain.py", line 184, in from_payload
+    return cls(division=division, **fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "[fixture-base]/ain/domain.py", line 138, in __post_init__
+    raise ValueError('Referencia de asignación requiere familia conocida')
+ValueError: Referencia de asignación requiere familia conocida
+
+======================================================================
+ERROR: test_create_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_create_rolls_back_when_payload_cannot_be_reopened)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture-base]/tests/test_s01_persistence_f02.py", line 53, in test_create_rolls_back_when_payload_cannot_be_reopened
+    self.assertEqual(catalog.active(), ())
+                     ^^^^^^^^^^^^^^^^
+  File "[fixture-base]/ain/catalog.py", line 119, in active
+    return tuple(self.get(f'AS-{row[0]:06d}') for row in self.db.execute('SELECT id FROM assets WHERE retired=0 ORDER BY id'))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture-base]/ain/catalog.py", line 119, in <genexpr>
+    return tuple(self.get(f'AS-{row[0]:06d}') for row in self.db.execute('SELECT id FROM assets WHERE retired=0 ORDER BY id'))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture-base]/ain/catalog.py", line 84, in get
+    return Revision(as_id, row[1], Candidate.from_payload(row[0], json.loads(row[2])), row[3])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture-base]/ain/domain.py", line 184, in from_payload
+    return cls(division=division, **fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "[fixture-base]/ain/domain.py", line 138, in __post_init__
+    raise ValueError('Referencia de asignación requiere familia conocida')
+ValueError: Referencia de asignación requiere familia conocida
+
+======================================================================
+ERROR: test_create_with_explicit_family_edit_is_readable (test_s01_persistence_f02.PersistenceF02Tests.test_create_with_explicit_family_edit_is_readable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture-base]/tests/test_s01_persistence_f02.py", line 39, in test_create_with_explicit_family_edit_is_readable
+    saved = catalog.create(changed)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture-base]/ain/catalog.py", line 73, in create
+    return self.get(f'AS-{asset_id:06d}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture-base]/ain/catalog.py", line 84, in get
+    return Revision(as_id, row[1], Candidate.from_payload(row[0], json.loads(row[2])), row[3])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[fixture-base]/ain/domain.py", line 184, in from_payload
+    return cls(division=division, **fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "[fixture-base]/ain/domain.py", line 138, in __post_init__
+    raise ValueError('Referencia de asignación requiere familia conocida')
+ValueError: Referencia de asignación requiere familia conocida
+
+======================================================================
+FAIL: test_edit_of_absent_reason_is_explicit_but_unedited_copy_is_not (test_s01_persistence_f02.PersistenceF02Tests.test_edit_of_absent_reason_is_explicit_but_unedited_copy_is_not)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture-base]/tests/test_s01_persistence_f02.py", line 111, in test_edit_of_absent_reason_is_explicit_but_unedited_copy_is_not
+    self.assertEqual(new.revision, 2)
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture-base]/tests/test_s01_persistence_f02.py", line 25, in test_explicit_edit_of_absent_datum_roundtrips
+    self.assertEqual(saved.revision, current.revision + 1)
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) (state='no aplicable')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture-base]/tests/test_s01_persistence_f02.py", line 92, in test_first_family_assignment_requires_previous_unknown
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_first_family_assignment_requires_previous_unknown (test_s01_persistence_f02.PersistenceF02Tests.test_first_family_assignment_requires_previous_unknown) (state='pendiente')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture-base]/tests/test_s01_persistence_f02.py", line 92, in test_first_family_assignment_requires_previous_unknown
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_observation_requires_literal_or_explicit_field_absent (test_s01_persistence_f02.PersistenceF02Tests.test_observation_requires_literal_or_explicit_field_absent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[fixture-base]/tests/test_s01_persistence_f02.py", line 74, in test_observation_requires_literal_or_explicit_field_absent
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.010s
+
+FAILED (failures=5, errors=3)

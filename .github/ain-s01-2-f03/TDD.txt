@@ -1,0 +1,144 @@
+RED: AIN_ROUTE_ROOT=/tmp/f03-base python -B -m unittest discover -s .github/ain-s01-2-f03 -p test_route.py -v
+test_existing_doc_pr (test_route.RouteTests.test_existing_doc_pr) ... ok
+test_internal_s012_pr_selects_only_successor (test_route.RouteTests.test_internal_s012_pr_selects_only_successor) ... FAIL
+test_legacy_routes (test_route.RouteTests.test_legacy_routes) ... ok
+test_unapproved_routes_fail_closed (test_route.RouteTests.test_unapproved_routes_fail_closed) ... 
+  test_unapproved_routes_fail_closed (test_route.RouteTests.test_unapproved_routes_fail_closed) (branch='ain-s01/s01-3', base='main', internal=True) ... FAIL
+  test_unapproved_routes_fail_closed (test_route.RouteTests.test_unapproved_routes_fail_closed) (branch='ain-s01/s01-2', base='main', internal=False) ... FAIL
+  test_unapproved_routes_fail_closed (test_route.RouteTests.test_unapproved_routes_fail_closed) (branch='ain-s01/s01-2', base='other', internal=True) ... FAIL
+
+======================================================================
+FAIL: test_internal_s012_pr_selects_only_successor (test_route.RouteTests.test_internal_s012_pr_selects_only_successor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/f03-overlay/.github/ain-s01-2-f03/test_route.py", line 41, in test_internal_s012_pr_selects_only_successor
+    self.assertEqual(workflow_route('pull_request','ain-s01/s01-2'),('PQA-01 F03 integral',))
+AssertionError: Tuples differ: ('PQA-01 entrada',) != ('PQA-01 F03 integral',)
+
+First differing element 0:
+'PQA-01 entrada'
+'PQA-01 F03 integral'
+
+- ('PQA-01 entrada',)
++ ('PQA-01 F03 integral',)
+
+======================================================================
+FAIL: test_unapproved_routes_fail_closed (test_route.RouteTests.test_unapproved_routes_fail_closed) (branch='ain-s01/s01-3', base='main', internal=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/f03-overlay/.github/ain-s01-2-f03/test_route.py", line 55, in test_unapproved_routes_fail_closed
+    self.assertEqual(workflow_route('pull_request',branch,base,internal),('Rechazar ruta no autorizada',))
+AssertionError: Tuples differ: ('PQA-01 entrada',) != ('Rechazar ruta no autorizada',)
+
+First differing element 0:
+'PQA-01 entrada'
+'Rechazar ruta no autorizada'
+
+- ('PQA-01 entrada',)
++ ('Rechazar ruta no autorizada',)
+
+======================================================================
+FAIL: test_unapproved_routes_fail_closed (test_route.RouteTests.test_unapproved_routes_fail_closed) (branch='ain-s01/s01-2', base='main', internal=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/f03-overlay/.github/ain-s01-2-f03/test_route.py", line 55, in test_unapproved_routes_fail_closed
+    self.assertEqual(workflow_route('pull_request',branch,base,internal),('Rechazar ruta no autorizada',))
+AssertionError: Tuples differ: ('PQA-01 entrada',) != ('Rechazar ruta no autorizada',)
+
+First differing element 0:
+'PQA-01 entrada'
+'Rechazar ruta no autorizada'
+
+- ('PQA-01 entrada',)
++ ('Rechazar ruta no autorizada',)
+
+======================================================================
+FAIL: test_unapproved_routes_fail_closed (test_route.RouteTests.test_unapproved_routes_fail_closed) (branch='ain-s01/s01-2', base='other', internal=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/f03-overlay/.github/ain-s01-2-f03/test_route.py", line 55, in test_unapproved_routes_fail_closed
+    self.assertEqual(workflow_route('pull_request',branch,base,internal),('Rechazar ruta no autorizada',))
+AssertionError: Tuples differ: ('PQA-01 entrada',) != ('Rechazar ruta no autorizada',)
+
+First differing element 0:
+'PQA-01 entrada'
+'Rechazar ruta no autorizada'
+
+- ('PQA-01 entrada',)
++ ('Rechazar ruta no autorizada',)
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+FAILED (failures=4)
+GREEN: python -B -m unittest discover -s .github/ain-s01-2-f03 -p test_route.py -v
+test_existing_doc_pr (test_route.RouteTests.test_existing_doc_pr) ... ok
+test_internal_s012_pr_selects_only_successor (test_route.RouteTests.test_internal_s012_pr_selects_only_successor) ... ok
+test_legacy_routes (test_route.RouteTests.test_legacy_routes) ... ok
+test_unapproved_routes_fail_closed (test_route.RouteTests.test_unapproved_routes_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+CI real RED: https://github.com/zeldslayer/AIN/actions/runs/52318689112; ambos OS 8/10 V2 fallan inventario; CI F02 push https://github.com/zeldslayer/AIN/actions/runs/52318680351 PASS.
+
+Ubuntu job 161807530231 — extractos literales del run 52318689112:
+2026-12-28T14:48:01.7774050Z test_exact_candidate (test_gate.GateV2Tests.test_exact_candidate) ... FAIL
+2026-12-28T14:48:02.3218716Z AssertionError: 1 != 0 : FAIL: inventario V2 no exacto
+2026-12-28T14:48:02.3222810Z AssertionError: 1 != 0 : FAIL: inventario V2 no exacto
+2026-12-28T14:48:02.3262372Z Ran 10 tests in 0.655s
+2026-12-28T14:48:02.3312296Z ##[error]Process completed with exit code 1.
+
+Windows job 161807530539 — extractos literales del run 52318689112:
+2026-12-28T14:48:34.3768120Z test_exact_candidate (test_gate.GateV2Tests.test_exact_candidate) ... FAIL
+2026-12-28T14:48:37.1786975Z AssertionError: 1 != 0 : FAIL: inventario V2 no exacto
+2026-12-28T14:48:37.1792051Z AssertionError: 1 != 0 : FAIL: inventario V2 no exacto
+2026-12-28T14:48:37.1948675Z Ran 10 tests in 3.239s
+2026-12-28T14:48:37.3265994Z ##[error]Process completed with exit code 1.
+RED adicional base evento PR obsoleta (falla causal):
+test_both_events_invoke_same_integral_runner (test_route.RouteTests.test_both_events_invoke_same_integral_runner) ... ok
+test_existing_doc_pr (test_route.RouteTests.test_existing_doc_pr) ... ok
+test_integral_runner_calls_historical_profiles_and_current_product (test_route.RouteTests.test_integral_runner_calls_historical_profiles_and_current_product) ... PASS: secuencia CI F03 integral
+ok
+test_internal_s012_pr_selects_only_successor (test_route.RouteTests.test_internal_s012_pr_selects_only_successor) ... ok
+test_legacy_routes (test_route.RouteTests.test_legacy_routes) ... ok
+test_stale_pr_event_base_is_rejected_before_any_commands (test_route.RouteTests.test_stale_pr_event_base_is_rejected_before_any_commands) ... PASS: secuencia CI F03 integral
+FAIL
+test_unapproved_routes_fail_closed (test_route.RouteTests.test_unapproved_routes_fail_closed) ... ok
+
+======================================================================
+FAIL: test_stale_pr_event_base_is_rejected_before_any_commands (test_route.RouteTests.test_stale_pr_event_base_is_rejected_before_any_commands)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/f03-test/.github/ain-s01-2-f03/test_route.py", line 75, in test_stale_pr_event_base_is_rejected_before_any_commands
+    with self.assertRaises(SystemExit):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: SystemExit not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.006s
+
+FAILED (failures=1)
+GREEN final 13 controles nuevos:
+test_deleted_file (test_gate.F03GateTests.test_deleted_file) ... ok
+test_exact_overlay (test_gate.F03GateTests.test_exact_overlay) ... ok
+test_missing_modification (test_gate.F03GateTests.test_missing_modification) ... ok
+test_protected_blob_changes (test_gate.F03GateTests.test_protected_blob_changes) ... ok
+test_unexpected_file (test_gate.F03GateTests.test_unexpected_file) ... ok
+test_wrong_mode (test_gate.F03GateTests.test_wrong_mode) ... ok
+test_both_events_invoke_same_integral_runner (test_route.RouteTests.test_both_events_invoke_same_integral_runner) ... ok
+test_existing_doc_pr (test_route.RouteTests.test_existing_doc_pr) ... ok
+test_integral_runner_calls_historical_profiles_and_current_product (test_route.RouteTests.test_integral_runner_calls_historical_profiles_and_current_product) ... PASS: secuencia CI F03 integral
+ok
+test_internal_s012_pr_selects_only_successor (test_route.RouteTests.test_internal_s012_pr_selects_only_successor) ... ok
+test_legacy_routes (test_route.RouteTests.test_legacy_routes) ... ok
+test_stale_pr_event_base_is_rejected_before_any_commands (test_route.RouteTests.test_stale_pr_event_base_is_rejected_before_any_commands) ... ok
+test_unapproved_routes_fail_closed (test_route.RouteTests.test_unapproved_routes_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.005s
+
+OK
+
+Regresión local de producto parcial sobre copia F02: 30/30, sin Qt; CI remota exige 71/71 y 75 controles (62 históricos + 13 F03) sin omitidos. YAML validado localmente.

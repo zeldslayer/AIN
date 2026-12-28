@@ -1,3 +1,29 @@
+# AIN-S01.2-F03 — candidato CI (2026-12-28)
+
+Base F02 a2166fc2989cbf53523bdfec9d8bdb7afd09f5a0. Corrección de enrutamiento PR; CI exacta push y pull_request obligatoria, aceptación separada. 71 pruebas y SQLite 2 intactos; no S01.3, AIN-04 ni fusión. Ver .github/ain-s01-2-f03/README.md y TDD.txt.
+
+## Antecedentes preservados (no operativos)
+
+# AIN-S01.2-F02 — candidato correctivo (2026-12-28)
+
+Base a87ec435381a331e005355a31ce35f03839f8732; H01–H03 corregidos, PR #6 borrador, 7 pruebas nuevas; CI exacta obligatoria y aceptación separada. Sin DDL, S01.3 ni AIN-04. Ver codigo/evidencia/AIN-S01.2-F02.md.
+
+## Antecedentes preservados (no operativos)
+
+# Continuidad — corte candidato AIN-S01.2 (2026-12-28)
+
+Rama `ain-s01/s01-2`, base S01.1 `32a5f8e726762632b0830c2fe8e04b1848368399`, DP01 aprobado (plan prospectivo 99c9c68ae8bf4d50185387348b902374be0a326b). Persistencia aditiva CA02/03/04, SQLite v2 sin DDL; 9 pruebas nuevas PASS local, CI integral requerida. No integrar main, no S01.3 ni AIN-04. Evidencia: `codigo/evidencia/AIN-S01.2.md`. Histórico íntegro a continuación.
+
+# Continuidad — corte candidato AIN-S01.1 (2026-12-28)
+
+Rama `ain-s01/s01-1`, base S01.0 `1475a60d13c725812c01c7912074b2d31f76c315`. Implementado contrato de familias (CA01/05/06, alcance dominio); 6 pruebas TDD locales PASS, PQA/regresión remota exigidas antes del siguiente corte. No se ha integrado en main. S01.2 requiere aprobación; AIN-04 no iniciado. Evidencia: `codigo/evidencia/AIN-S01.1.md`. Histórico íntegro a continuación.
+
+# AIN-S01.0 — preparación de ejecución (candidato, v1.103.4)
+
+Main integrado PR #5 en b3a192d5d834db43a26db4cd9cd06b67527516f3. S01.0 autorizado en alcance preparatorio; producto, grafo y estados intactos. Consultar [base y alcance](especificacion/ux/AIN-S01_0_BASE_EJECUCION.md) y [PQA V3 EXEC](.github/ain-s01-exec/README.md). Esperar CI del SHA exacto y autorización aparte para S01.1; no iniciar S01.1–7 ni AIN-04. No integrar main sin aprobación expresa. F03 preservada.
+
+## Antecedentes preservados (no operativos en este candidato)
+
 # Estado documental candidato — AIN-S01-PREPARACIÓN-CIERRE / v1.103.4
 
 Aprobados el plan S01.0–S01.7 y PQA-01 V3 DOC; autorización exclusiva para PR documental y controles. AIN-S01 permanece not-started/not-authorized para implementación, AIN-04 no iniciado. Main base 4b14d4bc2229e8568bd3cdb4ca4641c985d33415, candidato V3 DOC f4e013ba0104d309c8e1e661ca2812ff278c54b7 íntegro como antecedente. Consultar [contrato y plan](especificacion/ux/AIN-S01_CONTRATO_PLAN.md), [respuesta literal](continuidad/fuentes/AIN-S01-PREPARACION-CIERRE_RESPUESTA.md) y [perfil PR](.github/ain-s01-pr/README.md); [Issue #4](https://github.com/zeldslayer/AIN/issues/4). Esperar comprobación CI del SHA exacto y autorización independiente para fusionar; no ejecutar producto. F03 preservada.

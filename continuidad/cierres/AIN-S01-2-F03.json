@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-2-F03",
+  "origen": "Respuesta literal del propietario 2026-12-28 Lima; ID de mensaje desconocido.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-2-F03_RESPUESTA.md",
+    "sha256": "5d60f4848e64ee9953ab6d93cf05014d6bf8a3e0655352f5bd478869a3c4a87e",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo AIN-S01.2-F03, F03.1–F03.7. Ejecuta la corrección CI mediante TDD, Code Review, C01 y PQA-01. Preserva las 71 pruebas, DP01 y SQLite 2 sin DDL. Actualiza el PR #6. No integres en main ni inicies S01.3 o AIN-04.",
+  "resultados": [
+    {
+      "id": "AIN-S01.2-F03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-2-F03_RESPUESTA.md",
+        "sha256": "5d60f4848e64ee9953ab6d93cf05014d6bf8a3e0655352f5bd478869a3c4a87e",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

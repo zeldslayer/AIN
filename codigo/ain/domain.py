@@ -1,7 +1,7 @@
 """Domain values independent of SQLite and Qt. Candidate values and revision-scoped evidence."""
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 import json
-from .evidence import Measure
+from .evidence import Measure, Source
 
 DIVISIONS = ('Roads', 'Auxiliary Networks', 'Props', 'Decals')
 STATES = ('conocido', 'desconocido', 'no aplicable', 'pendiente')
@@ -46,6 +46,45 @@ class Datum:
 
 
 @dataclass(frozen=True)
+class AIObservation:
+    """A source-specific observation, not a classification or compatibility claim."""
+    prefab: str
+    ai: Datum
+    source: Source
+    field_absent: bool = False
+
+    def __post_init__(self):
+        if not isinstance(self.prefab, str) or not self.prefab.strip() or not isinstance(self.source, Source):
+            raise ValueError('Observación requiere prefab y fuente explícitos')
+        if not isinstance(self.ai, Datum) or self.ai.state not in ('conocido', 'desconocido'):
+            raise ValueError('Observación AI requiere dato literal o desconocido')
+        if self.ai.state == 'conocido' and (not isinstance(self.ai.value, str) or not self.ai.value.strip()):
+            raise ValueError('AI observada requiere literal no vacío')
+        if type(self.field_absent) is not bool or self.field_absent != (self.ai.state == 'desconocido'):
+            raise ValueError('Observación requiere AI literal o FIELD_ABSENT explícito')
+
+    def to_dict(self):
+        return dict(prefab=self.prefab, ai=self.ai.to_dict(), source=asdict(self.source),
+                    field_absent=self.field_absent)
+
+    @classmethod
+    def from_dict(cls, value):
+        fields = dict(value)
+        fields['ai'] = Datum(**fields['ai'])
+        fields['source'] = Source(**fields['source'])
+        return cls(**fields)
+
+
+# An omitted legacy field is not an explicitly persisted unknown Datum.
+_CLASSIFICATION_FIELDS = ('family', 'ai', 'shader')
+class _AbsentClassification(Datum):
+    """Type marker survives copying; explicit Datum remains distinct."""
+
+
+_ABSENT_CLASSIFICATION = _AbsentClassification('desconocido', reason='Campo ausente en la revisión histórica')
+
+
+@dataclass(frozen=True)
 class Candidate:
     division: str
     name: str
@@ -58,6 +97,16 @@ class Candidate:
     geometry: dict = field(default_factory=dict)
     references: tuple[str, ...] = ()
     evidence: tuple[Measure, ...] = ()
+    family: Datum = _ABSENT_CLASSIFICATION
+    ai: Datum = _ABSENT_CLASSIFICATION
+    shader: Datum = _ABSENT_CLASSIFICATION
+    family_reference: str = ''
+    observations: tuple[AIObservation, ...] | None = None
+
+    def classification_field_absent(self, field):
+        if field not in _CLASSIFICATION_FIELDS:
+            raise ValueError('Campo de clasificación desconocido')
+        return isinstance(getattr(self, field), _AbsentClassification)
 
     def __post_init__(self):
         if self.division not in DIVISIONS or not self.name.strip() or not self.provenance.strip():
@@ -69,6 +118,32 @@ class Candidate:
         json_text(self.geometry)
         if not isinstance(self.evidence, tuple) or not all(isinstance(x, Measure) for x in self.evidence):
             raise ValueError('Evidencia dimensional inválida')
+        from .families import contract_for
+        for key in _CLASSIFICATION_FIELDS:
+            datum = getattr(self, key)
+            if not isinstance(datum, Datum):
+                raise ValueError('Clasificación requiere Datum')
+            # dataclasses.replace retains the marker's type. Only its unchanged
+            # sentinel value denotes omission; an edited marker is an explicit Datum.
+            if isinstance(datum, _AbsentClassification) and datum != _ABSENT_CLASSIFICATION:
+                datum = Datum(datum.state, datum.value, datum.reason, datum.candidate)
+                object.__setattr__(self, key, datum)
+            values = (datum.value,) if datum.state == 'conocido' else (datum.candidate,) if datum.candidate is not None else ()
+            for value in values:
+                if not isinstance(value, str) or not value.strip():
+                    raise ValueError('Clasificación requiere literal no vacío')
+                if key == 'family' and contract_for(value).division != self.division:
+                    raise ValueError('Familia incompatible con división')
+        if not isinstance(self.family_reference, str):
+            raise ValueError('Referencia de familia inválida')
+        if self.family.state == 'conocido':
+            if not self.family.reason.strip() or not self.family_reference.strip():
+                raise ValueError('Familia conocida requiere motivo y referencia explícitos')
+        elif self.family_reference:
+            raise ValueError('Referencia de asignación requiere familia conocida')
+        if self.observations is not None and (not isinstance(self.observations, tuple) or
+                not all(isinstance(item, AIObservation) for item in self.observations)):
+            raise ValueError('Observaciones AI inválidas')
 
     def ground(self):
         from .ground import Ground
@@ -89,6 +164,13 @@ class Candidate:
                     geometry=self.geometry, references=list(self.references))
         if self.evidence:
             payload['evidence'] = [item.to_dict() for item in self.evidence]
+        for key in _CLASSIFICATION_FIELDS:
+            if not self.classification_field_absent(key):
+                payload[key] = getattr(self, key).to_dict()
+        if self.family_reference:
+            payload['family_reference'] = self.family_reference
+        if self.observations is not None:
+            payload['observations'] = [item.to_dict() for item in self.observations]
         return payload
 
     @classmethod
@@ -99,6 +181,11 @@ class Candidate:
         for key in ('regions', 'references'):
             fields[key] = tuple(fields[key])
         fields['evidence'] = tuple(Measure.from_dict(item) for item in fields.get('evidence', ()))
+        for key in _CLASSIFICATION_FIELDS:
+            if key in fields:
+                fields[key] = Datum(**fields[key])
+        if 'observations' in fields:
+            fields['observations'] = tuple(AIObservation.from_dict(item) for item in fields['observations'])
         return cls(division=division, **fields)
 
 

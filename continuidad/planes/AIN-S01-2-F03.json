@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-2-F03",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Propuesta literal persistida antes de respuesta: Issue #4 comentario 8154518727. Índice JSON retrospectivo; no se acredita presellado JSON.",
+  "ids_esperados": [
+    "AIN-S01.2-F03"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.2-F03",
+      "referencia": "F03.1–F03.7; PR #6; CI 52318689112",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-2-F03_PROPUESTA.md",
+        "sha256": "c58798a1293c2d4aa9a8fc9e2286988b7316ad31b5bef9830df1c2abd095fcfc",
+        "desde": 8,
+        "hasta": 15
+      },
+      "ancla": "AIN-S01.2-F03"
+    }
+  ]
+}

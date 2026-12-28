@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-0",
+  "origen": "Respuesta literal propietario 2026-12-28 Lima; ID mensaje desconocido. Solicitud de etapa S01.0, solo preparación conforme a propuesta previa.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-0_RESPUESTA.md",
+    "sha256": "0e001808e228a2f037e22afb467d889d10905f2654b1364dc5a16aa1f2af5029",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Siguiente etapa — AIN-S01.0",
+  "resultados": [
+    {
+      "id": "S01.0",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-0_RESPUESTA.md",
+        "sha256": "0e001808e228a2f037e22afb467d889d10905f2654b1364dc5a16aa1f2af5029",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "base_commit": "1475a60d13c725812c01c7912074b2d31f76c315",
+  "base_tree": "465b63fd326fb770aeb9366305f3752521639cd8",
+  "cambios": {
+    ".github/ain-s01-1/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    ".github/ain-s01-1/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    ".github/ain-s01-1/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    ".github/ain-s01-1/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    ".github/ain-s01-1/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    ".github/workflows/ain-s01-1.yml": {
+      "accion": "nuevo",
+      "justificacion": "Control exacto de corte"
+    },
+    "codigo/ain/families.py": {
+      "accion": "nuevo",
+      "justificacion": "Contrato de dominio CA01/05/06"
+    },
+    "codigo/evidencia/AIN-S01.1-TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución"
+    },
+    "codigo/evidencia/AIN-S01.1.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de ejecución"
+    },
+    "codigo/tests/test_s01_families.py": {
+      "accion": "nuevo",
+      "justificacion": "Pruebas de comportamiento TDD"
+    },
+    "continuidad/cierres/AIN-S01-1.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad C01"
+    },
+    "continuidad/fuentes/AIN-S01-1_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad C01"
+    },
+    "continuidad/fuentes/AIN-S01-1_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad C01"
+    },
+    "continuidad/planes/AIN-S01-1.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad C01"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad prefijada; conserva contenido histórico"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión local del código y alcance; cinco ciclos TDD, seis pruebas PASS; CI pendiente hasta publicación.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "CA01/05/06 limitados a contrato; no geometría auxiliar ni inferencias Fences; integración diferida.",
+    "hallazgos_materiales_abiertos": []
+  }
+}
