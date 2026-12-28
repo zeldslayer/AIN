@@ -1,0 +1,35 @@
+{
+  "version": "AIN-S01-GIT-V3-EXEC-S01.3-PREP",
+  "base_commit": "8384da7553d05330968fdac4b0363359edbb6fca",
+  "adiciones": [
+    ".github/ain-s01-3-plan/README.md",
+    ".github/ain-s01-3-plan/REGISTRO_REVISION.json",
+    ".github/ain-s01-3-plan/TDD.txt",
+    ".github/ain-s01-3-plan/gate.py",
+    ".github/ain-s01-3-plan/profile.json",
+    ".github/ain-s01-3-plan/run_ci.py",
+    ".github/ain-s01-3-plan/test_gate.py",
+    ".github/workflows/ain-s01-3-plan.yml",
+    "continuidad/cierres/AIN-S01-3-PLAN.json",
+    "continuidad/fuentes/AIN-S01-3_PLAN_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S01-3_PLAN_RESPUESTA.md",
+    "continuidad/planes/AIN-S01-3-PLAN.json"
+  ],
+  "modificaciones": [
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "sha256_overlay": {
+    ".github/ain-s01-3-plan/gate.py": "58bdb3fa18ea853bc64ca60bf746c1138d2f7f447146b2774d832e1aed5f6281",
+    ".github/ain-s01-3-plan/README.md": "f1c3528c3e7c091dac1148231138668adeb25605f135ce851a082ea83002de5d",
+    ".github/ain-s01-3-plan/REGISTRO_REVISION.json": "15a9d3da0d5637d885b62e778af728249b4a71cec71ddb23459049d7080d16bd",
+    ".github/ain-s01-3-plan/run_ci.py": "25a4c397a37e605414e34eadb40ef132c49de55bb705194caca354017c15d389",
+    ".github/ain-s01-3-plan/TDD.txt": "03180ee06083441d920b7f9e6a71be657237d25411e0bfe85ac2d3f9e20eae0b",
+    ".github/ain-s01-3-plan/test_gate.py": "7a275bcd74b1440eed340c71078bcdb11568e2657298bb163fb01f484b13354b",
+    ".github/workflows/ain-s01-3-plan.yml": "9f6a2cd728fae8d4e6ac6b65eb9a0d536ab72bba7dd52e85a9790977cc67082b",
+    "continuidad/cierres/AIN-S01-3-PLAN.json": "565e0be7f734d9893dfc707604ce72612c9df25c31b52a989ebdea3d74ad7821",
+    "continuidad/fuentes/AIN-S01-3_PLAN_PROPUESTA.md": "f6b05f45928eb2412ac28f7a4edfb8f52434e3021a518d0af670ce1bc5e25cfc",
+    "continuidad/fuentes/AIN-S01-3_PLAN_RESPUESTA.md": "bd4822dfae24f7a2eb3d473d1717f1a128d9108b458cc01fa4ec9941fef7bc74",
+    "continuidad/planes/AIN-S01-3-PLAN.json": "62aca97f3328d07ddabcbe8029d1770d29f7c307a7dae8806508347b159c21f3",
+    "INICIO_SIGUIENTE_CHAT.md": "cf33b9c601e8a8d346d072109c9ea5b879dbf21e40623fde5bef8d25a077d966"
+  }
+}
