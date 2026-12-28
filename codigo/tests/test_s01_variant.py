@@ -30,7 +30,7 @@ class VariantContractTests(unittest.TestCase):
 
     def test_descriptor_rejects_implicit_or_untyped_inputs(self):
         known = d.Datum('conocido', 'v')
-        for bad in (None, 'Ground', d.Datum('conocido', 0), d.Datum('conocido', ''), d.Datum('pendiente', reason='fixture', candidate=['Ground'])):
+        for bad in (None, 'Ground', d.Datum('conocido', 0), d.Datum('conocido', ''), d.Datum('conocido', 'valid', reason=[]), d.Datum('pendiente', reason='fixture', candidate=['Ground'])):
             with self.subTest(bad=bad), self.assertRaises(ValueError):
                 d.VariantDescriptor(known, bad)
         with self.assertRaises(ValueError):
