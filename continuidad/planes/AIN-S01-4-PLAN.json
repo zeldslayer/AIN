@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-4-PLAN",
+  "espacio": "AIN/AIN-S01/S01.4/DISENO",
+  "origen": "Prospectivo; preguntas sin presentar y sin ratificar",
+  "ids_esperados": [
+    "S01.4-DP01",
+    "S01.4-DP02",
+    "S01.4-DP03",
+    "S01.4-DP04"
+  ],
+  "decisiones": [
+    {
+      "id": "S01.4-DP01",
+      "referencia": "CA07 / CA02 / D01 / D02",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-4_PLAN_PROPUESTA.md",
+        "sha256": "191923785db96e5d96749ef014b95b6b6540dd2e2d1ecba4f5a538cddb144e78",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "S01.4-DP01"
+    },
+    {
+      "id": "S01.4-DP02",
+      "referencia": "CA05 / CA07 / CA02 / D03",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-4_PLAN_PROPUESTA.md",
+        "sha256": "191923785db96e5d96749ef014b95b6b6540dd2e2d1ecba4f5a538cddb144e78",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "S01.4-DP02"
+    },
+    {
+      "id": "S01.4-DP03",
+      "referencia": "CA02 / D02",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-4_PLAN_PROPUESTA.md",
+        "sha256": "191923785db96e5d96749ef014b95b6b6540dd2e2d1ecba4f5a538cddb144e78",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "S01.4-DP03"
+    },
+    {
+      "id": "S01.4-DP04",
+      "referencia": "CA07 / CA02 / CA05 / PQA-01",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-4_PLAN_PROPUESTA.md",
+        "sha256": "191923785db96e5d96749ef014b95b6b6540dd2e2d1ecba4f5a538cddb144e78",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "S01.4-DP04"
+    }
+  ]
+}

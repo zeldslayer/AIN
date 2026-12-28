@@ -1,3 +1,8 @@
+# AIN-S01.4.1 — planificación documental y espera DP (2026-12-28 Lima)
+Base S01.3-CIERRE 9f003800b40be2a495c2cd0a46ef0a1a12b77147. Consultar especificacion/ux/AIN-S01_4_PLAN.md y continuidad/planes/AIN-S01-4-PLAN.json. Verificar PQA-01 del candidato; 4 DP pendientes no equivalen a aprobación. S01.4.2, S01.5, AIN-04, fusión no autorizados. Issue #4 abierto, PR #7 borrador preservado.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.3-CIERRE — candidato documental (2026-12-28 Lima)
 Base 9a907c7a67a1e7bb587181007f77e47262c2c18c; CA08 7/7 casos conciliados dentro de DP01–DP03 (DP02 A). S01.3 cierre documental condicionado a PQA-01/CI del candidato; consultar [informe](especificacion/ux/AIN-S01_3_CIERRE.md) y [.github/ain-s01-3-cierre/README.md](.github/ain-s01-3-cierre/README.md). S01 continúa abierto, PR #7 borrador, Issue #4 abierto; no S01.4 ni AIN-04, no fusión. No nueva implementación.
 

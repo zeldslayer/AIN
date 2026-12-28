@@ -1,0 +1,40 @@
+{
+  "version": "AIN-S01-GIT-V3-S01.4-PLAN",
+  "base_commit": "9f003800b40be2a495c2cd0a46ef0a1a12b77147",
+  "main_commit": "8384da7553d05330968fdac4b0363359edbb6fca",
+  "adiciones": [
+    ".github/ain-s01-4-plan/README.md",
+    ".github/ain-s01-4-plan/REGISTRO_REVISION.json",
+    ".github/ain-s01-4-plan/gate.py",
+    ".github/ain-s01-4-plan/profile.json",
+    ".github/ain-s01-4-plan/run_ci.py",
+    ".github/ain-s01-4-plan/test_gate.py",
+    ".github/workflows/ain-s01-4-plan.yml",
+    "continuidad/cierres/AIN-S01-4-1.json",
+    "continuidad/fuentes/AIN-S01-4-1_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S01-4-1_RESPUESTA.md",
+    "continuidad/fuentes/AIN-S01-4_PLAN_PROPUESTA.md",
+    "continuidad/planes/AIN-S01-4-1.json",
+    "continuidad/planes/AIN-S01-4-PLAN.json",
+    "especificacion/ux/AIN-S01_4_PLAN.md"
+  ],
+  "modificaciones": [
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "sha256_overlay": {
+    ".github/ain-s01-4-plan/README.md": "5db1aba2a13e541a397d0331d06bb9046601ebb8d015a42430ca0b4e3447e81b",
+    ".github/ain-s01-4-plan/REGISTRO_REVISION.json": "1c15b369f1f9045e71900d5541c6393cddcb6c310ca78dd84d00b8456e639658",
+    ".github/ain-s01-4-plan/gate.py": "7841c0c9dbeae50ceb2dd423c657c23b03eb200e52ac68324aad8939412bfc34",
+    ".github/ain-s01-4-plan/run_ci.py": "53c9d5cc655e881305b7de4ebc50493615073f1bf095d09dc2dab570e28f1e71",
+    ".github/ain-s01-4-plan/test_gate.py": "a4f1ab010f4ef7f2870b0b4253a42751a0ac7156a02771fce725d391189dc95e",
+    ".github/workflows/ain-s01-4-plan.yml": "1aeecd2787645c98e966a8e1e1f89570184a321b193e0293b3c018101b4fb454",
+    "INICIO_SIGUIENTE_CHAT.md": "40ddaf67363f62f56a4cac917e9e68e7d95644429012ad6db0b17d25abaca069",
+    "continuidad/cierres/AIN-S01-4-1.json": "e920c4d05bcb51f76f066b6975cdeb1fe74e9e9cb039baf36377b98992f84c03",
+    "continuidad/fuentes/AIN-S01-4-1_PROPUESTA.md": "d2d36f382f6fc7ff1e8e18219d6d27ea82d75e548f3f7a38f49e14f89725f258",
+    "continuidad/fuentes/AIN-S01-4-1_RESPUESTA.md": "fbfc744737e3eb457a0036eb8fbce06976202fb3fe19a310096eb3de429bf74f",
+    "continuidad/fuentes/AIN-S01-4_PLAN_PROPUESTA.md": "191923785db96e5d96749ef014b95b6b6540dd2e2d1ecba4f5a538cddb144e78",
+    "continuidad/planes/AIN-S01-4-1.json": "b3e5b2ef4ced012160881521ef4c8c88ece6ecbb9e5b4bf7bf2e74b38bd61a92",
+    "continuidad/planes/AIN-S01-4-PLAN.json": "22a59bbdb0cdfb9e6fdf5e89cefc7593e4b6ca1cd11bff0e76f6ee0ddd448095",
+    "especificacion/ux/AIN-S01_4_PLAN.md": "3b9724f4745f700a8a448ae7be76fbb9ef61b489e6f520be416fe8604d285fdc"
+  }
+}
