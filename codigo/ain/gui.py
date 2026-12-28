@@ -5,7 +5,7 @@ from PySide6.QtWidgets import (QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
     QFormLayout, QLineEdit, QComboBox, QPushButton, QLabel, QMessageBox, QTextEdit)
 from PySide6.QtCore import Qt
 from .domain import Candidate, Datum, STATES
-from .families import contract_for
+from .families import contract_for, families_for_division
 from .evidence_gui import EvidenceDialog
 from .ground_gui import GroundDialog
 
@@ -77,7 +77,8 @@ class MainWindow(QMainWindow):
         self.family_classification.setWordWrap(True)
         form.addRow('Familia del candidato (solo lectura)', self.family_classification)
         self.family_context = QComboBox()
-        self.family_context.addItems(('Sin contrato seleccionado', 'Roads', 'Quays'))
+        families = tuple(family for division in catalog.divisions() for family in families_for_division(division))
+        self.family_context.addItems(('Sin contrato seleccionado', *families))
         form.addRow('Contrato consultado', self.family_context)
         self.family_rules = QLabel()
         self.family_rules.setTextFormat(Qt.TextFormat.PlainText)

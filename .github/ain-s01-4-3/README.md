@@ -1,0 +1,2 @@
+# PQA-01 sucesor S01.4.3
+Base ed974b4642bc30d8f26f1ceefc6e312d17828a98; árbol 3dbf3fefef020909d6c3c429a7e4a5de5600f059. Entrada CI 52347610300: Ubuntu 161906685229, Windows 161906684674, ambos success; 87 producto + 151 controles. Salida objetivo: 93 producto + 162 controles = 255 por OS. C01 74/363/0 -> 75/364/0; DO 115/115. Gate exacto y fail-closed, 87 identidades históricas, worktrees de todos los controles anteriores, único padre e inventario íntegro. La salida depende de CI del SHA exacto. Sin aceptación manual ni nativa. S01.4 sigue abierto.

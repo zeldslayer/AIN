@@ -1,3 +1,8 @@
+# AIN-S01.4.3 — integración de las cinco familias (2026-12-28 Lima)
+Base ed974b4642bc30d8f26f1ceefc6e312d17828a98. Autorización puntual T04-01/03/05–08; leer especificacion/ux/AIN-S01_4_3.md. Verificar PQA-01 del SHA exacto; no declarar cierre de S01.4 ni iniciar S01.5, AIN-04 o fusionar. T04-09 manual permanece S01.6. Issue #4 abierto, PR #7 borrador.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.4.2 — primera vertical de UI candidata (2026-12-28 Lima)
 Base ratificada 4be2bd2f4b814fd7c3acacb3de65009fca65161c. Autorización puntual T04-02 y T04-04; consultar especificacion/ux/AIN-S01_4_2.md. PQA sucesor sobre SHA exacto; no iniciar S01.4.3, S01.5, AIN-04 ni fusión. S01 y S01.4 abiertos; Issue #4 abierto, PR #7 borrador.
 

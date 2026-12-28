@@ -1,0 +1,1 @@
+T04-01 RED real: selector tenía 3 entradas (neutral, Roads, Quays); faltaban Flood Walls, Canals, Fences; 1 fallo. GREEN: selector derivado de divisiones y families_for_division; 1/1 PASS. T04-03/05/06/07/08: caracterización incremental del contrato existente, GREEN sin fabricar RED. 6/6 pruebas públicas Qt/Catalog real PASS.
