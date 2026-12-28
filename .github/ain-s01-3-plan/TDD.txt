@@ -131,3 +131,5 @@ test_wrong_mode (test_gate.GateTests.test_wrong_mode) ... ok
 Ran 9 tests in 0.000s
 
 OK
+
+CI RED real 52330357412 (ambos OS): Set up job, Unable to resolve action actions/setup-python@a26af69be951a213d495a4c3e4022e16d87065. Causa: transcripción truncada del pin, no defecto de producto. Corrección mínima: copiar pin exacto del workflow histórico vigente a26af69be951a213d495a4c3e4e4022e16d87065. CI GREEN pendiente en el SHA correctivo.
