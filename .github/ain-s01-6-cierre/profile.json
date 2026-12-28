@@ -1,0 +1,45 @@
+{
+  "base_commit": "c6493ae2bf84e78bca260106033a60d1ba7d0b2b",
+  "base_tree": "6180f9d5ba80b2f0c1b06522f49895f52ac38497",
+  "added": [
+    ".github/ain-s01-6-cierre/CI_WINDOWS_R2.md",
+    ".github/ain-s01-6-cierre/EVIDENCIA_MANUAL.json",
+    ".github/ain-s01-6-cierre/MATRIZ_ACEPTACION.json",
+    ".github/ain-s01-6-cierre/REGISTRO_REVISION.json",
+    ".github/ain-s01-6-cierre/REVISION_RED_GREEN.txt",
+    ".github/ain-s01-6-cierre/gate.py",
+    ".github/ain-s01-6-cierre/profile.json",
+    ".github/ain-s01-6-cierre/run_ci.py",
+    ".github/ain-s01-6-cierre/test_gate.py",
+    ".github/workflows/ain-s01-6-cierre.yml",
+    "continuidad/cierres/AIN-S01-6-CIERRE.json",
+    "continuidad/cierres/AIN-S01-6-MANUAL.json",
+    "continuidad/fuentes/AIN-S01-6-CIERRE_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S01-6-CIERRE_RESPUESTA.md",
+    "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md",
+    "continuidad/planes/AIN-S01-6-CIERRE.json",
+    "especificacion/ux/AIN-S01_6_CIERRE.md"
+  ],
+  "modified": [
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s01-6-cierre/CI_WINDOWS_R2.md": "e93f74a5543e9ee87700649e7dbc36a4144b667bddfa2974fdb13c9aa685ca36",
+    ".github/ain-s01-6-cierre/EVIDENCIA_MANUAL.json": "a5b7a7f9c6de067cf4b80ff353871cc44263fb8454659637cf669983490bd4d3",
+    ".github/ain-s01-6-cierre/MATRIZ_ACEPTACION.json": "8f4917344b06bf87265ac3eb33ab944e1eeee575a6897bbfa40b1a5a964c33c4",
+    ".github/ain-s01-6-cierre/REGISTRO_REVISION.json": "85fb2ec431e59d2886857698e203b916ca35f5ae660ea7737d148c528350d298",
+    ".github/ain-s01-6-cierre/REVISION_RED_GREEN.txt": "bebd67fc0b96844fd1cc6ef3cb4ebbe9d7ec73d0c7b2b41b7a5d510d7ccca82e",
+    ".github/ain-s01-6-cierre/gate.py": "f993f45ee7fc2ac398a68c4f4d289a16f2e0758166ac5bc74e59d15196d6ae02",
+    ".github/ain-s01-6-cierre/run_ci.py": "d792c49fa5b8dedce287e4042f19e910c9774a426ab5f75d9bdafffcd99ccc92",
+    ".github/ain-s01-6-cierre/test_gate.py": "c4d3e4ab532c3910e80847723b856fd078c7461a875ae0b960692ef8e47f239e",
+    ".github/workflows/ain-s01-6-cierre.yml": "2e94e772109754b04933e5a16bcfaae5fdb7729c435c0ff9bd58d8a71b22d21a",
+    "INICIO_SIGUIENTE_CHAT.md": "a14ce5b5cde4795b0ca04b92564facb7842e32502806a74157e0dc2c9c9550ab",
+    "continuidad/cierres/AIN-S01-6-CIERRE.json": "52ba7e3b3dc10a88acbb04a3520dc288832bf4e96730a1fb161f1377624912ea",
+    "continuidad/cierres/AIN-S01-6-MANUAL.json": "92b6df3b40f1b50ad8a0ac8c879ed92fa6a5d0824081f79d4b91b8840bfcdff0",
+    "continuidad/fuentes/AIN-S01-6-CIERRE_PROPUESTA.md": "6b17df5ce5a6c5cc280cb997f4bd341e26ac3a27479a6931ef455f2aa790a155",
+    "continuidad/fuentes/AIN-S01-6-CIERRE_RESPUESTA.md": "738ab98f926f1385d90fe7fc6629d67d0b049e1c7ad56ff8da21710f3377ff48",
+    "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md": "d2ce482b9aeec40f884862a5d0c32024945753a195fc834ff6758b6e7fa999be",
+    "continuidad/planes/AIN-S01-6-CIERRE.json": "caca0139643996032b4fbdb75ea5b39d48dc2dabf7a8aa80203b46f5e4e55798",
+    "especificacion/ux/AIN-S01_6_CIERRE.md": "d392d734657d5f30f583bef2b3a371151c376b467987738d8ae34057fd4c8c52"
+  }
+}

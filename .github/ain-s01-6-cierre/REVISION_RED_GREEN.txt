@@ -1,0 +1,49 @@
+Reproducción retrospectiva de los tres controles ausentes de la puerta inicial (en copia temporal, retirar únicamente las dos validaciones nuevas; AUTHORITY permanece para que el arnés importe). No es RED cronológicamente anterior a la edición.
+test_exact_acceptance (test_gate.ClosureTests.test_exact_acceptance) ... ok
+test_literal_source_not_replaced (test_gate.ClosureTests.test_literal_source_not_replaced) ... FAIL
+test_no_missing_ca (test_gate.ClosureTests.test_no_missing_ca) ... ok
+test_no_missing_reserve (test_gate.ClosureTests.test_no_missing_reserve) ... ok
+test_no_pending_manual_disposition (test_gate.ClosureTests.test_no_pending_manual_disposition) ... ok
+test_no_visual_pass_for_vm03 (test_gate.ClosureTests.test_no_visual_pass_for_vm03) ... ok
+test_not_differed_authorization (test_gate.ClosureTests.test_not_differed_authorization) ... FAIL
+test_reject_wrong_commit (test_gate.ClosureTests.test_reject_wrong_commit) ... ok
+test_reject_wrong_native_size (test_gate.ClosureTests.test_reject_wrong_native_size) ... ok
+test_reserve_contents_not_replaced (test_gate.ClosureTests.test_reserve_contents_not_replaced) ... FAIL
+
+======================================================================
+FAIL: test_literal_source_not_replaced (test_gate.ClosureTests.test_literal_source_not_replaced)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp_awrl5oj/view/.github/ain-s01-6-cierre/test_gate.py", line 39, in test_literal_source_not_replaced
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_not_differed_authorization (test_gate.ClosureTests.test_not_differed_authorization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp_awrl5oj/view/.github/ain-s01-6-cierre/test_gate.py", line 36, in test_not_differed_authorization
+    self.change("continuidad/cierres/AIN-S01-6-CIERRE.json", lambda j:j["resultados"][0].update(estado="diferido"))
+  File "/tmp/tmp_awrl5oj/view/.github/ain-s01-6-cierre/test_gate.py", line 17, in change
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_reserve_contents_not_replaced (test_gate.ClosureTests.test_reserve_contents_not_replaced)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp_awrl5oj/view/.github/ain-s01-6-cierre/test_gate.py", line 34, in test_reserve_contents_not_replaced
+    self.change(DIR+"MATRIZ_ACEPTACION.json", lambda j:j["reservas_documentales"][0].update(limite="Otro texto"))
+  File "/tmp/tmp_awrl5oj/view/.github/ain-s01-6-cierre/test_gate.py", line 17, in change
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.005s
+
+FAILED (failures=3)
+
+GREEN: puerta corregida, 10/10 controles PASS en proyección local.

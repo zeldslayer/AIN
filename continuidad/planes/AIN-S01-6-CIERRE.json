@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-6-CIERRE",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Índice retrospectivo de propuesta y autorización de cierre; no acredita presellado del JSON",
+  "ids_esperados": [
+    "AIN-S01.6-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.6-CIERRE",
+      "referencia": "CA01–CA10, T04-09 y VM-S01.01–08; aceptación de reservas documentales",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-CIERRE_PROPUESTA.md",
+        "sha256": "6b17df5ce5a6c5cc280cb997f4bd341e26ac3a27479a6931ef455f2aa790a155",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S01.6-CIERRE"
+    }
+  ]
+}

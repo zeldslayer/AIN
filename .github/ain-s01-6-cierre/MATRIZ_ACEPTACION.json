@@ -1,0 +1,230 @@
+{
+  "base_commit": "c6493ae2bf84e78bca260106033a60d1ba7d0b2b",
+  "matriz_previa": ".github/ain-s01-6/MATRIZ_CA.json",
+  "rows": [
+    {
+      "id": "CA01",
+      "estado": "PASS_AUTOMATIZADO",
+      "origen": "S01.1/S01.4",
+      "pruebas": [
+        "test_family_catalog_keeps_four_divisions_and_five_network_families",
+        "test_all_five_contracts_and_four_divisions"
+      ],
+      "limite": "Cinco familias, cuatro divisiones y neutral no es familia.",
+      "aceptacion": "ACEPTADO_CON_RESERVAS_DOCUMENTALES"
+    },
+    {
+      "id": "CA02",
+      "estado": "PASS_AUTOMATIZADO",
+      "origen": "S01.2/S01.4",
+      "pruebas": [
+        "test_reject_family_reclassification_and_explicit_downgrade",
+        "test_distinct_assets_explicit_confirmation_and_history",
+        "test_road_navigation_preserves_asset_revision_and_draft",
+        "test_first_assignment_requires_reference_and_compatible_family"
+      ],
+      "limite": "Identidad AS, revisiones y navegación sin escritura; asignación inicial explícita, no reclasificación.",
+      "aceptacion": "ACEPTADO_CON_RESERVAS_DOCUMENTALES"
+    },
+    {
+      "id": "CA03",
+      "estado": "PASS_AUTOMATIZADO",
+      "origen": "S01.2",
+      "pruebas": [
+        "test_legacy_writer_omissions_preserve_independent_classification",
+        "test_explicit_unknown_and_independent_shader_revision_and_stale_write",
+        "test_explicit_edit_of_absent_datum_roundtrips"
+      ],
+      "limite": "AI/shader/familia independientes; ausencia histórica separada de desconocido.",
+      "aceptacion": "ACEPTADO_EN_ALCANCE"
+    },
+    {
+      "id": "CA04",
+      "estado": "PASS_AUTOMATIZADO",
+      "origen": "S01.2/S01.5",
+      "pruebas": [
+        "test_observed_donors_are_separate_from_proposed_classification",
+        "test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit",
+        "test_ai_observation_gate_preserves_conflicts_and_context"
+      ],
+      "limite": "Cinco literales de donantes ratificados, fixtures sintéticos, fuente y conflicto preservados; no certificación nativa.",
+      "aceptacion": "ACEPTADO_EN_ALCANCE"
+    },
+    {
+      "id": "CA05",
+      "estado": "PASS_AUTOMATIZADO",
+      "origen": "S01.1/S01.4/S01.5",
+      "pruebas": [
+        "test_parameter_validation_rejects_inapplicable_and_unobserved_fields",
+        "test_road_rule_dispatch_rejects_all_auxiliary_families",
+        "test_flood_walls_canals_and_fences_do_not_inherit_road_rules",
+        "test_road_ground_draft_through_all_contracts"
+      ],
+      "limite": "Roads Ground y reglas propias; auxiliares sin fórmulas viales; Fence desconocido.",
+      "aceptacion": "ACEPTADO_CON_RESERVAS_DOCUMENTALES"
+    },
+    {
+      "id": "CA06",
+      "estado": "PASS_AUTOMATIZADO",
+      "origen": "S01.5/R2",
+      "pruebas": [
+        "test_five_contracts_and_dimensions",
+        "test_ground_only_for_real_road_in_road_context",
+        "test_alternation_and_no_write_preserve_classification_and_history",
+        "test_five_assets_historical_queries_preserve_real_publication_references"
+      ],
+      "limite": "SC01–05 y T05-01–10 conciliados por composición; no motor auxiliar ni certificación.",
+      "aceptacion": "ACEPTADO_EN_ALCANCE"
+    },
+    {
+      "id": "CA07",
+      "estado": "PASS_MANUAL_CON_RESERVAS",
+      "origen": "S01.4/S01.6",
+      "pruebas": [
+        "test_road_to_quay_contract_and_editor_availability",
+        "test_new_open_and_explicit_division_context",
+        "test_all_five_contracts_and_four_divisions",
+        "test_road_navigation_preserves_asset_revision_and_draft",
+        "test_target_client_size_all_contexts",
+        "test_scroll_exposes_ground_and_preserves_draft_and_fixed_confirm"
+      ],
+      "limite": "T04-01–08 PASS; T04-09 Windows nativo 1100×650 en seis contextos y PASS propietario; RD01/RD02 aceptadas. No certificación de UI más allá de alcance.",
+      "aceptacion": "ACEPTADO_CON_RESERVAS_DOCUMENTALES"
+    },
+    {
+      "id": "CA08",
+      "estado": "PASS_AUTOMATIZADO",
+      "origen": "S01.3",
+      "pruebas": [
+        "test_explicit_independent_descriptor",
+        "test_all_sixteen_independent_state_pairs",
+        "test_same_design_distinct_contexts_without_identity_or_classification_changes",
+        "test_variant_and_nsw_declarations_require_authoritative_revision",
+        "test_no_reclassification_or_payload_changes"
+      ],
+      "limite": "DP02 A sólo dominio; sin persistencia adicional, generación o producción.",
+      "aceptacion": "ACEPTADO_EN_ALCANCE"
+    },
+    {
+      "id": "CA09",
+      "estado": "PASS_AUTOMATIZADO",
+      "origen": "S01.5/R2",
+      "pruebas": [
+        "test_classification_explicit_states_and_historical_absence",
+        "test_availability_manual_production_and_owner_destinations",
+        "test_declaration_rejects_equal_python_values_with_different_json_payload",
+        "test_five_assets_historical_queries_preserve_real_publication_references"
+      ],
+      "limite": "Cinco servicios; gates y obligaciones posteriores intactos; referencias de publicación sintéticas.",
+      "aceptacion": "ACEPTADO_EN_ALCANCE"
+    },
+    {
+      "id": "CA10",
+      "estado": "PASS_AUTOMATIZADO",
+      "origen": "S01.2/F02/F03/S01.5/R2",
+      "pruebas": [
+        "test_historical_absence_and_noop_preserve_bytes",
+        "test_rollback_preserves_prior_revision_with_extended_payload",
+        "test_confirm_rolls_back_when_payload_cannot_be_reopened",
+        "test_migration_explicit_backup_history_and_publication_reference",
+        "test_ground_numeric_draft_confirm_reopen",
+        "test_fixture_commits_rolls_back_and_closes"
+      ],
+      "limite": "SQLite 2 sin DDL nueva; 49 históricas preservadas dentro de 108, 257 controles históricos; fixture histórico sintético, no DB real del propietario.",
+      "aceptacion": "ACEPTADO_CON_RESERVAS_DOCUMENTALES"
+    }
+  ],
+  "manual": [
+    {
+      "id": "T04-09",
+      "resultado": "PASS",
+      "evidencia": "Dimensión 1100×650 seis contextos, resize, Confirmar visible; RD01/RD02."
+    },
+    {
+      "id": "VM-S01.01",
+      "resultado": "PASS",
+      "evidencia": "Cinco contratos y neutral; RD01/RD03."
+    },
+    {
+      "id": "VM-S01.02",
+      "resultado": "PASS",
+      "evidencia": "Identidad/revisión inicial constante; RD02."
+    },
+    {
+      "id": "VM-S01.03",
+      "resultado": "NO_OBSERVABLE_UI",
+      "evidencia": "No existe editor AI/shader autorizado; tres pruebas API CA03 PASS; no PASS visual ni deuda funcional."
+    },
+    {
+      "id": "VM-S01.04",
+      "resultado": "PASS",
+      "evidencia": "Quays Corner Radius, PW original; Flood Walls/Canals semiancho; Fences desconocido."
+    },
+    {
+      "id": "VM-S01.05",
+      "resultado": "PASS",
+      "evidencia": "W=9 y Calzada=9; RD02."
+    },
+    {
+      "id": "VM-S01.06",
+      "resultado": "PASS",
+      "evidencia": "PASS del propietario; RD04."
+    },
+    {
+      "id": "VM-S01.07",
+      "resultado": "PASS",
+      "evidencia": "Editores auxiliares no disponibles, sin geometría ficticia; variantes sólo dominio CA08."
+    },
+    {
+      "id": "VM-S01.08",
+      "resultado": "PASS",
+      "evidencia": "1429×846 y 863×433, retorno 1100×650; borrador y Confirmar preservados."
+    }
+  ],
+  "reservas_documentales": [
+    {
+      "id": "RD01",
+      "criterios": [
+        "T04-09",
+        "VM-S01.01"
+      ],
+      "limite": "No consta captura del selector desplegado; seis opciones seleccionadas sí capturadas.",
+      "disposicion": "ACEPTADA_NO_BLOQUEANTE",
+      "autoridad": "continuidad/fuentes/AIN-S01-6-CIERRE_RESPUESTA.md"
+    },
+    {
+      "id": "RD02",
+      "criterios": [
+        "T04-09",
+        "VM-S01.02",
+        "VM-S01.05"
+      ],
+      "limite": "No consta recorrido pos-edición por seis contextos; recorrido inicial y redimensionado tras edición corroborados.",
+      "disposicion": "ACEPTADA_NO_BLOQUEANTE",
+      "autoridad": "continuidad/fuentes/AIN-S01-6-CIERRE_RESPUESTA.md"
+    },
+    {
+      "id": "RD03",
+      "criterios": [
+        "VM-S01.01"
+      ],
+      "limite": "No consta consulta AS-000002–000007 ni cuatro divisiones en capturas.",
+      "disposicion": "ACEPTADA_NO_BLOQUEANTE",
+      "autoridad": "continuidad/fuentes/AIN-S01-6-CIERRE_RESPUESTA.md"
+    },
+    {
+      "id": "RD04",
+      "criterios": [
+        "VM-S01.06"
+      ],
+      "limite": "No consta confirmación/reapertura revisión 2; declaración PASS y CA02/04/10 automatizados, no sustituto visual.",
+      "disposicion": "ACEPTADA_NO_BLOQUEANTE",
+      "autoridad": "continuidad/fuentes/AIN-S01-6-CIERRE_RESPUESTA.md"
+    }
+  ],
+  "manual_pending": [],
+  "overall": "SUFICIENCIA_ACEPTADA_CIERRE_CONDICIONADO_PQA",
+  "no_observable": "VM-S01.03; comprobación API CA03, no editor UI",
+  "f03": "Reserva técnica histórica no bloqueante preservada",
+  "scope": "S01.6 únicamente; S01 abierto, S01.7 y AIN-04 sin iniciar"
+}
