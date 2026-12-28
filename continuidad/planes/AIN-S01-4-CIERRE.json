@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-4-CIERRE",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Autorización puntual retrospectiva",
+  "ids_esperados": [
+    "AIN-S01.4-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.4-CIERRE",
+      "referencia": "CA07/CA02/CA05 / DP01–DP04 / T04-01–T04-09 / T04-09 reservado S01.6",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-4-CIERRE_PROPUESTA.md",
+        "sha256": "a702962dec9b6e8ba6facca8c66c3b200b9a2ab017fb11b870abb79c8b601b93",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "AIN-S01.4-CIERRE"
+    }
+  ]
+}

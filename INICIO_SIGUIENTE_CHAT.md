@@ -1,3 +1,8 @@
+# AIN-S01.4-CIERRE — cierre documental con reserva (2026-12-28 Lima)
+Base 7997459115033d7547cbd9fdb81fd22e22292bd4. Verificar PQA-01 del SHA candidato antes de considerar cierre efectivo. Leer especificacion/ux/AIN-S01_4_CIERRE.md y .github/ain-s01-4-cierre/MATRIZ_T04.json. T04-01–08 PASS; T04-09 pendiente manual S01.6, señal Linux offscreen 1100×711 frente a 1100×650. S01 y Issue #4 abiertos, PR #7 borrador. Esperar autorización expresa para S01.5; no S01.6, AIN-04, PR nuevo ni fusión.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.4.3 — integración de las cinco familias (2026-12-28 Lima)
 Base ed974b4642bc30d8f26f1ceefc6e312d17828a98. Autorización puntual T04-01/03/05–08; leer especificacion/ux/AIN-S01_4_3.md. Verificar PQA-01 del SHA exacto; no declarar cierre de S01.4 ni iniciar S01.5, AIN-04 o fusionar. T04-09 manual permanece S01.6. Issue #4 abierto, PR #7 borrador.
 

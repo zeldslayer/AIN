@@ -1,0 +1,139 @@
+{
+  "base_commit": "7997459115033d7547cbd9fdb81fd22e22292bd4",
+  "criterios": [
+    "CA07",
+    "CA02",
+    "CA05"
+  ],
+  "casos": [
+    {
+      "id": "T04-01",
+      "criterios": [
+        "CA07"
+      ],
+      "pruebas": [
+        "test_all_five_contracts_and_four_divisions"
+      ],
+      "obligacion": "Cuatro divisiones diferenciadas de cinco contratos y neutral en MainWindow; no cinco catálogos.",
+      "resultado": "PASS",
+      "destino": "S01.4",
+      "autoridad": "AIN-S01_4_PLAN.md y DP01–DP04"
+    },
+    {
+      "id": "T04-02",
+      "criterios": [
+        "CA07",
+        "CA05"
+      ],
+      "pruebas": [
+        "test_road_to_quay_contract_and_editor_availability"
+      ],
+      "obligacion": "Roads/Quays: W/HW/PW/C contextual y editor auxiliar no disponible; sin geometría ficticia.",
+      "resultado": "PASS",
+      "destino": "S01.4",
+      "autoridad": "AIN-S01_4_PLAN.md y DP01–DP04"
+    },
+    {
+      "id": "T04-03",
+      "criterios": [
+        "CA05"
+      ],
+      "pruebas": [
+        "test_auxiliary_rules_and_neutral"
+      ],
+      "obligacion": "Flood Walls/Canals HW semiancho, PW literal; Fences W/HW/PW/C desconocidos, neutral no es familia.",
+      "resultado": "PASS",
+      "destino": "S01.4",
+      "autoridad": "AIN-S01_4_PLAN.md y DP01–DP04"
+    },
+    {
+      "id": "T04-04",
+      "criterios": [
+        "CA02"
+      ],
+      "pruebas": [
+        "test_road_navigation_preserves_asset_revision_and_draft"
+      ],
+      "obligacion": "AS Road, lookup, división, nombre, código, evidencia, Ground y W se conservan al navegar; guardar explícito al AS real.",
+      "resultado": "PASS",
+      "destino": "S01.4",
+      "autoridad": "AIN-S01_4_PLAN.md y DP01–DP04"
+    },
+    {
+      "id": "T04-05",
+      "criterios": [
+        "CA02",
+        "CA05"
+      ],
+      "pruebas": [
+        "test_nonroad_candidates_cannot_use_road_editor",
+        "test_distinct_assets_explicit_confirmation_and_history"
+      ],
+      "obligacion": "Cuatro auxiliares, Props/Decals sin Ground/W vial en ningún contexto; confirmación auxiliar sin PW/C ni reclasificación.",
+      "resultado": "PASS",
+      "destino": "S01.4",
+      "autoridad": "AIN-S01_4_PLAN.md y DP01–DP04"
+    },
+    {
+      "id": "T04-06",
+      "criterios": [
+        "CA02"
+      ],
+      "pruebas": [
+        "test_distinct_assets_explicit_confirmation_and_history"
+      ],
+      "obligacion": "Siete fixtures sintéticos, AS distintos, historial y payload incluida ausencia/AI/shader/observación conservados; no-op sin revisión.",
+      "resultado": "PASS",
+      "destino": "S01.4",
+      "autoridad": "AIN-S01_4_PLAN.md y DP01–DP04"
+    },
+    {
+      "id": "T04-07",
+      "criterios": [
+        "CA05"
+      ],
+      "pruebas": [
+        "test_road_ground_draft_through_all_contracts",
+        "test_ground_numeric_draft_confirm_reopen"
+      ],
+      "obligacion": "Creación Ground previa; edición/aplicación/reapertura, W derivado bloqueado, diagnóstico y borrador conservados, guardar desde Canals.",
+      "resultado": "PASS",
+      "destino": "S01.4",
+      "autoridad": "AIN-S01_4_PLAN.md y DP01–DP04"
+    },
+    {
+      "id": "T04-08",
+      "criterios": [
+        "CA07"
+      ],
+      "pruebas": [
+        "test_new_open_and_explicit_division_context",
+        "test_distinct_assets_explicit_confirmation_and_history"
+      ],
+      "obligacion": "Nuevo, apertura y división explícita; contexto inicial familia conocida o neutral/Roads según DP01; confirmar Decal desde Roads sin familia asignada.",
+      "resultado": "PASS",
+      "destino": "S01.4",
+      "autoridad": "AIN-S01_4_PLAN.md y DP01–DP04"
+    },
+    {
+      "id": "T04-09",
+      "criterios": [
+        "CA07"
+      ],
+      "pruebas": [],
+      "obligacion": "Windows manual 1100×650 y redimensionado: controles sin recorte, textos legibles, selector identificable y navegación sin pérdida.",
+      "resultado": "RESERVADO",
+      "destino": "S01.6",
+      "autoridad": "AIN-S01_4_PLAN.md y DP01–DP04"
+    }
+  ],
+  "reserva": {
+    "id": "T04-09",
+    "destino": "S01.6",
+    "estado": "PENDIENTE_MANUAL",
+    "entorno": "Windows real, fuente Noto Sans, 1100×650 y redimensionado",
+    "senal_local": "Qt Linux offscreen con tipografía productiva Noto Sans: tamaño solicitado 1100×650; real 1100×711; mínimo 464×711 en Roads y 711 alto en las cinco familias, neutral 660. No prueba Windows.",
+    "criterio_fallo": "No alcanzar 1100×650 efectivos (área cliente; registrar tamaño solicitado y efectivo), recorte, controles ilegibles o inaccesibles, selector no identificable o pérdida de estado. No aceptar 1100×711 como sustituto; documentar y corregir bajo autorización correspondiente.",
+    "evidencia_requerida": "Capturas y registro de dimensiones solicitadas y efectivas (área cliente), DPI/escala, versión, selección de cinco contratos y neutral, transiciones de tamaño y resultado PASS/FAIL por caso."
+  }
+}

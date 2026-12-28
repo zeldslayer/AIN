@@ -1,0 +1,1 @@
+PySide6-Essentials 6.12.1; Linux offscreen 93/93 PASS, 2.346 s, sin skips; controles de cierre 16/16 previstos y comprobados antes de sellado. Noto Sans (create_application), 1100×650 solicitado -> 1100×711 real, mínimo 464×711; 711 alto en cinco familias, neutral mínimo 660. Señal de riesgo, no Windows ni certificación CS1.

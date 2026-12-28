@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-4-CIERRE",
+  "origen": "Respuesta literal propietario, 2026-12-28 Lima; ID mensaje desconocido",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-4-CIERRE_RESPUESTA.md",
+    "sha256": "609032a1a4d039772186f25469f3e62187056dcdcf109254be0dda3ca10e5354",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente ejecución**\n\n**AIN-S01.4-CIERRE — Auditoría integral de suficiencia de CA07, CA02 y CA05, conciliación de T04-01–T04-09 y formalización del cierre documental de S01.4, preservando la reserva de validación manual para S01.6, con PQA-01 y C01 acumulativos.**",
+  "resultados": [
+    {
+      "id": "AIN-S01.4-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-4-CIERRE_RESPUESTA.md",
+        "sha256": "609032a1a4d039772186f25469f3e62187056dcdcf109254be0dda3ca10e5354",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}
