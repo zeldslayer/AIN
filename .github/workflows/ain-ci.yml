@@ -18,6 +18,7 @@ jobs:
     env:
       S01_PREPARACION: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s01/preparacion-cierre' && github.base_ref == 'main' }}
       S01_F03: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s01/s01-2' && github.base_ref == 'main' }}
+      S01_3: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s01/s01-3' && github.base_ref == 'main' }}
       LEGACY: ${{ github.event_name == 'push' && github.ref_name == 'wf-infra-01/ci-v1.103.4' || github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'wf-infra-01/ci-v1.103.4' && github.base_ref == 'main' || github.event_name == 'push' && github.ref_name == 'ain-03/cierre-v1.103.4' || github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-03/cierre-v1.103.4' && github.base_ref == 'main' }}
       QT_QPA_PLATFORM: offscreen
       PYTHONUTF8: '1'
@@ -42,8 +43,11 @@ jobs:
       - name: Diagnóstico Qt offscreen
         run: python -c "from PySide6.QtWidgets import QApplication; app=QApplication([]); print(app.platformName())"
       - name: Rechazar ruta no autorizada
-        if: env.LEGACY != 'true' && env.S01_PREPARACION != 'true' && env.S01_F03 != 'true'
+        if: env.LEGACY != 'true' && env.S01_PREPARACION != 'true' && env.S01_F03 != 'true' && env.S01_3 != 'true'
         run: python -c "raise SystemExit('Ruta CI no autorizada')"
+      - name: PQA-01 S01.3.3 integral
+        if: env.S01_3 == 'true'
+        run: python -B .github/ain-s01-3/run_ci.py
       - name: PQA-01 F03 integral
         if: env.S01_F03 == 'true'
         run: python -B .github/ain-s01-2-f03/run_ci.py
