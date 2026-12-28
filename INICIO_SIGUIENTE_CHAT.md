@@ -1,3 +1,9 @@
+# AIN-S01.0 — preparación de ejecución (candidato, v1.103.4)
+
+Main integrado PR #5 en b3a192d5d834db43a26db4cd9cd06b67527516f3. S01.0 autorizado en alcance preparatorio; producto, grafo y estados intactos. Consultar [base y alcance](especificacion/ux/AIN-S01_0_BASE_EJECUCION.md) y [PQA V3 EXEC](.github/ain-s01-exec/README.md). Esperar CI del SHA exacto y autorización aparte para S01.1; no iniciar S01.1–7 ni AIN-04. No integrar main sin aprobación expresa. F03 preservada.
+
+## Antecedentes preservados (no operativos en este candidato)
+
 # Estado documental candidato — AIN-S01-PREPARACIÓN-CIERRE / v1.103.4
 
 Aprobados el plan S01.0–S01.7 y PQA-01 V3 DOC; autorización exclusiva para PR documental y controles. AIN-S01 permanece not-started/not-authorized para implementación, AIN-04 no iniciado. Main base 4b14d4bc2229e8568bd3cdb4ca4641c985d33415, candidato V3 DOC f4e013ba0104d309c8e1e661ca2812ff278c54b7 íntegro como antecedente. Consultar [contrato y plan](especificacion/ux/AIN-S01_CONTRATO_PLAN.md), [respuesta literal](continuidad/fuentes/AIN-S01-PREPARACION-CIERRE_RESPUESTA.md) y [perfil PR](.github/ain-s01-pr/README.md); [Issue #4](https://github.com/zeldslayer/AIN/issues/4). Esperar comprobación CI del SHA exacto y autorización independiente para fusionar; no ejecutar producto. F03 preservada.

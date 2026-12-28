@@ -1,0 +1,65 @@
+{
+  "base_commit": "b3a192d5d834db43a26db4cd9cd06b67527516f3",
+  "base_tree": "f61f5033e21671c8571550c0554566083d55e37e",
+  "cambios": {
+    ".github/ain-s01-exec/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Perfil de preparación, control y revisión del overlay"
+    },
+    ".github/ain-s01-exec/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil de preparación, control y revisión del overlay"
+    },
+    ".github/ain-s01-exec/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil de preparación, control y revisión del overlay"
+    },
+    ".github/ain-s01-exec/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil de preparación, control y revisión del overlay"
+    },
+    ".github/ain-s01-exec/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil de preparación, control y revisión del overlay"
+    },
+    ".github/workflows/ain-s01-exec.yml": {
+      "accion": "nuevo",
+      "justificacion": "Activar controles exclusivos en rama S01.0"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Nuevo apuntador sin borrar historia"
+    },
+    "continuidad/cierres/AIN-S01-0.json": {
+      "accion": "nuevo",
+      "justificacion": "Fuente o índice trazable C01 de S01.0"
+    },
+    "continuidad/fuentes/AIN-S01-0_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente o índice trazable C01 de S01.0"
+    },
+    "continuidad/fuentes/AIN-S01-0_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente o índice trazable C01 de S01.0"
+    },
+    "continuidad/planes/AIN-S01-0.json": {
+      "accion": "nuevo",
+      "justificacion": "Fuente o índice trazable C01 de S01.0"
+    },
+    "especificacion/ux/AIN-S01_0_BASE_EJECUCION.md": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y fronteras de persistencia constatadas"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión estática del overlay: rutas exactas, fuentes literales, perfil versionado, pruebas negativas de cambios ajenos, CI histórica y producto HEAD. Resultados de ejecución en GitHub Actions, no se presuponen.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Contrato S01.0 CA04/CA10: inventario de fuentes, persistencia v2 y límites de acceso, propuesta de corte, sin código funcional, sin migración, ni S01.1 ni AIN-04. Autorización de fusión no concedida.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "S01.1–S01.7 / AIN-04"
+}
