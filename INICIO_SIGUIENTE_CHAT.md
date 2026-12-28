@@ -1,3 +1,8 @@
+# AIN-S01.5.3 — candidato SC03–SC05 (2026-12-28 Lima)
+Base 26fe01e9f5243cb23bdfda88b0557136720a48b6. Leer especificacion/ux/AIN-S01_5_3.md; validar PQA-01 sobre SHA exacto Ubuntu/Windows; 107 producto. Esperar autorización puntual S01.5-CIERRE. T04-09 manual reservado S01.6; Issue #4 abierto, PR #7 borrador; no S01.6/AIN-04/PR/fusión.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.5.2 — candidato primera vertical SC01/SC02 (2026-12-28 Lima)
 Base RAT 4dc233090c612610c85b25125af9e1b1749bc316. Consultar especificacion/ux/AIN-S01_5_2.md; siete pruebas nuevas, 100 producto. Verificar CI exacta Ubuntu/Windows del perfil sucesor y esperar autorización puntual del propietario antes de S01.5.3. SC03–05 y tres familias pendientes; T04-09 manual S01.6. S01/Issue #4 abiertos, PR #7 borrador sin cambios; no S01.5.3/S01.6/AIN-04/PR/fusión.
 

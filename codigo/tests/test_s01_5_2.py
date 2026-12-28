@@ -42,7 +42,7 @@ class CommonQueryTests(unittest.TestCase):
         self.assertIsNone(result.contract)
         self.assertIsNone(result.revision)
         self.assertIsNone(result.ground)
-        for invalid in ('Props', 'Decals', 'invalid', '', 'Flood Walls', 'Canals', 'Fences'):
+        for invalid in ('Props', 'Decals', 'invalid', ''):
             with self.subTest(context=invalid), self.assertRaises(ValueError):
                 self.query(family_context=invalid)
         self.assertEqual(self.catalog.divisions(), ('Roads', 'Auxiliary Networks', 'Props', 'Decals'))

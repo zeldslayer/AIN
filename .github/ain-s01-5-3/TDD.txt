@@ -1,0 +1,250 @@
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... 
+  test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) (family='Flood Walls') ... ERROR
+  test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) (family='Canals') ... ERROR
+  test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) (family='Fences') ... ERROR
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ERROR
+
+======================================================================
+ERROR: test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) (family='Flood Walls')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 37, in test_five_contracts_and_dimensions
+    result = self.query(family_context=family)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 27, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0153/codigo/ain/common_query.py", line 27, in query_network
+    raise ValueError("Contexto no disponible en S01.5.2")
+ValueError: Contexto no disponible en S01.5.2
+
+======================================================================
+ERROR: test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) (family='Canals')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 37, in test_five_contracts_and_dimensions
+    result = self.query(family_context=family)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 27, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0153/codigo/ain/common_query.py", line 27, in query_network
+    raise ValueError("Contexto no disponible en S01.5.2")
+ValueError: Contexto no disponible en S01.5.2
+
+======================================================================
+ERROR: test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) (family='Fences')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 37, in test_five_contracts_and_dimensions
+    result = self.query(family_context=family)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 27, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0153/codigo/ain/common_query.py", line 27, in query_network
+    raise ValueError("Contexto no disponible en S01.5.2")
+ValueError: Contexto no disponible en S01.5.2
+
+======================================================================
+ERROR: test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 45, in test_five_contracts_and_dimensions
+    self.assertEqual(self.query(family_context='Fences').contract.parameter('HW').applicability, 'unknown')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 27, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0153/codigo/ain/common_query.py", line 27, in query_network
+    raise ValueError("Contexto no disponible en S01.5.2")
+ValueError: Contexto no disponible en S01.5.2
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+FAILED (errors=4)
+exit=1
+test_alternation_and_no_write_preserve_classification_and_history (test_s01_5_2.CommonQueryTests.test_alternation_and_no_write_preserve_classification_and_history) ... ok
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_props_and_decals_are_not_reclassified_in_neutral_context (test_s01_5_2.CommonQueryTests.test_props_and_decals_are_not_reclassified_in_neutral_context) ... ok
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... ok
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.009s
+
+OK
+exit=0
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ERROR
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+
+======================================================================
+ERROR: test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 55, in test_classification_explicit_states_and_historical_absence
+    old = self.query(legacy, family_context='Roads').classification
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NetworkQuery' object has no attribute 'classification'
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.003s
+
+FAILED (errors=1)
+exit=1
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK
+exit=0
+test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ERROR
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+
+======================================================================
+ERROR: test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 79, in test_ai_observation_gate_preserves_conflicts_and_context
+    self.assertEqual(result.observations, observations)
+                     ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClassificationEvidence' object has no attribute 'observations'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+FAILED (errors=1)
+exit=1
+test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
+exit=0
+test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ERROR
+
+======================================================================
+ERROR: test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 104, in test_variant_and_nsw_declarations_require_authoritative_revision
+    result = self.query(saved, family_context='Roads', variants=variants, nsw=nsw)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 27, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: query_network() got an unexpected keyword argument 'variants'
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+FAILED (errors=1)
+exit=1
+test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+OK
+exit=0
+test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok
+test_availability_manual_production_and_owner_destinations (test_s01_5_3.IntegratedQueryTests.test_availability_manual_production_and_owner_destinations) ... ERROR
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ok
+
+======================================================================
+ERROR: test_availability_manual_production_and_owner_destinations (test_s01_5_3.IntegratedQueryTests.test_availability_manual_production_and_owner_destinations)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 147, in test_availability_manual_production_and_owner_destinations
+    result = self.query(saved, family_context=family).availability
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NetworkQuery' object has no attribute 'availability'
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.008s
+
+FAILED (errors=1)
+exit=1
+test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok
+test_availability_manual_production_and_owner_destinations (test_s01_5_3.IntegratedQueryTests.test_availability_manual_production_and_owner_destinations) ... ok
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.009s
+
+OK
+exit=0
+test_alternation_and_no_write_preserve_classification_and_history (test_s01_5_2.CommonQueryTests.test_alternation_and_no_write_preserve_classification_and_history) ... ok
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_props_and_decals_are_not_reclassified_in_neutral_context (test_s01_5_2.CommonQueryTests.test_props_and_decals_are_not_reclassified_in_neutral_context) ... ok
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... ok
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok
+test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok
+test_availability_manual_production_and_owner_destinations (test_s01_5_3.IntegratedQueryTests.test_availability_manual_production_and_owner_destinations) ... ok
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok
+test_five_assets_historical_queries_preserve_real_publication_references (test_s01_5_3.IntegratedQueryTests.test_five_assets_historical_queries_preserve_real_publication_references) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.026s
+
+OK
+exit=0
+test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok
+test_availability_manual_production_and_owner_destinations (test_s01_5_3.IntegratedQueryTests.test_availability_manual_production_and_owner_destinations) ... ok
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok
+test_declaration_rejects_equal_python_values_with_different_json_payload (test_s01_5_3.IntegratedQueryTests.test_declaration_rejects_equal_python_values_with_different_json_payload) ... FAIL
+test_five_assets_historical_queries_preserve_real_publication_references (test_s01_5_3.IntegratedQueryTests.test_five_assets_historical_queries_preserve_real_publication_references) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ok
+
+======================================================================
+FAIL: test_declaration_rejects_equal_python_values_with_different_json_payload (test_s01_5_3.IntegratedQueryTests.test_declaration_rejects_equal_python_values_with_different_json_payload)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0153/codigo/tests/test_s01_5_3.py", line 210, in test_declaration_rejects_equal_python_values_with_different_json_payload
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.023s
+
+FAILED (failures=1)
+exit=1
+test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok
+test_availability_manual_production_and_owner_destinations (test_s01_5_3.IntegratedQueryTests.test_availability_manual_production_and_owner_destinations) ... ok
+test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok
+test_declaration_rejects_equal_python_values_with_different_json_payload (test_s01_5_3.IntegratedQueryTests.test_declaration_rejects_equal_python_values_with_different_json_payload) ... ok
+test_five_assets_historical_queries_preserve_real_publication_references (test_s01_5_3.IntegratedQueryTests.test_five_assets_historical_queries_preserve_real_publication_references) ... ok
+test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok
+test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.023s
+
+OK
+exit=0
