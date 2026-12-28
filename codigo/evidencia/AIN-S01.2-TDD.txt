@@ -235,3 +235,69 @@ test_rollback_preserves_prior_revision_with_extended_payload (test_s01_persisten
 Ran 23 tests in 0.019s
 
 OK
+
+=== F01 Windows RED (CI 52313777310; extracto) ===
+2026-12-28T14:23:25.5857648Z ERROR: test_copy_of_historical_draft_does_not_materialize_absent_fields (test_s01_persistence.PersistenceTests.test_copy_of_historical_draft_does_not_materialize_absent_fields)
+2026-12-28T14:23:25.5880718Z ERROR: test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family)
+2026-12-28T14:23:25.5896272Z ERROR: test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes)
+2026-12-28T14:23:25.5911232Z Ran 64 tests in 7.027s
+=== Probe script (Linux, diagnóstico de manejadores) ===
+import os, sys
+sys.path[:0] = ['/tmp/ain-s012-work', '/tmp/ain-s012-work/tests']
+from test_s01_persistence import PersistenceTests
+case = PersistenceTests('test_historical_absence_and_noop_preserve_bytes')
+case.setUp()
+try:
+    case.historical()
+    case.historical_payload()
+    path = str(case.path)
+    opened = []
+    for fd in os.listdir('/proc/self/fd'):
+        try:
+            dest = os.readlink('/proc/self/fd/'+fd)
+        except OSError:
+            continue
+        if dest == path:
+            opened.append(fd)
+    print('SQLite fixture: handles still open:', len(opened))
+    assert not opened, 'fixture leaked handles'
+finally:
+    case.doCleanups()
+=== RED ===
+SQLite fixture: handles still open: 2
+Traceback (most recent call last):
+  File "/tmp/s012-handle-probe.py", line 19, in <module>
+    assert not opened, 'fixture leaked handles'
+           ^^^^^^^^^^
+AssertionError: fixture leaked handles
+=== GREEN ===
+SQLite fixture: handles still open: 0
+=== LOCAL REGRESSION ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_evidence_revision_reopens_with_raw_and_source (test_evidence.EvidenceTests.test_evidence_revision_reopens_with_raw_and_source) ... ok
+test_exact_conversion_and_non_nominal_values (test_evidence.EvidenceTests.test_exact_conversion_and_non_nominal_values) ... ok
+test_nominal_and_derived_at01 (test_evidence.EvidenceTests.test_nominal_and_derived_at01) ... ok
+test_family_catalog_keeps_four_divisions_and_five_network_families (test_s01_families.FamilyContractTests.test_family_catalog_keeps_four_divisions_and_five_network_families) ... ok
+test_flood_walls_canals_and_fences_do_not_inherit_road_rules (test_s01_families.FamilyContractTests.test_flood_walls_canals_and_fences_do_not_inherit_road_rules) ... ok
+test_parameter_validation_rejects_inapplicable_and_unobserved_fields (test_s01_families.FamilyContractTests.test_parameter_validation_rejects_inapplicable_and_unobserved_fields) ... ok
+test_road_and_quay_have_distinct_divisions (test_s01_families.FamilyContractTests.test_road_and_quay_have_distinct_divisions) ... ok
+test_road_quay_applicability_and_contextual_half_width (test_s01_families.FamilyContractTests.test_road_quay_applicability_and_contextual_half_width) ... ok
+test_road_rule_dispatch_rejects_all_auxiliary_families (test_s01_families.FamilyContractTests.test_road_rule_dispatch_rejects_all_auxiliary_families) ... ok
+test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit) ... ok
+test_copy_of_historical_draft_does_not_materialize_absent_fields (test_s01_persistence.PersistenceTests.test_copy_of_historical_draft_does_not_materialize_absent_fields) ... ok
+test_explicit_unknown_and_independent_shader_revision_and_stale_write (test_s01_persistence.PersistenceTests.test_explicit_unknown_and_independent_shader_revision_and_stale_write) ... ok
+test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok
+test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok
+test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok
+test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok
+test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok
+test_rollback_preserves_prior_revision_with_extended_payload (test_s01_persistence.PersistenceTests.test_rollback_preserves_prior_revision_with_extended_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.032s
+
+OK

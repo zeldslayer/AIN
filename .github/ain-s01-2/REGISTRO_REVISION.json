@@ -69,12 +69,12 @@
   },
   "revision_estandares": {
     "estado": "PASS",
-    "evidencia": "Revisión local de diff: interfaz Catalog/Candidate, compatibilidad por omisión, pruebas públicas, tipos de clasificación y observación separados; 23 pruebas locales PASS. CI integral pendiente de publicación.",
+    "evidencia": "Revisión local de diff: interfaz Catalog/Candidate, compatibilidad por omisión, pruebas públicas, tipos de clasificación y observación separados; 23 pruebas locales PASS. CI integral pendiente de publicación. F01: fallo Windows de limpieza de fixture reproducido con dos manejadores abiertos; cierre explícito 0, mismas aserciones; código de producto intacto respecto del primer candidato.",
     "hallazgos_materiales_abiertos": []
   },
   "revision_especificacion": {
     "estado": "PASS",
-    "evidencia": "DP01.1–7 y CA02–04 alcance persistencia; DDL sin cambio, bloqueo de reclasificación, fuente/observación independiente, históricos y no-op protegidos. Reserva lector anterior, sin base real ni UI.",
+    "evidencia": "DP01.1–7 y CA02–04 alcance persistencia; DDL sin cambio, bloqueo de reclasificación, fuente/observación independiente, históricos y no-op protegidos. Reserva lector anterior, sin base real ni UI. F01 limitado a conexiones de prueba; no nuevo alcance ni migración.",
     "hallazgos_materiales_abiertos": []
   }
 }

@@ -1,3 +1,4 @@
+from contextlib import closing
 import sqlite3
 import tempfile
 import unittest
@@ -22,13 +23,13 @@ class PersistenceTests(unittest.TestCase):
     def historical(self):
         with Catalog(self.path):
             pass
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             db.execute("INSERT INTO assets(id, division) VALUES (1,'Roads')")
             db.execute("INSERT INTO revisions(asset_id,revision,payload) VALUES (1,1,?)", (HISTORICAL,))
             db.execute("INSERT INTO publication_refs VALUES (1,1,'fixture:publication')")
 
     def historical_payload(self):
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db:
             return db.execute("SELECT payload FROM revisions WHERE asset_id=1 AND revision=1").fetchone()[0]
 
     def test_historical_absence_and_noop_preserve_bytes(self):
@@ -44,7 +45,7 @@ class PersistenceTests(unittest.TestCase):
             self.assertEqual(catalog.confirm(old.as_id, 1, old.candidate), old)
             self.assertEqual(catalog.publication_references(old.as_id), ((1, 'fixture:publication'),))
         self.assertEqual(self.historical_payload(), HISTORICAL)
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db:
             self.assertEqual(db.execute('PRAGMA user_version').fetchone()[0], 2)
             self.assertEqual(db.execute('SELECT count(*) FROM revisions').fetchone()[0], 1)
 

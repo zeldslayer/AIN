@@ -25,18 +25,18 @@
   "sha256_overlay": {
     "codigo/ain/domain.py": "6d67e1fe4da8f86993d50b05e82b4ae99fd09dfb432a9b717397675bc983a12c",
     "codigo/ain/catalog.py": "5e39e041e8ae490809b880d9382a23ff82334c4b0cb6b850743831fb5daeb7c0",
-    "codigo/tests/test_s01_persistence.py": "aae3566ce6ce9967b57c294e83150e477939397cdedbc010fdb9b47bb3a000ac",
+    "codigo/tests/test_s01_persistence.py": "9e1440811324be388a7df219710d77f0a8d92ee1c3187b9fa09826aea675a04e",
     "continuidad/fuentes/AIN-S01-2-DP01_PROPUESTA.md": "9a767c73d595db490d9fe409936a642efa489d3371cdb0174bc2eefffa98e095",
     "continuidad/planes/AIN-S01-2-DP01.json": "e1b65e163474c52d13126d516f65d8b66926048b58e3d41192780f642d94f787",
     "continuidad/fuentes/AIN-S01-2-DP01_RESPUESTA.md": "db5c70fe8626f077886e23a8509bce57c531882d33e896392b9202e2d1375d30",
     "continuidad/cierres/AIN-S01-2-DP01.json": "60fc3acb1d22e0f54480a0320edf41f2f79a73993a4a96c872944b93477afe5b",
-    "codigo/evidencia/AIN-S01.2.md": "26f7b12e0c7da26fb1291313645608a8a9bb1fa1ea288b3af5f1d80af8bd1ec0",
-    "codigo/evidencia/AIN-S01.2-TDD.txt": "f1cafc33cc6fc9c20a58d6b3289cfad465b90516a9a314b79b91a2d9ee95bc5e",
+    "codigo/evidencia/AIN-S01.2.md": "17a58e5e2ec4f571ef52edb6674adc46b505101125da95c5f2aacfc5e2988704",
+    "codigo/evidencia/AIN-S01.2-TDD.txt": "4d85830145afd800b715322e4a93876f7b792078caa44d04c0fe6c765959daf6",
     ".github/ain-s01-2/README.md": "7d6f7f57101582f31ab009412064e5d9e71dda1c3138e0fbd1fe84bf0bd5f81b",
     ".github/ain-s01-2/test_gate.py": "53dca82dc42448c05b54a20d5e03a286eec927d8e49dbe781fb2d77cb227aeca",
     ".github/workflows/ain-s01-2.yml": "85cb72241e2d709bac7986fe315c643e7f930eb06e897d416304a3d9aaf3a75f",
     "INICIO_SIGUIENTE_CHAT.md": "0a4c7f2607f23725f4babe46595174d8feaf346ab85cbb05dbe3f6e634fe7a33",
     ".github/ain-s01-2/gate.py": "d510e578ff368a379162364ccf05d8eacbb79576d24bd0a4128ca2a36694c2a4",
-    ".github/ain-s01-2/REGISTRO_REVISION.json": "c5d0985af077d47e003abdddaea28a200c469adbb6cc3aec5b03e7f5b5b35c26"
+    ".github/ain-s01-2/REGISTRO_REVISION.json": "1a0f28ff6aaa8714cf286a5e9777720cc3ccdc3ed62fefefd2f2afc5851c798b"
   }
 }
