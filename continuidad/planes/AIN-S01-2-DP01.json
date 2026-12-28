@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-2-DP01",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Propuesta prospectiva para autorización específica de cambio de formato; S01.2 autorizada como etapa, diseño físico pendiente. Base S01.1 exacta.",
+  "ids_esperados": [
+    "S01.2-DP01"
+  ],
+  "decisiones": [
+    {
+      "id": "S01.2-DP01",
+      "referencia": "CA02–04, D02, AIN-S01_0_BASE_EJECUCION.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-2-DP01_PROPUESTA.md",
+        "sha256": "9a767c73d595db490d9fe409936a642efa489d3371cdb0174bc2eefffa98e095",
+        "desde": 4,
+        "hasta": 11
+      },
+      "ancla": "S01.2-DP01"
+    }
+  ]
+}
