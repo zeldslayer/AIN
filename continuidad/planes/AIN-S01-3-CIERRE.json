@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-3-CIERRE",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Índice retrospectivo de autorización puntual; DP01–DP03 presellados; recomendación anterior registrada",
+  "ids_esperados": [
+    "AIN-S01.3-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.3-CIERRE",
+      "referencia": "CA08 / DP01–DP03 / T08-01–07 / Issue #4",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-3-CIERRE_PROPUESTA.md",
+        "sha256": "41a62e67378961602c6fc02ea505bdab41e0a2e25ea68a1a012a8ee7569ad22f",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "AIN-S01.3-CIERRE"
+    }
+  ]
+}

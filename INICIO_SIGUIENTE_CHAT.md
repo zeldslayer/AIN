@@ -1,3 +1,8 @@
+# AIN-S01.3-CIERRE — candidato documental (2026-12-28 Lima)
+Base 9a907c7a67a1e7bb587181007f77e47262c2c18c; CA08 7/7 casos conciliados dentro de DP01–DP03 (DP02 A). S01.3 cierre documental condicionado a PQA-01/CI del candidato; consultar [informe](especificacion/ux/AIN-S01_3_CIERRE.md) y [.github/ain-s01-3-cierre/README.md](.github/ain-s01-3-cierre/README.md). S01 continúa abierto, PR #7 borrador, Issue #4 abierto; no S01.4 ni AIN-04, no fusión. No nueva implementación.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.3.4 — candidato de ejecución (2026-12-28 Lima)
 Base 2fcbe3377d4ce1056f944a812d49ef2dedd14e3b; S01.3.3 CI 4/4 PASS. Autorización puntual de dominio T08-04/05 en continuidad/cierres/AIN-S01-3-4.json. Validación de estados independientes y declaración N/S/W por revisión y contexto/regla sin persistencia ni inferencias. Consultar .github/ain-s01-3-4/README.md; esperar PQA-01 CI exacta. Issue #4 abierto, PR #7 borrador, main intacto; S01.4 y AIN-04 no iniciados. No fusión ni nueva fase sin autorización.
 

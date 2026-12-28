@@ -1,0 +1,96 @@
+{
+  "base_commit": "9a907c7a67a1e7bb587181007f77e47262c2c18c",
+  "criterio": "S01-CA08",
+  "alcance": "dominio DP01–DP03, DP02 A",
+  "casos": [
+    {
+      "id": "T08-01",
+      "obligacion": "Variante/elevación explícitas e independientes; revisión existente, sin ID ni producción nuevos.",
+      "pruebas": [
+        "test_s01_variant.VariantContractTests.test_explicit_independent_descriptor",
+        "test_s01_variant.VariantContractTests.test_collection_requires_explicit_revision_and_immutable_descriptors",
+        "test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes"
+      ],
+      "autoridad": "P135; P136; CA08; DP01; WF19 §§2–3",
+      "resultado": "PASS",
+      "limite": "Identidad AS y revisión se conservan, no se crea Production Record."
+    },
+    {
+      "id": "T08-02",
+      "obligacion": "Road declara únicamente los niveles suministrados; colección explícita de uno, varios o ninguno.",
+      "pruebas": [
+        "test_s01_variant.VariantContractTests.test_road_only_declared_levels"
+      ],
+      "autoridad": "WF19 §2 y §9; DP01",
+      "resultado": "PASS",
+      "limite": "No enum de compatibilidad nativa ni generación de Ground/E/B/S/T."
+    },
+    {
+      "id": "T08-03",
+      "obligacion": "Auxiliar: incógnita o literal explícitos, sin Ground/Single presumidos; un único nivel conocido distinto; Props/Decals no reclasificados.",
+      "pruebas": [
+        "test_s01_variant.VariantContractTests.test_auxiliary_unknown_and_explicit_levels_no_inference",
+        "test_s01_variant.VariantContractTests.test_auxiliary_cannot_declare_two_distinct_known_levels",
+        "test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes",
+        "test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class"
+      ],
+      "autoridad": "WF19 §2 y §9; D01/D03; DP01",
+      "resultado": "PASS",
+      "limite": "Varios descriptores pueden referir al mismo nivel. No acredita compatibilidad nativa."
+    },
+    {
+      "id": "T08-04",
+      "obligacion": "Estados conocido/desconocido/no aplicable/pendiente independientes (16 pares); ausente no se materializa.",
+      "pruebas": [
+        "test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs",
+        "test_s01_nsw.VariantStateTests.test_pending_without_candidate_and_reject_malformed_literals",
+        "test_s01_variant.VariantContractTests.test_descriptor_rejects_implicit_or_untyped_inputs",
+        "test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum",
+        "test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent"
+      ],
+      "autoridad": "WF19 §§4–5/§9; DP01; D03",
+      "resultado": "PASS",
+      "limite": "Se rechaza marcador de ausencia histórica; valida Datum y literales; no convierte a cero ni no aplicable."
+    },
+    {
+      "id": "T08-05",
+      "obligacion": "N/S/W explícito por revisión/contexto o regla; un diseño puede tener clases distintas; aplicabilidad separada.",
+      "pruebas": [
+        "test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes",
+        "test_s01_nsw.NSWContractTests.test_context_and_revision_must_be_explicit",
+        "test_s01_nsw.NSWContractTests.test_only_nsw_literals_or_unresolved_explicit_datum",
+        "test_s01_nsw.NSWContractTests.test_applicability_and_datum_are_distinct_and_consistent",
+        "test_s01_nsw.NSWContractTests.test_nonroad_does_not_claim_road_width_class"
+      ],
+      "autoridad": "WF12 P87–P94 (P93); WF19 adenda; P183; D03; DP01",
+      "resultado": "PASS",
+      "limite": "Sin inferencia por W, PK, curaduría AIN-18, ni validación de existencia semántica de referencia."
+    },
+    {
+      "id": "T08-06",
+      "obligacion": "Clasificación y observación AI, geometría, AS, revisión y estado de producción preservados sin escritura.",
+      "pruebas": [
+        "test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes",
+        "test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes",
+        "test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification",
+        "test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification"
+      ],
+      "autoridad": "P135/136; DP01; CA08; D03",
+      "resultado": "PASS",
+      "limite": "Geometría/observaciones sintéticas; estado Propuesto no es Production Record; no validación CS1."
+    },
+    {
+      "id": "T08-07",
+      "obligacion": "Regresión histórico SQLite 2, no-op, revisión previa y 71 pruebas F03 preservadas.",
+      "pruebas": [
+        "test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes",
+        "test_s01_persistence.PersistenceTests.test_copy_of_historical_draft_does_not_materialize_absent_fields",
+        "test_s01_persistence.PersistenceTests.test_rollback_preserves_prior_revision_with_extended_payload",
+        "test_catalog.CatalogTests.test_identity_history_and_retirement"
+      ],
+      "autoridad": "DP02 A; DP03; T08-07; F03; CA08",
+      "resultado": "PASS",
+      "limite": "Fixture sintético v2; no roundtrip específico de variantes (DP02 B no aprobado); Catalog/payload/DDL intactos."
+    }
+  ]
+}

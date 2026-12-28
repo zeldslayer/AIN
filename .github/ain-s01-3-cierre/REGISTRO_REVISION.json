@@ -1,0 +1,99 @@
+{
+  "base_commit": "9a907c7a67a1e7bb587181007f77e47262c2c18c",
+  "base_tree": "6ad6b42075914933f0c022351cda2ab3d4dceea6",
+  "cambios": {
+    ".github/ain-s01-3-cierre/EVIDENCIA_CI_ENTRADA.json": {
+      "accion": "nuevo",
+      "justificacion": "Cuatro jobs de base, extractos y huellas de logs UTF-8 verificados."
+    },
+    ".github/ain-s01-3-cierre/LOCAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "35 pruebas locales; diagnóstica fixture de proyección y reejecución efectiva."
+    },
+    ".github/ain-s01-3-cierre/MATRIZ_CA08.json": {
+      "accion": "nuevo",
+      "justificacion": "Conciliación exacta T08-01–07, 20 identidades de pruebas y fuentes."
+    },
+    ".github/ain-s01-3-cierre/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Procedimiento cierre, criterio terminal y restricciones."
+    },
+    ".github/ain-s01-3-cierre/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión independiente y diff exacto."
+    },
+    ".github/ain-s01-3-cierre/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia roja/verde del perfil sucesor."
+    },
+    ".github/ain-s01-3-cierre/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Gate documental exacto, base árbol main, evento, C01, matriz y evidencia, huellas y revisión."
+    },
+    ".github/ain-s01-3-cierre/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario, anclajes y SHA256 de overlay."
+    },
+    ".github/ain-s01-3-cierre/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresión 85 identidades inmutables y 120 controles acumulados sin falsear eventos previos."
+    },
+    ".github/ain-s01-3-cierre/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "15 controles de inventario, protección, fuentes, CI, matriz y rutas."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Redirigir únicamente ruta interna S01.3 PR al perfil cierre."
+    },
+    ".github/workflows/ain-s01-3.yml": {
+      "accion": "modificado",
+      "justificacion": "Redirigir push S01.3 al perfil cierre, conservar entorno, permisos, checkout."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador candidato de cierre condicionado a CI con antecedente íntegro."
+    },
+    "continuidad/cierres/AIN-S01-3-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: cierre con literal y anclas"
+    },
+    "continuidad/fuentes/AIN-S01-3-CIERRE_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal de autorización o recomendación previa"
+    },
+    "continuidad/fuentes/AIN-S01-3-CIERRE_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01: fuente literal de autorización o recomendación previa"
+    },
+    "continuidad/planes/AIN-S01-3-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "C01: plan indexado retrospectivamente"
+    },
+    "especificacion/ux/AIN-S01_3_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Informe semántico de siete casos, autoridad, preservación y reservas."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente: 15/15 controles locales, huellas de los cuatro logs y extractos 20/20 + 7 marcadores por job; inventario exacto, C01, dos workflows únicamente redirigidos; historial íntegro. 0 materiales abiertos; CI remota pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente de fuentes ratificadas, código, tests y matriz: T08-01–07 7/7, 20 identidades y siete marcadores por job 4/4, huellas logs coinciden; precisión WF19 §5 incorporada. DP02 A no exige persistencia, no aceptación global. 0 materiales abiertos; CI remota pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "S01.4",
+    "AIN-04",
+    "fusión main"
+  ],
+  "reservas": [
+    "Fixtures sintéticos; compatibilidad nativa y protección rama no acreditadas.",
+    "C01 puntual retrospectivo.",
+    "Cotejo semántico manual complementa gate estructural.",
+    "CI de cierre requerida; no aceptación global."
+  ]
+}

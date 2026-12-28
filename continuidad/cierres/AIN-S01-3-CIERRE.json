@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-3-CIERRE",
+  "origen": "Respuesta literal del propietario; ID de mensaje desconocido. 2026-12-28 Lima.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-3-CIERRE_RESPUESTA.md",
+    "sha256": "faed6bcde38524ea44def0734669d7cc83ae44147b4c8deba7c60632571f1a7c",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente ejecución**\n\n**AIN-S01.3-CIERRE — Auditoría integral de suficiencia de CA08, conciliación de T08-01–T08-07 y formalización del cierre documental de S01.3, con PQA-01 y C01 acumulativos.**",
+  "resultados": [
+    {
+      "id": "AIN-S01.3-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-3-CIERRE_RESPUESTA.md",
+        "sha256": "faed6bcde38524ea44def0734669d7cc83ae44147b4c8deba7c60632571f1a7c",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}
