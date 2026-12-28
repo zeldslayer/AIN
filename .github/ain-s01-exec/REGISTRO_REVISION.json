@@ -53,7 +53,7 @@
   },
   "revision_estandares": {
     "estado": "PASS",
-    "evidencia": "Revisión estática del overlay: rutas exactas, fuentes literales, perfil versionado, pruebas negativas de cambios ajenos, CI histórica y producto HEAD. Resultados de ejecución en GitHub Actions, no se presuponen.",
+    "evidencia": "Revisión estática del overlay: rutas exactas, fuentes literales, perfil versionado, pruebas negativas de cambios ajenos, CI histórica y producto HEAD. Resultados de ejecución en GitHub Actions, no se presuponen. R1 preventivo: comandos heredados y suites separados en pasos CI; evita ocultar un fallo nativo intermedio en PowerShell. Sin rebajar pruebas.",
     "hallazgos_materiales_abiertos": []
   },
   "revision_especificacion": {
