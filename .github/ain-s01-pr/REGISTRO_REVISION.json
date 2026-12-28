@@ -1,0 +1,61 @@
+{
+  "base_commit": "f4e013ba0104d309c8e1e661ca2812ff278c54b7",
+  "base_tree": "b22718d2975222c2d564a5e55d21cce1f7ac8fe8",
+  "cambios": {
+    ".github/ain-s01-pr/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Comandos y frontera del complemento PR."
+    },
+    ".github/ain-s01-pr/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Revisión de estándares y especificación."
+    },
+    ".github/ain-s01-pr/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil suplementario sobre V3 DOC aprobado, validación de base PR y overlay exacto."
+    },
+    ".github/ain-s01-pr/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Base, diff y huellas exactas excluyendo autorreferencia."
+    },
+    ".github/ain-s01-pr/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Siete regresiones adicionales de la puerta documental."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Enrutar PR S01 exacto a perfil adicional; conservar pasos y controles V2 para otros eventos."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Estado candidato de PR; preservación íntegra del apuntador anterior."
+    },
+    "continuidad/cierres/AIN-S01-PREPARACION-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Añadir evidencia literal y tres disposiciones C01 de preparación, sin reescribir el pasado."
+    },
+    "continuidad/fuentes/AIN-S01-PREPARACION-CIERRE_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Añadir evidencia literal y tres disposiciones C01 de preparación, sin reescribir el pasado."
+    },
+    "continuidad/fuentes/AIN-S01-PREPARACION-CIERRE_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Añadir evidencia literal y tres disposiciones C01 de preparación, sin reescribir el pasado."
+    },
+    "continuidad/planes/AIN-S01-PREPARACION-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Añadir evidencia literal y tres disposiciones C01 de preparación, sin reescribir el pasado."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Cotejo de rutas, anclajes literales, inventario e invariantes; suite local 7 controles. CI PR pendiente de ejecución; perfil anterior intacto.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Autorización literal limitada al PR y controles. Plan aprobado sin ejecución ni fusión; grafo, producto, pruebas históricas fuera del diff.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "AIN-S01 implementación y AIN-04"
+}

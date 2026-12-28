@@ -10,12 +10,13 @@ jobs:
   pqa:
     name: PQA (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 15
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
     env:
+      S01_PREPARACION: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s01/preparacion-cierre' && github.base_ref == 'main' }}
       QT_QPA_PLATFORM: offscreen
       PYTHONUTF8: '1'
       PYTHONIOENCODING: utf-8
@@ -39,14 +40,44 @@ jobs:
       - name: Diagnóstico Qt offscreen
         run: python -c "from PySide6.QtWidgets import QApplication; app=QApplication([]); print(app.platformName())"
       - name: Precedencia de la base sellada
+        if: env.S01_PREPARACION != 'true'
         run: git merge-base --is-ancestor 6e124bfa5db8540fc75d47920dc55406dd79fac0 HEAD
       - name: PQA-01 entrada
+        if: env.S01_PREPARACION != 'true'
         run: python -B .github/ain-cierre/gate.py entrada
       - name: Regresión del gate Git V1 en base exacta
+        if: env.S01_PREPARACION != 'true'
         run: |
           git worktree add --detach ../ain-v1-base 6e124bfa5db8540fc75d47920dc55406dd79fac0
           python -B -m unittest discover -s ../ain-v1-base/.github/ain-infra -p test_gate.py -v
       - name: Regresión del gate Git V2
+        if: env.S01_PREPARACION != 'true'
         run: python -B -m unittest discover -s .github/ain-cierre -p test_gate.py -v
       - name: PQA-01 salida y C01 acumulativo
+        if: env.S01_PREPARACION != 'true'
         run: python -B .github/ain-cierre/gate.py salida
+
+      - name: Preparación S01 — bases exactas
+        if: env.S01_PREPARACION == 'true'
+        run: |
+          git worktree add --detach ../ain-v1-base 6e124bfa5db8540fc75d47920dc55406dd79fac0
+          git worktree add --detach ../ain-s01-main 4b14d4bc2229e8568bd3cdb4ca4641c985d33415
+          git worktree add --detach ../ain-s01-doc f4e013ba0104d309c8e1e661ca2812ff278c54b7
+      - name: PQA-01 entrada V3 DOC PR
+        if: env.S01_PREPARACION == 'true'
+        run: python -B .github/ain-s01-pr/gate.py entrada --pr-base ${{ github.event.pull_request.base.sha }} --doc-worktree ../ain-s01-doc --main-worktree ../ain-s01-main
+      - name: Regresión histórica V1 (PR S01)
+        if: env.S01_PREPARACION == 'true'
+        run: python -B -m unittest discover -s ../ain-v1-base/.github/ain-infra -p test_gate.py -v
+      - name: Regresión histórica V2 (PR S01)
+        if: env.S01_PREPARACION == 'true'
+        run: python -B -m unittest discover -s ../ain-s01-main/.github/ain-cierre -p test_gate.py -v
+      - name: Regresión histórica V3 DOC (PR S01)
+        if: env.S01_PREPARACION == 'true'
+        run: python -B -m unittest discover -s ../ain-s01-doc/.github/ain-s01 -p test_gate.py -v
+      - name: Regresión adicional V3 DOC PR
+        if: env.S01_PREPARACION == 'true'
+        run: python -B -m unittest discover -s .github/ain-s01-pr -p test_gate.py -v
+      - name: PQA-01 salida V3 DOC PR y C01 acumulativo
+        if: env.S01_PREPARACION == 'true'
+        run: python -B .github/ain-s01-pr/gate.py salida --pr-base ${{ github.event.pull_request.base.sha }} --doc-worktree ../ain-s01-doc --main-worktree ../ain-s01-main

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-PREPARACION-CIERRE",
+  "espacio": "AIN/AIN-S01/PREPARACION",
+  "origen": "Propuesta literal del mensaje anterior de ChatGPT, registrada retrospectivamente; Issue #4 conserva la siguiente puerta antes de respuesta (comentario 8150627527), no se afirma presellado formal del plan JSON.",
+  "ids_esperados": [
+    "AIN-S01-PREPARACIÓN-CIERRE",
+    "S01.0–S01.7",
+    "PQA-01 V3 DOC"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01-PREPARACIÓN-CIERRE",
+      "referencia": "Issue #4 y propuesta literal previa en conversación",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-PREPARACION-CIERRE_PROPUESTA.md",
+        "sha256": "34d2f7829902a824fb01b54eeeef28fbd7cacd0aba475b8dc95c21644430bd85",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S01-PREPARACIÓN-CIERRE"
+    },
+    {
+      "id": "S01.0–S01.7",
+      "referencia": "Issue #4 y propuesta literal previa en conversación",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-PREPARACION-CIERRE_PROPUESTA.md",
+        "sha256": "34d2f7829902a824fb01b54eeeef28fbd7cacd0aba475b8dc95c21644430bd85",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "S01.0–S01.7"
+    },
+    {
+      "id": "PQA-01 V3 DOC",
+      "referencia": "Issue #4 y propuesta literal previa en conversación",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-PREPARACION-CIERRE_PROPUESTA.md",
+        "sha256": "34d2f7829902a824fb01b54eeeef28fbd7cacd0aba475b8dc95c21644430bd85",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "PQA-01 V3 DOC"
+    }
+  ]
+}
