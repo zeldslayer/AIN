@@ -1,3 +1,9 @@
+# AIN-S01.3 — preparación PQA ratificada (2026-12-28 Lima)
+
+DP01 Sí, DP02 A, DP03 Sí. Base main 8384da7553d05330968fdac4b0363359edbb6fca. Contrato de dominio primero, sin persistencia ni código de producto autorizado. Rama documental ain-s01/s01-3-plan; verificar CI de preparación y pedir autorización separada para implementar CA08. S01.4 y AIN-04 no iniciados; no integrar main. Ver .github/ain-s01-3-plan/README.md y continuidad/cierres/AIN-S01-3-PLAN.json. El gate PREP permite únicamente el overlay documental/infra de esta rama; el perfil de ejecución funcional requiere autorización con inventario exacto y ruta push/PR aparte.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.2-F03 — candidato CI (2026-12-28)
 
 Base F02 a2166fc2989cbf53523bdfec9d8bdb7afd09f5a0. Corrección de enrutamiento PR; CI exacta push y pull_request obligatoria, aceptación separada. 71 pruebas y SQLite 2 intactos; no S01.3, AIN-04 ni fusión. Ver .github/ain-s01-2-f03/README.md y TDD.txt.
