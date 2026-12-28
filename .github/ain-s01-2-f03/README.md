@@ -1,0 +1,4 @@
+# F03 — CI de PR S01.2
+El CI general conserva las dos rutas históricas y el PR documental; el PR interno S01.2 ejecuta la misma secuencia integral que push en su rama. Rutas no aprobadas fallan. El runner exige main fijado y verifica F02 y los demás gates sobre sus SHA históricos. F03 no toca producto ni perfiles previos. PQA nueva controla inventario exacto, modos, huellas, registro de revisión, C01 y preservación literal del histórico. CI remoto en ambos eventos y plataformas es obligatorio; no es aceptación ni fusión.
+
+Entrada/salida completas: ejecutar run_ci.py desde el checkout Git con base autorizada; no sustituir la secuencia por una ejecución aislada de gate.py. Se fijan 71 pruebas de producto y 75 de control, sin skips. Los extractos rojos literales están en TDD.txt; los logs completos se conservan externamente en GitHub según retención.

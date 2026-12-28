@@ -1,0 +1,80 @@
+{
+  "base_commit": "a2166fc2989cbf53523bdfec9d8bdb7afd09f5a0",
+  "base_tree": "27ce0c86d1981ab0a38d3a0ee026051a04c8e7ce",
+  "cambios": {
+    ".github/ain-s01-2-f03/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Documentación de la puerta sucesora y límites."
+    },
+    ".github/ain-s01-2-f03/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario exacto y disposición de revisión de ambos ejes."
+    },
+    ".github/ain-s01-2-f03/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Señal roja y verde local y extractos literales de ambos jobs."
+    },
+    ".github/ain-s01-2-f03/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor o regresión negativa de protección del inventario."
+    },
+    ".github/ain-s01-2-f03/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor, rutas exactas y huellas del overlay."
+    },
+    ".github/ain-s01-2-f03/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Secuencia CI común, worktrees exactos, conteos, base PR y main."
+    },
+    ".github/ain-s01-2-f03/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor o regresión negativa de protección del inventario."
+    },
+    ".github/ain-s01-2-f03/test_route.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresiones ruta real, frontera comando, SHA y evento obsoleto."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Separar ruta PR F03, conservar rutas aprobadas, rechazar rutas desconocidas."
+    },
+    ".github/workflows/ain-s01-2.yml": {
+      "accion": "modificado",
+      "justificacion": "Delegar push a la misma secuencia integral F03."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador candidato, antecesores íntegros como sufijo."
+    },
+    "continuidad/cierres/AIN-S01-2-F03.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 y fuente literal de propuesta/respuesta F03."
+    },
+    "continuidad/fuentes/AIN-S01-2-F03_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 y fuente literal de propuesta/respuesta F03."
+    },
+    "continuidad/fuentes/AIN-S01-2-F03_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 y fuente literal de propuesta/respuesta F03."
+    },
+    "continuidad/planes/AIN-S01-2-F03.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 y fuente literal de propuesta/respuesta F03."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Dos pasadas independientes: cobertura runner histórico, push/PR, base evento y recuentos corregidas; segunda pasada confirma 13/13, overlay y pruebas de frontera. Reserva: parser CI deliberadamente estrecho y limpieza puede ocultar error previo manteniendo FAIL. CI real obligatoria.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Dos pasadas independientes: cobertura runner y C01 entrada corregidas; segunda pasada confirma 15 rutas, SHA históricos, 71+62+13, C01 entrada/salida y extractos ambos OS; logs completos externos según retención. No aceptación funcional.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "S01.3",
+    "AIN-04"
+  ]
+}

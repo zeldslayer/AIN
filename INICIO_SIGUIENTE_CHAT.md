@@ -1,3 +1,9 @@
+# AIN-S01.2-F03 — candidato CI (2026-12-28)
+
+Base F02 a2166fc2989cbf53523bdfec9d8bdb7afd09f5a0. Corrección de enrutamiento PR; CI exacta push y pull_request obligatoria, aceptación separada. 71 pruebas y SQLite 2 intactos; no S01.3, AIN-04 ni fusión. Ver .github/ain-s01-2-f03/README.md y TDD.txt.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.2-F02 — candidato correctivo (2026-12-28)
 
 Base a87ec435381a331e005355a31ce35f03839f8732; H01–H03 corregidos, PR #6 borrador, 7 pruebas nuevas; CI exacta obligatoria y aceptación separada. Sin DDL, S01.3 ni AIN-04. Ver codigo/evidencia/AIN-S01.2-F02.md.

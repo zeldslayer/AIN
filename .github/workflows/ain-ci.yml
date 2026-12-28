@@ -17,6 +17,8 @@ jobs:
         os: [ubuntu-latest, windows-latest]
     env:
       S01_PREPARACION: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s01/preparacion-cierre' && github.base_ref == 'main' }}
+      S01_F03: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s01/s01-2' && github.base_ref == 'main' }}
+      LEGACY: ${{ github.event_name == 'push' && github.ref_name == 'wf-infra-01/ci-v1.103.4' || github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'wf-infra-01/ci-v1.103.4' && github.base_ref == 'main' || github.event_name == 'push' && github.ref_name == 'ain-03/cierre-v1.103.4' || github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-03/cierre-v1.103.4' && github.base_ref == 'main' }}
       QT_QPA_PLATFORM: offscreen
       PYTHONUTF8: '1'
       PYTHONIOENCODING: utf-8
@@ -39,22 +41,28 @@ jobs:
         run: python -m pip install PySide6-Essentials==6.12.1
       - name: Diagnóstico Qt offscreen
         run: python -c "from PySide6.QtWidgets import QApplication; app=QApplication([]); print(app.platformName())"
+      - name: Rechazar ruta no autorizada
+        if: env.LEGACY != 'true' && env.S01_PREPARACION != 'true' && env.S01_F03 != 'true'
+        run: python -c "raise SystemExit('Ruta CI no autorizada')"
+      - name: PQA-01 F03 integral
+        if: env.S01_F03 == 'true'
+        run: python -B .github/ain-s01-2-f03/run_ci.py
       - name: Precedencia de la base sellada
-        if: env.S01_PREPARACION != 'true'
+        if: env.LEGACY == 'true'
         run: git merge-base --is-ancestor 6e124bfa5db8540fc75d47920dc55406dd79fac0 HEAD
       - name: PQA-01 entrada
-        if: env.S01_PREPARACION != 'true'
+        if: env.LEGACY == 'true'
         run: python -B .github/ain-cierre/gate.py entrada
       - name: Regresión del gate Git V1 en base exacta
-        if: env.S01_PREPARACION != 'true'
+        if: env.LEGACY == 'true'
         run: |
           git worktree add --detach ../ain-v1-base 6e124bfa5db8540fc75d47920dc55406dd79fac0
           python -B -m unittest discover -s ../ain-v1-base/.github/ain-infra -p test_gate.py -v
       - name: Regresión del gate Git V2
-        if: env.S01_PREPARACION != 'true'
+        if: env.LEGACY == 'true'
         run: python -B -m unittest discover -s .github/ain-cierre -p test_gate.py -v
       - name: PQA-01 salida y C01 acumulativo
-        if: env.S01_PREPARACION != 'true'
+        if: env.LEGACY == 'true'
         run: python -B .github/ain-cierre/gate.py salida
 
       - name: Preparación S01 — bases exactas

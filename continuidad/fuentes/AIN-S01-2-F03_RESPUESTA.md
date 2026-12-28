@@ -1,0 +1,1 @@
+Apruebo AIN-S01.2-F03, F03.1–F03.7. Ejecuta la corrección CI mediante TDD, Code Review, C01 y PQA-01. Preserva las 71 pruebas, DP01 y SQLite 2 sin DDL. Actualiza el PR #6. No integres en main ni inicies S01.3 o AIN-04.
