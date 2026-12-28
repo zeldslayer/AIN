@@ -1,0 +1,1 @@
+Linux Qt offscreen: 93/93 producto PASS en 2.376 s; cero skips. 13/13 controles sucesores PASS local. Reserva T04-09 no ejecutada. Salida CI exacta Ubuntu/Windows requerida.

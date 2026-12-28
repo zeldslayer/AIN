@@ -1,0 +1,4 @@
+Sin TDD de producto: frontera pública pendiente de ratificación. Controles documentales derivados de gate de cierre y nuevos tests de DP pendientes y evidencia de entrada. Verificar rechazo de cierre DP y alteración de pregunta.
+RED causal por mutación retirada de rechazo de cierre DP: test_pending detectó defecto y falló. GREEN restaurado 13/13. No se altera producto.
+RED adicional por mutación sin ancla de extractos CI: marcador fabricado con texto esperado fue aceptado y test_entry falló. Restaurado anclaje independiente, 13/13 GREEN.
+RED adicional de alteración de autoridad del plan con IDs intactos al retirar anclaje del plan DP; test_pending falló; restaurado y 13/13 GREEN.

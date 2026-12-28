@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-5-1",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Autorización puntual retrospectiva",
+  "ids_esperados": [
+    "AIN-S01.5.1"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.5.1",
+      "referencia": "CA09/CA06 / P067/P101/P163 / S16-03/04",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-5-1_PROPUESTA.md",
+        "sha256": "bba090bab88c42d247cc9013602c1c313712f8c52805c37d9c83677c99a66f96",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "AIN-S01.5.1"
+    }
+  ]
+}
