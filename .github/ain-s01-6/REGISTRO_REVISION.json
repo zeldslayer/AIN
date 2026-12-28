@@ -1,0 +1,96 @@
+{
+  "base_commit": "c1a053e28460d76258399a7b2ad83ac80bc8ccc1",
+  "base_tree": "48164b78ef9e4476d5e1ac91c6b016fef8fe4a7f",
+  "cambios": {
+    ".github/ain-s01-6/EVIDENCIA_CI_ENTRADA.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/ain-s01-6/MATRIZ_CA.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/ain-s01-6/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/ain-s01-6/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/ain-s01-6/REGRESION_LOCAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/ain-s01-6/VALIDACION_WINDOWS.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/ain-s01-6/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/ain-s01-6/manual_windows.py": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/ain-s01-6/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/ain-s01-6/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/ain-s01-6/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    ".github/workflows/ain-s01-6.yml": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador de espera, historia previa íntegra"
+    },
+    "continuidad/cierres/AIN-S01-6.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    "continuidad/fuentes/AIN-S01-6-MANUAL_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    "continuidad/fuentes/AIN-S01-6_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    "continuidad/fuentes/AIN-S01-6_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    "continuidad/planes/AIN-S01-6-MANUAL.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    "continuidad/planes/AIN-S01-6.json": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    },
+    "especificacion/ux/AIN-S01_6_AUDITORIA.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA / evidencia CI / plan manual / control sucesor S01.6, no producto"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión de diff y fuentes: 6 controles de gate locales; negativo falso PASS manual, CA ausente, job fallo, prueba ausente, producto alterado. Lanzador probe ejecutado; corregida colisión width de miembro GUI. Plan/guía mismos bytes; CI exacta pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Diez CA trazados contra propuesta original y plan; CA07 pendiente Windows, cinco familias y neutral. VM candidatas sin acreditar y limitaciones API/GUI explícitas; 9 respuestas pendientes. Sin cambio de código, tests existentes, main, S01.7, AIN-04. No aceptación global.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

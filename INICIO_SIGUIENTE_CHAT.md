@@ -1,3 +1,8 @@
+# AIN-S01.6 — checkpoint de espera, auditoría transversal
+CI R2 365/365 en Ubuntu y Windows; leer especificacion/ux/AIN-S01_6_AUDITORIA.md y .github/ain-s01-6/VALIDACION_WINDOWS.md. Verificar CI sucesora; T04-09 y VM candidatas pendientes Windows real. Recibir evidencia antes de avanzar; si FAIL, formular correctivo. S01.6 y S01 abiertos, Issue #4 abierto, PR #7 borrador, no S01.7 ni AIN-04 ni fusión.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.5-CIERRE-R2 — candidato documental
 Base 9d8cfd4d3a9a53130ab62dd1061dd1289df45013. F01 CI PASS ambas plataformas. Leer especificacion/ux/AIN-S01_5_CIERRE_R2.md; comprobar CI sucesora exacta antes de habilitar cierre. T04-09 manual reservado S01.6, F03 no bloqueante. S01 abierto; no S01.6/AIN-04/PR/fusión/cierre Issue #4.
 

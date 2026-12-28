@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-6-MANUAL",
+  "espacio": "AIN/AIN-S01/S01.6/MANUAL",
+  "origen": "Plan prospectivo pendiente de evidencia de propietario; no aceptación automática",
+  "ids_esperados": [
+    "T04-09",
+    "VM-S01.01",
+    "VM-S01.02",
+    "VM-S01.03",
+    "VM-S01.04",
+    "VM-S01.05",
+    "VM-S01.06",
+    "VM-S01.07",
+    "VM-S01.08"
+  ],
+  "decisiones": [
+    {
+      "id": "T04-09",
+      "referencia": "T04-09 (MATRIZ_T04) / Validación manual candidata (AIN-S01_CONTRATO_PLAN.md)",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_PROPUESTA.md",
+        "sha256": "ec02e48d344c391de205bc05d5e381a41b04b6707ae9de3e3ecb9ddce99d831f",
+        "desde": 4,
+        "hasta": 9
+      },
+      "ancla": "T04-09"
+    },
+    {
+      "id": "VM-S01.01",
+      "referencia": "T04-09 (MATRIZ_T04) / Validación manual candidata (AIN-S01_CONTRATO_PLAN.md)",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_PROPUESTA.md",
+        "sha256": "ec02e48d344c391de205bc05d5e381a41b04b6707ae9de3e3ecb9ddce99d831f",
+        "desde": 11,
+        "hasta": 11
+      },
+      "ancla": "VM-S01.01"
+    },
+    {
+      "id": "VM-S01.02",
+      "referencia": "T04-09 (MATRIZ_T04) / Validación manual candidata (AIN-S01_CONTRATO_PLAN.md)",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_PROPUESTA.md",
+        "sha256": "ec02e48d344c391de205bc05d5e381a41b04b6707ae9de3e3ecb9ddce99d831f",
+        "desde": 12,
+        "hasta": 12
+      },
+      "ancla": "VM-S01.02"
+    },
+    {
+      "id": "VM-S01.03",
+      "referencia": "T04-09 (MATRIZ_T04) / Validación manual candidata (AIN-S01_CONTRATO_PLAN.md)",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_PROPUESTA.md",
+        "sha256": "ec02e48d344c391de205bc05d5e381a41b04b6707ae9de3e3ecb9ddce99d831f",
+        "desde": 13,
+        "hasta": 13
+      },
+      "ancla": "VM-S01.03"
+    },
+    {
+      "id": "VM-S01.04",
+      "referencia": "T04-09 (MATRIZ_T04) / Validación manual candidata (AIN-S01_CONTRATO_PLAN.md)",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_PROPUESTA.md",
+        "sha256": "ec02e48d344c391de205bc05d5e381a41b04b6707ae9de3e3ecb9ddce99d831f",
+        "desde": 14,
+        "hasta": 14
+      },
+      "ancla": "VM-S01.04"
+    },
+    {
+      "id": "VM-S01.05",
+      "referencia": "T04-09 (MATRIZ_T04) / Validación manual candidata (AIN-S01_CONTRATO_PLAN.md)",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_PROPUESTA.md",
+        "sha256": "ec02e48d344c391de205bc05d5e381a41b04b6707ae9de3e3ecb9ddce99d831f",
+        "desde": 15,
+        "hasta": 15
+      },
+      "ancla": "VM-S01.05"
+    },
+    {
+      "id": "VM-S01.06",
+      "referencia": "T04-09 (MATRIZ_T04) / Validación manual candidata (AIN-S01_CONTRATO_PLAN.md)",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_PROPUESTA.md",
+        "sha256": "ec02e48d344c391de205bc05d5e381a41b04b6707ae9de3e3ecb9ddce99d831f",
+        "desde": 16,
+        "hasta": 16
+      },
+      "ancla": "VM-S01.06"
+    },
+    {
+      "id": "VM-S01.07",
+      "referencia": "T04-09 (MATRIZ_T04) / Validación manual candidata (AIN-S01_CONTRATO_PLAN.md)",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_PROPUESTA.md",
+        "sha256": "ec02e48d344c391de205bc05d5e381a41b04b6707ae9de3e3ecb9ddce99d831f",
+        "desde": 17,
+        "hasta": 17
+      },
+      "ancla": "VM-S01.07"
+    },
+    {
+      "id": "VM-S01.08",
+      "referencia": "T04-09 (MATRIZ_T04) / Validación manual candidata (AIN-S01_CONTRATO_PLAN.md)",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-6-MANUAL_PROPUESTA.md",
+        "sha256": "ec02e48d344c391de205bc05d5e381a41b04b6707ae9de3e3ecb9ddce99d831f",
+        "desde": 18,
+        "hasta": 18
+      },
+      "ancla": "VM-S01.08"
+    }
+  ]
+}

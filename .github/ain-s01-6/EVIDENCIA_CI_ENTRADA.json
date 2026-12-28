@@ -1,0 +1,286 @@
+{
+  "run_id": 52387263226,
+  "head_sha": "c1a053e28460d76258399a7b2ad83ac80bc8ccc1",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 162042558544,
+      "os": "ubuntu-latest",
+      "conclusion": "success",
+      "markers": [
+        "2026-12-28T21:16:36.3894686Z PASS: PQA S01.5-CIERRE-R2 entrada; alcance exacto e históricos protegidos",
+        "2026-12-28T21:18:44.1954452Z Ran 108 tests in 4.051s",
+        "2026-12-28T21:18:46.7050227Z PASS: 108 identidades históricas intactas",
+        "2026-12-28T21:18:48.4914595Z PASS: C01 — 83 lotes, 375 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "2026-12-28T21:18:48.5214467Z PASS: PQA S01.5-CIERRE-R2 salida; alcance exacto e históricos protegidos",
+        "2026-12-28T21:18:48.5246275Z PASS: S01.5-CIERRE-R2; 108 producto + 243 históricos + 14 controles R2 = 365"
+      ],
+      "entries": {
+        "test_family_catalog_keeps_four_divisions_and_five_network_families": [
+          "2026-12-28T21:18:44.1103856Z test_family_catalog_keeps_four_divisions_and_five_network_families (test_s01_families.FamilyContractTests.test_family_catalog_keeps_four_divisions_and_five_network_families) ... ok"
+        ],
+        "test_all_five_contracts_and_four_divisions": [
+          "2026-12-28T21:18:43.6593596Z test_all_five_contracts_and_four_divisions (test_s01_4_3_ui.FamilyIntegrationTests.test_all_five_contracts_and_four_divisions)",
+          "2026-12-28T21:18:43.6653396Z T04-01: five family contracts, separate from four catalog divisions. ... This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.6705179Z ok"
+        ],
+        "test_reject_family_reclassification_and_explicit_downgrade": [
+          "2026-12-28T21:18:44.1589738Z test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok"
+        ],
+        "test_distinct_assets_explicit_confirmation_and_history": [
+          "2026-12-28T21:18:43.6816290Z test_distinct_assets_explicit_confirmation_and_history (test_s01_4_3_ui.FamilyIntegrationTests.test_distinct_assets_explicit_confirmation_and_history)",
+          "2026-12-28T21:18:43.6874589Z T04-06: real API, distinct identities, historical classification and no-op confirm. ... This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.7404646Z ok"
+        ],
+        "test_road_navigation_preserves_asset_revision_and_draft": [
+          "2026-12-28T21:18:43.8990164Z test_road_navigation_preserves_asset_revision_and_draft (test_s01_4_ui.FamilyContextTests.test_road_navigation_preserves_asset_revision_and_draft)",
+          "2026-12-28T21:18:43.9052202Z T04-04: consult Quays and return, then deliberately confirm the real Road. ... This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.9294336Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.9357975Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.9390286Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.9425004Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.9455180Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.9483849Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.9554783Z ok"
+        ],
+        "test_first_assignment_requires_reference_and_compatible_family": [
+          "2026-12-28T21:18:44.1352003Z test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok"
+        ],
+        "test_legacy_writer_omissions_preserve_independent_classification": [
+          "2026-12-28T21:18:44.1450610Z test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok"
+        ],
+        "test_explicit_unknown_and_independent_shader_revision_and_stale_write": [
+          "2026-12-28T21:18:44.1301132Z test_explicit_unknown_and_independent_shader_revision_and_stale_write (test_s01_persistence.PersistenceTests.test_explicit_unknown_and_independent_shader_revision_and_stale_write) ... ok"
+        ],
+        "test_explicit_edit_of_absent_datum_roundtrips": [
+          "2026-12-28T21:18:44.1829692Z test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... ok"
+        ],
+        "test_observed_donors_are_separate_from_proposed_classification": [
+          "2026-12-28T21:18:44.1551487Z test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok"
+        ],
+        "test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit": [
+          "2026-12-28T21:18:44.1193628Z test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit) ... ok"
+        ],
+        "test_ai_observation_gate_preserves_conflicts_and_context": [
+          "2026-12-28T21:18:44.0192726Z test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok"
+        ],
+        "test_parameter_validation_rejects_inapplicable_and_unobserved_fields": [
+          "2026-12-28T21:18:44.1109347Z test_parameter_validation_rejects_inapplicable_and_unobserved_fields (test_s01_families.FamilyContractTests.test_parameter_validation_rejects_inapplicable_and_unobserved_fields) ... ok"
+        ],
+        "test_road_rule_dispatch_rejects_all_auxiliary_families": [
+          "2026-12-28T21:18:44.1116785Z test_road_rule_dispatch_rejects_all_auxiliary_families (test_s01_families.FamilyContractTests.test_road_rule_dispatch_rejects_all_auxiliary_families) ... ok"
+        ],
+        "test_flood_walls_canals_and_fences_do_not_inherit_road_rules": [
+          "2026-12-28T21:18:44.1106560Z test_flood_walls_canals_and_fences_do_not_inherit_road_rules (test_s01_families.FamilyContractTests.test_flood_walls_canals_and_fences_do_not_inherit_road_rules) ... ok"
+        ],
+        "test_road_ground_draft_through_all_contracts": [
+          "2026-12-28T21:18:43.8043055Z test_road_ground_draft_through_all_contracts (test_s01_4_3_ui.FamilyIntegrationTests.test_road_ground_draft_through_all_contracts)",
+          "2026-12-28T21:18:43.8100513Z T04-07: create, edit, apply, reopen, consult auxiliaries, explicitly confirm. ... This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.8229933Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.8356954Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.8467678Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.8570783Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.8683794Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.8796229Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.8943782Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.8988630Z ok"
+        ],
+        "test_five_contracts_and_dimensions": [
+          "2026-12-28T21:18:44.0987364Z test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok"
+        ],
+        "test_ground_only_for_real_road_in_road_context": [
+          "2026-12-28T21:18:43.9880607Z test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... ok"
+        ],
+        "test_alternation_and_no_write_preserve_classification_and_history": [
+          "2026-12-28T21:18:43.9808865Z test_alternation_and_no_write_preserve_classification_and_history (test_s01_5_2.CommonQueryTests.test_alternation_and_no_write_preserve_classification_and_history) ... ok"
+        ],
+        "test_five_assets_historical_queries_preserve_real_publication_references": [
+          "2026-12-28T21:18:44.0965998Z test_five_assets_historical_queries_preserve_real_publication_references (test_s01_5_3.IntegratedQueryTests.test_five_assets_historical_queries_preserve_real_publication_references) ... ok"
+        ],
+        "test_road_to_quay_contract_and_editor_availability": [
+          "2026-12-28T21:18:43.9556278Z test_road_to_quay_contract_and_editor_availability (test_s01_4_ui.FamilyContextTests.test_road_to_quay_contract_and_editor_availability)",
+          "2026-12-28T21:18:43.9616248Z T04-02: the context selector presents contractual applicability, not geometry. ... This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.9697321Z ok"
+        ],
+        "test_new_open_and_explicit_division_context": [
+          "2026-12-28T21:18:43.7412068Z test_new_open_and_explicit_division_context (test_s01_4_3_ui.FamilyIntegrationTests.test_new_open_and_explicit_division_context)",
+          "2026-12-28T21:18:43.7470054Z T04-08: initial context is derived from actual identity only when appropriate. ... This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:43.7648405Z ok"
+        ],
+        "test_explicit_independent_descriptor": [
+          "2026-12-28T21:18:44.1943703Z test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok"
+        ],
+        "test_all_sixteen_independent_state_pairs": [
+          "2026-12-28T21:18:44.1140365Z test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok"
+        ],
+        "test_same_design_distinct_contexts_without_identity_or_classification_changes": [
+          "2026-12-28T21:18:44.1135608Z test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok"
+        ],
+        "test_variant_and_nsw_declarations_require_authoritative_revision": [
+          "2026-12-28T21:18:44.1073863Z test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ok"
+        ],
+        "test_no_reclassification_or_payload_changes": [
+          "2026-12-28T21:18:44.1950313Z test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... ok"
+        ],
+        "test_classification_explicit_states_and_historical_absence": [
+          "2026-12-28T21:18:44.0329502Z test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok"
+        ],
+        "test_availability_manual_production_and_owner_destinations": [
+          "2026-12-28T21:18:44.0265866Z test_availability_manual_production_and_owner_destinations (test_s01_5_3.IntegratedQueryTests.test_availability_manual_production_and_owner_destinations) ... ok"
+        ],
+        "test_declaration_rejects_equal_python_values_with_different_json_payload": [
+          "2026-12-28T21:18:44.0363559Z test_declaration_rejects_equal_python_values_with_different_json_payload (test_s01_5_3.IntegratedQueryTests.test_declaration_rejects_equal_python_values_with_different_json_payload) ... ok"
+        ],
+        "test_historical_absence_and_noop_preserve_bytes": [
+          "2026-12-28T21:18:44.1392530Z test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok"
+        ],
+        "test_rollback_preserves_prior_revision_with_extended_payload": [
+          "2026-12-28T21:18:44.1623110Z test_rollback_preserves_prior_revision_with_extended_payload (test_s01_persistence.PersistenceTests.test_rollback_preserves_prior_revision_with_extended_payload) ... ok"
+        ],
+        "test_confirm_rolls_back_when_payload_cannot_be_reopened": [
+          "2026-12-28T21:18:44.1661177Z test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened) ... ok"
+        ],
+        "test_migration_explicit_backup_history_and_publication_reference": [
+          "2026-12-28T21:18:40.3291967Z test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok"
+        ],
+        "test_ground_numeric_draft_confirm_reopen": [
+          "2026-12-28T21:18:40.4644661Z test_ground_numeric_draft_confirm_reopen (test_gui.GuiTests.test_ground_numeric_draft_confirm_reopen) ... This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:40.4811841Z This plugin does not support propagateSizeHints()",
+          "2026-12-28T21:18:40.4842160Z ok"
+        ],
+        "test_fixture_commits_rolls_back_and_closes": [
+          "2026-12-28T21:18:44.1101181Z test_fixture_commits_rolls_back_and_closes (test_s01_5_3_f01.FixtureLifecycleTests.test_fixture_commits_rolls_back_and_closes) ... ok"
+        ]
+      }
+    },
+    {
+      "id": 162042558939,
+      "os": "windows-latest",
+      "conclusion": "success",
+      "markers": [
+        "2026-12-28T21:16:38.6960397Z PASS: PQA S01.5-CIERRE-R2 entrada; alcance exacto e históricos protegidos",
+        "2026-12-28T21:19:55.8852869Z Ran 108 tests in 8.241s",
+        "2026-12-28T21:20:00.3703864Z PASS: 108 identidades históricas intactas",
+        "2026-12-28T21:20:04.5688954Z PASS: C01 — 83 lotes, 375 registros, 0 pendientes; DO 115/115 (85 explícitos, 30 contextuales)",
+        "2026-12-28T21:20:05.3126841Z PASS: PQA S01.5-CIERRE-R2 salida; alcance exacto e históricos protegidos",
+        "2026-12-28T21:20:05.3160122Z PASS: S01.5-CIERRE-R2; 108 producto + 243 históricos + 14 controles R2 = 365"
+      ],
+      "entries": {
+        "test_family_catalog_keeps_four_divisions_and_five_network_families": [
+          "2026-12-28T21:19:53.5248345Z test_family_catalog_keeps_four_divisions_and_five_network_families (test_s01_families.FamilyContractTests.test_family_catalog_keeps_four_divisions_and_five_network_families) ... ok"
+        ],
+        "test_all_five_contracts_and_four_divisions": [
+          "2026-12-28T21:19:51.3827979Z test_all_five_contracts_and_four_divisions (test_s01_4_3_ui.FamilyIntegrationTests.test_all_five_contracts_and_four_divisions)",
+          "2026-12-28T21:19:51.4089015Z T04-01: five family contracts, separate from four catalog divisions. ... ok"
+        ],
+        "test_reject_family_reclassification_and_explicit_downgrade": [
+          "2026-12-28T21:19:53.9942927Z test_reject_family_reclassification_and_explicit_downgrade (test_s01_persistence.PersistenceTests.test_reject_family_reclassification_and_explicit_downgrade) ... ok"
+        ],
+        "test_distinct_assets_explicit_confirmation_and_history": [
+          "2026-12-28T21:19:51.4361078Z test_distinct_assets_explicit_confirmation_and_history (test_s01_4_3_ui.FamilyIntegrationTests.test_distinct_assets_explicit_confirmation_and_history)",
+          "2026-12-28T21:19:51.7388389Z T04-06: real API, distinct identities, historical classification and no-op confirm. ... ok"
+        ],
+        "test_road_navigation_preserves_asset_revision_and_draft": [
+          "2026-12-28T21:19:52.1674294Z test_road_navigation_preserves_asset_revision_and_draft (test_s01_4_ui.FamilyContextTests.test_road_navigation_preserves_asset_revision_and_draft)",
+          "2026-12-28T21:19:52.2562201Z T04-04: consult Quays and return, then deliberately confirm the real Road. ... ok"
+        ],
+        "test_first_assignment_requires_reference_and_compatible_family": [
+          "2026-12-28T21:19:53.7342060Z test_first_assignment_requires_reference_and_compatible_family (test_s01_persistence.PersistenceTests.test_first_assignment_requires_reference_and_compatible_family) ... ok"
+        ],
+        "test_legacy_writer_omissions_preserve_independent_classification": [
+          "2026-12-28T21:19:53.8343071Z test_legacy_writer_omissions_preserve_independent_classification (test_s01_persistence.PersistenceTests.test_legacy_writer_omissions_preserve_independent_classification) ... ok"
+        ],
+        "test_explicit_unknown_and_independent_shader_revision_and_stale_write": [
+          "2026-12-28T21:19:53.6776904Z test_explicit_unknown_and_independent_shader_revision_and_stale_write (test_s01_persistence.PersistenceTests.test_explicit_unknown_and_independent_shader_revision_and_stale_write) ... ok"
+        ],
+        "test_explicit_edit_of_absent_datum_roundtrips": [
+          "2026-12-28T21:19:54.6335548Z test_explicit_edit_of_absent_datum_roundtrips (test_s01_persistence_f02.PersistenceF02Tests.test_explicit_edit_of_absent_datum_roundtrips) ... ok"
+        ],
+        "test_observed_donors_are_separate_from_proposed_classification": [
+          "2026-12-28T21:19:53.9641580Z test_observed_donors_are_separate_from_proposed_classification (test_s01_persistence.PersistenceTests.test_observed_donors_are_separate_from_proposed_classification) ... ok"
+        ],
+        "test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit": [
+          "2026-12-28T21:19:53.5801583Z test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit (test_s01_persistence.PersistenceTests.test_absent_observation_is_not_zero_or_known_and_survives_legacy_edit) ... ok"
+        ],
+        "test_ai_observation_gate_preserves_conflicts_and_context": [
+          "2026-12-28T21:19:52.8416871Z test_ai_observation_gate_preserves_conflicts_and_context (test_s01_5_3.IntegratedQueryTests.test_ai_observation_gate_preserves_conflicts_and_context) ... ok"
+        ],
+        "test_parameter_validation_rejects_inapplicable_and_unobserved_fields": [
+          "2026-12-28T21:19:53.5250916Z test_parameter_validation_rejects_inapplicable_and_unobserved_fields (test_s01_families.FamilyContractTests.test_parameter_validation_rejects_inapplicable_and_unobserved_fields) ... ok"
+        ],
+        "test_road_rule_dispatch_rejects_all_auxiliary_families": [
+          "2026-12-28T21:19:53.5254133Z test_road_rule_dispatch_rejects_all_auxiliary_families (test_s01_families.FamilyContractTests.test_road_rule_dispatch_rejects_all_auxiliary_families) ... ok"
+        ],
+        "test_flood_walls_canals_and_fences_do_not_inherit_road_rules": [
+          "2026-12-28T21:19:53.5249644Z test_flood_walls_canals_and_fences_do_not_inherit_road_rules (test_s01_families.FamilyContractTests.test_flood_walls_canals_and_fences_do_not_inherit_road_rules) ... ok"
+        ],
+        "test_road_ground_draft_through_all_contracts": [
+          "2026-12-28T21:19:52.0481355Z test_road_ground_draft_through_all_contracts (test_s01_4_3_ui.FamilyIntegrationTests.test_road_ground_draft_through_all_contracts)",
+          "2026-12-28T21:19:52.1673233Z T04-07: create, edit, apply, reopen, consult auxiliaries, explicitly confirm. ... ok"
+        ],
+        "test_five_contracts_and_dimensions": [
+          "2026-12-28T21:19:53.4046744Z test_five_contracts_and_dimensions (test_s01_5_3.IntegratedQueryTests.test_five_contracts_and_dimensions) ... ok"
+        ],
+        "test_ground_only_for_real_road_in_road_context": [
+          "2026-12-28T21:19:52.4315312Z test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... ok"
+        ],
+        "test_alternation_and_no_write_preserve_classification_and_history": [
+          "2026-12-28T21:19:52.3613330Z test_alternation_and_no_write_preserve_classification_and_history (test_s01_5_2.CommonQueryTests.test_alternation_and_no_write_preserve_classification_and_history) ... ok"
+        ],
+        "test_five_assets_historical_queries_preserve_real_publication_references": [
+          "2026-12-28T21:19:53.3807308Z test_five_assets_historical_queries_preserve_real_publication_references (test_s01_5_3.IntegratedQueryTests.test_five_assets_historical_queries_preserve_real_publication_references) ... ok"
+        ],
+        "test_road_to_quay_contract_and_editor_availability": [
+          "2026-12-28T21:19:52.2563189Z test_road_to_quay_contract_and_editor_availability (test_s01_4_ui.FamilyContextTests.test_road_to_quay_contract_and_editor_availability)",
+          "2026-12-28T21:19:52.2847908Z T04-02: the context selector presents contractual applicability, not geometry. ... ok"
+        ],
+        "test_new_open_and_explicit_division_context": [
+          "2026-12-28T21:19:51.7396225Z test_new_open_and_explicit_division_context (test_s01_4_3_ui.FamilyIntegrationTests.test_new_open_and_explicit_division_context)",
+          "2026-12-28T21:19:51.8984007Z T04-08: initial context is derived from actual identity only when appropriate. ... ok"
+        ],
+        "test_explicit_independent_descriptor": [
+          "2026-12-28T21:19:55.8847861Z test_explicit_independent_descriptor (test_s01_variant.VariantContractTests.test_explicit_independent_descriptor) ... ok"
+        ],
+        "test_all_sixteen_independent_state_pairs": [
+          "2026-12-28T21:19:53.5265322Z test_all_sixteen_independent_state_pairs (test_s01_nsw.VariantStateTests.test_all_sixteen_independent_state_pairs) ... ok"
+        ],
+        "test_same_design_distinct_contexts_without_identity_or_classification_changes": [
+          "2026-12-28T21:19:53.5263135Z test_same_design_distinct_contexts_without_identity_or_classification_changes (test_s01_nsw.NSWContractTests.test_same_design_distinct_contexts_without_identity_or_classification_changes) ... ok"
+        ],
+        "test_variant_and_nsw_declarations_require_authoritative_revision": [
+          "2026-12-28T21:19:53.4929979Z test_variant_and_nsw_declarations_require_authoritative_revision (test_s01_5_3.IntegratedQueryTests.test_variant_and_nsw_declarations_require_authoritative_revision) ... ok"
+        ],
+        "test_no_reclassification_or_payload_changes": [
+          "2026-12-28T21:19:55.8850928Z test_no_reclassification_or_payload_changes (test_s01_variant.VariantContractTests.test_no_reclassification_or_payload_changes) ... ok"
+        ],
+        "test_classification_explicit_states_and_historical_absence": [
+          "2026-12-28T21:19:53.0423878Z test_classification_explicit_states_and_historical_absence (test_s01_5_3.IntegratedQueryTests.test_classification_explicit_states_and_historical_absence) ... ok"
+        ],
+        "test_availability_manual_production_and_owner_destinations": [
+          "2026-12-28T21:19:52.9527304Z test_availability_manual_production_and_owner_destinations (test_s01_5_3.IntegratedQueryTests.test_availability_manual_production_and_owner_destinations) ... ok"
+        ],
+        "test_declaration_rejects_equal_python_values_with_different_json_payload": [
+          "2026-12-28T21:19:53.0796967Z test_declaration_rejects_equal_python_values_with_different_json_payload (test_s01_5_3.IntegratedQueryTests.test_declaration_rejects_equal_python_values_with_different_json_payload) ... ok"
+        ],
+        "test_historical_absence_and_noop_preserve_bytes": [
+          "2026-12-28T21:19:53.7681925Z test_historical_absence_and_noop_preserve_bytes (test_s01_persistence.PersistenceTests.test_historical_absence_and_noop_preserve_bytes) ... ok"
+        ],
+        "test_rollback_preserves_prior_revision_with_extended_payload": [
+          "2026-12-28T21:19:54.0258951Z test_rollback_preserves_prior_revision_with_extended_payload (test_s01_persistence.PersistenceTests.test_rollback_preserves_prior_revision_with_extended_payload) ... ok"
+        ],
+        "test_confirm_rolls_back_when_payload_cannot_be_reopened": [
+          "2026-12-28T21:19:54.0607682Z test_confirm_rolls_back_when_payload_cannot_be_reopened (test_s01_persistence_f02.PersistenceF02Tests.test_confirm_rolls_back_when_payload_cannot_be_reopened) ... ok"
+        ],
+        "test_migration_explicit_backup_history_and_publication_reference": [
+          "2026-12-28T21:19:48.2024300Z test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok"
+        ],
+        "test_ground_numeric_draft_confirm_reopen": [
+          "2026-12-28T21:19:48.5654726Z test_ground_numeric_draft_confirm_reopen (test_gui.GuiTests.test_ground_numeric_draft_confirm_reopen) ... ok"
+        ],
+        "test_fixture_commits_rolls_back_and_closes": [
+          "2026-12-28T21:19:53.5247158Z test_fixture_commits_rolls_back_and_closes (test_s01_5_3_f01.FixtureLifecycleTests.test_fixture_commits_rolls_back_and_closes) ... ok"
+        ]
+      }
+    }
+  ]
+}
