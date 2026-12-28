@@ -1,3 +1,8 @@
+# AIN-S01.4.2 — primera vertical de UI candidata (2026-12-28 Lima)
+Base ratificada 4be2bd2f4b814fd7c3acacb3de65009fca65161c. Autorización puntual T04-02 y T04-04; consultar especificacion/ux/AIN-S01_4_2.md. PQA sucesor sobre SHA exacto; no iniciar S01.4.3, S01.5, AIN-04 ni fusión. S01 y S01.4 abiertos; Issue #4 abierto, PR #7 borrador.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.4 — ratificación documental DP01–DP04 (2026-12-28 Lima)
 Base b8d7696251154863d27dd1dbf3d14056b36e057b. DP01 Sí, DP02 A, DP03 A, DP04 Sí. Leer especificacion/ux/AIN-S01_4_RATIFICACION.md y continuidad/cierres/AIN-S01-4-PLAN.json. Verificar PQA-01 del checkpoint exacto. Esperar autorización expresa S01.4.2; no implementación, S01.5, AIN-04, fusión ni cierre Issue #4. PR #7 permanece borrador.
 

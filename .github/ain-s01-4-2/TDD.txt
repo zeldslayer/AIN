@@ -1,0 +1,99 @@
+TDD local Qt 6.12.1, Python 3.12.16, offscreen. Los 37 archivos de código/test/glosario textuales cotejados con blobs base; NotoSans-Regular y Bold idénticos al Git (7e9c1696ae43d387278f5fae47a2590dd6f1b0f8, 4d923cbfff4d25827689282c7bd8189b4fce825a).
+RED inicial incidental: método close no existe; fixture corregido antes del RED causal.
+
+--- RED_T04-02 ---
+test_road_to_quay_contract_and_editor_availability (test_s01_4_ui.FamilyContextTests.test_road_to_quay_contract_and_editor_availability)
+T04-02: the context selector presents contractual applicability, not geometry. ... This plugin does not support propagateSizeHints()
+FAIL
+
+======================================================================
+FAIL: test_road_to_quay_contract_and_editor_availability (test_s01_4_ui.FamilyContextTests.test_road_to_quay_contract_and_editor_availability)
+T04-02: the context selector presents contractual applicability, not geometry.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_s01_4_ui.py", line 28, in test_road_to_quay_contract_and_editor_availability
+    self.assertIsNotNone(getattr(w, 'family_context', None), 'Falta el selector contextual de familias')
+AssertionError: unexpectedly None : Falta el selector contextual de familias
+
+----------------------------------------------------------------------
+Ran 1 test in 0.097s
+
+FAILED (failures=1)
+
+
+--- GREEN_T04-02 ---
+test_road_to_quay_contract_and_editor_availability (test_s01_4_ui.FamilyContextTests.test_road_to_quay_contract_and_editor_availability)
+T04-02: the context selector presents contractual applicability, not geometry. ... This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.115s
+
+OK
+
+
+--- RED_T04-04 ---
+test_road_navigation_preserves_asset_revision_and_draft (test_s01_4_ui.FamilyContextTests.test_road_navigation_preserves_asset_revision_and_draft)
+T04-04: consult Quays and return, then deliberately confirm the real Road. ... This plugin does not support propagateSizeHints()
+FAIL
+test_road_to_quay_contract_and_editor_availability (test_s01_4_ui.FamilyContextTests.test_road_to_quay_contract_and_editor_availability)
+T04-02: the context selector presents contractual applicability, not geometry. ... This plugin does not support propagateSizeHints()
+ok
+
+======================================================================
+FAIL: test_road_navigation_preserves_asset_revision_and_draft (test_s01_4_ui.FamilyContextTests.test_road_navigation_preserves_asset_revision_and_draft)
+T04-04: consult Quays and return, then deliberately confirm the real Road.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_s01_4_ui.py", line 69, in test_road_navigation_preserves_asset_revision_and_draft
+    self.assertEqual(w.family_context.currentText(), 'Roads', 'Abrir Road real inicializa Roads')
+AssertionError: 'Quays' != 'Roads'
+- Quays
++ Roads
+ : Abrir Road real inicializa Roads
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.161s
+
+FAILED (failures=1)
+
+
+--- GREEN_T04-04 ---
+test_road_navigation_preserves_asset_revision_and_draft (test_s01_4_ui.FamilyContextTests.test_road_navigation_preserves_asset_revision_and_draft)
+T04-04: consult Quays and return, then deliberately confirm the real Road. ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_road_to_quay_contract_and_editor_availability (test_s01_4_ui.FamilyContextTests.test_road_to_quay_contract_and_editor_availability)
+T04-02: the context selector presents contractual applicability, not geometry. ... This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.158s
+
+OK
+
+
+--- GREEN_T04_FINAL ---
+test_road_navigation_preserves_asset_revision_and_draft (test_s01_4_ui.FamilyContextTests.test_road_navigation_preserves_asset_revision_and_draft)
+T04-04: consult Quays and return, then deliberately confirm the real Road. ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_road_to_quay_contract_and_editor_availability (test_s01_4_ui.FamilyContextTests.test_road_to_quay_contract_and_editor_availability)
+T04-02: the context selector presents contractual applicability, not geometry. ... This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.181s
+
+OK
+
+
+--- Regresión nativa Qt ---
+Fallo SIGSEGV en test_gui.py:204 app.processEvents después de test_evidence_edit_reopen_and_cancel_using_widgets. Base exacta (85/85), par mínimo base 3/3 exit 0; variante antes de corrección 3/3 exit 139 en suite test_gui, min par exit 139. Quitar wordWrap 3/3 exit 139; separar layout exit 139. Cambio mínimo: EvidenceDialog.accepted a método ligado _apply_evidence, sin closure que retiene dialog/self; par mínimo 3/3 exit 0. Hipótesis de ciclo y vida de objetos Qt, no backtrace nativo probado. Prueba de regresión preexistente preservada. Última suite 87/87 tres corridas. Sin instrumentación en producto.
+
+Revisión final: ampliadas aserciones del mismo T04-04 (conservación family_reference, estado explícito Ground conservado, doble confirmación idempotente), sin declarar T04-06/07. Suite completa del candidato final 87/87 tres ejecuciones adicionales: 2.304s, 2.178s, 2.221s. Gate: mutación que elimina verificación de disposición DP, fallo test_disposition_changed exit 1; restauración 11/11 exit 0. C01 autorización prospectiva no acreditada: índice retrospectivo explícito y respuesta literal preservada; DP anteriores sí preselladas.

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-4-2",
+  "origen": "Respuesta literal propietario, 2026-12-28 Lima; ID mensaje desconocido",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-4-2_RESPUESTA.md",
+    "sha256": "5d5af5da4f070eddf7eeae3d38474a47d3336157962bf345035f0a06d89d810f",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente ejecución**\n\n**AIN-S01.4.2 — Implementación mediante TDD de la primera vertical de selección contextual y aplicabilidad de las familias Roads y Quays, conforme a DP01–DP04, T04-02 y T04-04, con regresión acumulativa y PQA-01 sucesor.**",
+  "resultados": [
+    {
+      "id": "AIN-S01.4.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-4-2_RESPUESTA.md",
+        "sha256": "5d5af5da4f070eddf7eeae3d38474a47d3336157962bf345035f0a06d89d810f",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}

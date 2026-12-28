@@ -1,0 +1,89 @@
+{
+  "base_commit": "4be2bd2f4b814fd7c3acacb3de65009fca65161c",
+  "base_tree": "9888c9a5084ad08996da8ab4cea1aa05491e13ca",
+  "cambios": {
+    ".github/ain-s01-4-2/ALCANCE.md": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor, evidencia local TDD y regresión, controles e inventario."
+    },
+    ".github/ain-s01-4-2/README.md": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor, evidencia local TDD y regresión, controles e inventario."
+    },
+    ".github/ain-s01-4-2/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor, evidencia local TDD y regresión, controles e inventario."
+    },
+    ".github/ain-s01-4-2/REGRESION_LOCAL.txt": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor, evidencia local TDD y regresión, controles e inventario."
+    },
+    ".github/ain-s01-4-2/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor, evidencia local TDD y regresión, controles e inventario."
+    },
+    ".github/ain-s01-4-2/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor, evidencia local TDD y regresión, controles e inventario."
+    },
+    ".github/ain-s01-4-2/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor, evidencia local TDD y regresión, controles e inventario."
+    },
+    ".github/ain-s01-4-2/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor, evidencia local TDD y regresión, controles e inventario."
+    },
+    ".github/ain-s01-4-2/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor, evidencia local TDD y regresión, controles e inventario."
+    },
+    ".github/workflows/ain-s01-4-2.yml": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor, evidencia local TDD y regresión, controles e inventario."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador único preservando antecedentes."
+    },
+    "codigo/ain/gui.py": {
+      "accion": "modificado",
+      "justificacion": "Vertical selector/contexto, clasificación solo lectura, disponibilidad Ground/W, corrección mínima de regresión Qt de callback evidencia."
+    },
+    "codigo/tests/test_s01_4_ui.py": {
+      "accion": "nuevo",
+      "justificacion": "Dos pruebas públicas Qt y SQLite temporal real, sin cambiar suite anterior."
+    },
+    "continuidad/cierres/AIN-S01-4-2.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal puntual e índice C01 retrospectivo, no presellado acreditado."
+    },
+    "continuidad/fuentes/AIN-S01-4-2_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal puntual e índice C01 retrospectivo, no presellado acreditado."
+    },
+    "continuidad/fuentes/AIN-S01-4-2_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal puntual e índice C01 retrospectivo, no presellado acreditado."
+    },
+    "continuidad/planes/AIN-S01-4-2.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal puntual e índice C01 retrospectivo, no presellado acreditado."
+    },
+    "especificacion/ux/AIN-S01_4_2.md": {
+      "accion": "nuevo",
+      "justificacion": "Cotejo de ejecución T04-02 y T04-04 únicos, limitaciones."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Eje standards42: 11 controles verificados, fuentes/anclas íntegras, TDD seam público y expectativas independientes. Corrección documental T04-01 completo NO ejecutado, denominaciones runner actualizadas; reserva menor nombre update_ground_controls y literales contextuals, diferir localización al ampliar, sin refactor general. C01 autorización índice retrospectivo; no presellado acreditado. Reproducción y corrección callback evidencia contrastadas. Verificación local de perfil/inventario por responsable.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Eje spec42: alcance T04-02/04 y DP01–04 conformes. Mejoras incorporadas en mismos casos: family_reference, doble confirmación idempotente, Ground del candidato conservado y no utilizable en consulta Quays. No aceptación de restantes casos. Regresión final 87/87 x3.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "estado": "Candidato S01.4.2; salida CI pendiente. Sin autorización S01.4.3, S01.5, AIN-04 ni fusión."
+}

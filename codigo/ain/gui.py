@@ -3,7 +3,9 @@ import json
 import sqlite3
 from PySide6.QtWidgets import (QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
     QFormLayout, QLineEdit, QComboBox, QPushButton, QLabel, QMessageBox, QTextEdit)
+from PySide6.QtCore import Qt
 from .domain import Candidate, Datum, STATES
+from .families import contract_for
 from .evidence_gui import EvidenceDialog
 from .ground_gui import GroundDialog
 
@@ -70,6 +72,21 @@ class MainWindow(QMainWindow):
         self.division = QComboBox()
         self.division.addItems(catalog.divisions())
         form.addRow('División', self.division)
+        self.family_classification = QLabel()
+        self.family_classification.setTextFormat(Qt.TextFormat.PlainText)
+        self.family_classification.setWordWrap(True)
+        form.addRow('Familia del candidato (solo lectura)', self.family_classification)
+        self.family_context = QComboBox()
+        self.family_context.addItems(('Sin contrato seleccionado', 'Roads', 'Quays'))
+        form.addRow('Contrato consultado', self.family_context)
+        self.family_rules = QLabel()
+        self.family_rules.setTextFormat(Qt.TextFormat.PlainText)
+        self.family_rules.setWordWrap(True)
+        form.addRow('Aplicabilidad del contrato', self.family_rules)
+        self.editor_state = QLabel()
+        self.editor_state.setTextFormat(Qt.TextFormat.PlainText)
+        self.editor_state.setWordWrap(True)
+        form.addRow('Disponibilidad de editor', self.editor_state)
         self.name, self.provenance, self.code, self.regions = (QLineEdit() for _ in range(4))
         for label, widget in [('Nombre', self.name), ('Motivo / procedencia', self.provenance), ('Código (manual)', self.code), ('Regiones (separadas por coma)', self.regions)]:
             form.addRow(label, widget)
@@ -77,7 +94,6 @@ class MainWindow(QMainWindow):
         self.original = DatumEditor()
         self.adaptation = DatumEditor()
         form.addRow('W vial (m, decimal como texto)', self.width)
-        self.division.currentTextChanged.connect(lambda division: self.width.setEnabled(division == 'Roads'))
         form.addRow('Dato original', self.original)
         form.addRow('Adaptación', self.adaptation)
         self.references = QLineEdit()
@@ -87,11 +103,12 @@ class MainWindow(QMainWindow):
         form.addRow('Evidencia de revisión', self.evidence_button)
         self.geometry = QTextEdit()
         self.geometry.setReadOnly(True)
-        form.addRow('Geometría del borrador', self.geometry)
+        form.addRow('Geometría del candidato (borrador)', self.geometry)
         self.ground_button = QPushButton('Editar Ground')
         self.ground_button.clicked.connect(self.edit_ground)
         form.addRow('Sección vial', self.ground_button)
-        self.division.currentTextChanged.connect(self.update_ground_controls)
+        self.division.currentTextChanged.connect(self._division_changed)
+        self.family_context.currentTextChanged.connect(self.update_ground_controls)
         layout.addLayout(form)
         self.save_button = QPushButton('Confirmar revisión')
         self.save_button.clicked.connect(self.confirm)
@@ -100,7 +117,7 @@ class MainWindow(QMainWindow):
         layout.addWidget(self.status)
         self.new_asset()
 
-    def _load(self, candidate):
+    def _load(self, candidate, reset_context=True):
         self.division.setCurrentText(candidate.division)
         self.division.setEnabled(self.current is None)
         self.name.setText(candidate.name)
@@ -108,10 +125,23 @@ class MainWindow(QMainWindow):
         self.code.setText(candidate.code)
         self.regions.setText(', '.join(candidate.regions))
         self.references.setText(json.dumps(list(candidate.references), ensure_ascii=False))
-        self.width.setEnabled(candidate.division == 'Roads')
         for widget, datum in ((self.width, candidate.width), (self.original, candidate.original), (self.adaptation, candidate.adaptation)):
             widget.load(datum)
         self.ground_draft = candidate.ground()
+        if candidate.classification_field_absent('family'):
+            classification = ('Campo ausente en revisión histórica' if self.current else
+                              'Sin familia asignada · campo ausente')
+        else:
+            datum = candidate.family
+            classification = (f'conocido · {datum.value}' if datum.state == 'conocido' else datum.state)
+            if datum.reason:
+                classification += f' · {datum.reason}'
+        self.family_classification.setText(classification)
+        if reset_context:
+            context = (candidate.family.value if candidate.family.state == 'conocido' else
+                       'Roads' if candidate.division == 'Roads' else 'Sin contrato seleccionado')
+            index = self.family_context.findText(context)
+            self.family_context.setCurrentIndex(index if index >= 0 else 0)
         self.update_ground_controls()
         self.evidence = candidate.evidence
         self.evidence_button.setText(f'Evidencia y medidas exactas ({len(self.evidence)})')
@@ -124,31 +154,60 @@ class MainWindow(QMainWindow):
             geometry['ground'] = self.ground_draft.to_dict()
         self.geometry.setPlainText(json.dumps(geometry, ensure_ascii=False, indent=2))
 
-    def update_ground_controls(self, *_):
-        roads = self.division.currentText() == "Roads"
-        self.ground_button.setEnabled(roads)
-        self.width.setEnabled(roads and getattr(self, "ground_draft", None) is None)
-        if hasattr(self, "ground_draft"):
+    def _division_changed(self, division):
+        if self.current is None:
+            self.family_context.setCurrentText('Roads' if division == 'Roads' else 'Sin contrato seleccionado')
+        self.update_ground_controls()
+        if hasattr(self, 'ground_draft'):
             self.refresh_geometry()
 
+    def update_ground_controls(self, *_):
+        context = self.family_context.currentText()
+        roads = self.division.currentText() == 'Roads' and context == 'Roads'
+        self.ground_button.setEnabled(roads)
+        self.width.setEnabled(roads and getattr(self, 'ground_draft', None) is None)
+        if context == 'Sin contrato seleccionado':
+            self.family_rules.setText('Sin contrato seleccionado.')
+            state = 'Sin contrato seleccionado.'
+        else:
+            contract = contract_for(context)
+            labels = {'applicable': 'aplicable', 'not_applicable': 'no aplicable',
+                      'raw_only': 'solo dato original', 'unknown': 'desconocido'}
+            self.family_rules.setText('\n'.join(' · '.join(filter(None, (
+                f'{field}: {labels[rule.applicability]}', rule.meaning, rule.reason)))
+                for field, rule in contract.parameters))
+            state = ('Ground vial disponible.' if roads else
+                     'Ground vial no disponible para el candidato actual.' if contract.road_geometry else
+                     'Editor auxiliar no disponible (no implementado).')
+        if self.division.currentText() == 'Roads' and context != 'Roads':
+            state += ' Ground vial no disponible en el contexto consultado.'
+            if getattr(self, 'ground_draft', None) is not None:
+                state += ' Ground del candidato conservado.'
+        self.editor_state.setText(state)
+
     def edit_ground(self):
+        if not self.ground_button.isEnabled():
+            return
         dialog = GroundDialog(self, self.ground_draft)
         def apply():
             self.ground_draft = dialog.ground
             self.width.load(Datum("conocido", dialog.ground.dimensions()["W"]))
             self.update_ground_controls()
+            self.refresh_geometry()
             self.status.setText("Ground en borrador; confirmar revisión para guardar.")
         dialog.accepted.connect(apply)
         dialog.open()
 
     def edit_evidence(self):
         dialog = EvidenceDialog(self, self.evidence)
-        def apply():
-            self.evidence = tuple(dialog.measures)
-            self.evidence_button.setText(f'Evidencia y medidas exactas ({len(self.evidence)})')
-            self.status.setText('Evidencia en borrador; confirmar revisión para guardar.')
-        dialog.accepted.connect(apply)
+        dialog.accepted.connect(self._apply_evidence)
         dialog.open()
+
+    def _apply_evidence(self):
+        dialog = self.sender()
+        self.evidence = tuple(dialog.measures)
+        self.evidence_button.setText(f'Evidencia y medidas exactas ({len(self.evidence)})')
+        self.status.setText('Evidencia en borrador; confirmar revisión para guardar.')
 
     def new_asset(self):
         self.current = None
@@ -184,7 +243,7 @@ class MainWindow(QMainWindow):
             else:
                 self.current = self.catalog.create(candidate)
             self.lookup.setText(self.current.as_id)
-            self._load(self.current.candidate)
+            self._load(self.current.candidate, reset_context=False)
             self.status.setText('Confirmado en SQLite; sin promoción automática.')
         except (ValueError, KeyError, sqlite3.Error) as error:
             QMessageBox.warning(self, 'No se pudo confirmar', str(error))
