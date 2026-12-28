@@ -195,3 +195,42 @@ class Revision:
     revision: int
     candidate: Candidate
     production_state: str = 'Propuesto'
+
+
+@dataclass(frozen=True)
+class VariantDescriptor:
+    """Explicit variant label and elevation, neither is an AS or a generated ID."""
+    variant: Datum
+    elevation: Datum
+
+    def __post_init__(self):
+        for datum in (self.variant, self.elevation):
+            if not isinstance(datum, Datum):
+                raise ValueError("La declaración requiere Datum explícito")
+            if datum.state == "conocido" and (
+                    not isinstance(datum.value, str) or not datum.value.strip()):
+                raise ValueError("Una declaración conocida requiere literal no vacío")
+            if datum.state == "pendiente" and datum.candidate is not None and (
+                    not isinstance(datum.candidate, str) or not datum.candidate.strip()):
+                raise ValueError("El valor candidato requiere literal no vacío")
+
+
+@dataclass(frozen=True)
+class VariantDeclarations:
+    """Read-only declarations supplied for an existing revision; no discovery."""
+    revision: Revision
+    descriptors: tuple[VariantDescriptor, ...]
+
+    def __post_init__(self):
+        if not isinstance(self.revision, Revision):
+            raise ValueError("Se requiere una revisión existente explícita")
+        if not isinstance(self.descriptors, tuple) or not all(
+                isinstance(item, VariantDescriptor) for item in self.descriptors):
+            raise ValueError("Se requiere una tupla explícita de descriptores")
+        if self.descriptors and self.revision.candidate.division not in ('Roads', 'Auxiliary Networks'):
+            raise ValueError("Las variantes de red requieren una división de red")
+        if self.revision.candidate.division == 'Auxiliary Networks':
+            levels = {item.elevation.value for item in self.descriptors
+                      if item.elevation.state == 'conocido'}
+            if len(levels) > 1:
+                raise ValueError("La red auxiliar admite un único nivel declarado")
