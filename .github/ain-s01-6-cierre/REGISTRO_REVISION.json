@@ -1,0 +1,102 @@
+{
+  "base_commit": "c6493ae2bf84e78bca260106033a60d1ba7d0b2b",
+  "base_tree": "6180f9d5ba80b2f0c1b06522f49895f52ac38497",
+  "base_sha256": "4f4340c4a40742f6d1b223f23f20ca0ad03bb091d80b917f0c957a6aa54ac637",
+  "cambios": {
+    ".github/ain-s01-6-cierre/EVIDENCIA_MANUAL.json": {
+      "accion": "nuevo",
+      "justificacion": "Metadatos y huellas de evidencia privada; no publicar capturas originales."
+    },
+    ".github/ain-s01-6-cierre/MATRIZ_ACEPTACION.json": {
+      "accion": "nuevo",
+      "justificacion": "Conciliación integral de diez CA, nueve respuestas, cuatro reservas ratificadas."
+    },
+    ".github/ain-s01-6-cierre/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de ambos ejes y disposición de hallazgos, incluido este archivo."
+    },
+    ".github/ain-s01-6-cierre/REVISION_RED_GREEN.txt": {
+      "accion": "nuevo",
+      "justificacion": "Reproducción retrospectiva de deficiencias detectadas por revisión y verde local."
+    },
+    ".github/ain-s01-6-cierre/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Puerta exacta, protección del árbol, semántica, C01 y huellas independientes."
+    },
+    ".github/ain-s01-6-cierre/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor independiente, huellas exactas del overlay."
+    },
+    ".github/ain-s01-6-cierre/run_ci.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay F01 y ejecución exacta de los diez controles nuevos en ambos sistemas."
+    },
+    ".github/ain-s01-6-cierre/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Puerta exacta, protección del árbol, semántica, C01 y huellas independientes."
+    },
+    ".github/workflows/ain-s01-6-cierre.yml": {
+      "accion": "nuevo",
+      "justificacion": "CI sucesor R2: Git Windows core.longpaths, verificación explícita; permisos mínimos, acciones fijadas."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Puntero operativo actualizado por prefijo; antecedentes intactos."
+    },
+    "continuidad/cierres/AIN-S01-6-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Cotejo C01 por ID, disposición literal sin modificar planes previos."
+    },
+    "continuidad/cierres/AIN-S01-6-MANUAL.json": {
+      "accion": "nuevo",
+      "justificacion": "Cotejo C01 por ID, disposición literal sin modificar planes previos."
+    },
+    "continuidad/fuentes/AIN-S01-6-CIERRE_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente literal de aprobación/propuesta o resultado manual, nueva e inmutable."
+    },
+    "continuidad/fuentes/AIN-S01-6-CIERRE_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente literal de aprobación/propuesta o resultado manual, nueva e inmutable."
+    },
+    "continuidad/fuentes/AIN-S01-6-MANUAL_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente literal de aprobación/propuesta o resultado manual, nueva e inmutable."
+    },
+    "continuidad/planes/AIN-S01-6-CIERRE.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo de autorización puntual; excepción explícita, no acredita presellado."
+    },
+    "especificacion/ux/AIN-S01_6_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta de suficiencia, alcance, reservas y condición de cierre."
+    },
+    ".github/ain-s01-6-cierre/CI_WINDOWS_R2.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro del RED Windows de CI y corrección instrumental mínima."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente de estándares: rutas/huellas, C01, CI, privacidad; H-STD01 acción/justificación y lista estricta corregidas. Desviación de presellado retrospectivo expresada, sin suplantar evidencia. Cotejo final por agente principal y 10 controles locales. R2: se limita delta al entorno CI Git Windows, branch exacto y registro; RED runner preservado.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente de especificación: CA01–10, límites, VM03 no observable, hashes originales exactos, reservas; H-SPEC01 autorización/fuentes/identidad de reservas fijadas de forma independiente y tres negativas reproducidas. Capturas duplicadas y recuentos históricos explicitados. Cotejo final por agente principal. R2: aceptación y pruebas sin alteración, misma base F01, no se declara GREEN antes de CI.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "excepciones": [
+    "RD01–RD04 aceptadas por el propietario, no se finge evidencia visual.",
+    "Plan JSON de autorización de cierre indexado retrospectivamente; no acredita presellado ni autenticidad; plan manual preexistente conservado.",
+    "F03 no bloqueante preservada.",
+    "RED de tres controles reproduce la puerta inicial retrospectivamente, no se declara RED cronológicamente anterior.",
+    "R2 corrige fallo de longitud de ruta del replay en Windows; candidato inicial permanece inmutable."
+  ],
+  "fase_no_iniciada": [
+    "AIN-S01.7",
+    "AIN-04"
+  ],
+  "main_no_integrado": true,
+  "base_sha256_tipo": "checkpoint privado de conciliación, no identificador de árbol Git"
+}

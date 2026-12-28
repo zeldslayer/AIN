@@ -1,0 +1,269 @@
+{
+  "commit": "c6493ae2bf84e78bca260106033a60d1ba7d0b2b",
+  "source_zip_sha256": "c93f5879a819a695bf290d2dd593648311275387425ef433f4807e74809cc27d",
+  "private_checkpoint_sha256": "4f4340c4a40742f6d1b223f23f20ca0ad03bb091d80b917f0c957a6aa54ac637",
+  "jsonl_sha256": "29f0622752339914e4639a0fc31a8f1239122d884813341e4ef61e4b0df94bce",
+  "font": "Noto Sans",
+  "font_pt": 9,
+  "qt": "6.12.1",
+  "platform": "windows",
+  "scale_owner_percent": 100,
+  "dpi": 96,
+  "dpr": 1,
+  "captures": [
+    {
+      "name": "client-001.png",
+      "sha256": "5141855eced328883d9d1cbb5c9836cc96992c2a9c9829b08821dcdbdd328bef",
+      "sequence": 1,
+      "context": "Roads",
+      "client": [
+        1100,
+        650
+      ],
+      "central": [
+        1100,
+        650
+      ],
+      "minimum": [
+        309,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": true,
+      "geometry_sha256": "03ffc65f40f2b0298dc649e32830f8c685020906a84b1b8213387db87d20a876",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    },
+    {
+      "name": "client-002.png",
+      "sha256": "d8c7d413890250af74fbbf4e3b3ab10a13685d312db3a9a94db07fa197640be7",
+      "sequence": 2,
+      "context": "Quays",
+      "client": [
+        1100,
+        650
+      ],
+      "central": [
+        1100,
+        650
+      ],
+      "minimum": [
+        309,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": false,
+      "geometry_sha256": "03ffc65f40f2b0298dc649e32830f8c685020906a84b1b8213387db87d20a876",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    },
+    {
+      "name": "client-003.png",
+      "sha256": "f1770180aec3fe59c280c8b7331293c777e0d376d29e26d6f3c1f82dc890bf12",
+      "sequence": 3,
+      "context": "Flood Walls",
+      "client": [
+        1100,
+        650
+      ],
+      "central": [
+        1100,
+        650
+      ],
+      "minimum": [
+        309,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": false,
+      "geometry_sha256": "03ffc65f40f2b0298dc649e32830f8c685020906a84b1b8213387db87d20a876",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    },
+    {
+      "name": "client-004.png",
+      "sha256": "a4e4a405bcd605901738a172a1e10c3b21efd9919e13059921e3834c74fb99f1",
+      "sequence": 4,
+      "context": "Canals",
+      "client": [
+        1100,
+        650
+      ],
+      "central": [
+        1100,
+        650
+      ],
+      "minimum": [
+        309,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": false,
+      "geometry_sha256": "03ffc65f40f2b0298dc649e32830f8c685020906a84b1b8213387db87d20a876",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    },
+    {
+      "name": "client-005.png",
+      "sha256": "332526e9c05d4e1e9b9e23257ac0058ca938968d067147e0dd754be07550d2b1",
+      "sequence": 5,
+      "context": "Fences",
+      "client": [
+        1100,
+        650
+      ],
+      "central": [
+        1100,
+        650
+      ],
+      "minimum": [
+        309,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": false,
+      "geometry_sha256": "03ffc65f40f2b0298dc649e32830f8c685020906a84b1b8213387db87d20a876",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    },
+    {
+      "name": "client-006.png",
+      "sha256": "70c4f6988c5d8af3bd670d5e873c8e6489e242f87b5369790cbfcffd8f6c6883",
+      "sequence": 6,
+      "context": "Sin contrato seleccionado",
+      "client": [
+        1100,
+        650
+      ],
+      "central": [
+        1100,
+        650
+      ],
+      "minimum": [
+        309,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": false,
+      "geometry_sha256": "03ffc65f40f2b0298dc649e32830f8c685020906a84b1b8213387db87d20a876",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    },
+    {
+      "name": "client-007.png",
+      "sha256": "907b4a15a079779495fb4e130fa42735879689e959dd91ef9cf623e3de97d9ce",
+      "sequence": 7,
+      "context": "Roads",
+      "client": [
+        1429,
+        846
+      ],
+      "central": [
+        1429,
+        846
+      ],
+      "minimum": [
+        316,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": true,
+      "geometry_sha256": "5d45e1d4cfd33a2f6988dd7baf65e601065cfb4f21b74316fed9d4e5f51d998a",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    },
+    {
+      "name": "client-008.png",
+      "sha256": "3e205b5e7a7d4dca827ccc1e7ae66843ae7ee2790cfc7c910f2ae78d39235cb1",
+      "sequence": 8,
+      "context": "Roads",
+      "client": [
+        1100,
+        650
+      ],
+      "central": [
+        1100,
+        650
+      ],
+      "minimum": [
+        316,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": true,
+      "geometry_sha256": "5d45e1d4cfd33a2f6988dd7baf65e601065cfb4f21b74316fed9d4e5f51d998a",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    },
+    {
+      "name": "client-009.png",
+      "sha256": "3e205b5e7a7d4dca827ccc1e7ae66843ae7ee2790cfc7c910f2ae78d39235cb1",
+      "sequence": 9,
+      "context": "Roads",
+      "client": [
+        1100,
+        650
+      ],
+      "central": [
+        1100,
+        650
+      ],
+      "minimum": [
+        316,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": true,
+      "geometry_sha256": "5d45e1d4cfd33a2f6988dd7baf65e601065cfb4f21b74316fed9d4e5f51d998a",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    },
+    {
+      "name": "client-010.png",
+      "sha256": "1d33b4136715baf2342f515d5990aba43c919f785a1aeccaf59ea0a4bd45fd14",
+      "sequence": 10,
+      "context": "Roads",
+      "client": [
+        863,
+        433
+      ],
+      "central": [
+        863,
+        433
+      ],
+      "minimum": [
+        316,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": true,
+      "geometry_sha256": "5d45e1d4cfd33a2f6988dd7baf65e601065cfb4f21b74316fed9d4e5f51d998a",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    },
+    {
+      "name": "client-011.png",
+      "sha256": "3e205b5e7a7d4dca827ccc1e7ae66843ae7ee2790cfc7c910f2ae78d39235cb1",
+      "sequence": 11,
+      "context": "Roads",
+      "client": [
+        1100,
+        650
+      ],
+      "central": [
+        1100,
+        650
+      ],
+      "minimum": [
+        316,
+        220
+      ],
+      "save_visible": true,
+      "selector_visible": true,
+      "ground_enabled": true,
+      "geometry_sha256": "5d45e1d4cfd33a2f6988dd7baf65e601065cfb4f21b74316fed9d4e5f51d998a",
+      "identity": "AS-000001 · revisión 1 · Propuesto"
+    }
+  ],
+  "raw_location": "Originales en checkpoint privado del propietario; no se publican capturas, JSONL ni datos del equipo en GitHub. Huellas no autentican acciones no capturadas."
+}
