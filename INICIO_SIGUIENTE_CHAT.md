@@ -1,3 +1,8 @@
+# AIN-S01.5.2 — candidato primera vertical SC01/SC02 (2026-12-28 Lima)
+Base RAT 4dc233090c612610c85b25125af9e1b1749bc316. Consultar especificacion/ux/AIN-S01_5_2.md; siete pruebas nuevas, 100 producto. Verificar CI exacta Ubuntu/Windows del perfil sucesor y esperar autorización puntual del propietario antes de S01.5.3. SC03–05 y tres familias pendientes; T04-09 manual S01.6. S01/Issue #4 abiertos, PR #7 borrador sin cambios; no S01.5.3/S01.6/AIN-04/PR/fusión.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.5.1-RAT — ratificación documental (2026-12-28 Lima)
 Base d949011a5565d0e43003c0d18667862f00971711. DP01 Sí, DP02 A, DP03 A, DP04 Sí; leer especificacion/ux/AIN-S01_5_RATIFICACION.md y continuidad/cierres/AIN-S01-5-PLAN.json. Verificar PQA-01 del SHA exacto. Esperar autorización puntual S01.5.2; T04-09 reservado S01.6, S01 e Issue #4 abiertos, PR #7 borrador. No S01.5.2, AIN-04, PR ni fusión.
 

@@ -1,0 +1,369 @@
+===== CICLO 1 RED =====
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ERROR
+
+======================================================================
+ERROR: test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 22, in test_contract_only_roads_and_quays
+    road = self.query(family_context='Roads')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 18, in query
+    from ain.common_query import query_network
+ModuleNotFoundError: No module named 'ain.common_query'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)
+===== CICLO 1 GREEN =====
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK
+===== CICLO 2 RED =====
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ERROR
+
+======================================================================
+ERROR: test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/ain/families.py", line 72, in contract_for
+    return _CONTRACTS[family]
+           ~~~~~~~~~~^^^^^^^^
+KeyError: None
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 41, in test_neutral_context_and_invalid_contract
+    result = self.query()
+             ^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 19, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/common_query.py", line 19, in query_network
+    return NetworkQuery(contract_for(family_context))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/families.py", line 74, in contract_for
+    raise ValueError(f"Familia sin contrato: {family}") from exc
+ValueError: Familia sin contrato: None
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+FAILED (errors=1)
+===== CICLO 2 GREEN =====
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK
+===== CICLO 3 RED =====
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ERROR
+
+======================================================================
+ERROR: test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 55, in test_revision_is_explicit_and_historical
+    historical = self.query(family_context='Quays', as_id=old.as_id, revision=1)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 19, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: query_network() got an unexpected keyword argument 'as_id'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+FAILED (errors=1)
+===== CICLO 3 GREEN =====
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
+===== CICLO 4 RED =====
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... 
+  test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=None) ... FAIL
+  test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=0) ... ERROR
+  test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=-1) ... ERROR
+  test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=True) ... FAIL
+  test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=1.0) ... FAIL
+  test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid='1') ... FAIL
+  test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=Revision(as_id='AS-000001', revision=1, candidate=Candidate(division='Roads', name='Sintético', provenance='fixture', code='', regions=(), width=Datum(state='desconocido', value=None, reason='Sin determinar', candidate=None), original=Datum(state='desconocido', value=None, reason='Sin fuente', candidate=None), adaptation=Datum(state='pendiente', value=None, reason='Sin decisión', candidate=None), geometry={}, references=(), evidence=(), family=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), ai=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), shader=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), family_reference='', observations=None), production_state='Propuesto')) ... ERROR
+  test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=Revision(as_id='AS-000001', revision=1, candidate=Candidate(division='Roads', name='contradictoria', provenance='fixture', code='', regions=(), width=Datum(state='desconocido', value=None, reason='Sin determinar', candidate=None), original=Datum(state='desconocido', value=None, reason='Sin fuente', candidate=None), adaptation=Datum(state='pendiente', value=None, reason='Sin decisión', candidate=None), geometry={}, references=(), evidence=(), family=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), ai=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), shader=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), family_reference='', observations=None), production_state='Propuesto')) ... ERROR
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... FAIL
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok
+
+======================================================================
+ERROR: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 68, in test_rejects_missing_and_fabricated_revision_selection
+    self.query(as_id=real.as_id, revision=invalid)
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 19, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/common_query.py", line 23, in query_network
+    selected = catalog.get(as_id, revision) if as_id is not None else None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/catalog.py", line 84, in get
+    raise KeyError(as_id)
+KeyError: 'AS-000001'
+
+======================================================================
+ERROR: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=-1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 68, in test_rejects_missing_and_fabricated_revision_selection
+    self.query(as_id=real.as_id, revision=invalid)
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 19, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/common_query.py", line 23, in query_network
+    selected = catalog.get(as_id, revision) if as_id is not None else None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/catalog.py", line 84, in get
+    raise KeyError(as_id)
+KeyError: 'AS-000001'
+
+======================================================================
+ERROR: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=Revision(as_id='AS-000001', revision=1, candidate=Candidate(division='Roads', name='Sintético', provenance='fixture', code='', regions=(), width=Datum(state='desconocido', value=None, reason='Sin determinar', candidate=None), original=Datum(state='desconocido', value=None, reason='Sin fuente', candidate=None), adaptation=Datum(state='pendiente', value=None, reason='Sin decisión', candidate=None), geometry={}, references=(), evidence=(), family=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), ai=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), shader=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), family_reference='', observations=None), production_state='Propuesto'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 68, in test_rejects_missing_and_fabricated_revision_selection
+    self.query(as_id=real.as_id, revision=invalid)
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 19, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/common_query.py", line 23, in query_network
+    selected = catalog.get(as_id, revision) if as_id is not None else None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/catalog.py", line 82, in get
+    row = self.db.execute('SELECT a.division,r.revision,r.payload,r.production_state FROM assets a JOIN revisions r ON a.id=r.asset_id WHERE a.id=? AND (? IS NULL OR r.revision=?) ORDER BY r.revision DESC LIMIT 1', (number, revision, revision)).fetchone()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.ProgrammingError: Error binding parameter 2: type 'Revision' is not supported
+
+======================================================================
+ERROR: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=Revision(as_id='AS-000001', revision=1, candidate=Candidate(division='Roads', name='contradictoria', provenance='fixture', code='', regions=(), width=Datum(state='desconocido', value=None, reason='Sin determinar', candidate=None), original=Datum(state='desconocido', value=None, reason='Sin fuente', candidate=None), adaptation=Datum(state='pendiente', value=None, reason='Sin decisión', candidate=None), geometry={}, references=(), evidence=(), family=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), ai=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), shader=_AbsentClassification(state='desconocido', value=None, reason='Campo ausente en la revisión histórica', candidate=None), family_reference='', observations=None), production_state='Propuesto'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 68, in test_rejects_missing_and_fabricated_revision_selection
+    self.query(as_id=real.as_id, revision=invalid)
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 19, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/common_query.py", line 23, in query_network
+    selected = catalog.get(as_id, revision) if as_id is not None else None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/catalog.py", line 82, in get
+    row = self.db.execute('SELECT a.division,r.revision,r.payload,r.production_state FROM assets a JOIN revisions r ON a.id=r.asset_id WHERE a.id=? AND (? IS NULL OR r.revision=?) ORDER BY r.revision DESC LIMIT 1', (number, revision, revision)).fetchone()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.ProgrammingError: Error binding parameter 2: type 'Revision' is not supported
+
+======================================================================
+FAIL: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 67, in test_rejects_missing_and_fabricated_revision_selection
+    with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 67, in test_rejects_missing_and_fabricated_revision_selection
+    with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=1.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 67, in test_rejects_missing_and_fabricated_revision_selection
+    with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid='1')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 67, in test_rejects_missing_and_fabricated_revision_selection
+    with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 69, in test_rejects_missing_and_fabricated_revision_selection
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+FAILED (failures=5, errors=4)
+===== CICLO 4 GREEN =====
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... ok
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+OK
+===== CICLO 5 RED =====
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... 
+  test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) (context='Roads', division='Roads') ... FAIL
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... ok
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok
+
+======================================================================
+FAIL: test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) (context='Roads', division='Roads')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 89, in test_ground_only_for_real_road_in_road_context
+    self.assertEqual(result.ground, ground)
+AssertionError: None != Ground(pw='0.5', strips=(Strip(id='A', na[201 chars]se)))
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+FAILED (failures=1)
+===== CICLO 5 GREEN =====
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... ok
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.008s
+
+OK
+===== CONTROLES DE PRESERVACIÓN ADICIONALES (ya verdes) =====
+test_alternation_and_no_write_preserve_classification_and_history (test_s01_5_2.CommonQueryTests.test_alternation_and_no_write_preserve_classification_and_history) ... ok
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_props_and_decals_are_not_reclassified_in_neutral_context (test_s01_5_2.CommonQueryTests.test_props_and_decals_are_not_reclassified_in_neutral_context) ... ok
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... ok
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.012s
+
+OK
+===== REVISIÓN CI: fixture con CRLF en checkout, blobs Git LF =====
+test_authorization (test_gate.GateTests.test_authorization) ... ERROR
+
+======================================================================
+ERROR: test_authorization (test_gate.GateTests.test_authorization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/.github/ain-s01-5-2/test_gate.py", line 62, in test_authorization
+    validate_authorization(self.fixture())
+  File "/tmp/ain-s0152/.github/ain-s01-5-2/gate.py", line 46, in validate_authorization
+    require(digest(data[RAT])==RAT_HASH,'ratificación previa alterada')
+  File "/tmp/ain-s0152/.github/ain-s01-5-2/gate.py", line 32, in require
+    if not ok: raise ValueError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: ratificación previa alterada
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
+===== GREEN: fixture lee blobs HEAD =====
+test_authorization (test_gate.GateTests.test_authorization) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.008s
+
+OK
+===== REVISIÓN SPEC: rango fuera de SQLite, RED =====
+test_alternation_and_no_write_preserve_classification_and_history (test_s01_5_2.CommonQueryTests.test_alternation_and_no_write_preserve_classification_and_history) ... ok
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_props_and_decals_are_not_reclassified_in_neutral_context (test_s01_5_2.CommonQueryTests.test_props_and_decals_are_not_reclassified_in_neutral_context) ... ok
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... 
+  test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=9223372036854775808) ... ERROR
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... ERROR
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok
+
+======================================================================
+ERROR: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) (invalid=9223372036854775808)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 68, in test_rejects_missing_and_fabricated_revision_selection
+    self.query(as_id=real.as_id, revision=invalid)
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 19, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/common_query.py", line 34, in query_network
+    selected = catalog.get(as_id, revision) if as_id is not None else None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/catalog.py", line 82, in get
+    row = self.db.execute('SELECT a.division,r.revision,r.payload,r.production_state FROM assets a JOIN revisions r ON a.id=r.asset_id WHERE a.id=? AND (? IS NULL OR r.revision=?) ORDER BY r.revision DESC LIMIT 1', (number, revision, revision)).fetchone()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OverflowError: Python int too large to convert to SQLite INTEGER
+
+======================================================================
+ERROR: test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 76, in test_rejects_missing_and_fabricated_revision_selection
+    self.query(as_id='AS-9999999999999999999999999', revision=1)
+  File "/tmp/ain-s0152/codigo/tests/test_s01_5_2.py", line 19, in query
+    return query_network(self.catalog, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/common_query.py", line 34, in query_network
+    selected = catalog.get(as_id, revision) if as_id is not None else None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-s0152/codigo/ain/catalog.py", line 82, in get
+    row = self.db.execute('SELECT a.division,r.revision,r.payload,r.production_state FROM assets a JOIN revisions r ON a.id=r.asset_id WHERE a.id=? AND (? IS NULL OR r.revision=?) ORDER BY r.revision DESC LIMIT 1', (number, revision, revision)).fetchone()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OverflowError: Python int too large to convert to SQLite INTEGER
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.012s
+
+FAILED (errors=2)
+===== GREEN: rechazo ValueError sin tocar Catalog =====
+test_alternation_and_no_write_preserve_classification_and_history (test_s01_5_2.CommonQueryTests.test_alternation_and_no_write_preserve_classification_and_history) ... ok
+test_contract_only_roads_and_quays (test_s01_5_2.CommonQueryTests.test_contract_only_roads_and_quays) ... ok
+test_ground_only_for_real_road_in_road_context (test_s01_5_2.CommonQueryTests.test_ground_only_for_real_road_in_road_context) ... ok
+test_neutral_context_and_invalid_contract (test_s01_5_2.CommonQueryTests.test_neutral_context_and_invalid_contract) ... ok
+test_props_and_decals_are_not_reclassified_in_neutral_context (test_s01_5_2.CommonQueryTests.test_props_and_decals_are_not_reclassified_in_neutral_context) ... ok
+test_rejects_missing_and_fabricated_revision_selection (test_s01_5_2.CommonQueryTests.test_rejects_missing_and_fabricated_revision_selection) ... ok
+test_revision_is_explicit_and_historical (test_s01_5_2.CommonQueryTests.test_revision_is_explicit_and_historical) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.010s
+
+OK
