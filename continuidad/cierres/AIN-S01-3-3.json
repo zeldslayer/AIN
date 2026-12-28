@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-3-3",
+  "origen": "Respuesta literal del propietario; ID de mensaje desconocido. 2026-12-28 Lima.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-3-3_RESPUESTA.md",
+    "sha256": "b0c9b8dc8a2dd8bcf1e1f15f5642bcaa258f6297a1641ccf6e604f844ee5b474",
+    "desde": 1,
+    "hasta": 7
+  },
+  "texto_respuesta": "##\n\n&#x20;&#x20;\n\n[$mattpocock-skills](app://Plugin_a0c3a02aaba88191b9e13b5f5bb2ce75)**Siguiente ejecución**\n\n**AIN-S01.3.3 — Implementación del contrato de dominio de variante y elevación, mediante TDD y conforme a DP01–DP03.**",
+  "resultados": [
+    {
+      "id": "AIN-S01.3.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-3-3_RESPUESTA.md",
+        "sha256": "b0c9b8dc8a2dd8bcf1e1f15f5642bcaa258f6297a1641ccf6e604f844ee5b474",
+        "desde": 7,
+        "hasta": 7
+      }
+    }
+  ]
+}
