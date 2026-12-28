@@ -1,3 +1,8 @@
+# AIN-S01.4 — ratificación documental DP01–DP04 (2026-12-28 Lima)
+Base b8d7696251154863d27dd1dbf3d14056b36e057b. DP01 Sí, DP02 A, DP03 A, DP04 Sí. Leer especificacion/ux/AIN-S01_4_RATIFICACION.md y continuidad/cierres/AIN-S01-4-PLAN.json. Verificar PQA-01 del checkpoint exacto. Esperar autorización expresa S01.4.2; no implementación, S01.5, AIN-04, fusión ni cierre Issue #4. PR #7 permanece borrador.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.4.1 — planificación documental y espera DP (2026-12-28 Lima)
 Base S01.3-CIERRE 9f003800b40be2a495c2cd0a46ef0a1a12b77147. Consultar especificacion/ux/AIN-S01_4_PLAN.md y continuidad/planes/AIN-S01-4-PLAN.json. Verificar PQA-01 del candidato; 4 DP pendientes no equivalen a aprobación. S01.4.2, S01.5, AIN-04, fusión no autorizados. Issue #4 abierto, PR #7 borrador preservado.
 
