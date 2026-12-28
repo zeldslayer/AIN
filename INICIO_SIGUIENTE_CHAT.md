@@ -1,3 +1,9 @@
+# AIN-S01.2-F02 — candidato correctivo (2026-12-28)
+
+Base a87ec435381a331e005355a31ce35f03839f8732; H01–H03 corregidos, PR #6 borrador, 7 pruebas nuevas; CI exacta obligatoria y aceptación separada. Sin DDL, S01.3 ni AIN-04. Ver codigo/evidencia/AIN-S01.2-F02.md.
+
+## Antecedentes preservados (no operativos)
+
 # Continuidad — corte candidato AIN-S01.2 (2026-12-28)
 
 Rama `ain-s01/s01-2`, base S01.1 `32a5f8e726762632b0830c2fe8e04b1848368399`, DP01 aprobado (plan prospectivo 99c9c68ae8bf4d50185387348b902374be0a326b). Persistencia aditiva CA02/03/04, SQLite v2 sin DDL; 9 pruebas nuevas PASS local, CI integral requerida. No integrar main, no S01.3 ni AIN-04. Evidencia: `codigo/evidencia/AIN-S01.2.md`. Histórico íntegro a continuación.

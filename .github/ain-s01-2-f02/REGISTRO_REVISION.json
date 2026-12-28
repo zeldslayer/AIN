@@ -1,0 +1,90 @@
+{
+  "base_commit": "a87ec435381a331e005355a31ce35f03839f8732",
+  "base_tree": "5e70587d35854eecefd92d62a5f677c8aaba1a4f",
+  "cambios": {
+    ".github/ain-s01-2-f02/README.md": {
+      "accion": "nuevo",
+      "justificacion": "Guía del perfil sucesor."
+    },
+    ".github/ain-s01-2-f02/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de revisión y disposición."
+    },
+    ".github/ain-s01-2-f02/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Inventario exacto, base, perfil, historial, DDL y C01."
+    },
+    ".github/ain-s01-2-f02/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor con hashes del overlay."
+    },
+    ".github/ain-s01-2-f02/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Nueve controles del perfil, incluidas exclusiones, DDL e historia."
+    },
+    "codigo/evidencia/AIN-S01.2-F02-TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia local RED/GREEN y regresión."
+    },
+    "codigo/evidencia/AIN-S01.2-F02.md": {
+      "accion": "nuevo",
+      "justificacion": "Diagnóstico, causalidad, alcance y reservas."
+    },
+    "codigo/tests/test_s01_persistence_f02.py": {
+      "accion": "nuevo",
+      "justificacion": "Siete pruebas adicionales sin alterar las 64 preexistentes."
+    },
+    "continuidad/cierres/AIN-S01-2-F02.json": {
+      "accion": "nuevo",
+      "justificacion": "Disposición literal de autorización."
+    },
+    "continuidad/fuentes/AIN-S01-2-F02_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Texto de autorización propuesto anteriormente, índice retrospectivo."
+    },
+    "continuidad/fuentes/AIN-S01-2-F02_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Respuesta literal."
+    },
+    "continuidad/planes/AIN-S01-2-F02.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice de propuesta publicada previamente, sin presellado JSON afirmado."
+    },
+    ".github/workflows/ain-s01-2.yml": {
+      "accion": "modificado",
+      "justificacion": "Activar perfil sucesor en misma rama y ejecutar gate antiguo en worktree SHA exacto; histórico Git preservado."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Prefijo operativo F02; historial exacto como sufijo."
+    },
+    "codigo/ain/catalog.py": {
+      "accion": "modificado",
+      "justificacion": "H01 lectura transaccional; H03 limitar primera asignación desde desconocido sin alterar DDL."
+    },
+    "codigo/ain/domain.py": {
+      "accion": "modificado",
+      "justificacion": "H01 normalizar marcador alterado; H02 observación literal o ausencia explícita."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente del overlay y code paths; sin hallazgos materiales funcionales; 7 nuevos tests, 30/30 local y 9/9 gate. CI exacta todavía requerida. Registro C01 previo en PR/issue; no se acredita presellado JSON anterior; proteger histórico. Recomendaciones de revisión aplicadas: lista vacía estricta, hashes fijos de autorización y controles DDL/historia.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Verificación independiente H01–H03 y DP01; reproducción exacta corregida; no DDL, 64 tests intactos. Razón/referencia de familia igual sigue como antes por ambigüedad fuera del cambio aprobado; revisiones históricas intactas. C01 índice retrospectivo señalado. No aceptación integral ni migración. Hashes fijos independientes para propuesta y respuesta F02.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "S01.3",
+    "AIN-04"
+  ],
+  "reservas": [
+    "No se acredita presellado JSON antes de respuesta; propuesta sustantiva persistida en PR #6 e Issue #4 antes de autorización.",
+    "No se garantiza lectura por versiones antiguas; no se reparan DB extendidas por candidato defectuoso.",
+    "Razón/referencia de familia conocida sin cambio de valor: semántica anterior, aclaración futura no ratificada.",
+    "Windows nativo y aceptación completa pendientes."
+  ]
+}

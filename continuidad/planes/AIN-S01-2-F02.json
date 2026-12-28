@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-2-F02",
+  "espacio": "AIN/AIN-S01/EJECUCION",
+  "origen": "Propuesta anterior a respuesta, registrada en PR #6 y comentario de Issue #4 8153815157. Texto exacto de autorización propuesto en chat; índice JSON materializado retrospectivamente al recibir autorización; no se acredita presellado JSON anterior. Base a87ec435.",
+  "ids_esperados": [
+    "AIN-S01.2-F02"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S01.2-F02",
+      "referencia": "DP01; H01–H03; PR #6; F02.1–F02.7",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S01-2-F02_PROPUESTA.md",
+        "sha256": "401ca552f75fb2c72e5ea3fc38d7579ae541183ae6e2b957cb614bec6b3445f7",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "AIN-S01.2-F02"
+    }
+  ]
+}

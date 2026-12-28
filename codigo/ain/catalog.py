@@ -70,7 +70,8 @@ class Catalog:
         with self.transaction():
             asset_id = self.db.execute('INSERT INTO assets(division) VALUES (?)', (candidate.division,)).lastrowid
             self._insert(asset_id, 1, candidate)
-        return self.get(f'AS-{asset_id:06d}')
+            # Decode before commit so an unreadable revision cannot survive an error.
+            return self.get(f'AS-{asset_id:06d}')
 
     def _insert(self, asset_id, revision, candidate):
         self.db.execute('INSERT INTO revisions(asset_id,revision,payload,confirmed_at) VALUES (?,?,?,CURRENT_TIMESTAMP)',
@@ -106,9 +107,12 @@ class Catalog:
             if previous.candidate.family.state == 'conocido' and (
                     candidate.family.state != 'conocido' or candidate.family.value != previous.candidate.family.value):
                 raise ValueError('La familia conocida no se reclasifica en S01')
+            if (candidate.family.state == 'conocido' and
+                    previous.candidate.family.state not in ('desconocido', 'conocido')):
+                raise ValueError('Primera asignación de familia requiere estado desconocido')
             if json_text(previous.candidate.payload()) != json_text(candidate.payload()):
                 self._insert(number, expected_revision + 1, candidate)
-        return self.get(as_id)
+            return self.get(as_id)
 
     def retire(self, as_id):
         with self.transaction():

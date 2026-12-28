@@ -60,8 +60,8 @@ class AIObservation:
             raise ValueError('Observación AI requiere dato literal o desconocido')
         if self.ai.state == 'conocido' and (not isinstance(self.ai.value, str) or not self.ai.value.strip()):
             raise ValueError('AI observada requiere literal no vacío')
-        if type(self.field_absent) is not bool or (self.field_absent and self.ai.state != 'desconocido'):
-            raise ValueError('FIELD_ABSENT no admite AI observada')
+        if type(self.field_absent) is not bool or self.field_absent != (self.ai.state == 'desconocido'):
+            raise ValueError('Observación requiere AI literal o FIELD_ABSENT explícito')
 
     def to_dict(self):
         return dict(prefab=self.prefab, ai=self.ai.to_dict(), source=asdict(self.source),
@@ -123,6 +123,11 @@ class Candidate:
             datum = getattr(self, key)
             if not isinstance(datum, Datum):
                 raise ValueError('Clasificación requiere Datum')
+            # dataclasses.replace retains the marker's type. Only its unchanged
+            # sentinel value denotes omission; an edited marker is an explicit Datum.
+            if isinstance(datum, _AbsentClassification) and datum != _ABSENT_CLASSIFICATION:
+                datum = Datum(datum.state, datum.value, datum.reason, datum.candidate)
+                object.__setattr__(self, key, datum)
             values = (datum.value,) if datum.state == 'conocido' else (datum.candidate,) if datum.candidate is not None else ()
             for value in values:
                 if not isinstance(value, str) or not value.strip():

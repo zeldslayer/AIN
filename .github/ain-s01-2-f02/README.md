@@ -1,0 +1,2 @@
+# PQA-01 Git V3 EXEC — S01.2-F02
+Perfil sucesor sobre a87ec435381a331e005355a31ce35f03839f8732; no se altera perfil ni gate S01.2. La ruta del workflow existente activa el sucesor y reejecuta entrada/salida S01.2 sobre el SHA sellado, más todos los controles previos y producto en HEAD. Se conservan los 64 tests anteriores; se añaden 7. El PASS automatizado no reemplaza aceptación del propietario ni autoriza fusión o S01.3.
