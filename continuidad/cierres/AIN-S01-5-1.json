@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S01-5-1",
+  "origen": "Respuesta literal propietario, 2026-12-28 Lima; ID mensaje desconocido",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S01-5-1_RESPUESTA.md",
+    "sha256": "fa4513409f29c12dd700b42c2121bd4875e267f08fa00653487afc53309a3267",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente ejecución**\n\n**AIN-S01.5.1 — Auditoría de requisitos y planificación de la integración de los cinco servicios comunes, conforme a CA09 y CA06, preservando el aislamiento de los contratos familiares y definiendo la frontera pública TDD.**",
+  "resultados": [
+    {
+      "id": "AIN-S01.5.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S01-5-1_RESPUESTA.md",
+        "sha256": "fa4513409f29c12dd700b42c2121bd4875e267f08fa00653487afc53309a3267",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Linux Qt offscreen: 93/93 producto PASS en 2.376 s; cero skips. 13/13 controles sucesores PASS local. Reserva T04-09 no ejecutada. Salida CI exacta Ubuntu/Windows requerida.
+
+R2: candidato R1 782dfc2e041c6441f124bbbb207dedf5fd1e81ce, run 52353496033: Ubuntu PASS, Windows job 161926889214 FAIL en test_pending por checkout CRLF. RED reproducido localmente con CRLF; GREEN 13/13 con fixture que obtiene blobs Git HEAD exactos, sin normalizar ni relajar hashes. DP y producto intactos; R1 preservado.

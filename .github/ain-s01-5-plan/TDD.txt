@@ -1,0 +1,6 @@
+Sin TDD de producto: frontera pública pendiente de ratificación. Controles documentales derivados de gate de cierre y nuevos tests de DP pendientes y evidencia de entrada. Verificar rechazo de cierre DP y alteración de pregunta.
+RED causal por mutación retirada de rechazo de cierre DP: test_pending detectó defecto y falló. GREEN restaurado 13/13. No se altera producto.
+RED adicional por mutación sin ancla de extractos CI: marcador fabricado con texto esperado fue aceptado y test_entry falló. Restaurado anclaje independiente, 13/13 GREEN.
+RED adicional de alteración de autoridad del plan con IDs intactos al retirar anclaje del plan DP; test_pending falló; restaurado y 13/13 GREEN.
+
+R2: candidato R1 782dfc2e041c6441f124bbbb207dedf5fd1e81ce, run 52353496033: Ubuntu PASS, Windows job 161926889214 FAIL en test_pending por checkout CRLF. RED reproducido localmente con CRLF; GREEN 13/13 con fixture que obtiene blobs Git HEAD exactos, sin normalizar ni relajar hashes. DP y producto intactos; R1 preservado.

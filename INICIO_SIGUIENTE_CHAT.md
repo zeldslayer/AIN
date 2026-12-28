@@ -1,3 +1,8 @@
+# AIN-S01.5.1 — auditoría y planificación en espera de DP (2026-12-28 Lima)
+Base faca3c637247439d1016910973b94c13003e91cf. Leer especificacion/ux/AIN-S01_5_PLAN.md y continuidad/planes/AIN-S01-5-PLAN.json. Verificar PQA-01 del SHA exacto. Cuatro DP pendientes; no implementación hasta ratificación y autorización puntual posterior. S01.4 cerrado con reserva T04-09 manual S01.6; S01 e Issue #4 abiertos, PR #7 borrador. Sin S01.6/AIN-04/PR/fusión.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.4-CIERRE — cierre documental con reserva (2026-12-28 Lima)
 Base 7997459115033d7547cbd9fdb81fd22e22292bd4. Verificar PQA-01 del SHA candidato antes de considerar cierre efectivo. Leer especificacion/ux/AIN-S01_4_CIERRE.md y .github/ain-s01-4-cierre/MATRIZ_T04.json. T04-01–08 PASS; T04-09 pendiente manual S01.6, señal Linux offscreen 1100×711 frente a 1100×650. S01 y Issue #4 abiertos, PR #7 borrador. Esperar autorización expresa para S01.5; no S01.6, AIN-04, PR nuevo ni fusión.
 

@@ -1,0 +1,4 @@
+# PQA-01 sucesor S01.5-PLAN
+Base faca3c637247439d1016910973b94c13003e91cf; árbol 306a6055245f632da478c1482a758af1f459b348. CI previa 52351625717, ambos success: 93 producto + 178 controles = 271 por OS. Plan: 93 identidades exactas +178 controles históricos +13 sucesores =284 por OS. C01 76/365/0 -> 78/370/4, DO115/115. Cuatro decisiones en espera no equivalen a ratificación ni aceptación. Salida sólo con CI del SHA exacto. Sin implementación, S01.6, AIN-04, PR ni merge.
+
+R2: candidato R1 782dfc2e041c6441f124bbbb207dedf5fd1e81ce, run 52353496033: Ubuntu PASS, Windows job 161926889214 FAIL en test_pending por checkout CRLF. RED reproducido localmente con CRLF; GREEN 13/13 con fixture que obtiene blobs Git HEAD exactos, sin normalizar ni relajar hashes. DP y producto intactos; R1 preservado.
