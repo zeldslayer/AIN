@@ -1,3 +1,9 @@
+# AIN-S02.0 — auditoría documental candidata (2026-12-28 Lima)
+
+Base main 0f024e3dd8a489d589397276338ea9222d0119c5; AIN-S01 cerrado, PR #8 integrado, Issue #4 cerrado. Leer [auditoría](especificacion/ux/AIN-S02_0_AUDITORIA.md) y [perfil sucesor](.github/ain-s02-0/profile.json). Solo S02.0 autorizado. C01 esperado 89 lotes/389 registros/0 pendientes; exigir CI bilateral del SHA exacto. Criterios y plan candidatos, no ratificados para implementación; AIN-S02/04 y AIN-04 sin iniciar. No fusionar ni implementar sin aprobación expresa.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S01.7 — candidato definitivo, 2026-12-28 Lima
 
 Leer [acta](especificacion/ux/AIN-S01_CIERRE.md), [matriz S01.6](.github/ain-s01-6-cierre/MATRIZ_ACEPTACION.json) y [perfil sucesor](.github/ain-s01-7/profile.json). R3 5286ffcb448f05fe376f76c9f61674e46601158b CI 52404829269 bilateral PASS. S01.7 autorizado; C01 esperado 88 lotes/388 registros/0 pendientes. Estado cerrado en árbol candidato condicionado a PQA sucesor Windows/Ubuntu sobre SHA exacto y fusión expresamente autorizada; main e Issue #4 intactos hasta entonces. No iniciar AIN-04 ni dependientes.

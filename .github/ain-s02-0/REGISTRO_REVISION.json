@@ -1,0 +1,65 @@
+{
+  "base_commit": "0f024e3dd8a489d589397276338ea9222d0119c5",
+  "base_tree": "379538f160e473f506a9730237abd519f97e1113",
+  "cambios": {
+    ".github/ain-s02-0/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "PQA-01 sucesor documental, revisión y regresión"
+    },
+    ".github/ain-s02-0/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA-01 sucesor documental, revisión y regresión"
+    },
+    ".github/ain-s02-0/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "PQA-01 sucesor documental, revisión y regresión"
+    },
+    ".github/ain-s02-0/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA-01 sucesor documental, revisión y regresión"
+    },
+    "continuidad/cierres/AIN-S02-0.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 literal aditivo sin modificar historia"
+    },
+    "continuidad/fuentes/AIN-S02-0_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 literal aditivo sin modificar historia"
+    },
+    "continuidad/fuentes/AIN-S02-0_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 literal aditivo sin modificar historia"
+    },
+    "continuidad/planes/AIN-S02-0.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 literal aditivo sin modificar historia"
+    },
+    "especificacion/ux/AIN-S02_0_AUDITORIA.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría de requisitos, fuentes, dependencias, criterios candidatos y reservas"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta CI aislada, mantiene controles anteriores y nombres obligatorios"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente preserva historia íntegra"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisor separado: detectó falta de semántica C01 y conteo exacto de tests; ambas corregidas. Revisión de rutas y clon aislado conforme. 6/6 pruebas sucesoras locales con helper histórico exacto; CI integral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisor separado cotejó ticket y fuentes: omisiones de P069/P085/P090/P095/G1 corregidas; campos semánticos y contraste nominal donantes agregados; 18 P y seis obligaciones, 188/188 literales y grafo intacto. Cotejo semántico/funcional pendiente explícito, no certificación del gate funcional.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "C01 índice retrospectivo sin pretender presellado",
+    "Semántica de flags, conversión, efectos y RC062 residuales",
+    "CI bilateral pendiente a publicación; no fusión ni implementación"
+  ]
+}

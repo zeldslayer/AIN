@@ -1,0 +1,1 @@
+Apruebo AIN-S02.0. Ejecuta la auditoría de requisitos, dependencias y criterios de aceptación desde main, aplica las skills pertinentes de Matt Pocock, C01 y PQA-01. No inicies implementación, AIN-S04 ni AIN-04.
