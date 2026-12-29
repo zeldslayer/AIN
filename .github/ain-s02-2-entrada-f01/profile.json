@@ -1,0 +1,27 @@
+{
+  "base_commit": "7cb9cf9b562e910978afc44b1a4196f6010c6619",
+  "base_tree": "a6334d38ccd90bbaa1200de29779a4a96a13348a",
+  "added": [
+    ".github/ain-s02-2-entrada-f01/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-entrada-f01/TDD.txt",
+    ".github/ain-s02-2-entrada-f01/gate.py",
+    ".github/ain-s02-2-entrada-f01/independent_replay.py",
+    ".github/ain-s02-2-entrada-f01/profile.json",
+    ".github/ain-s02-2-entrada-f01/test_replay.py",
+    "especificacion/ux/AIN-S02_2_ENTRADA_F01.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-entrada-f01/REGISTRO_REVISION.json": "b4ee2632e8a328f500f27fd521d83ef71b3310be6dd8ee2ee3eed539694724cc",
+    ".github/ain-s02-2-entrada-f01/TDD.txt": "386cabaeb451c7a7daa0e8e7bd3d5c16c6a6e45163edf4c20776d6767d9ab721",
+    ".github/ain-s02-2-entrada-f01/gate.py": "a92403647c64ac0bdcd04e0658101f69abd7ffb902a3626a0ce5e54e50af6a76",
+    ".github/ain-s02-2-entrada-f01/independent_replay.py": "8ab91beda2aa1f8bc316861f79bbc08bd74bf86dda1cd7aa1263eca7afc516f7",
+    ".github/ain-s02-2-entrada-f01/test_replay.py": "d28c65cbf746884ff6017c2bfee3e09033c1570ce468e9680adc04922bc3f43a",
+    ".github/workflows/ain-ci.yml": "a3ee0a0dce0b90a9fadc90f1d2c68e2f1bb167e2cdca0ab270a6287a23c9ac6c",
+    "INICIO_SIGUIENTE_CHAT.md": "8ad6828e4cdfb0311f5b91d030e842585859c5b6926a8b58811144e398766190",
+    "especificacion/ux/AIN-S02_2_ENTRADA_F01.md": "684984cb36f669a4956f4f94c666d8cd246fbaeb2c58e7dec99f7e713cd88c4d"
+  }
+}

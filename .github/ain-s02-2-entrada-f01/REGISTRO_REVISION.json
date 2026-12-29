@@ -1,0 +1,52 @@
+{
+  "base_commit": "7cb9cf9b562e910978afc44b1a4196f6010c6619",
+  "base_tree": "a6334d38ccd90bbaa1200de29779a4a96a13348a",
+  "cambios": {
+    ".github/ain-s02-2-entrada-f01/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión de los dos ejes"
+    },
+    ".github/ain-s02-2-entrada-f01/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro de causa y resultados efectivos"
+    },
+    ".github/ain-s02-2-entrada-f01/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Verificación sucesora y replay de todos los controles históricos"
+    },
+    ".github/ain-s02-2-entrada-f01/independent_replay.py": {
+      "accion": "nuevo",
+      "justificacion": "Copia independiente de objetos para cortar profundidad"
+    },
+    ".github/ain-s02-2-entrada-f01/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas exactas"
+    },
+    ".github/ain-s02-2-entrada-f01/test_replay.py": {
+      "accion": "nuevo",
+      "justificacion": "Prueba red/green de transporte, 518+1"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta exclusiva F01, conserva rutas históricas y rechazo por defecto"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Puntero F01 e historia byte a byte"
+    },
+    "especificacion/ux/AIN-S02_2_ENTRADA_F01.md": {
+      "accion": "nuevo",
+      "justificacion": "Incidente, alcance y restricciones preservadas"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente: imports runpy, vistas independientes, rutas CI fail-closed, C01 96/429/0, prueba local 1/1. Ancestros MAIN, E07 y tag v1.103.4 confirmados por comparación GitHub; no-local no depende de objetos fuera de la cadena. CI bilateral pendiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente: verify entrada/salida originales y replay principal E07 completos en SHA exactos; original sellado, 518+1, DP y B intactos, sin código funcional ni DDL ni fusión, C01 sin duplicación. Cierre condicionado a PASS bilateral."
+  }
+}

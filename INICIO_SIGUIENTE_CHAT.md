@@ -1,3 +1,9 @@
+# AIN-S02.2-ENTRADA-F01 (2026-12-28 Lima)
+
+Leer [incidente F01](especificacion/ux/AIN-S02_2_ENTRADA_F01.md) y [perfil](.github/ain-s02-2-entrada-f01/profile.json). Entrada original falló por profundidad de alternates Git; F01 preserva 518 controles y añade uno, C01 96/429/0 intacto. Exigir PASS bilateral del SHA F01 antes de cerrar entrada. DP01–DP06, B01–B05, main, PR #9 y SQLite 2 protegidos. No implementación, S02.3, AIN-S04 ni AIN-04; no fusionar PR #9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2 — revisión de entrada candidata (2026-12-28 Lima)
 
 Leer [dictamen y fronteras propuestas](especificacion/ux/AIN-S02_2_ENTRADA.md), [contrato](especificacion/ux/AIN-S02_2_ENTRADA_CONTRATO.json), [C01](continuidad/cierres/AIN-S02-2-ENTRADA.json) y [PQA](.github/ain-s02-2-entrada/profile.json). Exigir PASS bilateral del SHA nuevo, 518 históricos, C01 96/429/0. Antes de implementación, ratificar F1/F2 y alcance DDL; preservar B01–B05, SQLite 2 y todos los tickets protegidos; no fusionar PR #9 ni iniciar S02.3, AIN-S04 o AIN-04.

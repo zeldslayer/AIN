@@ -1,0 +1,6 @@
+Run fallido 52430642647, Windows 162188949115 y Ubuntu 162188949486:
+error: .../.git/objects: ignoring alternate object stores, nesting too deep
+fatal: trying to write ref 'refs/tags/v1.103.4' with nonexistent object 58f386cacf07464d3ae6057db85c3256a1298756
+Código 128 en git clone --shared; entrada original PASS antes del fallo.
+Repro local Git 2.56.1: repositorio sintético con commit y tag, seis clones --shared exitosos, séptimo 128 (nesting too deep). Red de test_replay.py con helper legacy --shared: AssertionError: True is not false : checkpoint extends alternate chain. Un test, un FAIL.
+Green tras cambiar exclusivamente --shared por --no-local: un test, OK; seis clones históricos posteriores legibles, HEAD, main y tag preservados. Test local Linux; ejecución real Windows/Ubuntu sucesora pendiente.
