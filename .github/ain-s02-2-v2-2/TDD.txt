@@ -1,0 +1,1064 @@
+test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen) ... ERROR
+
+======================================================================
+ERROR: test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 59, in test_vt03_typed_lexemes_and_distinct_null_states_reopen
+    self.assertEqual(catalog.register_claims(1, lot), 2)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/ain/catalog_v3.py", line 36, in register_claims
+    return dictionary_v21.register_claims(self, expected_revision, claims)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/ain/dictionary_v21.py", line 91, in register_claims
+    raise ValueError('Claim fuera de la vertical sintética mínima V2.1')
+ValueError: Claim fuera de la vertical sintética mínima V2.1
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+FAILED (errors=1)
+test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.009s
+
+OK
+test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen) ... ok
+test_vt04_independent_axes_and_explicit_support_without_conversion (test_dictionary_v22.DictionaryV22Tests.test_vt04_independent_axes_and_explicit_support_without_conversion) ... ERROR
+
+======================================================================
+ERROR: test_vt04_independent_axes_and_explicit_support_without_conversion (test_dictionary_v22.DictionaryV22Tests.test_vt04_independent_axes_and_explicit_support_without_conversion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 97, in test_vt04_independent_axes_and_explicit_support_without_conversion
+    self.assertEqual(catalog.register_claims(1, lot), 2)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/ain/catalog_v3.py", line 36, in register_claims
+    return dictionary_v21.register_claims(self, expected_revision, claims)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/ain/dictionary_v21.py", line 109, in register_claims
+    raise ValueError('Claim fuera de la vertical sintética mínima V2.1')
+ValueError: Claim fuera de la vertical sintética mínima V2.1
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.014s
+
+FAILED (errors=1)
+test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen) ... ok
+test_vt04_independent_axes_and_explicit_support_without_conversion (test_dictionary_v22.DictionaryV22Tests.test_vt04_independent_axes_and_explicit_support_without_conversion) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.018s
+
+OK
+test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen) ... ok
+test_vt04_independent_axes_and_explicit_support_without_conversion (test_dictionary_v22.DictionaryV22Tests.test_vt04_independent_axes_and_explicit_support_without_conversion) ... ok
+test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) ... 
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'observed', 'observation': 'Synthetic run'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'observed', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'verified'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'verified', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'verification', 'note': '  '})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'no_effect_observed', 'observation': 'One synthetic run'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'no_effect_observed', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'observed_effect', 'effect_text': 'Synthetic effect', 'observation': 'Run'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'observed_effect', 'observation': 'Run', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'native_unit: fixture-unit'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'native_unit: fixture-unit-other'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': ' '}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 1}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'bool', 'value_text': 'False'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '+1'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '1e2'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '١'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '.5'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '1.'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': 'NaN'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '1e2'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': 0.5}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'bool', 'value_text': False}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': 0}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'text', 'value_text': None}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'invalid'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': None}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'unknown'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'native_none', 'value_type': None, 'value_text': None, 'availability': 'unknown'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'absent', 'value_type': None, 'value_text': None}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'pending', 'value_type': None, 'value_text': None, 'availability': 'field_absent'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'availability': 'unknown'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'availability': 'invalid'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'invalid', 'value_type': None, 'value_text': None}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'reason': ' '}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'role': 'adaptation'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'applicability': 'invalid'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'invalid'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'invalid'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_state': 'converted'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_unit': 'm'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_text': '1.0'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'factor_num': 1}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'factor_den': 2}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_text': 1}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'observation': False}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'donor', 'note': 'Synthetic'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'adaptation', 'note': 'Synthetic'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'conversion', 'note': 'Synthetic'})}) ... FAIL
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'observed', 'observation': 'Synthetic run'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 157, in test_vt05_contradictions_rejected_without_partial_revision
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'observed', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'verified'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'verified', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'verification', 'note': '  '})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'no_effect_observed', 'observation': 'One synthetic run'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'no_effect_observed', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'observed_effect', 'effect_text': 'Synthetic effect', 'observation': 'Run'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'observed_effect', 'observation': 'Run', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'native_unit: fixture-unit'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit', 'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'native_unit: fixture-unit-other'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': ' '})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 1})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'bool', 'value_text': 'False'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '+1'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '1e2'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '١'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '.5'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '1.'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': 'NaN'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '1e2'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': 0.5})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'bool', 'value_text': False})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': 0})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'text', 'value_text': None})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'invalid'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': None})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'unknown'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'native_none', 'value_type': None, 'value_text': None, 'availability': 'unknown'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'absent', 'value_type': None, 'value_text': None})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'pending', 'value_type': None, 'value_text': None, 'availability': 'field_absent'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'availability': 'unknown'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'availability': 'invalid'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'invalid', 'value_type': None, 'value_text': None})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'reason': ' '})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'role': 'adaptation'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'applicability': 'invalid'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'invalid'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'invalid'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_state': 'converted'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_unit': 'm'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_text': '1.0'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'factor_num': 1})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'factor_den': 2})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_text': 1})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'observation': False})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'donor', 'note': 'Synthetic'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'adaptation', 'note': 'Synthetic'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'db45e63aa5a44567be2e9303215ef5d0', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'conversion', 'note': 'Synthetic'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 159, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1773 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3227 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.069s
+
+FAILED (failures=49)
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots) ... ok
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... ok
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ok
+test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs) ... ok
+test_vt01_register_and_reopen_snapshot (test_dictionary_v21.DictionaryV21Tests.test_vt01_register_and_reopen_snapshot) ... ok
+test_vt02_exact_context_axes_without_wildcards (test_dictionary_v21.DictionaryV21Tests.test_vt02_exact_context_axes_without_wildcards) ... ok
+test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen) ... ok
+test_vt04_independent_axes_and_explicit_support_without_conversion (test_dictionary_v22.DictionaryV22Tests.test_vt04_independent_axes_and_explicit_support_without_conversion) ... ok
+test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.171s
+
+OK
+test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen) ... ok
+test_vt04_independent_axes_and_explicit_support_without_conversion (test_dictionary_v22.DictionaryV22Tests.test_vt04_independent_axes_and_explicit_support_without_conversion) ... ok
+test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) ... 
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'no_effect_observed', 'observation': 'No observation performed', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'no_effect_observed', 'observation': 'scope: ', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'no_effect_observed', 'observation': 'scope: synthetic run A', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'observed_effect', 'effect_text': 'Synthetic effect', 'observation': 'Run'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'observed_effect', 'observation': 'Run', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'native_unit: fixture-unit'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'native_unit: fixture-unit-other'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': ' '}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 1}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'bool', 'value_text': 'False'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '+1'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '1e2'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '١'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '.5'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '1.'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': 'NaN'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '1e2'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': 0.5}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'bool', 'value_text': False}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': 0}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'text', 'value_text': None}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'invalid'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': None}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'unknown'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'native_none', 'value_type': None, 'value_text': None, 'availability': 'unknown'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'absent', 'value_type': None, 'value_text': None}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'pending', 'value_type': None, 'value_text': None, 'availability': 'field_absent'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'availability': 'unknown'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'availability': 'invalid'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'invalid', 'value_type': None, 'value_text': None}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'reason': ' '}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'role': 'adaptation'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'applicability': 'invalid'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'invalid'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'invalid'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_state': 'converted'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_unit': 'm'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_text': '1.0'}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'factor_num': 1}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'factor_den': 2}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_text': 1}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'observation': False}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'donor', 'note': 'Synthetic'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'adaptation', 'note': 'Synthetic'})}) ... FAIL
+  test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'conversion', 'note': 'Synthetic'})}) ... FAIL
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'no_effect_observed', 'observation': 'No observation performed', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 160, in test_vt05_contradictions_rejected_without_partial_revision
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'no_effect_observed', 'observation': 'scope: ', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'no_effect_observed', 'observation': 'scope: synthetic run A', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'observed_effect', 'effect_text': 'Synthetic effect', 'observation': 'Run'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'observed_effect', 'observation': 'Run', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'One synthetic run'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'observation', 'note': 'native_unit: fixture-unit'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 'fixture-unit', 'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'native_unit: fixture-unit-other'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': ' '})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'native_unit': 1})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'bool', 'value_text': 'False'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '+1'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '1e2'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': '١'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '.5'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '1.'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': 'NaN'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': '1e2'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'decimal', 'value_text': 0.5})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'bool', 'value_text': False})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'int', 'value_text': 0})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'text', 'value_text': None})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': 'invalid'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_type': None})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'unknown'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'native_none', 'value_type': None, 'value_text': None, 'availability': 'unknown'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'absent', 'value_type': None, 'value_text': None})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'pending', 'value_type': None, 'value_text': None, 'availability': 'field_absent'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'availability': 'unknown'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'availability': 'invalid'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'value_state': 'invalid', 'value_type': None, 'value_text': None})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'reason': ' '})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'role': 'adaptation'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'applicability': 'invalid'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'verification': 'invalid'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_state': 'invalid'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_state': 'converted'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_unit': 'm'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'metric_text': '1.0'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'factor_num': 1})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'factor_den': 2})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'effect_text': 1})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'observation': False})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'donor', 'note': 'Synthetic'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'adaptation', 'note': 'Synthetic'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) (change={'evidence': ({'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'original', 'note': 'Synthetic definition anchor'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'context', 'note': 'Explicit synthetic context'}, {'source_id': 'd3a80fbbb82e4fc298f700068cd56134', 'member_no': 1, 'record_no': 1, 'ordinal': 0, 'purpose': 'conversion', 'note': 'Synthetic'})})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v22/codigo/tests/test_dictionary_v22.py", line 162, in test_vt05_contradictions_rejected_without_partial_revision
+    self.assertEqual(catalog.query_claims('latest', claim['property_id'], self.context), current)
+AssertionError: {'revision': 3, 'claims': ({'claim_no': 1, 'property_i[1949 chars]})})} != {'revision': 2, 'claims': ({'claim_no': 1, 'property_i[867 chars])},)}
+Diff is 3574 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.068s
+
+FAILED (failures=46)
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots) ... ok
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... ok
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ok
+test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs) ... ok
+test_vt01_register_and_reopen_snapshot (test_dictionary_v21.DictionaryV21Tests.test_vt01_register_and_reopen_snapshot) ... ok
+test_vt02_exact_context_axes_without_wildcards (test_dictionary_v21.DictionaryV21Tests.test_vt02_exact_context_axes_without_wildcards) ... ok
+test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen) ... ok
+test_vt04_independent_axes_and_explicit_support_without_conversion (test_dictionary_v22.DictionaryV22Tests.test_vt04_independent_axes_and_explicit_support_without_conversion) ... ok
+test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.162s
+
+OK

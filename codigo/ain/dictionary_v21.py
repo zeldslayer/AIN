@@ -1,4 +1,6 @@
-"""VT01–VT02: synthetic definition claims and exact context in existing schema v3."""
+"""VT01–VT05: synthetic definition claims, typed values and exact context in schema v3."""
+import re
+
 from .dictionary_v11 import _append_revision, _rows
 
 
@@ -8,12 +10,47 @@ _CONTEXT_MATCH = ' AND '.join(f'{field}=?' for field in _CONTEXT_FIELDS.split(',
 _CLAIM_FIELDS = ('role', 'availability', 'applicability', 'value_state', 'value_type',
                  'value_text', 'native_unit', 'verification', 'effect_state',
                  'effect_text', 'observation', 'reason', 'metric_state')
-# Only the minimal literal-text vertical is enabled in V2.1.
-_MINIMAL = dict(role='definition', availability='present', applicability='unknown',
-                value_state='known', value_type='text', native_unit=None,
-                verification='hypothesis', effect_state='unknown', effect_text=None,
-                observation=None, metric_state='unknown')
+_STATE_CHOICES = {
+    'applicability': ('applicable', 'not_applicable', 'unknown', 'pending'),
+    'verification': ('observed', 'verified', 'hypothesis', 'unknown', 'pending'),
+    'effect_state': ('observed_effect', 'no_effect_observed', 'unknown', 'not_applicable', 'pending'),
+    'metric_state': ('unknown', 'not_applicable', 'pending'),
+}
 _LOCATOR = ('source_id', 'member_no', 'record_no', 'ordinal')
+
+
+def _validate_value(claim):
+    state, kind, text = (claim[k] for k in ('value_state', 'value_type', 'value_text'))
+    availability = claim['availability']
+    if availability not in ('present', 'field_absent', 'unknown'):
+        raise ValueError('Disponibilidad inválida')
+    if state == 'known':
+        if not isinstance(text, str) or kind not in ('bool', 'int', 'decimal', 'text'):
+            raise ValueError('Valor conocido exige tipo y lexema textual')
+        if ((kind == 'bool' and text not in ('true', 'false'))
+                or (kind == 'int' and re.fullmatch(r'-?[0-9]+', text) is None)
+                or (kind == 'decimal' and re.fullmatch(r'-?[0-9]+\.[0-9]+', text) is None)):
+            raise ValueError('Lexema incompatible con tipo declarado')
+    elif state not in ('native_none', 'absent', 'unknown', 'not_applicable', 'pending') or kind is not None or text is not None:
+        raise ValueError('Estado no conocido exige tipo y valor nulos')
+    if ((state in ('known', 'native_none') and availability != 'present')
+            or ((state == 'absent') != (availability == 'field_absent'))):
+        raise ValueError('Disponibilidad y estado del valor incompatibles')
+
+
+def _validate_axes(claim):
+    if claim['role'] != 'definition' or not isinstance(claim['reason'], str) or not claim['reason'].strip():
+        raise ValueError('Definición y razón explícita requeridas')
+    for axis, choices in _STATE_CHOICES.items():
+        if claim[axis] not in choices:
+            raise ValueError(f'Estado inválido: {axis}')
+    for key in ('native_unit', 'effect_text', 'observation'):
+        if claim[key] is not None and not isinstance(claim[key], str):
+            raise ValueError(f'Literal textual requerido: {key}')
+    if claim['native_unit'] is not None and not claim['native_unit'].strip():
+        raise ValueError('Unidad nativa vacía')
+    if claim['effect_state'] == 'observed_effect' and not (claim['effect_text'] or '').strip():
+        raise ValueError('Efecto observado exige texto explícito')
 
 
 def _context_key(context):
@@ -51,8 +88,8 @@ def _validate_evidence(db, rev, property_id, evidence):
         if not isinstance(entry, dict) or set(entry) != set(_LOCATOR) | {'purpose', 'note'}:
             raise ValueError('Localizador completo requerido')
         purpose = entry['purpose']
-        if purpose not in ('original', 'context'):
-            raise ValueError('Propósito fuera de V2.1')
+        if purpose not in ('original', 'context', 'observation', 'verification'):
+            raise ValueError('Propósito fuera de V2.2')
         if not isinstance(entry['note'], str) or not entry['note'].strip():
             raise ValueError('Justificación explícita de evidencia requerida')
         if (not isinstance(entry['source_id'], str) or not entry['source_id']
@@ -68,8 +105,30 @@ def _validate_evidence(db, rev, property_id, evidence):
         if row is None or (purpose == 'original' and row != ('linked', property_id, 'property')):
             raise ValueError('Evidencia original no vinculada o localizador fuera de revisión')
         purposes.add(purpose)
-    if purposes != {'original', 'context'}:
+    if not {'original', 'context'} <= purposes:
         raise ValueError('Evidencia original y contexto requeridos')
+    return purposes
+
+
+def _validate_support(claim, purposes):
+    if claim['verification'] == 'observed' or claim['effect_state'] in ('observed_effect', 'no_effect_observed'):
+        if not (claim['observation'] or '').strip() or 'observation' not in purposes:
+            raise ValueError('Observación y evidencia explícitas requeridas')
+    if claim['effect_state'] == 'no_effect_observed':
+        lines = (claim['observation'] or '').splitlines()
+        scopes = [line[len('scope: '):] for line in lines if line.startswith('scope: ')]
+        if len(scopes) != 1 or not scopes[0].strip() or not any(
+            line.strip() and not line.startswith('scope: ') for line in lines
+        ):
+            raise ValueError('Ausencia de efecto exige alcance y resultado explícitos de observación')
+    if claim['verification'] == 'verified' and 'verification' not in purposes:
+        raise ValueError('Verificación exige evidencia explícita')
+    unit = claim['native_unit']
+    if unit is not None and not any(
+        entry['purpose'] == 'original' and 'native_unit: ' + unit in entry['note'].splitlines()
+        for entry in claim['evidence']
+    ):
+        raise ValueError('Unidad nativa exige declaración literal en evidencia original')
 
 
 def register_claims(catalog, expected_revision, claims):
@@ -85,13 +144,12 @@ def register_claims(catalog, expected_revision, claims):
         for claim in claims:
             if not isinstance(claim, dict) or set(claim) != set(_CLAIM_FIELDS) | {'property_id', 'context', 'evidence'}:
                 raise ValueError('Campos explícitos de claim requeridos')
-            if (any(claim[k] != value for k, value in _MINIMAL.items())
-                    or not isinstance(claim['value_text'], str)
-                    or not isinstance(claim['reason'], str) or not claim['reason'].strip()):
-                raise ValueError('Claim fuera de la vertical sintética mínima V2.1')
+            _validate_axes(claim)
+            _validate_value(claim)
             _active_property(db, latest, claim['property_id'])
             key = _context_key(claim['context'])
-            _validate_evidence(db, latest, claim['property_id'], claim['evidence'])
+            purposes = _validate_evidence(db, latest, claim['property_id'], claim['evidence'])
+            _validate_support(claim, purposes)
             validated.append((claim, key))
         rev = _append_revision(db, latest, 'synthetic claims')
         ordinal = db.execute('SELECT coalesce(max(claim_no),0) FROM dict_claim WHERE rev=?', (rev,)).fetchone()[0]

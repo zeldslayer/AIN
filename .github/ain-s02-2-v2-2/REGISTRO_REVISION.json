@@ -1,0 +1,65 @@
+{
+  "base_commit": "56a27868fa8f35de4a14b5d7cce66a614975fd8f",
+  "base_tree": "b1f51307021b7129d7c829fe70d0b6a7ce8cd484",
+  "cambios": {
+    ".github/ain-s02-2-v2-2/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Revisión independiente de dos ejes y disposición de hallazgo de alcance de observación."
+    },
+    ".github/ain-s02-2-v2-2/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro efectivo rojo/verde, contraprueba de revisión y regresión local de proyección."
+    },
+    ".github/ain-s02-2-v2-2/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Reproducción del SHA V2.1 y PQA entrada/salida, 140 pruebas producto y tres VT explícitas."
+    },
+    ".github/ain-s02-2-v2-2/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario exacto y SHA-256 de cada ruta de overlay salvo el perfil mismo."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push exclusiva V2.2, guardas fail-closed y rutas largas Windows; runtimes preservados."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador candidato aditivo sin modificar historia."
+    },
+    "codigo/ain/dictionary_v21.py": {
+      "accion": "modificado",
+      "justificacion": "Validaciones de valores, ejes y soporte VT03–VT05, sin DDL ni ampliación de frontera pública."
+    },
+    "codigo/tests/test_dictionary_v22.py": {
+      "accion": "nuevo",
+      "justificacion": "Tres controles por CatalogV3, fixture temporal sintética, sin modificar pruebas heredadas."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-2.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 aditivo de selección literal y disposición; no acredita presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-2.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 aditivo de selección literal y disposición; no acredita presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V2-2.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 aditivo de selección literal y disposición; no acredita presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V2_2.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta del alcance, semántica y límites de aceptación."
+    }
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente v22_spec contra VP03/VP04 y VT03–VT05. Hallazgo de alcance no_effect_observed reproducido por API pública y corregido mediante guardia explícita scope/resultado y pruebas negativas. Revisión final independiente 3/3 PASS; preserva literales y no acredita hechos CS1.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente v22_standards contra AGENTS, CONTROL_CALIDAD, PROTOCOLO, diff, pruebas, rutas CI y C01; 17/17 pruebas locales y diff check limpio. Perfil y registro sellados como overlay; PQA remoto exacto pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "V2.3, S02.3, AIN-S04, AIN-04; sin migración real, sin fusión PR #9"
+}

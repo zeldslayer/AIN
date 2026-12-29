@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-2",
+  "origen": "Selección espontánea literal por el propietario de la siguiente etapa VT03–VT05, conforme a VP01–VP06 ya ratificadas. Índice retrospectivo de autorización; no nueva ronda ni presellado. 2026-12-29 (Lima), hora e ID exactos desconocidos.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V2-2.md",
+    "sha256": "97d05c6915118bd0ab2e0dc6748b41a40a947d23f4788adbb2d5e5ea16e240f1",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa\nAIN-S02.2-V2.2 — Implementación de estados y valores tipados, conforme a VT03–VT05.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V2.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-2.md",
+        "sha256": "97d05c6915118bd0ab2e0dc6748b41a40a947d23f4788adbb2d5e5ea16e240f1",
+        "desde": 1,
+        "hasta": 2
+      }
+    }
+  ]
+}
