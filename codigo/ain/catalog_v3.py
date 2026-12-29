@@ -10,6 +10,7 @@ import tempfile
 
 from .catalog import Catalog, SCHEMA, MigrationRequired
 from .schema_v3 import DICTIONARY_SCHEMA
+from . import dictionary_v11
 
 
 class CatalogV3(Catalog):
@@ -24,6 +25,12 @@ class CatalogV3(Catalog):
         except BaseException:
             self.db.close()
             raise
+
+    def import_source(self, raw, provenance, expected_revision):
+        return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+
+    def query_revision(self, revision):
+        return dictionary_v11.query_revision(self, revision)
 
 
 @dataclass(frozen=True)

@@ -1,0 +1,133 @@
+AIN-S02.2-V1.1 — evidencia local aislada; Python 3.12.16 / SQLite 3.55.0
+Base GitHub b1d3e389eed5294605bbd86e3a0c574ea6453a47; subconjunto exacto de ficheros obtenidos por conector. No es clone completo ni certificación bilateral. Base local 18/18 PASS. Local diff review fixed point 26179b95; final 2ec8209, ambos identificadores exclusivamente locales.
+
+=== T01 RED ===
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ERROR
+
+======================================================================
+ERROR: test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v11/codigo/tests/test_dictionary_v11.py", line 25, in test_t01_import_minimal_source_and_query_latest
+    result = catalog.import_source(RAW, PROVENANCE, expected_revision=0)
+             ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CatalogV3' object has no attribute 'import_source'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.008s
+
+FAILED (errors=1)
+EXIT=1
+
+=== T01 GREEN ===
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+OK
+EXIT=0
+
+=== T02 RED ===
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ERROR
+
+======================================================================
+ERROR: test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v11/codigo/tests/test_dictionary_v11.py", line 81, in test_t02_reopen_exact_revision_and_preserve_asset_history
+    self.assertEqual(catalog.query_revision(1), snapshot)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v11/codigo/ain/catalog_v3.py", line 33, in query_revision
+    return dictionary_v11.query_revision(self, revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v11/codigo/ain/dictionary_v11.py", line 99, in query_revision
+    raise ValueError('V1.1: consulta latest')
+ValueError: V1.1: consulta latest
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.012s
+
+FAILED (errors=1)
+EXIT=1
+
+=== T01/T02 GREEN + 18 históricos locales ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.098s
+
+OK
+EXIT=0
+
+=== Control negativo revisor: borrado simulado publication_refs solo en memoria/fixture ===
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... FAIL
+
+======================================================================
+FAIL: test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v11/codigo/tests/test_dictionary_v11.py", line 88, in test_t02_reopen_exact_revision_and_preserve_asset_history
+    self.assertEqual(asset_snapshot(catalog), before)
+AssertionError: Tuples differ: (('Ro[2770 chars], production_state='Propuesto'), ()) != (('Ro[2770 chars], production_state='Propuesto'), ((1, 'fixture:publication'),))
+
+First differing element 4:
+()
+((1, 'fixture:publication'),)
+
+Diff is 9147 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.012s
+
+FAILED (failures=1)
+EXIT=1
+
+=== Regresión final local después de reforzar T02 y retirar mutante ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.126s
+
+OK
+EXIT=0

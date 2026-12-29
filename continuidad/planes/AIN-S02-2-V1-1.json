@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V1-1",
+  "espacio": "AIN/AIN-S02/S02.2/V1.1/AUT",
+  "origen": "Registro retrospectivo literal de autorización espontánea; no acredita presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-V1.1"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V1.1",
+      "referencia": "especificacion/ux/AIN-S02_2_V1_1.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V1-1.md",
+        "sha256": "61a1823e36e0c65a7218b29513d84924f46df9d65d6205fb750354cc42273394",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V1.1"
+    }
+  ]
+}

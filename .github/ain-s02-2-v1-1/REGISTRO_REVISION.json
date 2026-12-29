@@ -1,0 +1,74 @@
+{
+  "base_commit": "b1d3e389eed5294605bbd86e3a0c574ea6453a47",
+  "base_tree": "8c6a473df633a1d268b99f9301e20faa553c5f38",
+  "cambios": {
+    ".github/ain-s02-2-v1-1/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro revisión ambos ejes."
+    },
+    ".github/ain-s02-2-v1-1/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia TDD roja/verde y control negativo en fixture."
+    },
+    ".github/ain-s02-2-v1-1/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Reproduce 532 históricos y verifica 125 pruebas producto, dos identidades nuevas y C01."
+    },
+    ".github/ain-s02-2-v1-1/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellado de inventario y huellas."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta específica CI; rutas anteriores preservadas."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente, historia íntegra."
+    },
+    "codigo/ain/catalog_v3.py": {
+      "accion": "modificado",
+      "justificacion": "Fronteras públicas opt-in V3, sin cambio migración."
+    },
+    "codigo/ain/dictionary_v11.py": {
+      "accion": "nuevo",
+      "justificacion": "Implementación aislada de T01/T02, transacción y consulta."
+    },
+    "codigo/tests/test_dictionary_v11.py": {
+      "accion": "nuevo",
+      "justificacion": "Dos pruebas públicas, historial y publicación no vacía."
+    },
+    "continuidad/cierres/AIN-S02-2-V1-1.json": {
+      "accion": "nuevo",
+      "justificacion": "Disposición expresa de autorización."
+    },
+    "continuidad/fuentes/AIN-S02-2-V1-1.md": {
+      "accion": "nuevo",
+      "justificacion": "Texto literal autorización T01–T02."
+    },
+    "continuidad/planes/AIN-S02-2-V1-1.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo autorización, no presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V1_1.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta candidata, límites y calidad."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente producto: hallazgo material de fixture publicación vacía cerrado con referencia no vacía y mutante negativo FAIL; duplicación de snapshot y nombre canónico corregidos; revisor confirma PASS 20/20 local y cero hallazgos material/producto. Revisión coordinador de todos los archivos documentales/CI: misma base, autorización literal, rutas aditivas, C01 y PQA sin debilitar. Bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente producto: T01/T02 2/2; publicación no vacía, logs red/green y negativo verificados; no ampliaciones ni hallazgos abiertos. Coordinador coteja FV01–06, T01–02, protección B01–B05, límites explícitos y literal de autorización; T03–T12 no acreditados, migración real ni etapas posteriores no iniciadas. Bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "AIN-S02.2-V1.2",
+    "AIN-S02.3",
+    "AIN-S04",
+    "AIN-04"
+  ]
+}

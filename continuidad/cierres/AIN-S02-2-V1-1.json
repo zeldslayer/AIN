@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V1-1",
+  "origen": "Mensaje literal del propietario 2026-12-29 Lima, ID desconocido; autorización explícita de T01–T02 exclusivamente.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V1-1.md",
+    "sha256": "61a1823e36e0c65a7218b29513d84924f46df9d65d6205fb750354cc42273394",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V1.1 conforme a FV01–FV06 y T01–T02. Ejecuta mediante TDD, Code Review, regresión integral, C01 y PQA-01 en bases de prueba aisladas. Preserva los 532 controles, B01–B05 y los contratos ratificados. No inicies V1.2, S02.3, AIN-S04 ni AIN-04, no migres la base real ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V1.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V1-1.md",
+        "sha256": "61a1823e36e0c65a7218b29513d84924f46df9d65d6205fb750354cc42273394",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

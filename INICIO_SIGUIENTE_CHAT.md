@@ -1,3 +1,9 @@
+# AIN-S02.2-V1.1 — candidato aislado
+
+T01–T02 implementados en BD sintéticas v3. Leer [acta](especificacion/ux/AIN-S02_2_V1_1.md), [TDD](.github/ain-s02-2-v1-1/TDD.txt), [perfil](.github/ain-s02-2-v1-1/profile.json), [C01](continuidad/cierres/AIN-S02-2-V1-1.json). Base [certificada](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8188325701), 532 controles; sucesor previsto 534 y C01 104/449/0. Exigir bilateral PASS del SHA exacto antes del cierre. No V1.2, S02.3, AIN-S04, AIN-04, DDL/migración real ni fusión PR #9; B01–B05 y Catalog/CLI v2 preservados.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-F1/F2-PLAN-RAT-CIERRE — candidato documental
 
 FV01–FV06 ratificadas expresamente. Leer [acta](especificacion/ux/AIN-S02_2_F1_F2_PLAN_RAT_CIERRE.md), [plan](especificacion/ux/AIN-S02_2_F1_F2_PLAN.md), [C01](continuidad/cierres/AIN-S02-2-F1-F2-PLAN-R1.json), [perfil](.github/ain-s02-2-f1-f2-plan-rat/profile.json). Base de espera [certificada](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8185818519) con 532 controles, C01 103/448/6; sucesor esperado 532 y C01 103/448/0. Exigir PASS bilateral sobre SHA exacto antes de cerrar. Luego solicitar autorización separada de V1.1 (T01–T02). B01–B05, Catalog/CLI v2 y contratos previos preservados; no implementación, importación, DDL, migración o recuperación real; no S02.3, AIN-S04, AIN-04 ni fusión PR #9.

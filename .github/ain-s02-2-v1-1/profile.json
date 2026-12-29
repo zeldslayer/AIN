@@ -1,0 +1,35 @@
+{
+  "base_commit": "b1d3e389eed5294605bbd86e3a0c574ea6453a47",
+  "base_tree": "8c6a473df633a1d268b99f9301e20faa553c5f38",
+  "added": [
+    ".github/ain-s02-2-v1-1/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v1-1/TDD.txt",
+    ".github/ain-s02-2-v1-1/gate.py",
+    ".github/ain-s02-2-v1-1/profile.json",
+    "codigo/ain/dictionary_v11.py",
+    "codigo/tests/test_dictionary_v11.py",
+    "continuidad/cierres/AIN-S02-2-V1-1.json",
+    "continuidad/fuentes/AIN-S02-2-V1-1.md",
+    "continuidad/planes/AIN-S02-2-V1-1.json",
+    "especificacion/ux/AIN-S02_2_V1_1.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md",
+    "codigo/ain/catalog_v3.py"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v1-1/REGISTRO_REVISION.json": "a8789bd7024ec692c32acef8d8a5ff8f397a0920f54328005466c1851d1bc37c",
+    ".github/ain-s02-2-v1-1/TDD.txt": "9e58be47cddcd8f3e890acc973bfed7e44cd400c72b20a8f82811485ae660553",
+    ".github/ain-s02-2-v1-1/gate.py": "0d3a581074d674fa0420b037c87c7380e1f4e044ace6ed0036ca3b5168ef682c",
+    ".github/workflows/ain-ci.yml": "14870c63a66d925cbf997e5535ee7ba0d8dfc14a58f93313abc30f086e2ee18f",
+    "INICIO_SIGUIENTE_CHAT.md": "8340a3f83cd9bf62c732e1bb75c720cbd7ad247490212d330039e861a9d893c7",
+    "codigo/ain/catalog_v3.py": "11972fda386f5af8c65a79971e55082fc7e89468fd630789fc58a15ef26a5535",
+    "codigo/ain/dictionary_v11.py": "557afbc676dda96fd4c7ec26aee7e0914efcfe7ef35e6651859499e0ccfda7df",
+    "codigo/tests/test_dictionary_v11.py": "340c857c9e47e6d42b7047edc2a0947a20892790cdd466c0296a8cb7de9a66fe",
+    "continuidad/cierres/AIN-S02-2-V1-1.json": "828f4e7e2f4241c7fa0c21bc7b0f9e41328e9a5c288de53c06f0a9f164643d86",
+    "continuidad/fuentes/AIN-S02-2-V1-1.md": "61a1823e36e0c65a7218b29513d84924f46df9d65d6205fb750354cc42273394",
+    "continuidad/planes/AIN-S02-2-V1-1.json": "7543f305371faf48cc76bf6b1be0734d017ebf3cfc93904136cf365c373c87a3",
+    "especificacion/ux/AIN-S02_2_V1_1.md": "39d61e59a2e00b625e6f684ecfc460fecb18df4dea1ffabdc3ae43cb47f3a5dc"
+  }
+}
