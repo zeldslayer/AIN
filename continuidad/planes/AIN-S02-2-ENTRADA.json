@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-ENTRADA",
+  "espacio": "AIN/AIN-S02/S02.2/ENTRADA",
+  "origen": "Registro retrospectivo de autorización literal espontánea de revisión de entrada; no se recuperó pregunta individual presellada, el ancla corresponde al mensaje de autorización y no acredita presellado.",
+  "ids_esperados": [
+    "AIN-S02.2"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2",
+      "referencia": "especificacion/ux/AIN-S02_2_ENTRADA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-ENTRADA_AUTORIZACION.md",
+        "sha256": "bc8327216b4a7770f3d768af60a6345b22484b5d459aaf9398363efbf98d1aa0",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-ENTRADA",
+  "origen": "Mensaje del propietario 2026-12-28 Lima, ID desconocido; solo revisión de entrada.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-ENTRADA_AUTORIZACION.md",
+    "sha256": "bc8327216b4a7770f3d768af60a6345b22484b5d459aaf9398363efbf98d1aa0",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2. Ejecuta la revisión de entrada conforme a DP01–DP06, preserva B01–B05 y los 518 controles. Aplica las skills pertinentes de [$mattpocock-skills](app://Plugin_a0c3a02aaba88191b9e13b5f5bb2ce75) , C01 y PQA-01. No fusiones el PR #9 ni inicies AIN-04.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-ENTRADA_AUTORIZACION.md",
+        "sha256": "bc8327216b4a7770f3d768af60a6345b22484b5d459aaf9398363efbf98d1aa0",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

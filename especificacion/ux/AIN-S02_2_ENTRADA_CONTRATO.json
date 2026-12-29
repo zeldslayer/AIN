@@ -1,0 +1,63 @@
+{
+  "base_commit": "fdf8b7b51865669ace32193220b2b774e45a9e7c",
+  "base_tree": "01a1b8d1c8f0d59b5e6a6a7e9214b1d1a5688247",
+  "pqa_base": {
+    "run_id": 52428269280,
+    "windows_job_id": 162181087255,
+    "ubuntu_job_id": 162181087779,
+    "controls": 518,
+    "c01": [
+      95,
+      428,
+      0
+    ],
+    "conclusion": "success"
+  },
+  "ratifications": [
+    "DP01",
+    "DP02",
+    "DP03",
+    "DP04",
+    "DP05",
+    "DP06"
+  ],
+  "criteria": [
+    "CA02",
+    "CA03",
+    "CA07"
+  ],
+  "population": {
+    "source_lines": 213,
+    "properties": 108,
+    "flag_descriptions": 80,
+    "nonentries": 25,
+    "options": 543,
+    "exact_candidate": 463,
+    "nonmatch": 72,
+    "waitingpath_unresolved": 8
+  },
+  "reserves": {
+    "B01": "PARCIAL_IDENTIDAD_NATIVA; ABIERTO_COTEJO_UI_Y_DISCREPANCIAS",
+    "B02": "ABIERTA_UNIDADES_NO_VERIFICADAS",
+    "B03": "ABIERTA_MT04_PENDIENTE",
+    "B04": "PARCIAL_ESTRUCTURAL; ABIERTO_EFECTO_AIN-12C",
+    "B05": "ABIERTA_INTEGRACION_FUTURA"
+  },
+  "proposal_only": true,
+  "product_changes": false,
+  "ddl_authorized": false,
+  "seams": [
+    "importacion y consulta por revision",
+    "persistencia y migracion explicita"
+  ],
+  "status": "ENTRADA_DOCUMENTAL_CONDICIONADA_PQA",
+  "protected": [
+    "main",
+    "PR #9",
+    "AIN-S02.3",
+    "AIN-S04",
+    "AIN-04",
+    "SQLite 2",
+    "518 controles"
+  ]
+}

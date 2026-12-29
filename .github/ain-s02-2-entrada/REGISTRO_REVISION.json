@@ -1,0 +1,56 @@
+{
+  "base_commit": "fdf8b7b51865669ace32193220b2b774e45a9e7c",
+  "base_tree": "01a1b8d1c8f0d59b5e6a6a7e9214b1d1a5688247",
+  "cambios": {
+    ".github/ain-s02-2-entrada/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión de alcance exacto"
+    },
+    ".github/ain-s02-2-entrada/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Gate de entrada/salida y replay inmutable E07"
+    },
+    ".github/ain-s02-2-entrada/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor huellas exactas"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push exclusiva y replay bilateral, sin modificar rutas históricas"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Puntero vigente e historia byte a byte separada como no operativa"
+    },
+    "continuidad/cierres/AIN-S02-2-ENTRADA.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 autorización de revisión de entrada, retrospectivo literal"
+    },
+    "continuidad/fuentes/AIN-S02-2-ENTRADA_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 autorización de revisión de entrada, retrospectivo literal"
+    },
+    "continuidad/planes/AIN-S02-2-ENTRADA.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro C01 autorización de revisión de entrada, retrospectivo literal"
+    },
+    "especificacion/ux/AIN-S02_2_ENTRADA.md": {
+      "accion": "nuevo",
+      "justificacion": "Dictamen, reservas y fronteras TDD propuestas, no ejecutadas"
+    },
+    "especificacion/ux/AIN-S02_2_ENTRADA_CONTRATO.json": {
+      "accion": "nuevo",
+      "justificacion": "Población esperada, DP, CA, reservas y bloqueos estructurados"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente de overlay y gate; puntero histórico marcado no operativo, C01 retrospectivo explícito, inventario y rutas protegidas, huellas exactas de base modificada, replay íntegro, rechazo local de cinco mutaciones. CI bilateral sucesor pendiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente contra S02.0, DP01–06 y MT01/E07; subsanados ID independiente, contexto explícito, cinco ejes/tooltip, unidad/factor/fuente y precisión, opciones y donante separado; solo revisión de entrada, sin DDL, B01–B05 vigentes."
+  }
+}

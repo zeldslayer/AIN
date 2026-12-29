@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2. Ejecuta la revisión de entrada conforme a DP01–DP06, preserva B01–B05 y los 518 controles. Aplica las skills pertinentes de [$mattpocock-skills](app://Plugin_a0c3a02aaba88191b9e13b5f5bb2ce75) , C01 y PQA-01. No fusiones el PR #9 ni inicies AIN-04.

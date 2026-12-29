@@ -1,3 +1,9 @@
+# AIN-S02.2 — revisión de entrada candidata (2026-12-28 Lima)
+
+Leer [dictamen y fronteras propuestas](especificacion/ux/AIN-S02_2_ENTRADA.md), [contrato](especificacion/ux/AIN-S02_2_ENTRADA_CONTRATO.json), [C01](continuidad/cierres/AIN-S02-2-ENTRADA.json) y [PQA](.github/ain-s02-2-entrada/profile.json). Exigir PASS bilateral del SHA nuevo, 518 históricos, C01 96/429/0. Antes de implementación, ratificar F1/F2 y alcance DDL; preservar B01–B05, SQLite 2 y todos los tickets protegidos; no fusionar PR #9 ni iniciar S02.3, AIN-S04 o AIN-04.
+
+## Antecedentes preservados (no operativos; el estado vigente es el anterior)
+
 # AIN-S02.1-MT01-E07 — complemento de procedencia candidato (2026-12-28 Lima)
 
 Leer [acta y metadatos](especificacion/ux/AIN-S02_1_MT01_E07.md), [C01](continuidad/cierres/AIN-S02-1-MT01-E07.json) y [PQA](.github/ain-s02-1-mt01-e07/profile.json). Cinco respuestas del propietario registradas; no inferir ausencia de assets personalizados. Base MT01 PASS bilateral 518; exigir PASS bilateral del nuevo SHA, C01 95/428/0. B01–B05 vigentes; no iniciar S02.2, implementación, AIN-S04 ni AIN-04 ni fusionar PR #9. Historia intacta.
