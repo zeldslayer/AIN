@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "WF-INFRA-01-F02-PLAN-AUT",
+  "espacio": "AIN/WF-INFRA-01/F02/PLAN/AUT",
+  "origen": "Registro retrospectivo literal de autorización espontánea de PLAN y aceptación reserva, no acredita presellado ni ejecución.",
+  "ids_esperados": [
+    "WF-INFRA-01-F02"
+  ],
+  "decisiones": [
+    {
+      "id": "WF-INFRA-01-F02",
+      "referencia": "especificacion/ux/WF-INFRA-01-F02-PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1_RESPUESTA.md",
+        "sha256": "71977108790ed00315c706be9ef3c4ce8e95645cd32b18671a9d1bc196c4aae0",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "WF-INFRA-01-F02"
+    }
+  ]
+}

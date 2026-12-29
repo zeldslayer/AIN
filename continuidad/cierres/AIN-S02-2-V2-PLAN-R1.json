@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-PLAN-R1",
+  "origen": "Ratificación colectiva expresa del intervalo VP01–VP06, mensaje literal propietario 2026-12-29 Lima, ID desconocido.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1_RESPUESTA.md",
+    "sha256": "71977108790ed00315c706be9ef3c4ce8e95645cd32b18671a9d1bc196c4aae0",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "Ratifico VP01–VP06 y acepto la reserva técnica Node.js. Ejecuta AIN-S02.2-V2-PLAN-RAT-CIERRE mediante C01 y PQA-01. Planifica WF-INFRA-01-F02 sin ejecutarla. Preserva los 544 controles y B01–B05. No implementes ni fusiones el PR #9.\n\nSobre node js, sería bueno que uses la versión 26.15.1 como base y no tener problemas posteriores con la version 24.",
+  "resultados": [
+    {
+      "id": "VP01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1_RESPUESTA.md",
+        "sha256": "71977108790ed00315c706be9ef3c4ce8e95645cd32b18671a9d1bc196c4aae0",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VP02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1_RESPUESTA.md",
+        "sha256": "71977108790ed00315c706be9ef3c4ce8e95645cd32b18671a9d1bc196c4aae0",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VP03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1_RESPUESTA.md",
+        "sha256": "71977108790ed00315c706be9ef3c4ce8e95645cd32b18671a9d1bc196c4aae0",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VP04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1_RESPUESTA.md",
+        "sha256": "71977108790ed00315c706be9ef3c4ce8e95645cd32b18671a9d1bc196c4aae0",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VP05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1_RESPUESTA.md",
+        "sha256": "71977108790ed00315c706be9ef3c4ce8e95645cd32b18671a9d1bc196c4aae0",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "VP06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1_RESPUESTA.md",
+        "sha256": "71977108790ed00315c706be9ef3c4ce8e95645cd32b18671a9d1bc196c4aae0",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}
