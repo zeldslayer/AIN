@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "WF-INFRA-01-F02-EXEC",
+  "origen": "Autorización colectiva expresa del propietario 2026-12-29 Lima, ID desconocido; autoriza ejecución F02, no certifica resultados.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md",
+    "sha256": "7ed3e8a1c603d5c7390ce2a5f40b015416fe41d5713a30d6ee6552ccd202d8ef",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo WF-INFRA-01-F02, F02.1–F02.7. Verifica los runtimes soportados, aplica TDD, Code Review, C01 y PQA-01. Preserva los 544 controles, B01–B05 y las protecciones de main. No inicies V2.1 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "F02.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md",
+        "sha256": "7ed3e8a1c603d5c7390ce2a5f40b015416fe41d5713a30d6ee6552ccd202d8ef",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md",
+        "sha256": "7ed3e8a1c603d5c7390ce2a5f40b015416fe41d5713a30d6ee6552ccd202d8ef",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md",
+        "sha256": "7ed3e8a1c603d5c7390ce2a5f40b015416fe41d5713a30d6ee6552ccd202d8ef",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md",
+        "sha256": "7ed3e8a1c603d5c7390ce2a5f40b015416fe41d5713a30d6ee6552ccd202d8ef",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.5",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md",
+        "sha256": "7ed3e8a1c603d5c7390ce2a5f40b015416fe41d5713a30d6ee6552ccd202d8ef",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.6",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md",
+        "sha256": "7ed3e8a1c603d5c7390ce2a5f40b015416fe41d5713a30d6ee6552ccd202d8ef",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02.7",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md",
+        "sha256": "7ed3e8a1c603d5c7390ce2a5f40b015416fe41d5713a30d6ee6552ccd202d8ef",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

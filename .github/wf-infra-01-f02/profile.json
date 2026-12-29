@@ -1,0 +1,37 @@
+{
+  "base_commit": "74c401ca792ea9d52ce89d81db596ab2faef3f1b",
+  "base_tree": "b5160596cd63d2582fb74c7fd7c0152e075ca15d",
+  "added": [
+    ".github/wf-infra-01-f02/REGISTRO_REVISION.json",
+    ".github/wf-infra-01-f02/TDD.txt",
+    ".github/wf-infra-01-f02/UPSTREAM.json",
+    ".github/wf-infra-01-f02/gate.py",
+    ".github/wf-infra-01-f02/profile.json",
+    ".github/wf-infra-01-f02/test_policy.py",
+    ".github/wf-infra-01-f02/warning_check.py",
+    "continuidad/cierres/WF-INFRA-01-F02-EXEC.json",
+    "continuidad/fuentes/WF-INFRA-01-F02-EXEC_PROPUESTA.md",
+    "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md",
+    "continuidad/planes/WF-INFRA-01-F02-EXEC.json",
+    "especificacion/ux/WF-INFRA-01-F02-EXEC.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/wf-infra-01-f02/REGISTRO_REVISION.json": "1d2c05e283ebe1a7fb7757f319cc85b2e232e5fb35ad7d5a94b4d487aeebb8a0",
+    ".github/wf-infra-01-f02/TDD.txt": "bb56a7ed31ee2db4d230b94f5676ddc036874887d12ad672e109b02873c47d7c",
+    ".github/wf-infra-01-f02/UPSTREAM.json": "f225b3287172f19b32579beb89969762ef7678f0db0809118c449c6af6209b57",
+    ".github/wf-infra-01-f02/gate.py": "4c05248ed1514671cad0d88ed7bf98b08e99cb491d8dfe057d2bba7f761b2f1b",
+    ".github/wf-infra-01-f02/test_policy.py": "c9294fa566f0fbe8dbc4ab918067058238a6b34559c4c77a4d8ead6e30fc503c",
+    ".github/wf-infra-01-f02/warning_check.py": "d35088b45f7b76a33d9d10e9a6cd3ee1879e86c96ab2c91d0bd7dbde5f54cde7",
+    ".github/workflows/ain-ci.yml": "a2bb8704eff1cd0770675906ced03b6dcb1c11db2816cc8e819e7859f0572598",
+    "INICIO_SIGUIENTE_CHAT.md": "5793890f43102f2fd4a6a634d61fd1d6f512adc61222ac5627efb5c93e2767a9",
+    "continuidad/cierres/WF-INFRA-01-F02-EXEC.json": "de183fe0ef212f90f39767dcd416e093794f321395e7d294e7895974fe1c2f2d",
+    "continuidad/fuentes/WF-INFRA-01-F02-EXEC_PROPUESTA.md": "30c83fc24b2971d73d92d4bda591b9f748dd0b2c6098c1c8611dffbe54165e3a",
+    "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md": "7ed3e8a1c603d5c7390ce2a5f40b015416fe41d5713a30d6ee6552ccd202d8ef",
+    "continuidad/planes/WF-INFRA-01-F02-EXEC.json": "81020c19e81870a3e144bb092b1c295c7974c8b2ae348ac5806a6da41f3c0a07",
+    "especificacion/ux/WF-INFRA-01-F02-EXEC.md": "c4cb1a5caa1bb32fee3fdffd1ee082d869b777347097008c1aa9fa365c95a360"
+  }
+}

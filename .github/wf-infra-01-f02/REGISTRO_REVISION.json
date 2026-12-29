@@ -1,0 +1,80 @@
+{
+  "base_commit": "74c401ca792ea9d52ce89d81db596ab2faef3f1b",
+  "base_tree": "b5160596cd63d2582fb74c7fd7c0152e075ca15d",
+  "cambios": {
+    ".github/wf-infra-01-f02/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de las dos revisiones independientes y alcance exacto."
+    },
+    ".github/wf-infra-01-f02/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia local red/green y limitaciones de ejecución."
+    },
+    ".github/wf-infra-01-f02/UPSTREAM.json": {
+      "accion": "nuevo",
+      "justificacion": "Releases oficiales, SHA de pines, runtime y fuentes de seguridad."
+    },
+    ".github/wf-infra-01-f02/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA sucesor con inventario exacto, C01 y replay aislado de 544 históricos."
+    },
+    ".github/wf-infra-01-f02/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor de huellas exactas sin autorreferencia."
+    },
+    ".github/wf-infra-01-f02/test_policy.py": {
+      "accion": "nuevo",
+      "justificacion": "Cuatro regresiones de política y preservación exacta del workflow."
+    },
+    ".github/wf-infra-01-f02/warning_check.py": {
+      "accion": "nuevo",
+      "justificacion": "Detector sobre log final del aviso objetivo, distingue otros avisos."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Dos pines específicos y ruta F02; preservación del resto del workflow."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Puntero operativo y antecedente exacto preservado."
+    },
+    "continuidad/cierres/WF-INFRA-01-F02-EXEC.json": {
+      "accion": "nuevo",
+      "justificacion": "Disposición expresa de F02.1–F02.7, no certificación de ejecución."
+    },
+    "continuidad/fuentes/WF-INFRA-01-F02-EXEC_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Filas literales de F02.1–F02.7 del plan sellado."
+    },
+    "continuidad/fuentes/WF-INFRA-01-F02-EXEC_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Mensaje literal del propietario."
+    },
+    "continuidad/planes/WF-INFRA-01-F02-EXEC.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo de las siete autorizaciones del plan sellado."
+    },
+    "especificacion/ux/WF-INFRA-01-F02-EXEC.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta candidata con condición de cierre externo."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente: workflow reversible exacto, inventario/modos/padre/árbol/main, C01 literal, replay histórico y frontera observable conformes. TDD distingue ERROR incidental de señal roja real del aviso. Perfil/registro cotejados estáticamente; CI bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente F02.1–7: confirma releases y metadatos por SHA/tag, únicamente dos pines activos y ruta dedicada; resto del workflow intacto, B01–B05 y código protegidos. F02.5/7 requieren logs finales de ambos jobs y cotejo externo antes de cierre. Sin cambio de configuración, API de protecciones no accesible directamente; no se certifica relectura de configuración.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "V2.1",
+    "S02.3",
+    "AIN-S04",
+    "AIN-04",
+    "DDL/migración real",
+    "fusión PR9"
+  ]
+}

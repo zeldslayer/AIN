@@ -1,0 +1,9 @@
+Base 74c401ca792ea9d52ce89d81db596ab2faef3f1b / CI 52571398447 bilateral PASS 544.
+Fronteras ratificadas F02.3: workflow activo y logs finales del runner.
+RED 1: test_active_actions_are_pinned_to_verified_node24_releases, 1 test FAIL por pines v4/v5 frente a v7.0.1/v7.1.0.
+GREEN 1: 1/1 después de sustituir exclusivamente los dos pines.
+RED 2: test_isolated_push_route_and_gate, 1 test FAIL por ruta ausente.
+GREEN 2: 1/1 con nueva ruta push interna, un paso, guardas existentes ampliadas exclusivamente para esa ruta.
+Detector de aviso: primer test ERROR por módulo aún inexistente (no se presenta como reproducción del defecto); después 1/1. Contra línea real del log base: detector FAIL, salida 1, ambos nombres identificados. Contra aviso ajeno o INFO: sin falso positivo en fixture.
+Suite local: 4/4 PASS (Python 3.12.16). Comparación inversa al workflow original byte a byte; no se relajan guardas, permisos, matrix ni pasos históricos.
+PQA sucesora y comprobación de avisos finales pendientes del run GitHub exacto. No se certifica que el aviso desapareció por la prueba local.

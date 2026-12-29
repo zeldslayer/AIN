@@ -1,0 +1,12 @@
+{
+  "consultado": "2026-12-29 Lima",
+  "runtime_supported": "node24",
+  "metadata_authority": "https://docs.github.com/en/actions/reference/workflows-and-actions/metadata-syntax#runsusing-for-javascript-actions",
+  "candidate_runner": "GitHub-hosted ubuntu-latest / windows-latest; base ambos 2.338.2",
+  "actions": [
+    {"repository":"actions/checkout","release":"v7.0.1","sha":"3d3c42e5aac5ba805825da76410c181273ba90b1","runtime":"node24","metadata":"https://github.com/actions/checkout/blob/3d3c42e5aac5ba805825da76410c181273ba90b1/action.yml","release_url":"https://github.com/actions/checkout/releases/tag/v7.0.1","security":"https://github.com/actions/checkout/security"},
+    {"repository":"actions/setup-python","release":"v7.1.0","sha":"6d4fd22b20465ccc0f7354476588e8df7c9ca0e0","runtime":"node24","metadata":"https://github.com/actions/setup-python/blob/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0/action.yml","release_url":"https://github.com/actions/setup-python/releases/tag/v7.1.0","security":"https://github.com/actions/setup-python/security"}
+  ],
+  "security_observation":"Official release pages show latest stable releases; neither upstream security page lists published advisories. Not proof of absence of vulnerabilities. checkout unsafe PR opt-in default false; do not enable.",
+  "node26":"26.15.1 preference conditional on official action runtime support; no setup-node or PATH change."
+}

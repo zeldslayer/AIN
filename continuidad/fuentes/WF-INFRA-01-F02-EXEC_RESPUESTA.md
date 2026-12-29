@@ -1,0 +1,1 @@
+Autorizo WF-INFRA-01-F02, F02.1–F02.7. Verifica los runtimes soportados, aplica TDD, Code Review, C01 y PQA-01. Preserva los 544 controles, B01–B05 y las protecciones de main. No inicies V2.1 ni fusiones el PR #9.

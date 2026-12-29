@@ -1,3 +1,9 @@
+# WF-INFRA-01-F02 — candidato de corrección CI
+
+Base certificada 74c401ca792ea9d52ce89d81db596ab2faef3f1b; [dictamen](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8194015404). Autorización F02.1–F02.7 materializada; [acta](especificacion/ux/WF-INFRA-01-F02-EXEC.md). Candidato Node 24 nativo, 544 históricos + 4 controles de política, C01 111/467/0 previstos; cierre solo tras PASS bilateral y ausencia de aviso objetivo en logs. No V2.1 ni fusión PR #9; B01–B05 y main intactos.
+
+--- HISTORIA PRESERVADA ---
+
 # AIN-S02.2-V2-PLAN-RAT-CIERRE — candidato documental (2026-12-29 Lima)
 
 Base de espera 943025760c7c7936e0c42359b390e7dad53b220d, CI 52566729545 PASS bilateral 544, C01 109/459/6. VP01–VP06 ratificadas explícitamente; [cierre](especificacion/ux/AIN-S02_2_V2_PLAN_RAT_CIERRE.md) y [WF-INFRA-01-F02 PLAN](especificacion/ux/WF-INFRA-01-F02-PLAN.md) sin ejecución; C01 previsto 110/460/0. Reserva Node 20 no bloqueante aceptada, preferencia 26.15.1 condicionada a soporte oficial. Cierre definitivo solo tras PASS bilateral de SHA sucesor. No V2.1 ni implementación, DDL, migración real, S02.3, AIN-S04, AIN-04 o fusión PR #9. B01–B05 intactas.

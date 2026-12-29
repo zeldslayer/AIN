@@ -1,0 +1,7 @@
+| F02.1 | Fijar base autorizada y enumerar workflows/pines, versiones y avisos | Inventario exacto; logs preexistentes, 544 controles como mínimo (o sucesor vigente), main y PR protegidos |
+| F02.2 | Consultar versiones oficiales, seguridad, action.yml, SHA completo y matriz runner/OS | Selección compatible con runtime soportado; registrar preferencia 26.15.1 y condición de migración node26; excluir referencias mutables |
+| F02.3 | Diseñar comprobaciones de regresión de rutas, permisos, aislamiento y pines | No relajar branch protection, no usar Node 20/bypass, no eliminar tests históricos; verificar detección del aviso sin falsos positivos |
+| F02.4 | Actualizar exclusivamente referencias autorizadas en workflow activo con perfil sucesor | Diff mínimo de infraestructura, preservar gates históricos, Python, Qt, checkout aislado, permisos y rutas; si protección/diff necesita excepción, detener y solicitar aprobación |
+| F02.5 | Ejecutar PQA-01 bilateral y revisar logs | PASS 544 (o sucesor vigente) en Windows y Ubuntu, cero avisos Node 20 en acciones activas actualizadas; distinguir avisos de otros orígenes |
+| F02.6 | Code Review, C01, test de regresión y evidencia del cambio | Ambos ejes PASS; registrar versiones/SHAs exactos, resultados y riesgos; historial y B01–B05 intactos |
+| F02.7 | Cierre documental tras confirmación bilateral | Reserva CI cerrada solo si criterio F02.5 probado; si runner aún solo node24, registrar condición futura node26 sin fingir resolución de todo ciclo; ninguna fusión automática |

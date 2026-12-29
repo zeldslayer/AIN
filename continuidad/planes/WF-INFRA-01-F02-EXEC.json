@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lote": "WF-INFRA-01-F02-EXEC",
+  "espacio": "AIN/WF-INFRA-01/F02/EXEC",
+  "origen": "Registro retrospectivo; filas copiadas literalmente del plan sellado antes de la autorización. No acredita presellado de este índice.",
+  "ids_esperados": [
+    "F02.1",
+    "F02.2",
+    "F02.3",
+    "F02.4",
+    "F02.5",
+    "F02.6",
+    "F02.7"
+  ],
+  "decisiones": [
+    {
+      "id": "F02.1",
+      "referencia": "especificacion/ux/WF-INFRA-01-F02-PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_PROPUESTA.md",
+        "sha256": "30c83fc24b2971d73d92d4bda591b9f748dd0b2c6098c1c8611dffbe54165e3a",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "F02.1"
+    },
+    {
+      "id": "F02.2",
+      "referencia": "especificacion/ux/WF-INFRA-01-F02-PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_PROPUESTA.md",
+        "sha256": "30c83fc24b2971d73d92d4bda591b9f748dd0b2c6098c1c8611dffbe54165e3a",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "F02.2"
+    },
+    {
+      "id": "F02.3",
+      "referencia": "especificacion/ux/WF-INFRA-01-F02-PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_PROPUESTA.md",
+        "sha256": "30c83fc24b2971d73d92d4bda591b9f748dd0b2c6098c1c8611dffbe54165e3a",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "F02.3"
+    },
+    {
+      "id": "F02.4",
+      "referencia": "especificacion/ux/WF-INFRA-01-F02-PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_PROPUESTA.md",
+        "sha256": "30c83fc24b2971d73d92d4bda591b9f748dd0b2c6098c1c8611dffbe54165e3a",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "F02.4"
+    },
+    {
+      "id": "F02.5",
+      "referencia": "especificacion/ux/WF-INFRA-01-F02-PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_PROPUESTA.md",
+        "sha256": "30c83fc24b2971d73d92d4bda591b9f748dd0b2c6098c1c8611dffbe54165e3a",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "F02.5"
+    },
+    {
+      "id": "F02.6",
+      "referencia": "especificacion/ux/WF-INFRA-01-F02-PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_PROPUESTA.md",
+        "sha256": "30c83fc24b2971d73d92d4bda591b9f748dd0b2c6098c1c8611dffbe54165e3a",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "F02.6"
+    },
+    {
+      "id": "F02.7",
+      "referencia": "especificacion/ux/WF-INFRA-01-F02-PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F02-EXEC_PROPUESTA.md",
+        "sha256": "30c83fc24b2971d73d92d4bda591b9f748dd0b2c6098c1c8611dffbe54165e3a",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "F02.7"
+    }
+  ]
+}
