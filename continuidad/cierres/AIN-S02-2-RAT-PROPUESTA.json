@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-RAT-PROPUESTA",
+  "origen": "Mensaje literal del propietario 2026-12-28 Lima, ID desconocido; ratificación explícita de tres decisiones; alcance documental únicamente.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA_RESPUESTA.md",
+    "sha256": "38a488f9d47b5601f84fa38e99929ea71543d8dd347c7a3dc01bc6d59125bcc5",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ratifico F1, F2 y DP06-MIG. Ejecuta AIN-S02.2-RAT-CIERRE, verifica el PASS bilateral de PQA-01 y aplica C01. Preserva B01–B05 y los 519 controles. No inicies implementación ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "F1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA_RESPUESTA.md",
+        "sha256": "38a488f9d47b5601f84fa38e99929ea71543d8dd347c7a3dc01bc6d59125bcc5",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA_RESPUESTA.md",
+        "sha256": "38a488f9d47b5601f84fa38e99929ea71543d8dd347c7a3dc01bc6d59125bcc5",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "DP06-MIG",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA_RESPUESTA.md",
+        "sha256": "38a488f9d47b5601f84fa38e99929ea71543d8dd347c7a3dc01bc6d59125bcc5",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

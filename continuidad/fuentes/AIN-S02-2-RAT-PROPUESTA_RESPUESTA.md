@@ -1,0 +1,1 @@
+Ratifico F1, F2 y DP06-MIG. Ejecuta AIN-S02.2-RAT-CIERRE, verifica el PASS bilateral de PQA-01 y aplica C01. Preserva B01–B05 y los 519 controles. No inicies implementación ni AIN-04 ni fusiones el PR #9.

@@ -1,0 +1,48 @@
+{
+  "base_commit": "03386c88cd9ae6687379a846fd9c086158baddc1",
+  "base_tree": "300738782ada2a57a4e8371b0ac0f74f8bced655",
+  "cambios": {
+    ".github/ain-s02-2-rat-cierre/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión documental"
+    },
+    ".github/ain-s02-2-rat-cierre/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay histórico RAT mediante transporte independiente y PQA de entrada/salida"
+    },
+    ".github/ain-s02-2-rat-cierre/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas de inventario exacto"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push exclusiva; conservar rutas históricas y rechazo por defecto"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Puntero a ratificación y cierre condicionado; historia byte a byte"
+    },
+    "continuidad/cierres/AIN-S02-2-RAT-PROPUESTA.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre C01 del lote prospectivo existente y fuente literal"
+    },
+    "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Cierre C01 del lote prospectivo existente y fuente literal"
+    },
+    "especificacion/ux/AIN-S02_2_RAT_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Conciliación de ratificaciones, reservas y alcance documental"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión local de overlay, ruta CI exclusiva, replay histórico sin alterar gates; PQA bilateral sucesor pendiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Cotejo F1/F2/DP06-MIG con fuente literal y plan sellado; B01–B05 y 519 controles preservados, no DDL/implementación/fusión."
+  }
+}

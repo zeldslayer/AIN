@@ -1,0 +1,25 @@
+{
+  "base_commit": "03386c88cd9ae6687379a846fd9c086158baddc1",
+  "base_tree": "300738782ada2a57a4e8371b0ac0f74f8bced655",
+  "added": [
+    ".github/ain-s02-2-rat-cierre/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-rat-cierre/gate.py",
+    ".github/ain-s02-2-rat-cierre/profile.json",
+    "continuidad/cierres/AIN-S02-2-RAT-PROPUESTA.json",
+    "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA_RESPUESTA.md",
+    "especificacion/ux/AIN-S02_2_RAT_CIERRE.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-rat-cierre/REGISTRO_REVISION.json": "65852d5ed645e67c83864189142ecb9207720c939a5167482c973d2735b2edae",
+    ".github/ain-s02-2-rat-cierre/gate.py": "e73dca04ddf12e6fd448e179b65fcb94395ffa2c2101f43f5aff3c69b3847482",
+    ".github/workflows/ain-ci.yml": "353cc80fa54b1a98571748ed9c55c653b7cf22fd79755e2a66a2e6edcce40fd3",
+    "INICIO_SIGUIENTE_CHAT.md": "5f25ec9d2422b9d93f993f06a0dd1ab80620322cfc09935ef2532b4cdb35fc07",
+    "continuidad/cierres/AIN-S02-2-RAT-PROPUESTA.json": "5046f788e53da983f3de492236145666c09c55a0f550813dc4d19f5b754264ab",
+    "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA_RESPUESTA.md": "38a488f9d47b5601f84fa38e99929ea71543d8dd347c7a3dc01bc6d59125bcc5",
+    "especificacion/ux/AIN-S02_2_RAT_CIERRE.md": "cc4b86d9976ffb267f068fcb8ac5eec7f4e0cb25288c514c22a79c0c6b575dc7"
+  }
+}

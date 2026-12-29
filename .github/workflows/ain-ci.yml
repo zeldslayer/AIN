@@ -1,7 +1,7 @@
 name: AIN PQA-01
 on:
   push:
-    branches: [wf-infra-01/ci-v1.103.4, ain-03/cierre-v1.103.4, ain-s02/s02-0-rat, ain-s02/s02-1-diseno, ain-s02/s02-1-rat, ain-s02/s02-1-mt01, ain-s02/s02-1-mt01-e07, ain-s02/s02-2-entrada, ain-s02/s02-2-entrada-f01, ain-s02/s02-2-rat]
+    branches: [wf-infra-01/ci-v1.103.4, ain-03/cierre-v1.103.4, ain-s02/s02-0-rat, ain-s02/s02-1-diseno, ain-s02/s02-1-rat, ain-s02/s02-1-mt01, ain-s02/s02-1-mt01-e07, ain-s02/s02-2-entrada, ain-s02/s02-2-entrada-f01, ain-s02/s02-2-rat, ain-s02/s02-2-rat-cierre]
   pull_request:
     branches: [main]
 permissions:
@@ -24,6 +24,7 @@ jobs:
       S02_ENTRY: ${{ github.event_name == 'push' && github.repository == 'zeldslayer/AIN' && github.ref_name == 'ain-s02/s02-2-entrada' }}
       S02_ENTRY_F01: ${{ github.event_name == 'push' && github.repository == 'zeldslayer/AIN' && github.ref_name == 'ain-s02/s02-2-entrada-f01' }}
       S02_ENTRY_RAT: ${{ github.event_name == 'push' && github.repository == 'zeldslayer/AIN' && github.ref_name == 'ain-s02/s02-2-rat' }}
+      S02_ENTRY_RAT_CLOSE: ${{ github.event_name == 'push' && github.repository == 'zeldslayer/AIN' && github.ref_name == 'ain-s02/s02-2-rat-cierre' }}
       S02_DESIGN: ${{ github.event_name == 'push' && github.repository == 'zeldslayer/AIN' && github.ref_name == 'ain-s02/s02-1-diseno' }}
       S02_RAT: ${{ github.event_name == 'push' && github.repository == 'zeldslayer/AIN' && github.ref_name == 'ain-s02/s02-0-rat' }}
       S02_AUDIT: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s02/s02-0-auditoria' && github.base_ref == 'main' }}
@@ -53,15 +54,18 @@ jobs:
       - name: Diagnóstico Qt offscreen
         run: python -c "from PySide6.QtWidgets import QApplication; app=QApplication([]); print(app.platformName())"
       - name: Rechazar ruta no autorizada
-        if: env.LEGACY != 'true' && env.S01_PREPARACION != 'true' && env.S01_F03 != 'true' && env.S01_3 != 'true' && env.S01_FINAL != 'true' && env.S02_AUDIT != 'true' && env.S02_RAT != 'true' && env.S02_DESIGN != 'true' && env.S02_DESIGN_RAT != 'true' && env.S02_MT01 != 'true' && env.S02_MT01_E07 != 'true' && env.S02_ENTRY != 'true' && env.S02_ENTRY_F01 != 'true' && env.S02_ENTRY_RAT != 'true'
+        if: env.LEGACY != 'true' && env.S01_PREPARACION != 'true' && env.S01_F03 != 'true' && env.S01_3 != 'true' && env.S01_FINAL != 'true' && env.S02_AUDIT != 'true' && env.S02_RAT != 'true' && env.S02_DESIGN != 'true' && env.S02_DESIGN_RAT != 'true' && env.S02_MT01 != 'true' && env.S02_MT01_E07 != 'true' && env.S02_ENTRY != 'true' && env.S02_ENTRY_F01 != 'true' && env.S02_ENTRY_RAT != 'true' && env.S02_ENTRY_RAT_CLOSE != 'true'
         run: python -c "raise SystemExit('Ruta CI no autorizada')"
       - name: Git Windows rutas largas S01.7
-        if: runner.os == 'Windows' && (env.S01_FINAL == 'true' || env.S02_AUDIT == 'true' || env.S02_RAT == 'true' || env.S02_DESIGN == 'true' || env.S02_DESIGN_RAT == 'true' || env.S02_MT01 == 'true' || env.S02_MT01_E07 == 'true' || env.S02_ENTRY == 'true' || env.S02_ENTRY_F01 == 'true' || env.S02_ENTRY_RAT == 'true')
+        if: runner.os == 'Windows' && (env.S01_FINAL == 'true' || env.S02_AUDIT == 'true' || env.S02_RAT == 'true' || env.S02_DESIGN == 'true' || env.S02_DESIGN_RAT == 'true' || env.S02_MT01 == 'true' || env.S02_MT01_E07 == 'true' || env.S02_ENTRY == 'true' || env.S02_ENTRY_F01 == 'true' || env.S02_ENTRY_RAT == 'true' || env.S02_ENTRY_RAT_CLOSE == 'true')
         shell: pwsh
         run: |
           git config --local core.longpaths true
           if ($LASTEXITCODE -ne 0) { throw 'No se pudo configurar core.longpaths' }
           if ((git config --bool --get core.longpaths) -ne 'true') { throw 'core.longpaths no activo' }
+      - name: PQA-01 S02.2 RAT CIERRE
+        if: env.S02_ENTRY_RAT_CLOSE == 'true'
+        run: python -B .github/ain-s02-2-rat-cierre/gate.py
       - name: PQA-01 S02.2 RAT
         if: env.S02_ENTRY_RAT == 'true'
         run: python -B .github/ain-s02-2-rat/gate.py
