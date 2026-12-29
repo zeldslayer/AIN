@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-0-RAT-F01",
+  "espacio": "AIN/AIN-S02/RAT-F01",
+  "origen": "Transcripción literal de la propuesta de siete actividades presentada en chat antes de aprobación; persistencia Git retrospectiva (no se acredita presellado).",
+  "ids_esperados": [
+    "F01.1",
+    "F01.2",
+    "F01.3",
+    "F01.4",
+    "F01.5",
+    "F01.6",
+    "F01.7"
+  ],
+  "decisiones": [
+    {
+      "id": "F01.1",
+      "referencia": "especificacion/ux/AIN-S02_0_RAT_F01.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_PROPUESTA.md",
+        "sha256": "2dd5febeadff335266a713ecde1af48a00e660144a7fd15f785a79b20ecf77d1",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "F01.1"
+    },
+    {
+      "id": "F01.2",
+      "referencia": "especificacion/ux/AIN-S02_0_RAT_F01.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_PROPUESTA.md",
+        "sha256": "2dd5febeadff335266a713ecde1af48a00e660144a7fd15f785a79b20ecf77d1",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "F01.2"
+    },
+    {
+      "id": "F01.3",
+      "referencia": "especificacion/ux/AIN-S02_0_RAT_F01.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_PROPUESTA.md",
+        "sha256": "2dd5febeadff335266a713ecde1af48a00e660144a7fd15f785a79b20ecf77d1",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "F01.3"
+    },
+    {
+      "id": "F01.4",
+      "referencia": "especificacion/ux/AIN-S02_0_RAT_F01.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_PROPUESTA.md",
+        "sha256": "2dd5febeadff335266a713ecde1af48a00e660144a7fd15f785a79b20ecf77d1",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "F01.4"
+    },
+    {
+      "id": "F01.5",
+      "referencia": "especificacion/ux/AIN-S02_0_RAT_F01.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_PROPUESTA.md",
+        "sha256": "2dd5febeadff335266a713ecde1af48a00e660144a7fd15f785a79b20ecf77d1",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "F01.5"
+    },
+    {
+      "id": "F01.6",
+      "referencia": "especificacion/ux/AIN-S02_0_RAT_F01.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_PROPUESTA.md",
+        "sha256": "2dd5febeadff335266a713ecde1af48a00e660144a7fd15f785a79b20ecf77d1",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "F01.6"
+    },
+    {
+      "id": "F01.7",
+      "referencia": "especificacion/ux/AIN-S02_0_RAT_F01.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_PROPUESTA.md",
+        "sha256": "2dd5febeadff335266a713ecde1af48a00e660144a7fd15f785a79b20ecf77d1",
+        "desde": 8,
+        "hasta": 8
+      },
+      "ancla": "F01.7"
+    }
+  ]
+}

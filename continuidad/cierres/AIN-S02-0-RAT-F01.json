@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-0-RAT-F01",
+  "origen": "Aprobación literal expresa del propietario 2026-12-28 Lima, ID mensaje desconocido. No autoriza implementación.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md",
+    "sha256": "6fa7f0a3a72614e1ee9ca8e302139184ee44b0376a40d13f6c4cd6ccbafe82a2",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Apruebo AIN-S02.0-RAT-F01, F01.1–F01.7. Corrige la infraestructura de regresión Windows mediante Diagnosing Bugs, TDD, Code Review, C01 y PQA-01. Preserva las 13 ratificaciones, B01–B05 y los 513 controles previstos. No inicies implementación, AIN-S04 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "F01.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md",
+        "sha256": "6fa7f0a3a72614e1ee9ca8e302139184ee44b0376a40d13f6c4cd6ccbafe82a2",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md",
+        "sha256": "6fa7f0a3a72614e1ee9ca8e302139184ee44b0376a40d13f6c4cd6ccbafe82a2",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md",
+        "sha256": "6fa7f0a3a72614e1ee9ca8e302139184ee44b0376a40d13f6c4cd6ccbafe82a2",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md",
+        "sha256": "6fa7f0a3a72614e1ee9ca8e302139184ee44b0376a40d13f6c4cd6ccbafe82a2",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.5",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md",
+        "sha256": "6fa7f0a3a72614e1ee9ca8e302139184ee44b0376a40d13f6c4cd6ccbafe82a2",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.6",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md",
+        "sha256": "6fa7f0a3a72614e1ee9ca8e302139184ee44b0376a40d13f6c4cd6ccbafe82a2",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F01.7",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md",
+        "sha256": "6fa7f0a3a72614e1ee9ca8e302139184ee44b0376a40d13f6c4cd6ccbafe82a2",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

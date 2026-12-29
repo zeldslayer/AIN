@@ -1,3 +1,9 @@
+# AIN-S02.0-RAT-F01 — candidato de cierre (2026-12-28 Lima)
+
+Leer [acta F01](especificacion/ux/AIN-S02_0_RAT_F01.md), [perfil sucesor](.github/ain-s02-0-rat-f01/profile.json) y [C01 F01](continuidad/cierres/AIN-S02-0-RAT-F01.json). CI bilateral exacto obligatorio; 518 controles previstos, C01 91/409/0. Se conservan las 13 ratificaciones/B01–B05, PR #9 sin fusión y código intacto. No iniciar S02.1, implementación, AIN-S04 ni AIN-04. Si falla, checkpoint parcial, no avanzar.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.0-RAT-CIERRE — candidato documental (2026-12-28 Lima)
 
 Leer [acta](especificacion/ux/AIN-S02_0_RAT_CIERRE.md), [C01](continuidad/cierres/AIN-S02-0-RAT.json) y [perfil](.github/ain-s02-0-rat/profile.json). 13 ratificaciones explícitas; B01–B05 preservadas. C01 esperado 90 lotes/402 registros/0 pendientes; exigir CI bilateral del SHA exacto antes de dar por cerrado RAT. S02.1 requiere autorización posterior de diseño; no implementación, AIN-S04, AIN-04 ni fusión PR #9. main intacto.

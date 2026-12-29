@@ -1,0 +1,72 @@
+{
+  "base_commit": "3b28b808130d0dd5239f0b6138082c6e8c0b3903",
+  "base_tree": "0439be798a03b6890e380839c840525ee614b37d",
+  "cambios": {
+    ".github/ain-s02-0-rat-f01/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de dos ejes independientes"
+    },
+    ".github/ain-s02-0-rat-f01/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro de diagnóstico, señal roja, verde y límites"
+    },
+    ".github/ain-s02-0-rat-f01/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA de entrada/salida, replay de los 513 originales y C01 integral, delta exacto"
+    },
+    ".github/ain-s02-0-rat-f01/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellado SHA-256 del delta exacto"
+    },
+    ".github/ain-s02-0-rat-f01/replay.py": {
+      "accion": "nuevo",
+      "justificacion": "Clones hermanos directos, refs locales y SHA exactos"
+    },
+    ".github/ain-s02-0-rat-f01/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Cuatro controles adicionales de protección y autorización"
+    },
+    ".github/ain-s02-0-rat-f01/test_replay.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresión RED/GREEN topológica con Git real"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Enruta únicamente el push RAT al gate sucesor"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Puntero actualizado de modo aditivo, historia idéntica"
+    },
+    "continuidad/cierres/AIN-S02-0-RAT-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Siete aprobaciones explícitas con evidencia literal"
+    },
+    "continuidad/fuentes/AIN-S02-0-RAT-F01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Propuesta previa en chat, recuperación retrospectiva documentada"
+    },
+    "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente literal del propietario"
+    },
+    "continuidad/planes/AIN-S02-0-RAT-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "Población exacta de siete actividades F01 y anclas"
+    },
+    "especificacion/ux/AIN-S02_0_RAT_F01.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta de causa, corrección y condiciones de cierre"
+    }
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente: 7 aprobaciones F01, respuesta/anclas SHA correctas; preserva 13 RAT, B01–B05, 507+6 controles exactos y 5 nuevos; refs y alcance. CI bilateral pendiente, sin implementación."
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente técnica: 5/5 pruebas locales, workflow limitado, clones hermanos (AUDIT ROOT.parent de CI anterior), PQA y C01 íntegros en diseño. No se acredita presellado prospectivo del lote F01; recuperación literal retrospectiva documentada, no inicia próxima ronda. RED/GREEN local fuera del árbol, TDD resume. CI nativo y C01 completo pendientes."
+  }
+}

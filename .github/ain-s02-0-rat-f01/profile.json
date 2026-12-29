@@ -1,0 +1,37 @@
+{
+  "base_commit": "3b28b808130d0dd5239f0b6138082c6e8c0b3903",
+  "base_tree": "0439be798a03b6890e380839c840525ee614b37d",
+  "added": [
+    ".github/ain-s02-0-rat-f01/REGISTRO_REVISION.json",
+    ".github/ain-s02-0-rat-f01/TDD.txt",
+    ".github/ain-s02-0-rat-f01/gate.py",
+    ".github/ain-s02-0-rat-f01/profile.json",
+    ".github/ain-s02-0-rat-f01/replay.py",
+    ".github/ain-s02-0-rat-f01/test_gate.py",
+    ".github/ain-s02-0-rat-f01/test_replay.py",
+    "continuidad/cierres/AIN-S02-0-RAT-F01.json",
+    "continuidad/fuentes/AIN-S02-0-RAT-F01_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md",
+    "continuidad/planes/AIN-S02-0-RAT-F01.json",
+    "especificacion/ux/AIN-S02_0_RAT_F01.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    "continuidad/fuentes/AIN-S02-0-RAT-F01_PROPUESTA.md": "2dd5febeadff335266a713ecde1af48a00e660144a7fd15f785a79b20ecf77d1",
+    "continuidad/fuentes/AIN-S02-0-RAT-F01_RESPUESTA.md": "6fa7f0a3a72614e1ee9ca8e302139184ee44b0376a40d13f6c4cd6ccbafe82a2",
+    "continuidad/planes/AIN-S02-0-RAT-F01.json": "3f35c3ab48eb0ac15f52d00fa894a89763643d644b92d62794cde14a1b20634c",
+    "continuidad/cierres/AIN-S02-0-RAT-F01.json": "7c70fd094b9aeb884fd3044f3823b8ff208b79d145fbf888e50b425a9b8b5228",
+    "especificacion/ux/AIN-S02_0_RAT_F01.md": "5dfa5994177a091958fb47be3fb83c3f0ae00cca2ea18ea8af2a73e1a793bbe5",
+    "INICIO_SIGUIENTE_CHAT.md": "dc412469393debc74c465b33693f06e5f7480c70bf67b6471aa76fdab26a460a",
+    ".github/workflows/ain-ci.yml": "30d9016deca05918d4d0ee3520b84c33b6343fc4572c0a1d89e925e8e53fce5d",
+    ".github/ain-s02-0-rat-f01/gate.py": "38263ddceacf25364f85179b43b1c220ba28ed435321981e32e36738d918e4c7",
+    ".github/ain-s02-0-rat-f01/replay.py": "903e8bab26b0ab701aa3701b9f5497b1d222cffa59064dfd8c6e9648f332f15a",
+    ".github/ain-s02-0-rat-f01/test_gate.py": "8c33660bd433378309deb8fd5173a8fa00fec296624c980b78acbf346453b5d6",
+    ".github/ain-s02-0-rat-f01/test_replay.py": "b929ca55c1e14e838e82d25cad9fd57203acd895dbbed5f656713057ba93d2ed",
+    ".github/ain-s02-0-rat-f01/TDD.txt": "5eb180e421045ce1fe96d7a6d5df998aac163d3f2b421e25b5d0b45d775790c6",
+    ".github/ain-s02-0-rat-f01/REGISTRO_REVISION.json": "9f9a840927608f4f321398c4205a186c759a9bf9ad3ffc58f275087111ad558a"
+  }
+}

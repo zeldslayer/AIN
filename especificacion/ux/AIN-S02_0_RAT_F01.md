@@ -1,0 +1,9 @@
+# AIN-S02.0-RAT-F01 — candidato de cierre documental (2026-12-28 Lima)
+
+Base fallida 3b28b808130d0dd5239f0b6138082c6e8c0b3903, árbol 0439be798a03b6890e380839c840525ee614b37d. Run 52416434032: Ubuntu PASS 513 controles y C01 90/402/0 (job 162141085627); Windows FAIL (job 162141085184) tras PQA entrada, fatal: '$GIT_DIR' too big y git worktree add exit 128 en S01.5-plan/s010. Auditoría histórica d219f3bbfeb5580e4eebe5662f63c1147048bdd0, run 52413406063 Windows PASS; misma operación s010, ruta destino 203 caracteres frente a 216 del fallo. La diferencia es el nivel rat- adicional de 13 caracteres. core.longpaths ya activo; no basta para el límite interno. No se acredita defecto de producto.
+
+## Corrección y pruebas
+F01.1–F01.7 autorizadas. C01 conserva 13 ratificaciones originales y B01–B05; se añade lote retrospectivo literal de siete aprobaciones (no presellado). En el replay nuevo, RAT y AUDIT se clonan como hermanos directos del checkout CI, con padre idéntico al de la auditoría exitosa. Se ejecuta verify entrada original RAT, gate completo original AUDIT (507), suite RAT original (6), verify salida original RAT; después suite F01 (5), C01 y PQA salida. No se sustituye, modifica ni omite ninguna prueba histórica. Se preservan refs y SHAs en clones locales aislados, sin escrituras remotas. Señal RED de topología en Git real y GREEN local, no reproducción del binario Git Windows en Linux; confirmar mediante CI Windows nativo. Registro TDD en .github/ain-s02-0-rat-f01/TDD.txt.
+
+## Condición de cierre
+PQA entrada C01 90/402/0; salida 91/409/0; 513 controles anteriores + 5 nuevos = 518 por plataforma. Cierre condicionado a PASS bilateral del SHA exacto; no fusión PR #9, no implementación ni AIN-S04/AIN-04. No se inicia S02.1; requiere autorización posterior. Código funcional, reservas, propietarios, plan y auditoría sin cambio.

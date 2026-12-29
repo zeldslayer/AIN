@@ -1,0 +1,1 @@
+Apruebo AIN-S02.0-RAT-F01, F01.1–F01.7. Corrige la infraestructura de regresión Windows mediante Diagnosing Bugs, TDD, Code Review, C01 y PQA-01. Preserva las 13 ratificaciones, B01–B05 y los 513 controles previstos. No inicies implementación, AIN-S04 ni AIN-04 ni fusiones el PR #9.
