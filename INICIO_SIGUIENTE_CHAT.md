@@ -1,3 +1,9 @@
+# AIN-S02.2-DDL-01 — candidato aislado
+
+Leer [dictamen](especificacion/ux/AIN-S02_2_DDL_01.md), [PQA](.github/ain-s02-2-ddl-01/profile.json), [C01](continuidad/cierres/AIN-S02-2-DDL-01.json). 519 históricos + 13 nuevos = 532 previstos; C01 101/441/0; verificar PASS bilateral del SHA sucesor. Catalog y CLI permanecen v2; CatalogV3 y migración explícita únicamente probados en fixtures. B01–B05, main y PR #9 protegidos. No migración real, importación, S02.3, AIN-S04 ni AIN-04; no fusionar PR #9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-SQLITE-RAT — ratificación documental candidata
 
 PF01–PF06 ratificadas explícitamente. Leer [acta](especificacion/ux/AIN-S02_2_SQLITE_RAT.md), [C01](continuidad/cierres/AIN-S02-2-SQLITE-PF-R1.json) y [perfil](.github/ain-s02-2-sqlite-rat/profile.json). Exigir PASS bilateral de la propuesta (run 52439753201) y SHA sucesor; 519 históricos, C01 esperado 100/440/0. B01–B05, SQLite 2, main y PR #9 protegidos. No DDL, implementación, importación, migración, recuperación real, S02.3, AIN-S04 ni AIN-04; no fusionar PR #9.

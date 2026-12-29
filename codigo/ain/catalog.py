@@ -20,19 +20,23 @@ class MigrationRequired(ValueError):
 
 
 class Catalog:
+    schema_version = SCHEMA_VERSION
+    schema = SCHEMA
+    empty_schema_query = "SELECT name FROM sqlite_master WHERE type='table'"
+
     def __init__(self, path):
         self.path = Path(path)
         self.db = sqlite3.connect(self.path)
         self.db.execute('PRAGMA foreign_keys=ON')
         try:
             version = self.db.execute('PRAGMA user_version').fetchone()[0]
-            if version == 0 and not self.db.execute('SELECT name FROM sqlite_master WHERE type=\'table\'').fetchone():
+            if version == 0 and not self.db.execute(self.empty_schema_query).fetchone():
                 with self.transaction():
-                    for sql in SCHEMA:
+                    for sql in self.schema:
                         self.db.execute(sql)
                     self.db.executemany('INSERT INTO divisions VALUES (?)', [(x,) for x in DIVISIONS])
-                    self.db.execute(f'PRAGMA user_version={SCHEMA_VERSION}')
-            elif version != SCHEMA_VERSION:
+                    self.db.execute(f'PRAGMA user_version={self.schema_version}')
+            elif version != self.schema_version:
                 raise MigrationRequired(f'Esquema {version}: requiere migración explícita o versión compatible')
         except BaseException:
             self.db.close()

@@ -1,0 +1,37 @@
+{
+  "base_commit": "2115ec7e791745d897609c3e92a32987ee62f40a",
+  "base_tree": "7abb89b9e956501136e121241a10662eeb357d11",
+  "added": [
+    ".github/ain-s02-2-ddl-01/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-ddl-01/TDD.txt",
+    ".github/ain-s02-2-ddl-01/gate.py",
+    ".github/ain-s02-2-ddl-01/profile.json",
+    "codigo/ain/catalog_v3.py",
+    "codigo/ain/schema_v3.py",
+    "codigo/tests/test_schema_v3.py",
+    "continuidad/cierres/AIN-S02-2-DDL-01.json",
+    "continuidad/fuentes/AIN-S02-2-DDL-01.md",
+    "continuidad/planes/AIN-S02-2-DDL-01.json",
+    "especificacion/ux/AIN-S02_2_DDL_01.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md",
+    "codigo/ain/catalog.py"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-ddl-01/REGISTRO_REVISION.json": "0647958cefd28c6d781a7e1ee14f3161aa556053461b4b7df21b12d135dbfd63",
+    ".github/ain-s02-2-ddl-01/TDD.txt": "8b3d0b7514bbddd3f3da717723522dd4d6e57d1907acfbbe7f37ae312b1b6bee",
+    ".github/ain-s02-2-ddl-01/gate.py": "0b27d5bb43f513dd34e2c610c19eda4807810de4668ae3fbf23595967bf1020a",
+    ".github/workflows/ain-ci.yml": "694b15e47fdf0c4c918df94369bf8e7f5d8e6e9fa336a9fcc94c2adfe4c22d17",
+    "INICIO_SIGUIENTE_CHAT.md": "c86750ded88437b870e63b59ad8b40f79afce268ddb41142fb3499b4ffda4078",
+    "codigo/ain/catalog.py": "5a51114b35a11b386c448d4a47e3a386cba86fb8c67c0d375bea3b1df728077d",
+    "codigo/ain/catalog_v3.py": "147b7401dc719912e09d756a5b0ef619ed5390eecb4ad9be4cf833d17f56ddfb",
+    "codigo/ain/schema_v3.py": "9a4c0005ef719a122bc2b8e5a53ac670dbcbd677dc5bec09060d532d1274bd2b",
+    "codigo/tests/test_schema_v3.py": "c74153ede6b18a0a5a71c484669e38948c8957784fefa8974203b908aaac67df",
+    "continuidad/cierres/AIN-S02-2-DDL-01.json": "8bf43bddde0ea926f76eb56cd1209a79377b4d5a3980eacf98a29d9eb6e77cd1",
+    "continuidad/fuentes/AIN-S02-2-DDL-01.md": "4a1dda3aca8384841442202ba2b7938b4af89b57a954a72712962b32eb9c3206",
+    "continuidad/planes/AIN-S02-2-DDL-01.json": "692879b6915edd761ba1b22d667cdc904fdb1a0f6142d44bf49f5350adc29606",
+    "especificacion/ux/AIN-S02_2_DDL_01.md": "160f91939eb2eb22bdc4f7591eb09320d2aca8cc8609fd6f963145d2252649b9"
+  }
+}

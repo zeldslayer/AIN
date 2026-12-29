@@ -1,0 +1,12 @@
+# AIN-S02.2-DDL-01 — candidato de implementación aislada
+
+Base bilateral certificada 2115ec7e791745d897609c3e92a32987ee62f40a, árbol 7abb89b9e956501136e121241a10662eeb357d11; run [52440367354](https://github.com/zeldslayer/AIN/actions/runs/52440367354), 519 históricos y C01 100/440/0. Autoridad: [PF01–PF06](AIN-S02_2_SQLITE_DISENO.md), [ratificación](AIN-S02_2_SQLITE_RAT.md), [autorización](../../continuidad/fuentes/AIN-S02-2-DDL-01.md).
+
+## Entrega y límites
+- PF01: CatalogV3 explícito, mismas cuatro tablas AS y API heredada. Catalog, CLI y migrate v1→v2 conservan v2 como valor por defecto: no se migra por apertura ni se habilita la CLI sucesora.
+- PF02–PF05: doce tablas dict_ y cinco índices adicionales no redundantes, claves y FK restrictivas, NOT NULL, CHECK de estados/tuplas completas. STRICT exige clases de almacenamiento; WITHOUT ROWID en las dos PK enteras impide asignación implícita de NULL. SQLite ≥3.37. No hay objetos que alteren tabla AS ni FK hacia AS. Los valores exactos utilizan TEXT; no REAL.
+- PF06: migrate_to_v3(path) explícito con ruta existente, versión/firma/integridad/FK, reserva BEGIN IMMEDIATE, espacio estimado, backup SQLite exclusivo único con verificación lógica y relectura, SHA-256/tamaño, DDL transaccional sin executescript, user_version=3, comparación AS y relectura. Rollback verificable y respaldo retenido ante fallo previo; error posterior al commit exige aislamiento, no downgrade. El coordinador debe cerrar otras operaciones y autorizar por separado toda ejecución real. No se ejecuta sobre BD real.
+- Diferido: interfaz de escritura/lectura del diccionario F1/F2 más allá del esquema/migración, canonización, importación e idempotencia, validación transaccional de coherencia multi-fila, tipo numérico exacto y factor, evidencias y roles, retiro/sustitución sin ciclos, API de recuperación y consumidores. No se afirma CA02/03/07 aceptada ni resolución de B01–B05. No se importa fuente privada.
+
+## Verificación
+13 nuevas pruebas sintéticas (schema, legacy, rechazo, integridad y restricciones, WAL, DDL/backup/commit fallidos); 5 históricas de catálogo ejecutadas localmente: 18/18 PASS. TDD registro adjunto al perfil. PQA sucesor debe reproducir 519 históricos exactos, ejecutar regresión producto en candidato y exigir 13 pruebas nuevas sin skip ni esperado fallo; total acumulado 532, sin doble conteo. C01 previsto 101/441/0. Revalidación Ubuntu y Windows obligatoria; candidato no certificado hasta evidencia bilateral. No iniciar S02.3, AIN-S04, AIN-04 ni fusionar PR #9.

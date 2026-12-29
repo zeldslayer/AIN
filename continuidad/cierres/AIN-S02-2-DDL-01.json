@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-DDL-01",
+  "origen": "Mensaje literal del propietario; alcance limitado a DDL y migración explícita de fixtures.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-DDL-01.md",
+    "sha256": "4a1dda3aca8384841442202ba2b7938b4af89b57a954a72712962b32eb9c3206",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-DDL-01 conforme a PF01–PF06. Aplica TDD, regresión integral, C01 y PQA-01 en bases de prueba aisladas. Preserva B01–B05 y los 519 controles. No migres la base real, inicies S02.3 o AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-DDL-01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-DDL-01.md",
+        "sha256": "4a1dda3aca8384841442202ba2b7938b4af89b57a954a72712962b32eb9c3206",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "base_commit": "2115ec7e791745d897609c3e92a32987ee62f40a",
+  "base_tree": "7abb89b9e956501136e121241a10662eeb357d11",
+  "cambios": {
+    ".github/ain-s02-2-ddl-01/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, control y trazabilidad de alcance DDL-01."
+    },
+    ".github/ain-s02-2-ddl-01/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, control y trazabilidad de alcance DDL-01."
+    },
+    ".github/ain-s02-2-ddl-01/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, control y trazabilidad de alcance DDL-01."
+    },
+    ".github/ain-s02-2-ddl-01/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, control y trazabilidad de alcance DDL-01."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta CI push específica, preserva controles obligatorios y rutas anteriores."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Estado vigente, historial íntegro."
+    },
+    "codigo/ain/catalog.py": {
+      "accion": "modificado",
+      "justificacion": "Configuración de esquema extensible; default y conducta v2 intactos."
+    },
+    "codigo/ain/catalog_v3.py": {
+      "accion": "nuevo",
+      "justificacion": "Frontera v3 opt-in y migración explícita verificada."
+    },
+    "codigo/ain/schema_v3.py": {
+      "accion": "nuevo",
+      "justificacion": "DDL PF01–PF05 aditivo y restricciones físicas."
+    },
+    "codigo/tests/test_schema_v3.py": {
+      "accion": "nuevo",
+      "justificacion": "13 regresiones sintéticas nuevas, sin modificar pruebas previas."
+    },
+    "continuidad/cierres/AIN-S02-2-DDL-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, control y trazabilidad de alcance DDL-01."
+    },
+    "continuidad/fuentes/AIN-S02-2-DDL-01.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, control y trazabilidad de alcance DDL-01."
+    },
+    "continuidad/planes/AIN-S02-2-DDL-01.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, control y trazabilidad de alcance DDL-01."
+    },
+    "especificacion/ux/AIN-S02_2_DDL_01.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia, control y trazabilidad de alcance DDL-01."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión local del diff por rutas: nuevo DDL separado, transacción individual, FK y rollback/backup verificados; pruebas de frontera y defectos RED/GREEN; CI acumulativa pendiente de ejecución bilateral.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Cotejo PF01–PF06: 12 tablas, cinco índices, v2 preservado, no datos reales, capa semántica diferida, autorización literal, reservas y restricciones vigentes; sin aceptación funcional ni certificación bilateral aún.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "AIN-S02.3",
+    "AIN-S04",
+    "AIN-04"
+  ]
+}

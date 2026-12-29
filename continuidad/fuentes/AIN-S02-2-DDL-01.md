@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-DDL-01 conforme a PF01–PF06. Aplica TDD, regresión integral, C01 y PQA-01 en bases de prueba aisladas. Preserva B01–B05 y los 519 controles. No migres la base real, inicies S02.3 o AIN-04 ni fusiones el PR #9.
