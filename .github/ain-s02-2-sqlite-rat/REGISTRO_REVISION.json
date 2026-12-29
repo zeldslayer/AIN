@@ -1,0 +1,48 @@
+{
+  "base_commit": "71a08196ab98149cddc6a18c222348c5bbb715fb",
+  "base_tree": "113454261d2803545397bdd2140a18bba40e2939",
+  "cambios": {
+    ".github/ain-s02-2-sqlite-rat/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión de dos ejes"
+    },
+    ".github/ain-s02-2-sqlite-rat/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay del diseño físico exacto con transporte independiente, PQA entrada/salida y C01"
+    },
+    ".github/ain-s02-2-sqlite-rat/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas de inventario exacto"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push exclusiva; conserva rutas previas y rechazo por defecto"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Puntero documental vigente con historia byte a byte"
+    },
+    "continuidad/cierres/AIN-S02-2-SQLITE-PF-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 cierre de lote prospectivo y fuente literal"
+    },
+    "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 cierre de lote prospectivo y fuente literal"
+    },
+    "especificacion/ux/AIN-S02_2_SQLITE_RAT.md": {
+      "accion": "nuevo",
+      "justificacion": "Conciliación de seis ratificaciones sin autorización funcional"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión local de alcance, huellas, anclas, ruta CI exclusiva y replay del gate de diseño sin alterar controles históricos; CI bilateral pendiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Cotejo del plan PF01–PF06 y respuesta expresa, sin duplicar decisiones; tablas y diseños sellados intactos, B01–B05 y 519 históricos protegidos; sin DDL, migración, importación ni implementación/fusión."
+  }
+}

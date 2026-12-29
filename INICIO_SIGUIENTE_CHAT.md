@@ -1,3 +1,9 @@
+# AIN-S02.2-SQLITE-RAT — ratificación documental candidata
+
+PF01–PF06 ratificadas explícitamente. Leer [acta](especificacion/ux/AIN-S02_2_SQLITE_RAT.md), [C01](continuidad/cierres/AIN-S02-2-SQLITE-PF-R1.json) y [perfil](.github/ain-s02-2-sqlite-rat/profile.json). Exigir PASS bilateral de la propuesta (run 52439753201) y SHA sucesor; 519 históricos, C01 esperado 100/440/0. B01–B05, SQLite 2, main y PR #9 protegidos. No DDL, implementación, importación, migración, recuperación real, S02.3, AIN-S04 ni AIN-04; no fusionar PR #9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2 — diseño físico SQLite candidato
 
 RAT-CIERRE bilateral PASS 519 (run 52436068233), C01 98/433/0. Leer [diseño](especificacion/ux/AIN-S02_2_SQLITE_DISENO.md), [preguntas](continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1.md) y [perfil](.github/ain-s02-2-sqlite-design/profile.json). PF01–PF06 pendientes; exigir PASS bilateral sucesor, C01 100/440/6 previsto. SQLite 2 y B01–B05 intactas; sin DDL, implementación, importación, migración o recuperación real; no S02.3, AIN-S04 ni AIN-04; no fusionar PR #9.

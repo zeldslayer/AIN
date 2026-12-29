@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-SQLITE-PF-R1",
+  "origen": "Mensaje literal del propietario 2026-12-28 Lima, ID desconocido; ratificación colectiva expresa de PF01–PF06, alcance exclusivamente documental.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1_RESPUESTA.md",
+    "sha256": "d5c46008d455f7936bde845c96590e31c952ce728d1244ec34c26acea6cae785",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ratifico PF01–PF06. Ejecuta AIN-S02.2-SQLITE-RAT, verifica el PASS bilateral de PQA-01 y aplica C01. Preserva B01–B05 y los 519 controles. No inicies implementación, DDL, migración ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "PF01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1_RESPUESTA.md",
+        "sha256": "d5c46008d455f7936bde845c96590e31c952ce728d1244ec34c26acea6cae785",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "PF02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1_RESPUESTA.md",
+        "sha256": "d5c46008d455f7936bde845c96590e31c952ce728d1244ec34c26acea6cae785",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "PF03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1_RESPUESTA.md",
+        "sha256": "d5c46008d455f7936bde845c96590e31c952ce728d1244ec34c26acea6cae785",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "PF04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1_RESPUESTA.md",
+        "sha256": "d5c46008d455f7936bde845c96590e31c952ce728d1244ec34c26acea6cae785",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "PF05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1_RESPUESTA.md",
+        "sha256": "d5c46008d455f7936bde845c96590e31c952ce728d1244ec34c26acea6cae785",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "PF06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1_RESPUESTA.md",
+        "sha256": "d5c46008d455f7936bde845c96590e31c952ce728d1244ec34c26acea6cae785",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

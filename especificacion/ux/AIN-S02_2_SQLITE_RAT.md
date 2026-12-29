@@ -1,0 +1,19 @@
+# AIN-S02.2-SQLITE-RAT — ratificación documental del diseño físico
+
+Base de propuesta 71a08196ab98149cddc6a18c222348c5bbb715fb, árbol 113454261d2803545397bdd2140a18bba40e2939; [run 52439753201](https://github.com/zeldslayer/AIN/actions/runs/52439753201), Ubuntu 162219591441 y Windows 162219591752. Base histórica RAT-CIERRE ya PASS bilateral 519 y C01 98/433/0. Al preparar este candidato, Ubuntu de la propuesta acredita entrada/salida PASS, 519 históricos y C01 100/440/6; Windows sigue en ejecución. La certificación del diseño físico exige PASS bilateral del SHA de propuesta; la ratificación documental se materializa como candidato condicionado, no acredita ejecución ni acepta una fase posterior.
+
+Autoridad: [diseño físico íntegro](AIN-S02_2_SQLITE_DISENO.md), [preguntas preselladas](../../continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1.md), [plan C01](../../continuidad/planes/AIN-S02-2-SQLITE-PF-R1.json), [respuesta literal](../../continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1_RESPUESTA.md), [cierre C01](../../continuidad/cierres/AIN-S02-2-SQLITE-PF-R1.json), [RAT F1/F2/DP06-MIG](AIN-S02_2_RAT_CIERRE.md). El propietario ratificó explícitamente las seis preguntas completas y prohibió implementación, DDL, migración, AIN-04 y fusión del PR #9. No se modifica el plan ni el diseño sellados.
+
+| ID | Disposición ratificada | Límite vigente |
+|---|---|---|
+| PF01 | 12 tablas dict_* aditivas dentro del maestro SQLite único; versión 3 como diseño sucesor; cuatro tablas AS preservadas; F1/F2 públicas | SQLite 2 vigente; no DDL, no base paralela, no cambios Candidate AS |
+| PF02 | Fuente/miembro/ocurrencia inmutables con bytes, hash, procedencia, ordinal; idempotencia, duplicados y fuentes privadas protegidas | No importación efectiva, publicación de raw privado ni identidad por nombre |
+| PF03 | Property ID opaco estable; discriminador acreditado, revisión completa de metadatos con raw compartido, correcciones/retiradas aditivas y rechazo de escritura obsoleta | No fusión implícita ni cambio retrospectivo de identidad; no declarar identidad interna acreditada |
+| PF04 | Contexto AI/familia/elevación explícito y estados independientes de disponibilidad, aplicabilidad, valor, verificación y efecto | Sin comodín por desconocimiento, sin extrapolación ni efecto CS1 acreditado |
+| PF05 | Filas/celdas/relaciones donante raw inmutables, adaptación separada, conversiones exactas únicamente con unidad/factor/fuente acreditados | No modificar AS, no conversiones no acreditadas, B02 pendiente |
+| PF06 | Migración explícita v2→3 con preflight, reserva de escritura, backup restaurable, transacción, versión final, rollback y recuperación autorizada; pruebas futuras aisladas por F1/F2 | Sin migración automática, DDL, implementación, recuperación o ejecución real en esta etapa |
+
+## Conciliación
+C01 de entrada previsto 100 lotes, 440 registros, 6 pendientes; salida 100 lotes, 440 registros, 0 pendientes. Cierre del mismo lote prospectivo por aprobación expresa, sin duplicar registros. El perfil sucesor reproduce el SHA exacto de diseño con copia independiente F01, coteja inventario/diff, huellas, literal y disposiciones individuales. 519 controles históricos intactos; no nuevos controles de producto, ni aceptación funcional CA02/03/07. B01 parcial identidad/cotejo UI, B02 unidades no verificadas, B03 MT04 pendiente, B04 parcial sin efecto/AIN-12C, B05 consumidores abiertos, sin cambios al contrato de entrada. SQLite 2, main y PR #9 protegidos; no iniciar S02.3, AIN-S04 ni AIN-04.
+
+Dictamen: ratificación explícita registrada, cierre definitivo condicionado al PASS bilateral de propuesta y del SHA sucesor. Un PASS no autoriza DDL o implementación. Próximo paso únicamente bajo autorización expresa diferenciada; pruebas de comportamiento y DDL en fixtures no se inician aquí, migración real exige aprobación independiente.
