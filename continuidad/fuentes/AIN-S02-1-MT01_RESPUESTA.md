@@ -1,0 +1,1 @@
+Apruebo AIN-S02.1-MT01, E01–E07. Ejecuta la conciliación y formalización de las resoluciones parciales, C01 y PQA-01. Preserva los 518 controles y las reservas pendientes. No inicies S02.2 ni implementación.

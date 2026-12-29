@@ -1,0 +1,189 @@
+linea_fuente	literal	clase	tipo_declarante_candidato	campo_candidato	enum_tipo	miembro_literal	estado	limite
+3	Half Width	propiedad	NetInfo	m_halfWidth			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+4	Pavement Width	propiedad	NetInfo	m_pavementWidth			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+5	Segment Length	propiedad	NetInfo	m_segmentLength			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+6	Min Height	propiedad	NetInfo	m_minHeight			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+7	Max Height	propiedad	NetInfo	m_maxHeight			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+8	Max Slope	propiedad	NetInfo	m_maxSlope			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+9	Max Build Angle	propiedad	NetInfo	m_maxBuildAngle			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+10	Max Turn Angle	propiedad	NetInfo	m_maxTurnAngle			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+11	Min Corner Offset	propiedad	NetInfo	m_minCornerOffset			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+12	Build Height	propiedad	NetInfo	m_buildHeight			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+13	Surface Level	propiedad	NetInfo	m_surfaceLevel			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+14	Create Pavement	propiedad	NetInfo	m_createPavement			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+15	Create Gravel	propiedad	NetInfo	m_createGravel			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+16	Create Ruining	propiedad	NetInfo	m_createRuining			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+17	Flatten Terrain	propiedad	NetInfo	m_flattenTerrain			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+18	Lower Terrain	propiedad	NetInfo	m_lowerTerrain			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+19	Clip Terrain	propiedad	NetInfo	m_clipTerrain			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+20	Follow Terrain	propiedad	NetInfo	m_followTerrain			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+21	Flat Junctions	propiedad	NetInfo	m_flatJunctions			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+22	Clip Segment Ends	propiedad	NetInfo	m_clipSegmentEnds			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+23	Twist Segment Ends	propiedad	NetInfo	m_twistSegmentEnds			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+24	Straight Segment Ends	propiedad	NetInfo	m_straightSegmentEnds			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+25	Enable Bending Segments	propiedad	NetInfo	m_enableBendingSegments			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+26	Enable Bending Nodes	propiedad	NetInfo	m_enableBendingNodes			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+27	Can Cross Lanes	propiedad	NetInfo	m_canCrossLanes			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+28	Can Collide	propiedad	NetInfo	m_canCollide			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+29	Block Water	propiedad	NetInfo	m_blockWater			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+30	Auto Remove	propiedad	NetInfo	m_autoRemove			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+31	Connect Group	propiedad	NetInfo	m_connectGroup	NetInfo+ConnectGroup		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+32	Only same connection group	propiedad	NetInfo	m_onlySameConnectionGroup			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+33	Enable Zoning	propiedad	RoadAI	m_enableZoning			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+34	Traffic Lights	propiedad	RoadBaseAI	m_trafficLights			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+35	Highway Rules	propiedad	RoadBaseAI	m_highwayRules			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+36	Accumulate Snow	propiedad	RoadBaseAI	m_accumulateSnow			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+37	Noise Accumulation	propiedad	RoadBaseAI	m_noiseAccumulation			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+38	Noise Radius	propiedad	RoadBaseAI	m_noiseRadius			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+39	Center Area Width	propiedad	RoadBaseAI	m_centerAreaWidth			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+40	Construction Cost	propiedad	PlayerNetAI	m_constructionCost			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+41	Maintenance Cost	propiedad	PlayerNetAI	m_maintenanceCost			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+42	Left Fence Offset	propiedad	RoadAI	m_fenceOffsetLeft			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+43	Right Fence Offset	propiedad	RoadAI	m_fenceOffsetRight			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+44	Elevation Cost	propiedad	RoadBridgeAI	m_elevationCost			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+45	Bridge Pillar Offset	propiedad	RoadBridgeAI	m_bridgePillarOffset			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+46	Middle Pillar Offset	propiedad	RoadBridgeAI	m_middlePillarOffset			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+47	Double Length	propiedad	RoadBridgeAI	m_doubleLength			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+48	Can Modify	propiedad	RoadBridgeAI	m_canModify			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+49	Pillar	propiedad	RoadBridgeAI	m_bridgePillarInfo			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+50	Middle pillar	propiedad	RoadBridgeAI	m_middlePillarInfo			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+55	Position	propiedad	NetInfo+Lane	m_position			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+56	Width	propiedad	NetInfo+Lane	m_width			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+57	Vertical Offset	propiedad	NetInfo+Lane	m_verticalOffset			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+58	Stop Offset	propiedad	NetInfo+Lane	m_stopOffset			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+59	Speed Limit	propiedad	NetInfo+Lane	m_speedLimit			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+60	Direction	propiedad	NetInfo+Lane	m_direction	NetInfo+Direction		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+61	Lane Type	propiedad	NetInfo+Lane	m_laneType	NetInfo+LaneType		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+62	Vehicle Type	propiedad	NetInfo+Lane	m_vehicleType	VehicleInfo+VehicleType		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+63	Vehicle Category Part 1	propiedad	NetInfo+Lane	m_vehicleCategoryPart1	VehicleInfo+VehicleCategoryPart1		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+64	Vehicle Category Part 2	propiedad	NetInfo+Lane	m_vehicleCategoryPart2	VehicleInfo+VehicleCategoryPart2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+65	Stop Type	propiedad	NetInfo+Lane	m_stopType	VehicleInfo+VehicleType		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+66	Allow Connect	propiedad	NetInfo+Lane	m_allowConnect			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+67	Use Terrain Height	propiedad	NetInfo+Lane	m_useTerrainHeight			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+68	Center Platform	propiedad	NetInfo+Lane	m_centerPlatform			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+69	Elevated	propiedad	NetInfo+Lane	m_elevated			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+73	Flags Required	propiedad	NetLaneProps+Prop	m_flagsRequired	NetLane+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+74	Flags Forbidden	propiedad	NetLaneProps+Prop	m_flagsForbidden	NetLane+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+75	Start Flags Required	propiedad	NetLaneProps+Prop	m_startFlagsRequired	NetNode+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+76	Start Flags Required 2	propiedad	NetLaneProps+Prop	m_startFlagsRequired2	NetNode+Flags2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+77	Start Flags Forbidden	propiedad	NetLaneProps+Prop	m_startFlagsForbidden	NetNode+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+78	Start Flags Forbidden 2	propiedad	NetLaneProps+Prop	m_startFlagsForbidden2	NetNode+Flags2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+79	End Flags Required	propiedad	NetLaneProps+Prop	m_endFlagsRequired	NetNode+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+80	End Flags Required 2	propiedad	NetLaneProps+Prop	m_endFlagsRequired2	NetNode+Flags2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+81	End Flags Forbidden	propiedad	NetLaneProps+Prop	m_endFlagsForbidden	NetNode+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+82	End Flags Forbidden 2	propiedad	NetLaneProps+Prop	m_endFlagsForbidden2	NetNode+Flags2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+83	Color Mode	propiedad	NetLaneProps+Prop	m_colorMode	NetLaneProps+ColorMode		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+84	Position	propiedad	NetLaneProps+Prop	m_position			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+85	Angle	propiedad	NetLaneProps+Prop	m_angle			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+86	Segment Offset	propiedad	NetLaneProps+Prop	m_segmentOffset			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+87	Repeat Distance	propiedad	NetLaneProps+Prop	m_repeatDistance			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+88	Min Length	propiedad	NetLaneProps+Prop	m_minLength			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+89	Corner Angle	propiedad	NetLaneProps+Prop	m_cornerAngle			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+90	Probability	propiedad	NetLaneProps+Prop	m_probability			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+91	Upgradable	propiedad	NetLaneProps+Prop	m_upgradable			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+92	Disable Ruined Trees	propiedad	NetLaneProps+Prop	m_disableRuined			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+97	Forward Required	propiedad	NetInfo+Segment	m_forwardRequired	NetSegment+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+98	Forward Required 2	propiedad	NetInfo+Segment	m_forwardRequired2	NetSegment+Flags2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+99	Forward Forbidden	propiedad	NetInfo+Segment	m_forwardForbidden	NetSegment+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+100	Forward Forbidden 2	propiedad	NetInfo+Segment	m_forwardForbidden2	NetSegment+Flags2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+101	Backward Required	propiedad	NetInfo+Segment	m_backwardRequired	NetSegment+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+102	Backward Required 2	propiedad	NetInfo+Segment	m_backwardRequired2	NetSegment+Flags2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+103	Backward Forbidden	propiedad	NetInfo+Segment	m_backwardForbidden	NetSegment+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+104	Backward Forbidden 2	propiedad	NetInfo+Segment	m_backwardForbidden2	NetSegment+Flags2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+105	Disable Bend Nodes	propiedad	NetInfo+Segment	m_disableBendNodes			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+106	Road Color	propiedad					SIN_CORRESPONDENCIA_UNIVOCA	No acredita enlace UI, unidad, aplicabilidad ni efecto
+107	Shader	propiedad					SIN_CORRESPONDENCIA_UNIVOCA	No acredita enlace UI, unidad, aplicabilidad ni efecto
+108	Model	propiedad					SIN_CORRESPONDENCIA_UNIVOCA	No acredita enlace UI, unidad, aplicabilidad ni efecto
+112	Flags Required	propiedad	NetInfo+Node	m_flagsRequired	NetNode+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+113	Flags Required 2	propiedad	NetInfo+Node	m_flagsRequired2	NetNode+Flags2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+114	Flags Forbidden	propiedad	NetInfo+Node	m_flagsForbidden	NetNode+Flags		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+115	Flags Forbidden 2	propiedad	NetInfo+Node	m_flagsForbidden2	NetNode+Flags2		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+116	Connect Group	propiedad	NetInfo+Node	m_connectGroup	NetInfo+ConnectGroup		CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+117	Direct Connect	propiedad	NetInfo+Node	m_directConnect			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+118	Forbid Any Tags	propiedad	NetInfo+Node	m_forbidAnyTags			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+119	Min Segments with same Tags	propiedad	NetInfo+Node	m_minSameTags			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+120	Max Segments with same Tags	propiedad	NetInfo+Node	m_maxSameTags			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+121	Min Segments with diff. Tags	propiedad	NetInfo+Node	m_minOtherTags			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+122	Max Segments with diff. Tags	propiedad	NetInfo+Node	m_maxOtherTags			CAMPO_CANDIDATO_OBSERVADO	No acredita enlace UI, unidad, aplicabilidad ni efecto
+123	Shader	propiedad					SIN_CORRESPONDENCIA_UNIVOCA	No acredita enlace UI, unidad, aplicabilidad ni efecto
+124	Model	propiedad					SIN_CORRESPONDENCIA_UNIVOCA	No acredita enlace UI, unidad, aplicabilidad ni efecto
+129	Created	descripcion_flag			NetLane+Flags	Created	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+130	Deleted	descripcion_flag			NetLane+Flags	Deleted	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+131	Inverted	descripcion_flag			NetLane+Flags	Inverted	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+132	JoinedJunction	descripcion_flag			NetLane+Flags	JoinedJunction	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+133	Forward	descripcion_flag			NetLane+Flags	Forward	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+134	Left	descripcion_flag			NetLane+Flags	Left	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+135	Right	descripcion_flag			NetLane+Flags	Right	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+136	Merge	descripcion_flag			NetLane+Flags	Merge	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+137	Stop	descripcion_flag			NetLane+Flags	Stop	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+138	Stop2	descripcion_flag			NetLane+Flags	Stop2	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+139	YieldStart	descripcion_flag			NetLane+Flags	YieldStart	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+140	YieldEnd	descripcion_flag			NetLane+Flags	YieldEnd	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+141	StartOneWayLeft	descripcion_flag			NetLane+Flags	StartOneWayLeft	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+142	StartOneWayRight	descripcion_flag			NetLane+Flags	StartOneWayRight	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+143	EndOneWayLeft	descripcion_flag			NetLane+Flags	EndOneWayLeft	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+144	EndOneWayRight	descripcion_flag			NetLane+Flags	EndOneWayRight	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+147	Created	descripcion_flag			NetSegment+Flags	Created	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+148	Deleted	descripcion_flag			NetSegment+Flags	Deleted	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+149	Original	descripcion_flag			NetSegment+Flags	Original	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+150	Collapsed	descripcion_flag			NetSegment+Flags	Collapsed	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+151	Invert	descripcion_flag			NetSegment+Flags	Invert	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+152	Untouchable	descripcion_flag			NetSegment+Flags	Untouchable	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+153	End	descripcion_flag			NetSegment+Flags	End	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+154	Bend	descripcion_flag			NetSegment+Flags	Bend	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+155	WaitingPath	descripcion_flag			NetSegment+Flags	WaitingPath	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+156	PathFailed	descripcion_flag			NetSegment+Flags	PathFailed	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+157	PathLength	descripcion_flag			NetSegment+Flags	PathLength	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+158	AccessFailed	descripcion_flag			NetSegment+Flags	AccessFailed	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+159	TrafficStart	descripcion_flag			NetSegment+Flags	TrafficStart	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+160	TrafficEnd	descripcion_flag			NetSegment+Flags	TrafficEnd	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+161	CrossingStart	descripcion_flag			NetSegment+Flags	CrossingStart	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+162	CrossingEnd	descripcion_flag			NetSegment+Flags	CrossingEnd	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+163	StopRight	descripcion_flag			NetSegment+Flags	StopRight	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+164	StopLeft	descripcion_flag			NetSegment+Flags	StopLeft	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+165	StopRight2	descripcion_flag			NetSegment+Flags	StopRight2	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+166	StopLeft2	descripcion_flag			NetSegment+Flags	StopLeft2	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+167	HeavyBan	descripcion_flag			NetSegment+Flags	HeavyBan	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+168	Blocked	descripcion_flag			NetSegment+Flags	Blocked	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+169	Flooded	descripcion_flag			NetSegment+Flags	Flooded	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+170	BikeBan	descripcion_flag			NetSegment+Flags	BikeBan	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+171	CarBan	descripcion_flag			NetSegment+Flags	CarBan	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+172	AsymForward	descripcion_flag			NetSegment+Flags	AsymForward	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+173	AsymBackward	descripcion_flag			NetSegment+Flags	AsymBackward	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+174	CustomName	descripcion_flag			NetSegment+Flags	CustomName	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+175	NameVisible1	descripcion_flag			NetSegment+Flags	NameVisible1	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+176	NameVisible2	descripcion_flag			NetSegment+Flags	NameVisible2	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+177	YieldStart	descripcion_flag			NetSegment+Flags	YieldStart	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+178	YieldEnd	descripcion_flag			NetSegment+Flags	YieldEnd	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+182	Created	descripcion_flag			NetNode+Flags	Created	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+183	Deleted	descripcion_flag			NetNode+Flags	Deleted	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+184	Original	descripcion_flag			NetNode+Flags	Original	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+185	Disabled	descripcion_flag			NetNode+Flags	Disabled	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+186	End	descripcion_flag			NetNode+Flags	End	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+187	Middle	descripcion_flag			NetNode+Flags	Middle	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+188	Bend	descripcion_flag			NetNode+Flags	Bend	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+189	Junction	descripcion_flag			NetNode+Flags	Junction	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+190	Moveable	descripcion_flag			NetNode+Flags	Moveable	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+191	Untouchable	descripcion_flag			NetNode+Flags	Untouchable	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+192	Outside	descripcion_flag			NetNode+Flags	Outside	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+193	Temporary	descripcion_flag			NetNode+Flags	Temporary	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+194	Double	descripcion_flag			NetNode+Flags	Double	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+195	Fixed	descripcion_flag			NetNode+Flags	Fixed	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+196	OnGround	descripcion_flag			NetNode+Flags	OnGround	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+197	Ambiguous	descripcion_flag			NetNode+Flags	Ambiguous	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+198	Water	descripcion_flag			NetNode+Flags	Water	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+199	Sewage	descripcion_flag			NetNode+Flags	Sewage	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+200	ForbidLaneConnection	descripcion_flag			NetNode+Flags	ForbidLaneConnection	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+201	Underground	descripcion_flag			NetNode+Flags	Underground	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+202	Transition	descripcion_flag			NetNode+Flags	Transition	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+203	LevelCrossing	descripcion_flag			NetNode+Flags	LevelCrossing	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+204	OneWayOut	descripcion_flag			NetNode+Flags	OneWayOut	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+205	TrafficLights	descripcion_flag			NetNode+Flags	TrafficLights	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+206	OneWayIn	descripcion_flag			NetNode+Flags	OneWayIn	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+207	Heating	descripcion_flag			NetNode+Flags	Heating	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+208	Electricity	descripcion_flag			NetNode+Flags	Electricity	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+209	Collapsed	descripcion_flag			NetNode+Flags	Collapsed	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+210	DisableOnlyMiddle	descripcion_flag			NetNode+Flags	DisableOnlyMiddle	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+211	AsymForward	descripcion_flag			NetNode+Flags	AsymForward	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+212	AsymBackward	descripcion_flag			NetNode+Flags	AsymBackward	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos
+213	CustomTrafficLights	descripcion_flag			NetNode+Flags	CustomTrafficLights	MIEMBRO_LITERAL_TIPO_OBSERVADO	No acredita significado, efecto ni enlace de opciones UI; no fusionar homónimos

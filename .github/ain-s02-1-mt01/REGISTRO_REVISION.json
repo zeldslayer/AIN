@@ -1,0 +1,68 @@
+{
+  "base_commit": "e564a9225958f43fecd319afec4766c0fc3242cb",
+  "base_tree": "f2b6c5e5efa09c64c5b55ad4a0cae0997065668d",
+  "cambios": {
+    ".github/ain-s02-1-mt01/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión de ambos ejes"
+    },
+    ".github/ain-s02-1-mt01/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Validación sucesora y replay 518 histórico"
+    },
+    ".github/ain-s02-1-mt01/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas del diff exacto"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push exclusiva MT01, mantiene rutas y controles previos"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente, historia intacta"
+    },
+    "continuidad/cierres/AIN-S02-1-MT01.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 literal y reconstrucción retrospectiva de E01–E07"
+    },
+    "continuidad/fuentes/AIN-S02-1-MT01_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 literal y reconstrucción retrospectiva de E01–E07"
+    },
+    "continuidad/fuentes/AIN-S02-1-MT01_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 literal y reconstrucción retrospectiva de E01–E07"
+    },
+    "continuidad/planes/AIN-S02-1-MT01.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 literal y reconstrucción retrospectiva de E01–E07"
+    },
+    "especificacion/ux/AIN-S02_1_MT01.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta de conciliación y disposición residual"
+    },
+    "especificacion/ux/AIN-S02_1_MT01_EVIDENCIA.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas privadas, procedencia pendiente y reservas"
+    },
+    "especificacion/ux/AIN-S02_1_MT01_MATRIZ.tsv": {
+      "accion": "nuevo",
+      "justificacion": "Conciliación individual 188 filas contra literal fuente"
+    },
+    "especificacion/ux/AIN-S02_1_MT01_OPCIONES.tsv": {
+      "accion": "nuevo",
+      "justificacion": "Ocurrencias de opciones y discrepancias, preservación ordinal"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión de fuente/orden 188 y 543, hashes, estados, artefactos sin dumps, ruta exclusiva y replay íntegro. CI bilateral pendiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "E01 pendiente metadatos; E02–E06 resolución parcial, B01–B05 abiertas, C01 retrospectivo explícito, sin código funcional, S02.2 ni fusión. E07 condicionado a CI."
+  }
+}

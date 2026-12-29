@@ -1,3 +1,7 @@
+# AIN-S02.1-MT01 — conciliación documental candidata (2026-12-28 Lima)
+
+Leer [acta](especificacion/ux/AIN-S02_1_MT01.md), matrices y manifiesto allí enlazados, [C01](continuidad/cierres/AIN-S02-1-MT01.json) y [PQA](.github/ain-s02-1-mt01/profile.json). B01/B04 parciales, B02 evidencia raw, B03/B05 abiertas; cinco metadatos pendientes. Exigir PASS bilateral SHA exacto (518 históricos; C01 94/423/0). No iniciar S02.2, implementación, AIN-S04, AIN-04 ni fusionar PR #9. Datos brutos privados; historia intacta.
+
 # AIN-S02.1-RAT-CIERRE — candidato de cierre (2026-12-28 Lima)
 
 DP01–DP06 ratificados expresamente. Leer [acta](especificacion/ux/AIN-S02_1_RAT_CIERRE.md), [cierre C01](continuidad/cierres/AIN-S02-1-DP-R1.json) y [perfil sucesor](.github/ain-s02-1-rat/profile.json). Exigir PQA bilateral del SHA exacto; 518 históricos, C01 93/416/0. B01–B05 conservadas; no iniciar implementación, S02.2, AIN-S04 ni AIN-04 ni fusionar PR #9. Preparación de evidencia ModTools opcional, no inicia etapas posteriores. Historia anterior intacta.

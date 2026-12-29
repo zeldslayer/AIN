@@ -1,0 +1,35 @@
+{
+  "base_commit": "e564a9225958f43fecd319afec4766c0fc3242cb",
+  "base_tree": "f2b6c5e5efa09c64c5b55ad4a0cae0997065668d",
+  "added": [
+    ".github/ain-s02-1-mt01/REGISTRO_REVISION.json",
+    ".github/ain-s02-1-mt01/gate.py",
+    ".github/ain-s02-1-mt01/profile.json",
+    "continuidad/cierres/AIN-S02-1-MT01.json",
+    "continuidad/fuentes/AIN-S02-1-MT01_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S02-1-MT01_RESPUESTA.md",
+    "continuidad/planes/AIN-S02-1-MT01.json",
+    "especificacion/ux/AIN-S02_1_MT01.md",
+    "especificacion/ux/AIN-S02_1_MT01_EVIDENCIA.json",
+    "especificacion/ux/AIN-S02_1_MT01_MATRIZ.tsv",
+    "especificacion/ux/AIN-S02_1_MT01_OPCIONES.tsv"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-1-mt01/REGISTRO_REVISION.json": "a1be7a4edff1e33728ae067ded5d49fdc54d0edd112d97c7a9eeb2b5ec56636a",
+    ".github/ain-s02-1-mt01/gate.py": "54b9689ab4061cc3b90576f6627be0116dc1cb65d5750b2b768cdad6e2e430df",
+    ".github/workflows/ain-ci.yml": "6e839bf399d84704dc1dc4bbe0d9836fdebb58b375cacca3a98adf222122e7fb",
+    "INICIO_SIGUIENTE_CHAT.md": "835ec5ffc55ae0dc04514e7a5292272b242402f94a57deecaec84f54a727e23c",
+    "continuidad/cierres/AIN-S02-1-MT01.json": "69809476d5cf424a93e26512e75ba83db89b0da59f719ca14cfa0f2f7f6fc643",
+    "continuidad/fuentes/AIN-S02-1-MT01_PROPUESTA.md": "2d878f16712c5e09d2936ed1990a7d5f5f757cf0bc8e049d96ce8deb0ca1f339",
+    "continuidad/fuentes/AIN-S02-1-MT01_RESPUESTA.md": "66b7c424e895e3ef3a2263771b2daf38c04d2cc571d10c3c90522ca8d2eb2513",
+    "continuidad/planes/AIN-S02-1-MT01.json": "66d2738af55a5606a1f24e5489ae017729f1b8cb59dcb163c502bbe15219926a",
+    "especificacion/ux/AIN-S02_1_MT01.md": "c81da087ca0ed4ac7d279dd76045879faac7fc2a2f4c6007d68243d844651da4",
+    "especificacion/ux/AIN-S02_1_MT01_EVIDENCIA.json": "c0f7d2aeb60aae0faed281c7f34dd46e1ea66124c46d95acfcebbfa5892407c4",
+    "especificacion/ux/AIN-S02_1_MT01_MATRIZ.tsv": "1c8685d646b663ed260b984fcf06719b5be1c5626d37ae0b0abb754a79eddae7",
+    "especificacion/ux/AIN-S02_1_MT01_OPCIONES.tsv": "08938559a2a19fb7769366c93404f9d142ae8a5d491fdc5b918deefcfca1cd96"
+  }
+}

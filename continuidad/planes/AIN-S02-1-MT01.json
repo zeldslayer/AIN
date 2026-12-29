@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-1-MT01",
+  "espacio": "AIN/AIN-S02/S02.1/MT01",
+  "origen": "Registro retrospectivo: filas de propuesta visibles previas a aprobación; no preselladas en Git. No acredita presellado.",
+  "ids_esperados": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07"
+  ],
+  "decisiones": [
+    {
+      "id": "E01",
+      "referencia": "especificacion/ux/AIN-S02_1_RAT_CIERRE.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01_PROPUESTA.md",
+        "sha256": "2d878f16712c5e09d2936ed1990a7d5f5f757cf0bc8e049d96ce8deb0ca1f339",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "E01"
+    },
+    {
+      "id": "E02",
+      "referencia": "especificacion/ux/AIN-S02_1_RAT_CIERRE.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01_PROPUESTA.md",
+        "sha256": "2d878f16712c5e09d2936ed1990a7d5f5f757cf0bc8e049d96ce8deb0ca1f339",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "E02"
+    },
+    {
+      "id": "E03",
+      "referencia": "especificacion/ux/AIN-S02_1_RAT_CIERRE.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01_PROPUESTA.md",
+        "sha256": "2d878f16712c5e09d2936ed1990a7d5f5f757cf0bc8e049d96ce8deb0ca1f339",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "E03"
+    },
+    {
+      "id": "E04",
+      "referencia": "especificacion/ux/AIN-S02_1_RAT_CIERRE.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01_PROPUESTA.md",
+        "sha256": "2d878f16712c5e09d2936ed1990a7d5f5f757cf0bc8e049d96ce8deb0ca1f339",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "E04"
+    },
+    {
+      "id": "E05",
+      "referencia": "especificacion/ux/AIN-S02_1_RAT_CIERRE.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01_PROPUESTA.md",
+        "sha256": "2d878f16712c5e09d2936ed1990a7d5f5f757cf0bc8e049d96ce8deb0ca1f339",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "E05"
+    },
+    {
+      "id": "E06",
+      "referencia": "especificacion/ux/AIN-S02_1_RAT_CIERRE.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01_PROPUESTA.md",
+        "sha256": "2d878f16712c5e09d2936ed1990a7d5f5f757cf0bc8e049d96ce8deb0ca1f339",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "E06"
+    },
+    {
+      "id": "E07",
+      "referencia": "especificacion/ux/AIN-S02_1_RAT_CIERRE.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01_PROPUESTA.md",
+        "sha256": "2d878f16712c5e09d2936ed1990a7d5f5f757cf0bc8e049d96ce8deb0ca1f339",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "E07"
+    }
+  ]
+}

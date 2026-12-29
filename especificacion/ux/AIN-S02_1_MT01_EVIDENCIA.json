@@ -1,0 +1,136 @@
+{
+  "zip": "AIN_ModTools_Evidence_01.zip",
+  "sha256": "1e3904c67567183ff3b00d926342653b84a8ea4b45f5dbceddf149747970c942",
+  "crc": "PASS",
+  "members": [
+    {
+      "path": "AIN_ModTools_MT01_20261229_011918_983_007d281a/AI_inventory.tsv",
+      "sha256": "e9676fa35351032285cdbd6831bbd7444c8fc10efa739892094b54b0eef9e442",
+      "bytes": 8516
+    },
+    {
+      "path": "AIN_ModTools_MT01_20261229_011918_983_007d281a/COMPLETE.txt",
+      "sha256": "8d781ee516368308abbcaf3f49c4a2a09069defae32039d06fba0bc1909f28d9",
+      "bytes": 101
+    },
+    {
+      "path": "AIN_ModTools_MT01_20261229_011918_983_007d281a/metadata.txt",
+      "sha256": "ce62f516e1148e7427c51d58004b6bd134b6281af240258dabd8fa0518e2affd",
+      "bytes": 667
+    },
+    {
+      "path": "AIN_ModTools_MT01_20261229_011918_983_007d281a/NetInfo_NativeFields.tsv",
+      "sha256": "a1b3eb66357383e2c32aa0284770b3a57d8e6899bfa60c94432bce839f9550ef",
+      "bytes": 82931
+    },
+    {
+      "path": "AIN_ModTools_MT01_20261229_011918_983_007d281a/NetInfo_NativeFieldSamples.tsv",
+      "sha256": "b92ca4a1a426f55e76e057cf40eb1c1eab54e17ce58898323b88b860c90959a0",
+      "bytes": 2519878
+    },
+    {
+      "path": "AIN_ModTools_MT02_20261229_011944_104_89751509/AI_inventory.tsv",
+      "sha256": "e9676fa35351032285cdbd6831bbd7444c8fc10efa739892094b54b0eef9e442",
+      "bytes": 8516
+    },
+    {
+      "path": "AIN_ModTools_MT02_20261229_011944_104_89751509/COMPLETE.txt",
+      "sha256": "8d781ee516368308abbcaf3f49c4a2a09069defae32039d06fba0bc1909f28d9",
+      "bytes": 101
+    },
+    {
+      "path": "AIN_ModTools_MT02_20261229_011944_104_89751509/metadata.txt",
+      "sha256": "33cea72a3bdce7a2d7465a410542f8092d61ce9f51022f73a3562668f3234869",
+      "bytes": 528
+    },
+    {
+      "path": "AIN_ModTools_MT02_20261229_011944_104_89751509/NetInfo_EnumFieldOwners.tsv",
+      "sha256": "7e691663a6d97641ce70ce015a4216e2d0c86389c773cfd5b3c2eae0b56419b4",
+      "bytes": 16954
+    },
+    {
+      "path": "AIN_ModTools_MT02_20261229_011944_104_89751509/NetInfo_Enums_Flags.tsv",
+      "sha256": "f2aee4572b0fb497b0a91c98bc140344b1bb83562f9a1233a7c87456e5adc031",
+      "bytes": 89397
+    },
+    {
+      "path": "AIN_ModTools_MT03_20261229_012019_464_0c420cc1/AI_inventory.tsv",
+      "sha256": "e9676fa35351032285cdbd6831bbd7444c8fc10efa739892094b54b0eef9e442",
+      "bytes": 8516
+    },
+    {
+      "path": "AIN_ModTools_MT03_20261229_012019_464_0c420cc1/COMPLETE.txt",
+      "sha256": "8d781ee516368308abbcaf3f49c4a2a09069defae32039d06fba0bc1909f28d9",
+      "bytes": 101
+    },
+    {
+      "path": "AIN_ModTools_MT03_20261229_012019_464_0c420cc1/metadata.txt",
+      "sha256": "963f41cce9eec6ec1dc991b5df32ec6b707df794e4137695594031714a85b84f",
+      "bytes": 788
+    },
+    {
+      "path": "AIN_ModTools_MT03_20261229_012019_464_0c420cc1/MT03_Editor_Observations.tsv",
+      "sha256": "e712bfb48e6bdc844ba6af0d394aab7721c56fed01b442d0690288d55baea96e",
+      "bytes": 126
+    },
+    {
+      "path": "AIN_ModTools_MT03_20261229_012019_464_0c420cc1/NetInfo_AmbiguousRaw.tsv",
+      "sha256": "93f8a7951fb860337fd3b20fdb2b72d0c1460f6816a33a9688b6d24e51456908",
+      "bytes": 511269
+    },
+    {
+      "path": "AIN_ModTools_MT05_20261229_012042_551_58153546/AI_inventory.tsv",
+      "sha256": "e9676fa35351032285cdbd6831bbd7444c8fc10efa739892094b54b0eef9e442",
+      "bytes": 8516
+    },
+    {
+      "path": "AIN_ModTools_MT05_20261229_012042_551_58153546/COMPLETE.txt",
+      "sha256": "8d781ee516368308abbcaf3f49c4a2a09069defae32039d06fba0bc1909f28d9",
+      "bytes": 101
+    },
+    {
+      "path": "AIN_ModTools_MT05_20261229_012042_551_58153546/metadata.txt",
+      "sha256": "4576f386bd4ec9d96a87e4be2f0f72c924faebaea794336aa702a6726a6a2319",
+      "bytes": 824
+    },
+    {
+      "path": "AIN_ModTools_MT05_20261229_012042_551_58153546/NetInfo_FamilyContext.tsv",
+      "sha256": "6cff585df13a68c82a97a7b1a4c0bbca34a531ad31e19ca658f5bd4335fbb893",
+      "bytes": 329455
+    },
+    {
+      "path": "AIN_ModTools_MT05_20261229_012042_551_58153546/NetInfo_VariantLinks.tsv",
+      "sha256": "406e13ce046e8b8e9550372c3df42761cdbc8a18c6794250eb8dbf8aed889172",
+      "bytes": 36527
+    }
+  ],
+  "metadata_status": {
+    "CS1Version": "PENDIENTE_CONFIRMACION_PROPIETARIO",
+    "Context": "PENDIENTE_CONFIRMACION_PROPIETARIO",
+    "DLC": "PENDIENTE_CONFIRMACION_PROPIETARIO",
+    "ModsAndCustomAssets": "PENDIENTE_CONFIRMACION_PROPIETARIO",
+    "ModToolsVersion": "PENDIENTE_CONFIRMACION_PROPIETARIO"
+  },
+  "reserves": {
+    "B01": "PARCIAL_IDENTIDAD_NATIVA; ABIERTO_COTEJO_UI_Y_DISCREPANCIAS",
+    "B02": "ABIERTA_UNIDADES_NO_VERIFICADAS",
+    "B03": "ABIERTA_MT04_PENDIENTE",
+    "B04": "PARCIAL_ESTRUCTURAL; ABIERTO_EFECTO_AIN-12C",
+    "B05": "ABIERTA_INTEGRACION_FUTURA"
+  },
+  "source_inventory": {
+    "properties": 108,
+    "flag_descriptions": 80,
+    "rows": 188,
+    "options_rows": 543
+  },
+  "counts": {
+    "property_candidate": 103,
+    "flag_literal": 80,
+    "options": {
+      "LITERAL_NATIVO_EN_TIPO": 463,
+      "SIN_COINCIDENCIA_LITERAL_EN_TIPO": 72,
+      "DUPLICADO_DOCUMENTAL_NO_DESAMBIGUADO": 8
+    }
+  }
+}
