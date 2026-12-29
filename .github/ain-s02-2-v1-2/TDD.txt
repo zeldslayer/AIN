@@ -1,0 +1,323 @@
+TDD V1.2. Python Python 3.12.16
+SQLite 3.55.0
+Base local recuperada y cotejada con blobs remotos; 20/20 baseline. Frontera ratificada: CatalogV3.import_source/query_revision. No DB real.
+
+===== red3 =====
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ERROR
+
+======================================================================
+ERROR: test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 20, in test_t03_reimport_same_source_canonical_provenance
+    repeated = catalog.import_source(RAW, reordered, 1)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/catalog_v3.py", line 30, in import_source
+    return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/dictionary_v11.py", line 70, in import_source
+    raise ValueError('Importaciones posteriores reservadas para V1.2')
+ValueError: Importaciones posteriores reservadas para V1.2
+
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+FAILED (errors=1)
+
+===== green3 =====
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.124s
+
+OK
+
+===== red4 =====
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ERROR
+
+======================================================================
+ERROR: test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 33, in test_t04_distinct_provenance_new_revision_same_property
+    second = catalog.import_source(RAW, alternate, 1)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/catalog_v3.py", line 30, in import_source
+    return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/dictionary_v11.py", line 78, in import_source
+    raise ValueError('Importaciones posteriores reservadas para V1.2')
+ValueError: Importaciones posteriores reservadas para V1.2
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.016s
+
+FAILED (errors=1)
+
+===== green4 =====
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.123s
+
+OK
+
+===== red5 =====
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... 
+  test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\n'", terminal=True) ... ERROR
+  test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\r\\n'", terminal=False) ... ERROR
+  test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\n'", terminal=False) ... ERROR
+  test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\r\\n'", terminal=True) ... ERROR
+
+======================================================================
+ERROR: test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\n'", terminal=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 87, in test_t05_seven_physical_records_exact_occurrences_and_bytes
+    result = catalog.import_source(raw, provenance, 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/catalog_v3.py", line 30, in import_source
+    return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/dictionary_v11.py", line 60, in import_source
+    line, entity, literal, description = _single_property(raw)
+                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/dictionary_v11.py", line 47, in _single_property
+    raise ValueError('V1.1 admite una sola línea de propiedad')
+ValueError: V1.1 admite una sola línea de propiedad
+
+======================================================================
+ERROR: test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\r\\n'", terminal=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 87, in test_t05_seven_physical_records_exact_occurrences_and_bytes
+    result = catalog.import_source(raw, provenance, 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/catalog_v3.py", line 30, in import_source
+    return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/dictionary_v11.py", line 60, in import_source
+    line, entity, literal, description = _single_property(raw)
+                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/dictionary_v11.py", line 47, in _single_property
+    raise ValueError('V1.1 admite una sola línea de propiedad')
+ValueError: V1.1 admite una sola línea de propiedad
+
+======================================================================
+ERROR: test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\n'", terminal=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 87, in test_t05_seven_physical_records_exact_occurrences_and_bytes
+    result = catalog.import_source(raw, provenance, 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/catalog_v3.py", line 30, in import_source
+    return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/dictionary_v11.py", line 60, in import_source
+    line, entity, literal, description = _single_property(raw)
+                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/dictionary_v11.py", line 47, in _single_property
+    raise ValueError('V1.1 admite una sola línea de propiedad')
+ValueError: V1.1 admite una sola línea de propiedad
+
+======================================================================
+ERROR: test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\r\\n'", terminal=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 87, in test_t05_seven_physical_records_exact_occurrences_and_bytes
+    result = catalog.import_source(raw, provenance, 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/catalog_v3.py", line 30, in import_source
+    return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/dictionary_v11.py", line 60, in import_source
+    line, entity, literal, description = _single_property(raw)
+                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v12/codigo/ain/dictionary_v11.py", line 47, in _single_property
+    raise ValueError('V1.1 admite una sola línea de propiedad')
+ValueError: V1.1 admite una sola línea de propiedad
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.025s
+
+FAILED (errors=4)
+
+===== green5 =====
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.145s
+
+OK
+
+===== negative-t04 =====
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... FAIL
+
+======================================================================
+FAIL: test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 47, in test_t04_distinct_provenance_new_revision_same_property
+    self.assertEqual({m['source_id']: m for m in after['members']},
+AssertionError: {'215fa10479fc4a3b98d23c62c2ea6d74': {'sour[222 chars]sv'}} != {'6a8e759857284512b2d029bd0ce04f84': {'sour[222 chars]sv'}}
+- {'215fa10479fc4a3b98d23c62c2ea6d74': {'member_name': 'synthetic.tsv',
+?                                                       ^^  - ---
+
++ {'215fa10479fc4a3b98d23c62c2ea6d74': {'member_name': 'alternate.tsv',
+?                                                       ^^^^^ +
+
+                                        'member_no': 1,
+                                        'source_id': '215fa10479fc4a3b98d23c62c2ea6d74'},
+   '6a8e759857284512b2d029bd0ce04f84': {'member_name': 'synthetic.tsv',
+                                        'member_no': 1,
+                                        'source_id': '6a8e759857284512b2d029bd0ce04f84'}}
+
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+FAILED (failures=1)
+
+===== negative-t05 =====
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... 
+  test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\n'", terminal=True) ... FAIL
+  test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\r\\n'", terminal=False) ... FAIL
+  test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\n'", terminal=False) ... FAIL
+  test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\r\\n'", terminal=True) ... FAIL
+
+======================================================================
+FAIL: test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\n'", terminal=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 140, in test_t05_seven_physical_records_exact_occurrences_and_bytes
+    with self.assertRaisesRegex(ValueError, message):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\r\\n'", terminal=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 140, in test_t05_seven_physical_records_exact_occurrences_and_bytes
+    with self.assertRaisesRegex(ValueError, message):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\n'", terminal=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 140, in test_t05_seven_physical_records_exact_occurrences_and_bytes
+    with self.assertRaisesRegex(ValueError, message):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) (separator="'\\r\\n'", terminal=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v12/codigo/tests/test_dictionary_v12.py", line 140, in test_t05_seven_physical_records_exact_occurrences_and_bytes
+    with self.assertRaisesRegex(ValueError, message):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.035s
+
+FAILED (failures=4)
+
+===== final =====
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.148s
+
+OK
+Dos mutaciones temporales locales restauradas; producto final sin mutantes. Revisión: 88fe7a8 -> 513ef0f, local subset only.

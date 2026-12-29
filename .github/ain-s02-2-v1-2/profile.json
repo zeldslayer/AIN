@@ -1,0 +1,33 @@
+{
+  "base_commit": "751e09e7500756bcb8ec9dd46d7a4eeb14f587b5",
+  "base_tree": "30c128bf9518099e42d5ffcde0f02e2789eef06f",
+  "added": [
+    ".github/ain-s02-2-v1-2/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v1-2/TDD.txt",
+    ".github/ain-s02-2-v1-2/gate.py",
+    ".github/ain-s02-2-v1-2/profile.json",
+    "codigo/tests/test_dictionary_v12.py",
+    "continuidad/cierres/AIN-S02-2-V1-2.json",
+    "continuidad/fuentes/AIN-S02-2-V1-2.md",
+    "continuidad/planes/AIN-S02-2-V1-2.json",
+    "especificacion/ux/AIN-S02_2_V1_2.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md",
+    "codigo/ain/dictionary_v11.py"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v1-2/REGISTRO_REVISION.json": "a14709266dd1f68f9e2a0ca9cf24be91f5c60f900a271d0b3e79f7de795f0d96",
+    ".github/ain-s02-2-v1-2/TDD.txt": "f6b04640775ece6409050aa0a16722685a02f077a1b2aa4fd1a820df47fdfeea",
+    ".github/ain-s02-2-v1-2/gate.py": "5dacf12a5eb243d40918122d5a4e2fb998f7142c5a8964d64e34cfefb1888764",
+    ".github/workflows/ain-ci.yml": "64c6d1f400dace5a53f07de9199a970841f8a2f73e3f3741abc927a1c54813a7",
+    "INICIO_SIGUIENTE_CHAT.md": "8b232f5e4acc9fa0bef02123526869725812cf39dde787551acbd8bb9a88762b",
+    "codigo/ain/dictionary_v11.py": "5adedb2615471e02bc0bbcbe2369dbf6f0eca56de174b7b4bdeae4cd1f9a09f7",
+    "codigo/tests/test_dictionary_v12.py": "a2c7cdcf505db71b31c288b01c944ad3cf38478e77eb24508b9345b22d25dfd0",
+    "continuidad/cierres/AIN-S02-2-V1-2.json": "f2c544cb0a4ab47a7b236671d976a2c0588f352f145895070fa89e266fc64975",
+    "continuidad/fuentes/AIN-S02-2-V1-2.md": "c4921830cd144b44cb1ef5b12fd8cf2dca0af1ca82d850b61ce260e046a58cbc",
+    "continuidad/planes/AIN-S02-2-V1-2.json": "6d5ddac65977aff2e4dcbc0568de40412696012d7f07031ce41a364d01468c53",
+    "especificacion/ux/AIN-S02_2_V1_2.md": "021c43876bca42d1ee03560e3586980ad4fdcc7f38d894756a6a6b6277dd2cd4"
+  }
+}

@@ -1,4 +1,4 @@
-"""First dictionary vertical: one synthetic property in an empty v3 dictionary."""
+"""Synthetic TSV dictionary vertical: source import and revision snapshots."""
 from datetime import date, datetime, timezone
 import hashlib
 import json
@@ -33,58 +33,133 @@ def _canonical_provenance(value):
     return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
 
 
-def _single_property(raw):
+def _parse_records(raw):
     if not isinstance(raw, bytes):
         raise ValueError('Se requieren bytes originales')
-    line = raw.decode('utf-8', errors='strict')
-    if line.startswith('\ufeff') or '\x00' in line:
+    text = raw.decode('utf-8', errors='strict')
+    if text.startswith('\ufeff') or '\x00' in text:
         raise ValueError('BOM o NUL no admitido')
-    if line.endswith('\r\n'):
-        line = line[:-2]
-    elif line.endswith('\n'):
-        line = line[:-1]
-    if '\n' in line or '\r' in line:
-        raise ValueError('V1.1 admite una sola línea de propiedad')
-    fields = line.split('\t')
-    if len(fields) != 4 or fields[0] != 'property':
-        raise ValueError('V1.1 admite una propiedad sin opciones')
-    _, entity, literal, description = fields
-    if entity not in ('Road', 'Lane', 'LaneProp', 'Segment', 'Node') or not literal:
-        raise ValueError('Entidad o literal inválido')
-    return line, entity, literal, description
+    lines = text.split('\n')
+    if lines[-1] == '' and text.endswith('\n'):
+        lines.pop()
+    records = []
+    for number, physical in enumerate(lines, 1):
+        # A CR is a terminator only immediately before a physical LF.
+        terminated = number < len(lines) or text.endswith('\n')
+        line = physical[:-1] if terminated and physical.endswith('\r') else physical
+        if '\r' in line:
+            raise ValueError('Separador de línea inválido')
+        fields = line.split('\t')
+        kind = fields[0]
+        if line == '':
+            records.append((number, 'blank', None, None, None, line, ()))
+        elif kind == 'heading' and len(fields) == 2:
+            records.append((number, kind, None, fields[1], None, line, ()))
+        elif kind in ('property', 'flag_description') and len(fields) >= 4:
+            _, entity, literal, description, *options = fields
+            if entity not in ('Road', 'Lane', 'LaneProp', 'Segment', 'Node') or not literal or any(not option for option in options):
+                raise ValueError('Entidad, literal u opción inválidos')
+            records.append((number, kind, entity, literal, description, line, tuple(options)))
+        else:
+            raise ValueError('Registro TSV-V1 inválido')
+    return records
+
+
+def _append_revision(db, latest):
+    rev = latest + 1
+    db.execute('INSERT INTO dict_revision VALUES (?,?,?,?)',
+               (rev, latest or None, datetime.now(timezone.utc).isoformat(), 'synthetic import'))
+    if latest:
+        db.execute('INSERT INTO dict_revision_source SELECT ?,source_id FROM dict_revision_source WHERE rev=?', (rev, latest))
+        db.execute("""INSERT INTO dict_definition_revision
+            SELECT ?,property_id,lifecycle,native_description,translation,interpretation,
+                   declared_type,note,superseded_by_property_id
+            FROM dict_definition_revision WHERE rev=?""", (rev, latest))
+        db.execute("""INSERT INTO dict_occurrence_binding
+            SELECT ?,source_id,member_no,record_no,ordinal,property_id,binding_state,reason
+            FROM dict_occurrence_binding WHERE rev=?""", (rev, latest))
+    return rev
+
+
+def _property_bindings(db, rev, records):
+    descriptions = {}
+    for _, kind, entity, literal, description, _, _ in records:
+        if kind == 'property':
+            descriptions.setdefault((entity, literal), set()).add(description)
+    bindings = {}
+    for (entity, literal), native_descriptions in descriptions.items():
+        prior = db.execute("""SELECT d.property_id,dr.native_description
+            FROM dict_definition d JOIN dict_definition_revision dr USING(property_id)
+            WHERE dr.rev=? AND entity=? AND native_literal=? AND discriminator_kind='none' """,
+            (rev, entity, literal)).fetchone()
+        if prior is not None and native_descriptions != {prior[1]}:
+            raise ValueError('Conflicto con definición previa reservado para V1.3')
+        # A prior unresolved identity cannot be resolved by arrival order.
+        ambiguous = db.execute("""SELECT 1 FROM dict_occurrence o
+            JOIN dict_occurrence_binding b USING(source_id,member_no,record_no,ordinal)
+            WHERE b.rev=? AND o.kind='property' AND o.entity_literal=? AND o.literal=?
+            AND b.binding_state='ambiguous' LIMIT 1""", (rev, entity, literal)).fetchone()
+        if ambiguous is not None:
+            raise ValueError('Identidad ambigua previa reservada para V1.3')
+        if len(native_descriptions) != 1:
+            bindings[entity, literal] = (None, 'ambiguous', 'conflicting descriptions')
+            continue
+        if prior is None:
+            property_id = uuid4().hex
+            db.execute("INSERT INTO dict_definition VALUES (?,?,?,'none','',NULL,NULL,NULL,NULL)",
+                       (property_id, entity, literal))
+            db.execute("INSERT INTO dict_definition_revision VALUES (?,?,'active',?,NULL,NULL,NULL,NULL,NULL)",
+                       (rev, property_id, next(iter(native_descriptions))))
+        else:
+            property_id = prior[0]
+        bindings[entity, literal] = (property_id, 'linked', 'documentary identity')
+    return bindings
+
+
+def _insert_records(db, rev, source_id, records, property_bindings):
+    for number, kind, entity, literal, _, line, options in records:
+        binding = (property_bindings[entity, literal] if kind == 'property'
+                   else (None, 'not_applicable', 'non-property record'))
+        occurrences = [(0, None, kind, literal, line)]
+        occurrences.extend((ordinal, 0, 'option', option, option)
+                           for ordinal, option in enumerate(options, 1))
+        for ordinal, parent, occurrence_kind, token, raw_text in occurrences:
+            db.execute('INSERT INTO dict_occurrence VALUES (?,1,?,?,?,?,?,?,?)',
+                       (source_id, number, ordinal, parent, occurrence_kind, entity, token, raw_text))
+            db.execute('INSERT INTO dict_occurrence_binding VALUES (?,?,1,?,?,?,?,?)',
+                       (rev, source_id, number, ordinal, *binding))
 
 
 def import_source(catalog, raw, provenance, expected_revision):
-    """Publish only revision 1; later-source semantics are reserved for V1.2."""
+    """Import synthetic TSV source atomically, or return its existing identity."""
     canonical = _canonical_provenance(provenance)
-    line, entity, literal, description = _single_property(raw)
+    records = _parse_records(raw)
     data_hash = _digest(raw)
     provenance_hash = _digest(canonical.encode('utf-8'))
-    source_id, property_id = uuid4().hex, uuid4().hex
     db = catalog.db
     with catalog.transaction():
         latest = db.execute('SELECT max(rev) FROM dict_revision').fetchone()[0] or 0
         if type(expected_revision) is not int or expected_revision != latest:
             raise ValueError('Revisión esperada obsoleta o inválida')
-        if latest:
-            raise ValueError('Importaciones posteriores reservadas para V1.2')
-        db.execute('INSERT INTO dict_revision VALUES (1,NULL,?,?)',
-                   (datetime.now(timezone.utc).isoformat(), 'synthetic V1.1 import'))
+        existing = db.execute(
+            'SELECT source_id,raw_bytes,provenance_json FROM dict_source '
+            'WHERE content_sha256=? AND provenance_sha256=?',
+            (data_hash, provenance_hash)).fetchone()
+        if existing is not None:
+            if existing[1:] != (raw, canonical):
+                raise ValueError('Colisión de identidad de fuente')
+            return {'revision': latest, 'source_id': existing[0], 'state': 'unchanged'}
+        rev = _append_revision(db, latest)
+        source_id = uuid4().hex
         db.execute('INSERT INTO dict_source VALUES (?,?,?,?,?,?,?)',
                    (source_id, data_hash, provenance_hash, 'property_document',
                     'tsv', canonical, raw))
         db.execute('INSERT INTO dict_member VALUES (?,1,?,?)',
                    (source_id, provenance['name'], data_hash))
-        db.execute('INSERT INTO dict_occurrence VALUES (?,1,1,0,NULL,?,?,?,?)',
-                   (source_id, 'property', entity, literal, line))
-        db.execute('INSERT INTO dict_revision_source VALUES (1,?)', (source_id,))
-        db.execute("INSERT INTO dict_definition VALUES (?,?,?,'none','',NULL,NULL,NULL,NULL)",
-                   (property_id, entity, literal))
-        db.execute("INSERT INTO dict_definition_revision VALUES (1,?,'active',?,NULL,NULL,NULL,NULL,NULL)",
-                   (property_id, description))
-        db.execute("INSERT INTO dict_occurrence_binding VALUES (1,?,1,1,0,?,'linked',?)",
-                   (source_id, property_id, 'documentary identity'))
-    return {'revision': 1, 'source_id': source_id, 'state': 'new'}
+        db.execute('INSERT INTO dict_revision_source VALUES (?,?)', (rev, source_id))
+        bindings = _property_bindings(db, rev, records)
+        _insert_records(db, rev, source_id, records, bindings)
+    return {'revision': rev, 'source_id': source_id, 'state': 'new'}
 
 
 def _rows(db, sql, args=()):
