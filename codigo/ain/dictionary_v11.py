@@ -93,14 +93,16 @@ def _property_bindings(db, rev, records):
             WHERE dr.rev=? AND entity=? AND native_literal=? AND discriminator_kind='none' """,
             (rev, entity, literal)).fetchone()
         if prior is not None and native_descriptions != {prior[1]}:
-            raise ValueError('Conflicto con definición previa reservado para V1.3')
+            bindings[entity, literal] = (None, 'ambiguous', 'conflict with prior definition')
+            continue
         # A prior unresolved identity cannot be resolved by arrival order.
         ambiguous = db.execute("""SELECT 1 FROM dict_occurrence o
             JOIN dict_occurrence_binding b USING(source_id,member_no,record_no,ordinal)
             WHERE b.rev=? AND o.kind='property' AND o.entity_literal=? AND o.literal=?
             AND b.binding_state='ambiguous' LIMIT 1""", (rev, entity, literal)).fetchone()
         if ambiguous is not None:
-            raise ValueError('Identidad ambigua previa reservada para V1.3')
+            bindings[entity, literal] = (None, 'ambiguous', 'unresolved prior identity')
+            continue
         if len(native_descriptions) != 1:
             bindings[entity, literal] = (None, 'ambiguous', 'conflicting descriptions')
             continue
@@ -181,7 +183,9 @@ def query_revision(catalog, revision):
             row = db.execute('SELECT rev FROM dict_revision WHERE rev=?', (revision,)).fetchone()
             rev = row[0] if row else None
         if rev is None:
-            raise KeyError('Revisión de diccionario no disponible')
+            if revision == 'latest':
+                raise KeyError('Diccionario vacío')
+            raise KeyError('Revisión de diccionario inexistente')
         source_rows = _rows(db, """SELECT s.source_id,s.raw_bytes,s.provenance_json,
             s.content_sha256,s.provenance_sha256 FROM dict_source s
             JOIN dict_revision_source rs USING(source_id) WHERE rs.rev=?

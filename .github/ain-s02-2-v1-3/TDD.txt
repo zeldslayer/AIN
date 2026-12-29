@@ -1,0 +1,180 @@
+Base recuperada: 23/23 PASS; T06 caracterización existente, mutación casefold restaurada. T07/T08 RED/GREEN. T08 reforzada tras revisión y PASS final. Solo subconjunto; CI integral pendiente.
+
+=== t06-existing ===
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.008s
+
+OK
+
+=== negative6 ===
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... FAIL
+
+======================================================================
+FAIL: test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v13/codigo/tests/test_dictionary_v13.py", line 27, in test_t06_exact_entity_case_unicode_and_duplicate_options
+    self.assertEqual(set(ids), {('Lane', 'Sample'), ('LaneProp', 'Sample'),
+AssertionError: Items in the first set but not the second:
+('LaneProp', 'sample')
+('Lane', 'café')
+('Lane', 'café')
+Items in the second set but not the first:
+('Lane', 'Café')
+('Lane', 'Sample')
+('Lane', 'Café')
+('LaneProp', 'Sample')
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+FAILED (failures=1)
+
+=== red7 ===
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ERROR
+
+======================================================================
+ERROR: test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/ain-v13/codigo/tests/test_dictionary_v13.py", line 76, in test_t07_flag_and_conflicts_preserve_prior_definition
+    second = catalog.import_source(successor, dict(PROVENANCE, name='conflict.tsv'), 1)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v13/codigo/ain/catalog_v3.py", line 30, in import_source
+    return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v13/codigo/ain/dictionary_v11.py", line 160, in import_source
+    bindings = _property_bindings(db, rev, records)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ain-v13/codigo/ain/dictionary_v11.py", line 96, in _property_bindings
+    raise ValueError('Conflicto con definición previa reservado para V1.3')
+ValueError: Conflicto con definición previa reservado para V1.3
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.010s
+
+FAILED (errors=1)
+
+=== green7 ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.191s
+
+OK
+
+=== red8 ===
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots) ... FAIL
+
+======================================================================
+FAIL: test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots)
+----------------------------------------------------------------------
+KeyError: 'Revisión de diccionario no disponible'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/ain-v13/codigo/tests/test_dictionary_v13.py", line 99, in test_t08_explicit_missing_empty_and_exact_revision_snapshots
+    with self.assertRaisesRegex(KeyError, 'Diccionario vacío'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Diccionario vacío" does not match "'Revisión de diccionario no disponible'"
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.017s
+
+FAILED (failures=1)
+
+=== green8 ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.189s
+
+OK
+
+=== final ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.167s
+
+OK

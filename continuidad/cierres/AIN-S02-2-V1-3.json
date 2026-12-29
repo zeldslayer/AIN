@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V1-3",
+  "origen": "Mensaje literal del propietario; ID desconocido. Autorización expresa T06–T08.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V1-3.md",
+    "sha256": "21d90648e5fc1214c01506108058e5149034d0dac1c73f637053083ce48919b3",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V1.3 conforme a T06–T08. Aplica TDD, Code Review, regresión integral, C01 y PQA-01. Preserva los 537 controles y B01–B05. No inicies V1.4, S02.3, AIN-S04 ni AIN-04, no migres la base real ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V1.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V1-3.md",
+        "sha256": "21d90648e5fc1214c01506108058e5149034d0dac1c73f637053083ce48919b3",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

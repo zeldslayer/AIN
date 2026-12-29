@@ -1,0 +1,70 @@
+{
+  "base_commit": "a62a1cdf5b914efb737dd295bca1b9ba42357718",
+  "base_tree": "b3f5f6424726f53ad44a6d3b66257a6b61208c41",
+  "cambios": {
+    ".github/ain-s02-2-v1-3/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro revisión ambos ejes."
+    },
+    ".github/ain-s02-2-v1-3/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "T06 verde previo y mutación, T07/T08 rojo/verde, final local."
+    },
+    ".github/ain-s02-2-v1-3/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay V1.2 537, suite 131 y T06–T08, C01 y huellas."
+    },
+    ".github/ain-s02-2-v1-3/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil versionado sin tocar los previos."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta bilateral V1.3, rutas anteriores intactas."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador nuevo, historia byte a byte preservada."
+    },
+    "codigo/ain/dictionary_v11.py": {
+      "accion": "modificado",
+      "justificacion": "Conflictos previos sin ID; consulta vacío/inexistente explícita; sin DDL."
+    },
+    "codigo/tests/test_dictionary_v13.py": {
+      "accion": "nuevo",
+      "justificacion": "T06–T08: identidad exacta, conflictos, snapshots completos."
+    },
+    "continuidad/cierres/AIN-S02-2-V1-3.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre literal autorización."
+    },
+    "continuidad/fuentes/AIN-S02-2-V1-3.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente literal propietario."
+    },
+    "continuidad/planes/AIN-S02-2-V1-3.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo, no presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V1_3.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta de alcance y calidad."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente detectó T08 incompleto, segunda revisión confirma expectativas completas y 3/3 PASS; sin material abierto. Reserva redundancia cosmética.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente T01–T08 8/8; reserva interpretativa tercera fuente coincidente tras conflicto, no bloqueante; refuerzo T08 no cambia producto.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "AIN-S02.2-V1.4",
+    "AIN-S02.3",
+    "AIN-S04",
+    "AIN-04"
+  ]
+}
