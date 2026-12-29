@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-F1-F2-PLAN-R1",
+  "origen": "Mensaje literal del propietario, 2026-12-29 Lima, ID desconocido; ratificación individual expresa FV01–FV06. Cierre documental exclusivamente; implementación prohibida.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1_RESPUESTA.md",
+    "sha256": "5bb7dc7c1b003e43448f40a9dc2e9d050c53622dc1aef83116b36468cbcb7418",
+    "desde": 1,
+    "hasta": 8
+  },
+  "texto_respuesta": "Ratifico las decisiones de AIN-S02.2-F1/F2-PLAN-RAT:\nFV01: Sí\nFV02: Sí\nFV03: Sí\nFV04: Sí\nFV05: Sí\nFV06: Sí\nAplica C01 y PQA-01. Preserva los 532 controles y B01–B05. No inicies implementación, S02.3, AIN-S04 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "FV01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1_RESPUESTA.md",
+        "sha256": "5bb7dc7c1b003e43448f40a9dc2e9d050c53622dc1aef83116b36468cbcb7418",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "FV02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1_RESPUESTA.md",
+        "sha256": "5bb7dc7c1b003e43448f40a9dc2e9d050c53622dc1aef83116b36468cbcb7418",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "FV03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1_RESPUESTA.md",
+        "sha256": "5bb7dc7c1b003e43448f40a9dc2e9d050c53622dc1aef83116b36468cbcb7418",
+        "desde": 4,
+        "hasta": 4
+      }
+    },
+    {
+      "id": "FV04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1_RESPUESTA.md",
+        "sha256": "5bb7dc7c1b003e43448f40a9dc2e9d050c53622dc1aef83116b36468cbcb7418",
+        "desde": 5,
+        "hasta": 5
+      }
+    },
+    {
+      "id": "FV05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1_RESPUESTA.md",
+        "sha256": "5bb7dc7c1b003e43448f40a9dc2e9d050c53622dc1aef83116b36468cbcb7418",
+        "desde": 6,
+        "hasta": 6
+      }
+    },
+    {
+      "id": "FV06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1_RESPUESTA.md",
+        "sha256": "5bb7dc7c1b003e43448f40a9dc2e9d050c53622dc1aef83116b36468cbcb7418",
+        "desde": 7,
+        "hasta": 7
+      }
+    }
+  ]
+}

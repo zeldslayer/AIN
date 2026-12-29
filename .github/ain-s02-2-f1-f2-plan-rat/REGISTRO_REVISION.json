@@ -1,0 +1,54 @@
+{
+  "base_commit": "76e24e3a6da758cf48f9bc1149b626ad9eab9df1",
+  "base_tree": "85adbb4b5d7187a41bc1f3de23a1af4ab6e650ee",
+  "cambios": {
+    ".github/ain-s02-2-f1-f2-plan-rat/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión por ambos ejes."
+    },
+    ".github/ain-s02-2-f1-f2-plan-rat/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Gate sucesor, replay de 532 y verificación de cierre C01."
+    },
+    ".github/ain-s02-2-f1-f2-plan-rat/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y huellas exactas de cambios."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta específica CI sin alterar rutas anteriores."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador operativo, historia íntegra."
+    },
+    "continuidad/cierres/AIN-S02-2-F1-F2-PLAN-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre del lote original, seis disposiciones expresas sin inferencia."
+    },
+    "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Respuesta literal íntegra; huella y líneas individuales."
+    },
+    "especificacion/ux/AIN-S02_2_F1_F2_PLAN_RAT_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta candidata y alcance ratificado; certificación ulterior."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Comparadas seis líneas individuales y anclajes con plan presellado; misma población, fuente separada y cierre nuevo; perfil exacto; apuntador preserva historia. Gate deriva del cierre SQLite RAT y conserva ruta anterior; CI aún pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Seis Sí expresos; conciliación con FV01–FV06 y sus límites originales, autorización solo documental. Ninguna modificación de producto, pruebas, DDL o B01–B05; T01–T12 sin ejecutar. No inicio V1.1 ni etapas posteriores; PR #9 protegido.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "AIN-S02.2-V1.1",
+    "AIN-S02.3",
+    "AIN-S04",
+    "AIN-04"
+  ]
+}
