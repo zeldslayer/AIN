@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "WF-INFRA-01-F03-CIERRE-AUT",
+  "espacio": "AIN/WF-INFRA-01/F03/CIERRE",
+  "origen": "Ratificación retrospectiva ya registrada en acta GitHub 8196358901; excepción exclusiva F03, sin presellado ni precedente. 2026-12-29 (Lima), anterior a autorización V2.1; procedencia: mensaje del propietario en conversación y acta GitHub https://github.com/zeldslayer/AIN/pull/9#issuecomment-8196358901; hora exacta desconocida.",
+  "ids_esperados": [
+    "WF-INFRA-01-F03-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "WF-INFRA-01-F03-CIERRE",
+      "referencia": "https://github.com/zeldslayer/AIN/pull/9#issuecomment-8196358901",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-CIERRE-AUT.md",
+        "sha256": "66516c74ae0d36202b7a73acb4e6eee5040098e9b66c30c2f4b05971bb9f314b",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "WF-INFRA-01-F03-CIERRE"
+    }
+  ]
+}

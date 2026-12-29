@@ -65,10 +65,10 @@ def _parse_records(raw):
     return records
 
 
-def _append_revision(db, latest):
+def _append_revision(db, latest, reason="synthetic import"):
     rev = latest + 1
     db.execute('INSERT INTO dict_revision VALUES (?,?,?,?)',
-               (rev, latest or None, datetime.now(timezone.utc).isoformat(), 'synthetic import'))
+               (rev, latest or None, datetime.now(timezone.utc).isoformat(), reason))
     if latest:
         db.execute('INSERT INTO dict_revision_source SELECT ?,source_id FROM dict_revision_source WHERE rev=?', (rev, latest))
         db.execute("""INSERT INTO dict_definition_revision
@@ -78,6 +78,14 @@ def _append_revision(db, latest):
         db.execute("""INSERT INTO dict_occurrence_binding
             SELECT ?,source_id,member_no,record_no,ordinal,property_id,binding_state,reason
             FROM dict_occurrence_binding WHERE rev=?""", (rev, latest))
+        db.execute("""INSERT INTO dict_claim
+            SELECT ?,claim_no,property_id,context_id,role,availability,applicability,
+                   value_state,value_type,value_text,native_unit,verification,effect_state,
+                   effect_text,observation,reason,metric_state,metric_unit,metric_text,factor_num,factor_den
+            FROM dict_claim WHERE rev=?""", (rev, latest))
+        db.execute("""INSERT INTO dict_claim_evidence
+            SELECT ?,claim_no,evidence_no,purpose,source_id,member_no,record_no,ordinal,note
+            FROM dict_claim_evidence WHERE rev=?""", (rev, latest))
     return rev
 
 

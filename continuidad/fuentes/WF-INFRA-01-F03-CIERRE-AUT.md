@@ -1,0 +1,1 @@
+Acepto el registro retrospectivo de C01 exclusivamente para WF-INFRA-01-F03, sin acreditar presellado. Continúa WF-INFRA-01-F03-CIERRE, verifica el PASS bilateral de los 552 controles y formaliza el cierre. No inicies V2.1 ni AIN-04 ni fusiones el PR #9.

@@ -1,0 +1,43 @@
+{
+  "base_commit": "9207d41852783ecaa057fd50fe351cf668ef6b26",
+  "base_tree": "b122f3e125d9feb9f367da90b362f860b1eff28b",
+  "added": [
+    ".github/ain-s02-2-v2-1/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v2-1/TDD.txt",
+    ".github/ain-s02-2-v2-1/gate.py",
+    ".github/ain-s02-2-v2-1/profile.json",
+    "codigo/ain/dictionary_v21.py",
+    "codigo/tests/test_dictionary_v21.py",
+    "continuidad/cierres/AIN-S02-2-V2-1.json",
+    "continuidad/cierres/WF-INFRA-01-F03-CIERRE-AUT.json",
+    "continuidad/fuentes/AIN-S02-2-V2-1.md",
+    "continuidad/fuentes/WF-INFRA-01-F03-CIERRE-AUT.md",
+    "continuidad/planes/AIN-S02-2-V2-1.json",
+    "continuidad/planes/WF-INFRA-01-F03-CIERRE-AUT.json",
+    "especificacion/ux/AIN-S02_2_V2_1.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md",
+    "codigo/ain/catalog_v3.py",
+    "codigo/ain/dictionary_v11.py"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v2-1/REGISTRO_REVISION.json": "3a900103bc067ebe337eb5a950e052dbcb6543a7c79e6475243d92f0b8327f3c",
+    ".github/ain-s02-2-v2-1/TDD.txt": "3fe10018f923b8a057ec0d405b5a1018bec3c460952a31a90fed07bde6bf03e9",
+    ".github/ain-s02-2-v2-1/gate.py": "f7a53f25ae0f9774349a933c5e532513b657e174ebd6631e60c5cd16e7dcf49d",
+    ".github/workflows/ain-ci.yml": "e6fc2766ae569110f2a0870aac2ef384cc1ae8e9c59384584134dd82df074ff2",
+    "INICIO_SIGUIENTE_CHAT.md": "73f2960b9858bdaa0ad7d34417eb4035333c9dfd12823f25e25104216c38e388",
+    "codigo/ain/catalog_v3.py": "795d4eaf82fa61d1513aea5affe9290dc84fefb720776558f61ce74ac5972c08",
+    "codigo/ain/dictionary_v11.py": "5a2e6fd51932923042c213b4694ad475d6c0a2baf63a839b9aac13044ef19c29",
+    "codigo/ain/dictionary_v21.py": "fb10a74ed007165e3b58f626ee4eb134f5b319a835c5d8b75abae0e8ea28c9c9",
+    "codigo/tests/test_dictionary_v21.py": "0195bbcbd32a82697a0d3c7b6eb74f8473738501903cc859bed24539d74dc4ec",
+    "continuidad/cierres/AIN-S02-2-V2-1.json": "762e9ab87e10cb36fd7359f5d241d0b8a87c873b91fed282e0bd2bb39dce9bbd",
+    "continuidad/cierres/WF-INFRA-01-F03-CIERRE-AUT.json": "f92745fdabf3b94e1c7d46b19a2d9c715acb5c2b8a5fdf4d701985fda9639f3f",
+    "continuidad/fuentes/AIN-S02-2-V2-1.md": "8f2de8b0e93d1de72d02e3a782420f75dcb3c81d693db5ba001fd46643323d16",
+    "continuidad/fuentes/WF-INFRA-01-F03-CIERRE-AUT.md": "66516c74ae0d36202b7a73acb4e6eee5040098e9b66c30c2f4b05971bb9f314b",
+    "continuidad/planes/AIN-S02-2-V2-1.json": "aacbb8ab63eff7de2da670c6a327e9a57147251b272921b013dbc7311b43b10a",
+    "continuidad/planes/WF-INFRA-01-F03-CIERRE-AUT.json": "1ac0970f2c2425cc687bba17bb2d4785c945792007ca0a71f4cd4bd868e7dc2c",
+    "especificacion/ux/AIN-S02_2_V2_1.md": "99e460fc1ce6f1660007a01da3b9f936f0c8bd4de23a2f1029b72b3f53d8a106"
+  }
+}

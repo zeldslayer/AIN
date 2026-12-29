@@ -1,3 +1,7 @@
+# AIN-S02.2-V2.1 — candidato VT01–VT02
+
+Base F03 9207d41852783ecaa057fd50fe351cf668ef6b26; [cierre bilateral 552](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8196358901). [Alcance y evidencia V2.1](especificacion/ux/AIN-S02_2_V2_1.md). Previstos 554 controles, 137 producto, C01 114/476/0. Solo fixtures sintéticas, esquema v3 intacto. No cerrar hasta verificar PASS bilateral del SHA exacto; no V2.2, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9. B01–B05 intactas.
+
 # WF-INFRA-01-F03 — candidato de normalización CI
 
 Base F02 5c5e427c07b7d41b655c1d190aeb734004128e07; CI 52577820006 548 PASS bilateral y ausencia de aviso objetivo. [Acta F03](especificacion/ux/WF-INFRA-01-F03-EXEC.md); Python 3.15.3, pip 26.3.1, Qt 6.12.1. 548 históricos + 4, C01 112/474/0 previstos. Cierre únicamente tras PASS bilateral efectivo del SHA sucesor, logs finales y ratificación expresa de reserva C01-PROSPECTIVO (índice retrospectivo). B01–B05, main, PR #9 y código protegidos; no V2.1 ni AIN-04.

@@ -1,0 +1,91 @@
+{
+  "base_commit": "9207d41852783ecaa057fd50fe351cf668ef6b26",
+  "base_tree": "b122f3e125d9feb9f367da90b362f860b1eff28b",
+  "cambios": {
+    ".github/ain-s02-2-v2-1/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión independiente y justificaciones de rutas."
+    },
+    ".github/ain-s02-2-v2-1/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registro efectivo rojo/verde y regresión local parcial."
+    },
+    ".github/ain-s02-2-v2-1/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Reproducir F03 exacto, controlar inventario/C01 y ejecutar 137 pruebas sin omisiones."
+    },
+    ".github/ain-s02-2-v2-1/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y huellas SHA-256 de overlay exacto."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push V2.1 exacta, guardas fail-closed y rutas largas; runtime y otros pasos históricos intactos."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador candidato aditivo, conserva historia exacta."
+    },
+    "codigo/ain/catalog_v3.py": {
+      "accion": "modificado",
+      "justificacion": "Dos operaciones públicas ratificadas de CatalogV3."
+    },
+    "codigo/ain/dictionary_v11.py": {
+      "accion": "modificado",
+      "justificacion": "Preservar claims/evidencias al publicar snapshots; semántica de importación V1 intacta."
+    },
+    "codigo/ain/dictionary_v21.py": {
+      "accion": "nuevo",
+      "justificacion": "Registro aditivo mínimo y consulta por contexto exacto de la vertical VT01–VT02."
+    },
+    "codigo/tests/test_dictionary_v21.py": {
+      "accion": "nuevo",
+      "justificacion": "Dos controles en frontera CatalogV3, bases temporales y literales sintéticos."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-1.json": {
+      "accion": "nuevo",
+      "justificacion": "Adición C01 literal o índice/disposición, sin sobrescribir historia ni afirmar presellado."
+    },
+    "continuidad/cierres/WF-INFRA-01-F03-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Adición C01 literal o índice/disposición, sin sobrescribir historia ni afirmar presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-1.md": {
+      "accion": "nuevo",
+      "justificacion": "Adición C01 literal o índice/disposición, sin sobrescribir historia ni afirmar presellado."
+    },
+    "continuidad/fuentes/WF-INFRA-01-F03-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Adición C01 literal o índice/disposición, sin sobrescribir historia ni afirmar presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V2-1.json": {
+      "accion": "nuevo",
+      "justificacion": "Adición C01 literal o índice/disposición, sin sobrescribir historia ni afirmar presellado."
+    },
+    "continuidad/planes/WF-INFRA-01-F03-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Adición C01 literal o índice/disposición, sin sobrescribir historia ni afirmar presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V2_1.md": {
+      "accion": "nuevo",
+      "justificacion": "Alcance, interfaz mínima, estado candidato y reservas."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente contra proyección F03: C01 fecha/orden/procedencia y acta directa corregidos; patrones gate y helpers privados reutilizados para preservar historia, sin hallazgo material. PASS de revisión, no certificación CI."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisor independiente VT01–VT02: 14/14 en proyección, snapshot/reapertura, copia al publicar V1, contexto exacto, fuera de corte rechazado. Aclaración KeyError corregida. No aceptación VT03–VT10."
+  },
+  "fase_no_iniciada": [
+    "V2.2",
+    "S02.3",
+    "AIN-S04",
+    "AIN-04"
+  ],
+  "estado": "candidato, bilateral pendiente"
+}
