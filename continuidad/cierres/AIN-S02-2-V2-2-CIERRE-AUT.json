@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-2-CIERRE-AUT",
+  "origen": "Selección literal de cierre V2.2, registrada externamente en https://github.com/zeldslayer/AIN/pull/9#issuecomment-8198522235. Índice retrospectivo de selección espontánea, no nueva ronda ni presellado. 2026-12-29 (Lima), hora e ID exactos desconocidos.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V2-2-CIERRE-AUT.md",
+    "sha256": "f1fea4d5b76cbd5aefcad954721b33857129477af4ef288e06c0225330cddeee",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa\nAIN-S02.2-V2.2-CIERRE — Confirmación bilateral de los 557 controles, conciliación de C01 y formalización del cierre.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V2.2-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-2-CIERRE-AUT.md",
+        "sha256": "f1fea4d5b76cbd5aefcad954721b33857129477af4ef288e06c0225330cddeee",
+        "desde": 1,
+        "hasta": 2
+      }
+    }
+  ]
+}

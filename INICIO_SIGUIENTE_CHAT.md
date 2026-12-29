@@ -1,3 +1,9 @@
+# AIN-S02.2-V2.3 — candidato VT06–VT08
+
+Base cerrada 18e4db6b91c0f78888ba28529774729233e04104; [cierre V2.2 557](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8198522235). [Implementación y alcance](especificacion/ux/AIN-S02_2_V2_3.md). Previstos 560 controles, 143 producto, C01 117/479/0 (incluye selección de cierre V2.2 indexada desde evidencia externa). Solo datos sintéticos; sin DDL. Cierre sujeto a PASS bilateral del SHA exacto. B01–B05 intactas; no V2.4, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9.
+
+--- HISTORIA PRESERVADA ---
+
 # AIN-S02.2-V2.2 — candidato VT03–VT05
 
 Base cerrada 56a27868fa8f35de4a14b5d7cce66a614975fd8f; [cierre V2.1 554](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8197722652). [Implementación y alcance](especificacion/ux/AIN-S02_2_V2_2.md). Previstos 557 controles, 140 producto, C01 115/477/0. Solo datos sintéticos; sin DDL. Cierre sujeto a PASS bilateral del SHA exacto. B01–B05 intactas; no V2.3, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9.

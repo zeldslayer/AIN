@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-3",
+  "origen": "Selección espontánea de VT06–VT08, corte conforme a VP01–VP06 ratificadas. Índice retrospectivo de selección espontánea, no nueva ronda ni presellado. 2026-12-29 (Lima), hora e ID exactos desconocidos.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V2-3.md",
+    "sha256": "ad7700283b624f1764515c72b3d0f3fd5c158892b3e8f3ad127070f18fd39142",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa\nAIN-S02.2-V2.3 — Implementación de evidencias, localizadores y multiplicidad de claims, conforme a VT06–VT08.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V2.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-3.md",
+        "sha256": "ad7700283b624f1764515c72b3d0f3fd5c158892b3e8f3ad127070f18fd39142",
+        "desde": 1,
+        "hasta": 2
+      }
+    }
+  ]
+}

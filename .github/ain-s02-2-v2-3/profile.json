@@ -1,0 +1,39 @@
+{
+  "base_commit": "18e4db6b91c0f78888ba28529774729233e04104",
+  "base_tree": "d505b55742e159d7bbf164ee5086abe7bb20c377",
+  "added": [
+    ".github/ain-s02-2-v2-3/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v2-3/TDD.txt",
+    ".github/ain-s02-2-v2-3/gate.py",
+    ".github/ain-s02-2-v2-3/profile.json",
+    "codigo/tests/test_dictionary_v23.py",
+    "continuidad/cierres/AIN-S02-2-V2-2-CIERRE-AUT.json",
+    "continuidad/cierres/AIN-S02-2-V2-3.json",
+    "continuidad/fuentes/AIN-S02-2-V2-2-CIERRE-AUT.md",
+    "continuidad/fuentes/AIN-S02-2-V2-3.md",
+    "continuidad/planes/AIN-S02-2-V2-2-CIERRE-AUT.json",
+    "continuidad/planes/AIN-S02-2-V2-3.json",
+    "especificacion/ux/AIN-S02_2_V2_3.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md",
+    "codigo/ain/dictionary_v21.py"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v2-3/REGISTRO_REVISION.json": "aee4f8c3da14594fd0f42152a83cdbd74e5daa0748d004a4e859914ad9e2da6d",
+    ".github/ain-s02-2-v2-3/TDD.txt": "35ca1917431fb1062fe949fe1dd37e507b72634f0d2b18fd5aef03a032158e2a",
+    ".github/ain-s02-2-v2-3/gate.py": "296827cf29358de6a34dca207c84c23764a926cea11c12c71aa88987709b09f6",
+    ".github/workflows/ain-ci.yml": "46d168c0daa923c666d131af47ab9ca3e22e039b95f2f336e34cdeea69aba06a",
+    "INICIO_SIGUIENTE_CHAT.md": "120c19a303f9ec8cd420a75e47e4cde7282d3bed1fc6fe5b3a7ab97db121ccb5",
+    "codigo/ain/dictionary_v21.py": "3d7c1dfa372ec2629ff3ea2007ad1b55c877a6f903d3a290a3d2cf828f7e66d2",
+    "codigo/tests/test_dictionary_v23.py": "bb71ad004be96979ec04d1de2a271c4d54247d59b3f6c7b1c961cc496b350ca7",
+    "continuidad/cierres/AIN-S02-2-V2-2-CIERRE-AUT.json": "af71bad0611978ad63f7926204db7ce53b915f4970565573a2a2dec9934df238",
+    "continuidad/cierres/AIN-S02-2-V2-3.json": "d55b9b18446372eed09d3879453e9aed4443da2c550c15169fad4f1a5309c183",
+    "continuidad/fuentes/AIN-S02-2-V2-2-CIERRE-AUT.md": "f1fea4d5b76cbd5aefcad954721b33857129477af4ef288e06c0225330cddeee",
+    "continuidad/fuentes/AIN-S02-2-V2-3.md": "ad7700283b624f1764515c72b3d0f3fd5c158892b3e8f3ad127070f18fd39142",
+    "continuidad/planes/AIN-S02-2-V2-2-CIERRE-AUT.json": "db972929477d2d96733b66c28691f8c02cfc31550860101121d449305232331d",
+    "continuidad/planes/AIN-S02-2-V2-3.json": "04b83de9629e176b4cee41d76c195f4d3b299da457ffe0dbaae2d50027d107a1",
+    "especificacion/ux/AIN-S02_2_V2_3.md": "5483f02c8e39463e7dc5643182a28c64ff11d90cdc48240a09c6dfc98b6403e5"
+  }
+}

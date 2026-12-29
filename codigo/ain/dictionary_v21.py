@@ -1,4 +1,4 @@
-"""VT01–VT05: synthetic definition claims, typed values and exact context in schema v3."""
+"""VT01–VT08: synthetic definition claims, typed values and exact context in schema v3."""
 import re
 
 from .dictionary_v11 import _append_revision, _rows
@@ -88,12 +88,12 @@ def _validate_evidence(db, rev, property_id, evidence):
         if not isinstance(entry, dict) or set(entry) != set(_LOCATOR) | {'purpose', 'note'}:
             raise ValueError('Localizador completo requerido')
         purpose = entry['purpose']
-        if purpose not in ('original', 'context', 'observation', 'verification'):
-            raise ValueError('Propósito fuera de V2.2')
+        if purpose not in ('original', 'identity', 'context', 'observation', 'verification'):
+            raise ValueError('Propósito fuera de V2.3')
         if not isinstance(entry['note'], str) or not entry['note'].strip():
             raise ValueError('Justificación explícita de evidencia requerida')
         if (not isinstance(entry['source_id'], str) or not entry['source_id']
-                or any(type(entry[k]) is not int or entry[k] < minimum
+                or any(type(entry[k]) is not int or not minimum <= entry[k] < 2**63
                        for k, minimum in (('member_no', 1), ('record_no', 1), ('ordinal', 0)))):
             raise ValueError('Localizador inválido')
         locator = tuple(entry[k] for k in _LOCATOR)

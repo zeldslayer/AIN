@@ -1,0 +1,77 @@
+{
+  "base_commit": "18e4db6b91c0f78888ba28529774729233e04104",
+  "base_tree": "d505b55742e159d7bbf164ee5086abe7bb20c377",
+  "cambios": {
+    ".github/ain-s02-2-v2-3/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de dos ejes independientes, hallazgo de rango y disposición."
+    },
+    ".github/ain-s02-2-v2-3/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia RED/GREEN VT06 y VT07, caracterización VT07/08 y regresión local. Espacio final literal de unittest RED preservado."
+    },
+    ".github/ain-s02-2-v2-3/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay exacto V2.2, inventario y PQA entrada/salida, 143 pruebas producto y tres VT explícitos."
+    },
+    ".github/ain-s02-2-v2-3/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario exacto y huellas SHA-256 de overlay, salvo perfil mismo."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push aislada V2.3, fail-closed y rutas largas Windows, conserva otras rutas y runtimes."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador aditivo con cierre V2.2 auténtico; preserva historia."
+    },
+    "codigo/ain/dictionary_v21.py": {
+      "accion": "modificado",
+      "justificacion": "Habilita identity adicional, limita localizadores al rango INTEGER para ValueError; sin DDL."
+    },
+    "codigo/tests/test_dictionary_v23.py": {
+      "accion": "nuevo",
+      "justificacion": "VT06–VT08 por CatalogV3, fixtures temporales, positivos/negativos, historial y multiplicidad."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-2-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: literal de selección espontánea V2.3 o cierre V2.2 autenticado por referencia externa, sin atribuir presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-3.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: literal de selección espontánea V2.3 o cierre V2.2 autenticado por referencia externa, sin atribuir presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-2-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: literal de selección espontánea V2.3 o cierre V2.2 autenticado por referencia externa, sin atribuir presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-3.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: literal de selección espontánea V2.3 o cierre V2.2 autenticado por referencia externa, sin atribuir presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V2-2-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: literal de selección espontánea V2.3 o cierre V2.2 autenticado por referencia externa, sin atribuir presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V2-3.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: literal de selección espontánea V2.3 o cierre V2.2 autenticado por referencia externa, sin atribuir presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V2_3.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta alcance, límites, resultados y conciliación de evidencia."
+    }
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente v23_spec contra VP01–VP06 y VT06–VT08. Confirmó en base local V2.2 VT06 RED real, VT07/08 GREEN ya soportados. Hallazgo OverflowError en localizador fuera de INTEGER reproducido en tres campos y corregido con guardia explícita; re-revisión 27b3733, 20/20 PASS. Sin desviación de alcance ni acreditación CS1.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente v23_standards contra AGENTS, CONTROL_CALIDAD, PROTOCOLO, C01 y gate. Revisión final 27b3733, 20/20 PASS; espacio final de TDD.txt:148 proviene de unittest RED y se preserva como evidencia literal. C01 anclado a acta externa y ruta actual; perfil y registro sellados, CI remoto integral pendiente. Proyección local parcial, no equivale a puerta bilateral.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "V2.4, S02.3, AIN-S04, AIN-04; sin migración real ni fusión PR #9"
+}
