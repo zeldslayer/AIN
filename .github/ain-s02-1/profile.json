@@ -1,0 +1,31 @@
+{
+  "base_commit": "6c3220a8f8a429cd2bfb7c76a20b184e4c42b27f",
+  "base_tree": "0acd9bf8b8c59bf36ac47cb6957088a973484c6e",
+  "added": [
+    ".github/ain-s02-1/REGISTRO_REVISION.json",
+    ".github/ain-s02-1/gate.py",
+    ".github/ain-s02-1/profile.json",
+    "continuidad/cierres/AIN-S02-1-AUT.json",
+    "continuidad/fuentes/AIN-S02-1-DP-R1_PROPUESTA.md",
+    "continuidad/fuentes/AIN-S02-1_AUTORIZACION.md",
+    "continuidad/planes/AIN-S02-1-AUT.json",
+    "continuidad/planes/AIN-S02-1-DP-R1.json",
+    "especificacion/ux/AIN-S02_1_DISENO.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-1/REGISTRO_REVISION.json": "35d35bbce9343362afee23c6be88c67f0b68cd151237300e30e1d144ad07954a",
+    ".github/ain-s02-1/gate.py": "b5503b0c45957888061412d85c11094c4fc8d40411f1952da3ddfd41121c430c",
+    ".github/workflows/ain-ci.yml": "931e91e4444ae76f27b35bf09706822148433a310e50faa5533cc414cdcef056",
+    "INICIO_SIGUIENTE_CHAT.md": "baacc2e83e4a1dd39fa16ee493b57de13710fc6b4275ae60e0bb06d1f3b8ce5b",
+    "continuidad/cierres/AIN-S02-1-AUT.json": "d995617df305260d702b25740f82e5415ae76679073c18e81d3a28460f683df3",
+    "continuidad/fuentes/AIN-S02-1-DP-R1_PROPUESTA.md": "097162f26d0ac98019c6096264e6d2ea7f8f00459824ec15ad4d2d627c604552",
+    "continuidad/fuentes/AIN-S02-1_AUTORIZACION.md": "10958b2c41d2c458c1095e37d00bbae9d87f89c150a42c40a65d1172fe791b0a",
+    "continuidad/planes/AIN-S02-1-AUT.json": "3b3d9a422cdf74c6234216b288f7c69c5f6161027ff91ddaceb6ef028b9d2e22",
+    "continuidad/planes/AIN-S02-1-DP-R1.json": "e64629b81d513f3b1fe150f5c25ae54e16b349d2c42539d4bfa5fe6154b4cadb",
+    "especificacion/ux/AIN-S02_1_DISENO.md": "b1ed0cfcb05768c9b4edc1db47ccf2c6b156b7ac982765640e8ab5b7d0747d77"
+  }
+}

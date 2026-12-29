@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-1-DP-R1",
+  "espacio": "AIN/AIN-S02/S02.1/DP",
+  "origen": "Plan prospectivo de Grilling: preguntas pendientes; no aprobadas.",
+  "ids_esperados": [
+    "DP01",
+    "DP02",
+    "DP03",
+    "DP04",
+    "DP05",
+    "DP06"
+  ],
+  "decisiones": [
+    {
+      "id": "DP01",
+      "referencia": "especificacion/ux/AIN-S02_1_DISENO.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_PROPUESTA.md",
+        "sha256": "097162f26d0ac98019c6096264e6d2ea7f8f00459824ec15ad4d2d627c604552",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "DP01"
+    },
+    {
+      "id": "DP02",
+      "referencia": "especificacion/ux/AIN-S02_1_DISENO.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_PROPUESTA.md",
+        "sha256": "097162f26d0ac98019c6096264e6d2ea7f8f00459824ec15ad4d2d627c604552",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "DP02"
+    },
+    {
+      "id": "DP03",
+      "referencia": "especificacion/ux/AIN-S02_1_DISENO.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_PROPUESTA.md",
+        "sha256": "097162f26d0ac98019c6096264e6d2ea7f8f00459824ec15ad4d2d627c604552",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "DP03"
+    },
+    {
+      "id": "DP04",
+      "referencia": "especificacion/ux/AIN-S02_1_DISENO.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_PROPUESTA.md",
+        "sha256": "097162f26d0ac98019c6096264e6d2ea7f8f00459824ec15ad4d2d627c604552",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "DP04"
+    },
+    {
+      "id": "DP05",
+      "referencia": "especificacion/ux/AIN-S02_1_DISENO.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_PROPUESTA.md",
+        "sha256": "097162f26d0ac98019c6096264e6d2ea7f8f00459824ec15ad4d2d627c604552",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "DP05"
+    },
+    {
+      "id": "DP06",
+      "referencia": "especificacion/ux/AIN-S02_1_DISENO.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_PROPUESTA.md",
+        "sha256": "097162f26d0ac98019c6096264e6d2ea7f8f00459824ec15ad4d2d627c604552",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "DP06"
+    }
+  ]
+}

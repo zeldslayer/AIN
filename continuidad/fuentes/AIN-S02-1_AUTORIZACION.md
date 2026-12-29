@@ -1,0 +1,1 @@
+Autorizo AIN-S02.1 conforme a CA01–CA03 y CA05. Aplica Domain Modeling, Codebase Design, Grilling, C01 y PQA-01. Preserva B01–B05 y los 518 controles. No inicies implementación, S02.2, AIN-S04 ni AIN-04 ni fusiones el PR #9.

@@ -1,0 +1,60 @@
+{
+  "base_commit": "6c3220a8f8a429cd2bfb7c76a20b184e4c42b27f",
+  "base_tree": "0acd9bf8b8c59bf36ac47cb6957088a973484c6e",
+  "cambios": {
+    ".github/ain-s02-1/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato candidato, registro literal C01 o control de integridad del checkpoint de espera"
+    },
+    ".github/ain-s02-1/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Contrato candidato, registro literal C01 o control de integridad del checkpoint de espera"
+    },
+    ".github/ain-s02-1/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato candidato, registro literal C01 o control de integridad del checkpoint de espera"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta CI exclusiva de diseño; rutas previas intactas"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad aditiva, historia íntegra"
+    },
+    "continuidad/cierres/AIN-S02-1-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato candidato, registro literal C01 o control de integridad del checkpoint de espera"
+    },
+    "continuidad/fuentes/AIN-S02-1-DP-R1_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato candidato, registro literal C01 o control de integridad del checkpoint de espera"
+    },
+    "continuidad/fuentes/AIN-S02-1_AUTORIZACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato candidato, registro literal C01 o control de integridad del checkpoint de espera"
+    },
+    "continuidad/planes/AIN-S02-1-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato candidato, registro literal C01 o control de integridad del checkpoint de espera"
+    },
+    "continuidad/planes/AIN-S02-1-DP-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato candidato, registro literal C01 o control de integridad del checkpoint de espera"
+    },
+    "especificacion/ux/AIN-S02_1_DISENO.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato candidato, registro literal C01 o control de integridad del checkpoint de espera"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión estática de inventario, SHA, C01, replay plano, ruta exclusiva y ausencia de cambios en código funcional. Ejecución bilateral aún requerida."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Contraste documental de CA01–03/05 con código, fuente literal, P25 y B01–05; seis decisiones pendientes, no aceptación funcional."
+  }
+}

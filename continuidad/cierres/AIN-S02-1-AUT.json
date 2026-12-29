@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-1-AUT",
+  "origen": "Mensaje del propietario 2026-12-28 Lima, ID desconocido; autorización solo documental.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-1_AUTORIZACION.md",
+    "sha256": "10958b2c41d2c458c1095e37d00bbae9d87f89c150a42c40a65d1172fe791b0a",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.1 conforme a CA01–CA03 y CA05. Aplica Domain Modeling, Codebase Design, Grilling, C01 y PQA-01. Preserva B01–B05 y los 518 controles. No inicies implementación, S02.2, AIN-S04 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1_AUTORIZACION.md",
+        "sha256": "10958b2c41d2c458c1095e37d00bbae9d87f89c150a42c40a65d1172fe791b0a",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}
