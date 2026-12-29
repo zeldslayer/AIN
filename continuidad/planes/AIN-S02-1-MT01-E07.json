@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-1-MT01-E07",
+  "espacio": "AIN/AIN-S02/S02.1/MT01/E07/METADATOS",
+  "origen": "Registro retrospectivo de los cinco campos presentados en el formulario anterior; población y nombres de campos previamente pendientes en evidencia MT01. No acredita presellado del formulario C01.",
+  "ids_esperados": [
+    "MT-M01",
+    "MT-M02",
+    "MT-M03",
+    "MT-M04",
+    "MT-M05"
+  ],
+  "decisiones": [
+    {
+      "id": "MT-M01",
+      "referencia": "especificacion/ux/AIN-S02_1_MT01_EVIDENCIA.json",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_PROPUESTA.md",
+        "sha256": "c716c185ada2ade5197ecdf0874e20957428e0e44ab2943d2d46564b55252385",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "MT-M01"
+    },
+    {
+      "id": "MT-M02",
+      "referencia": "especificacion/ux/AIN-S02_1_MT01_EVIDENCIA.json",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_PROPUESTA.md",
+        "sha256": "c716c185ada2ade5197ecdf0874e20957428e0e44ab2943d2d46564b55252385",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "MT-M02"
+    },
+    {
+      "id": "MT-M03",
+      "referencia": "especificacion/ux/AIN-S02_1_MT01_EVIDENCIA.json",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_PROPUESTA.md",
+        "sha256": "c716c185ada2ade5197ecdf0874e20957428e0e44ab2943d2d46564b55252385",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "MT-M03"
+    },
+    {
+      "id": "MT-M04",
+      "referencia": "especificacion/ux/AIN-S02_1_MT01_EVIDENCIA.json",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_PROPUESTA.md",
+        "sha256": "c716c185ada2ade5197ecdf0874e20957428e0e44ab2943d2d46564b55252385",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "MT-M04"
+    },
+    {
+      "id": "MT-M05",
+      "referencia": "especificacion/ux/AIN-S02_1_MT01_EVIDENCIA.json",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_PROPUESTA.md",
+        "sha256": "c716c185ada2ade5197ecdf0874e20957428e0e44ab2943d2d46564b55252385",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "MT-M05"
+    }
+  ]
+}

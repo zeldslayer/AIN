@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-1-MT01-E07",
+  "origen": "Confirmación expresa del propietario; 2026-12-28 Lima, ID de mensaje desconocido. Valores declarados, no verificación independiente del entorno.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+    "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+    "desde": 1,
+    "hasta": 7
+  },
+  "texto_respuesta": "Confirmo los metadatos de AIN-S02.1-MT01: \nMT-M01: 1.21.2-f5\nMT-M02: Partida cargada\nMT-M03: Todos\nMT-M04: ModTools y Harmony\nMT-M05: 3.8.6\nRegistra los metadatos mediante C01 y PQA-01. Preserva las reservas. No inicies S02.2 ni implementación.",
+  "resultados": [
+    {
+      "id": "MT-M01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+        "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "MT-M02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+        "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "MT-M03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+        "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+        "desde": 4,
+        "hasta": 4
+      }
+    },
+    {
+      "id": "MT-M04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+        "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+        "desde": 5,
+        "hasta": 5
+      }
+    },
+    {
+      "id": "MT-M05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+        "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+        "desde": 6,
+        "hasta": 6
+      }
+    }
+  ]
+}

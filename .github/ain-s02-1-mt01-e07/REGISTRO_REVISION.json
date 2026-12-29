@@ -1,0 +1,60 @@
+{
+  "base_commit": "5e78c6b6f5e531ebd0bf1343c6daf325239af47d",
+  "base_tree": "704ed975662e16e27c52f946457787355a2d8073",
+  "cambios": {
+    ".github/ain-s02-1-mt01-e07/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión en dos ejes"
+    },
+    ".github/ain-s02-1-mt01-e07/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Gate sucesor y replay completo del perfil MT01"
+    },
+    ".github/ain-s02-1-mt01-e07/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas del diff exacto"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push exclusiva E07, sin alterar rutas anteriores"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador vigente, historia íntegra"
+    },
+    "continuidad/cierres/AIN-S02-1-MT01-E07.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 cinco confirmaciones del propietario, registro retrospectivo explícito"
+    },
+    "continuidad/fuentes/AIN-S02-1-MT01-E07_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 cinco confirmaciones del propietario, registro retrospectivo explícito"
+    },
+    "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 cinco confirmaciones del propietario, registro retrospectivo explícito"
+    },
+    "continuidad/planes/AIN-S02-1-MT01-E07.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 cinco confirmaciones del propietario, registro retrospectivo explícito"
+    },
+    "especificacion/ux/AIN-S02_1_MT01_E07.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta declarativa de complemento E07"
+    },
+    "especificacion/ux/AIN-S02_1_MT01_E07_METADATOS.json": {
+      "accion": "nuevo",
+      "justificacion": "Metadatos trazables al ZIP y respuesta literal"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión estática y cotejo literal individual del complemento, referencias, huellas, ruta exclusiva y replay íntegro anterior; CI bilateral nuevo pendiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Cinco declaraciones exactas, no inferencia sobre assets personalizados, B01–B05 intactas, no código ni implementación, C01 retrospectivo explícito."
+  }
+}

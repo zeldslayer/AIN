@@ -1,3 +1,7 @@
+# AIN-S02.1-MT01-E07 — complemento de procedencia candidato (2026-12-28 Lima)
+
+Leer [acta y metadatos](especificacion/ux/AIN-S02_1_MT01_E07.md), [C01](continuidad/cierres/AIN-S02-1-MT01-E07.json) y [PQA](.github/ain-s02-1-mt01-e07/profile.json). Cinco respuestas del propietario registradas; no inferir ausencia de assets personalizados. Base MT01 PASS bilateral 518; exigir PASS bilateral del nuevo SHA, C01 95/428/0. B01–B05 vigentes; no iniciar S02.2, implementación, AIN-S04 ni AIN-04 ni fusionar PR #9. Historia intacta.
+
 # AIN-S02.1-MT01 — conciliación documental candidata (2026-12-28 Lima)
 
 Leer [acta](especificacion/ux/AIN-S02_1_MT01.md), matrices y manifiesto allí enlazados, [C01](continuidad/cierres/AIN-S02-1-MT01.json) y [PQA](.github/ain-s02-1-mt01/profile.json). B01/B04 parciales, B02 evidencia raw, B03/B05 abiertas; cinco metadatos pendientes. Exigir PASS bilateral SHA exacto (518 históricos; C01 94/423/0). No iniciar S02.2, implementación, AIN-S04, AIN-04 ni fusionar PR #9. Datos brutos privados; historia intacta.

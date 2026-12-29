@@ -1,0 +1,95 @@
+{
+  "base_commit": "5e78c6b6f5e531ebd0bf1343c6daf325239af47d",
+  "base_tree": "704ed975662e16e27c52f946457787355a2d8073",
+  "evidence_zip": "AIN_ModTools_Evidence_01.zip",
+  "evidence_sha256": "1e3904c67567183ff3b00d926342653b84a8ea4b45f5dbceddf149747970c942",
+  "historical_manifest": "especificacion/ux/AIN-S02_1_MT01_EVIDENCIA.json",
+  "historical_manifest_sha256": "c0f7d2aeb60aae0faed281c7f34dd46e1ea66124c46d95acfcebbfa5892407c4",
+  "source": {
+    "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+    "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+    "desde": 1,
+    "hasta": 7
+  },
+  "metadata": {
+    "CS1Version": {
+      "id": "MT-M01",
+      "valor": "1.21.2-f5",
+      "estado": "CONFIRMADO_POR_PROPIETARIO",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+        "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    "Context": {
+      "id": "MT-M02",
+      "valor": "Partida cargada",
+      "estado": "CONFIRMADO_POR_PROPIETARIO",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+        "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    "DLC": {
+      "id": "MT-M03",
+      "valor": "Todos",
+      "estado": "CONFIRMADO_POR_PROPIETARIO",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+        "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+        "desde": 4,
+        "hasta": 4
+      }
+    },
+    "ModsAndCustomAssets": {
+      "id": "MT-M04",
+      "valor": "ModTools y Harmony",
+      "estado": "CONFIRMADO_POR_PROPIETARIO",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+        "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+        "desde": 5,
+        "hasta": 5
+      }
+    },
+    "ModToolsVersion": {
+      "id": "MT-M05",
+      "valor": "3.8.6",
+      "estado": "CONFIRMADO_POR_PROPIETARIO",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-MT01-E07_RESPUESTA.md",
+        "sha256": "246480b5adcce47856d5f138bbcaed29efbb185cbf6641a576cc4a0f1df9ee76",
+        "desde": 6,
+        "hasta": 6
+      }
+    }
+  },
+  "limites": [
+    "La declaración MT-M04 identifica ModTools y Harmony; no declara separadamente inventario ni ausencia de assets personalizados ni versiones de Harmony. No inferirlos.",
+    "Todos es el literal DLC confirmado; no inventar lista individual.",
+    "No certifica binario de CS1, efectos, factores, ni entorno con mods deshabilitados; metadata original del ZIP intacta."
+  ],
+  "reserves": {
+    "B01": "PARCIAL_IDENTIDAD_NATIVA; ABIERTO_COTEJO_UI_Y_DISCREPANCIAS",
+    "B02": "ABIERTA_UNIDADES_NO_VERIFICADAS",
+    "B03": "ABIERTA_MT04_PENDIENTE",
+    "B04": "PARCIAL_ESTRUCTURAL; ABIERTO_EFECTO_AIN-12C",
+    "B05": "ABIERTA_INTEGRACION_FUTURA"
+  },
+  "pqa_base": {
+    "run_id": 52426435486,
+    "ubuntu_job_id": 162174999505,
+    "windows_job_id": 162174999155,
+    "controls": 518,
+    "c01": [
+      94,
+      423,
+      0
+    ],
+    "conclusion": "success"
+  }
+}
