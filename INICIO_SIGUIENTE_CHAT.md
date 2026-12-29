@@ -1,3 +1,9 @@
+# AIN-S02.2-V1.4 — candidato aislado
+
+T09–T12 caracterizados en fixtures sintéticas, sin cambio productivo. Leer [acta](especificacion/ux/AIN-S02_2_V1_4.md), [TDD](.github/ain-s02-2-v1-4/TDD.txt), [perfil](.github/ain-s02-2-v1-4/profile.json), [C01](continuidad/cierres/AIN-S02-2-V1-4.json). Base [V1.3 certificada](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8191809533), 540 controles; sucesor previsto 544, C01 107/452/0. Exigir PASS bilateral del SHA exacto antes de cierre. B01–B05 y Catalog/CLI v2 preservados; no V2, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V1.3 — candidato aislado
 
 T06–T08 implementados en fixtures sintéticas. Leer [acta](especificacion/ux/AIN-S02_2_V1_3.md), [TDD](.github/ain-s02-2-v1-3/TDD.txt), [perfil](.github/ain-s02-2-v1-3/profile.json), [C01](continuidad/cierres/AIN-S02-2-V1-3.json). Base [V1.2 certificada](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8191194054), 537 controles; sucesor previsto 540, C01 106/451/0. Exigir PASS bilateral del SHA exacto antes de cierre. B01–B05 y Catalog/CLI v2 preservados; no V1.4, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9.

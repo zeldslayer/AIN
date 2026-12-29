@@ -1,0 +1,66 @@
+{
+  "base_commit": "c754387ec7f6d5dd264252f16e113fde39749f21",
+  "base_tree": "83a9ded845761b2fd5c7deb40e4258cdc4c04fca",
+  "cambios": {
+    ".github/ain-s02-2-v1-4/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro revisión ambos ejes y decisiones."
+    },
+    ".github/ain-s02-2-v1-4/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia caracterización, mutaciones restauradas, revisión y regresión local."
+    },
+    ".github/ain-s02-2-v1-4/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay V1.3 540, suite 135, T09–T12, C01 y huellas."
+    },
+    ".github/ain-s02-2-v1-4/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor versionado."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta bilateral V1.4, preserva rutas anteriores."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador nuevo, historia byte a byte preservada."
+    },
+    "codigo/tests/test_dictionary_v14.py": {
+      "accion": "nuevo",
+      "justificacion": "Cuatro controles públicos nuevos, fallos en I/O SQLite aislada y fixture migrada."
+    },
+    "continuidad/cierres/AIN-S02-2-V1-4.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre literal autorización."
+    },
+    "continuidad/fuentes/AIN-S02-2-V1-4.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente literal propietario."
+    },
+    "continuidad/planes/AIN-S02-2-V1-4.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo, no presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V1_4.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta de alcance y calidad."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente desde 731a279 (blobs producto cotejados), 9fbcb49 y 5f07463; cero hallazgos materiales. Reservas menores SQL trace literal, ValueError genérico, NEXT y duplicación fixture histórico protegido. Coordinación verifica perfil, autorización literal, CI e historia.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente detectó omisión FV05 AS tras fallo T11, corregida junto a fuente mixta T09 en 5f07463. Revisor confirma 4/4 sin hallazgos materiales; no cambio productivo. Coordinación coteja alcance y C01/PQA sucesor.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "AIN-S02.2-V2",
+    "AIN-S02.3",
+    "AIN-S04",
+    "AIN-04"
+  ]
+}

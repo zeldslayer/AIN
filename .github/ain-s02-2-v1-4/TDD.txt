@@ -1,0 +1,377 @@
+Extracto de registros locales de ejecución (líneas de controles y diagnóstico; no log íntegro; mutaciones restauradas).
+Base recuperada: 26/26 PASS; T09–T12 caracterización existente, cuatro mutaciones negativas restauradas. Solo subconjunto; CI integral pendiente. Mutación NUL inicial no discriminaba por gramática; se corrigió fixture a NUL dentro de descripción y la mutación falló.
+=== base ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+Ran 26 tests in 0.208s
+OK
+=== t09 ===
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+Ran 1 test in 0.008s
+OK
+=== mut09 ===
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... 
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... FAIL
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tName\tde\x00sc', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None,  [extracto truncado]
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tName', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_vers [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tOther\tName\tdesc', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'to [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\t\tdesc', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_ve [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tName\tdesc\t', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 't [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'heading\ta\tb', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_version': N [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'unknown\tvalue', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_version':  [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'heading\ta\rb', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_version': N [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw='property\tLane\tName\tdesc', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_version': N [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': True, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'to [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 2, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': '', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': 1, 'tool': N [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'other', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'too [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'csv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'real-tsv', 'encoding': 'utf-8', 'edition': None, 'tool': None,  [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'latin-1', 'edition': None, 'too [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation)
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'ab4b32a1364[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'faf3fa30918[1230 chars]'},)}
+Ran 1 test in 0.036s
+FAILED (failures=23)
+=== t10 ===
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... ok
+Ran 2 tests in 0.016s
+OK
+=== mut10 ===
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... 
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... FAIL
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tRoad\tSyntheticWidth\tSynthetic description\n', expected=0)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tRoad\tSyntheticWidth\tSynthetic description\n', expected=2)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tRoad\tSyntheticWidth\tSynthetic description\n', expected=-1)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected=0)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected=2)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected=-1)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected=True)
+AssertionError: {'revision': 2, 'sources': ({'source_id': '50ab3ea7c43[2352 chars]y'})} != {'revision': 1, 'sources': ({'source_id': '50ab3ea7c43[1230 chars]'},)}
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected=1.0)
+AssertionError: {'revision': 2, 'sources': ({'source_id': '50ab3ea7c43[2352 chars]y'})} != {'revision': 1, 'sources': ({'source_id': '50ab3ea7c43[1230 chars]'},)}
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected='1')
+AssertionError: {'revision': 2, 'sources': ({'source_id': '50ab3ea7c43[2352 chars]y'})} != {'revision': 1, 'sources': ({'source_id': '50ab3ea7c43[1230 chars]'},)}
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate)
+AssertionError: {'revision': 2, 'sources': ({'source_id': '50ab3ea7c43[2352 chars]y'})} != {'revision': 1, 'sources': ({'source_id': '50ab3ea7c43[1230 chars]'},)}
+Ran 2 tests in 0.024s
+FAILED (failures=10)
+=== t11 ===
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... ok
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ok
+Ran 3 tests in 0.027s
+OK
+=== mut11 ===
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ERROR
+======================================================================
+ERROR: test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry)
+sqlite3.OperationalError: cannot start a transaction within a transaction
+Ran 1 test in 0.007s
+FAILED (errors=1)
+=== t12 ===
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... ok
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ok
+test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs) ... ok
+Ran 4 tests in 0.041s
+OK
+=== mut12 ===
+test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs) ... FAIL
+======================================================================
+FAIL: test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs)
+AssertionError: MigrationRequired not raised
+Ran 1 test in 0.012s
+FAILED (failures=1)
+=== final ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots) ... ok
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... ok
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ok
+test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+Ran 30 tests in 0.181s
+OK
+=== Revisión y refuerzo T09/T11 ===
+Revisión independiente SPEC: faltaba API AS ante fallos, corregido en 5f07463; T09 fuente mixta. Ambos ejes confirman cero material.
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... ok
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ok
+test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs) ... ok
+Ran 4 tests in 0.044s
+OK
+=== Mutación final T09 (exit 1; restaurada) ===
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... 
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... FAIL
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tName\tde\x00sc', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None,  [extracto truncado]
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tName', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_vers [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tOther\tName\tdesc', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'to [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\t\tdesc', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_ve [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tName\tdesc\t', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 't [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'heading\ta\tb', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_version': N [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'unknown\tvalue', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_version':  [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'heading\ta\rb', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_version': N [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\nunknown\tvalue', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw='property\tLane\tName\tdesc', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool_version': N [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': True, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'to [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 2, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': '', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'tool [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': 1, 'tool': N [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'other', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool': None, 'too [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'csv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'utf-8', 'edition': None, 'tool' [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'real-tsv', 'encoding': 'utf-8', 'edition': None, 'tool': None,  [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) (raw=b'property\tLane\tAnother\tNew literal\n', provenance={'version': 1, 'name': 'synthetic.tsv', 'source_kind': 'property_document', 'format': 'tsv', 'dialect': 'synthetic-tsv-v1', 'encoding': 'latin-1', 'edition': None, 'too [extracto truncado]
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+======================================================================
+FAIL: test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation)
+AssertionError: {'revision': 2, 'sources': ({'source_id': 'd9cf6668930[2339 chars]y'})} != {'revision': 1, 'sources': ({'source_id': 'd9cf6668930[1230 chars]'},)}
+Ran 1 test in 0.036s
+FAILED (failures=24)
+=== Mutación final T10 (exit 1; restaurada) ===
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... 
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... FAIL
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tRoad\tSyntheticWidth\tSynthetic description\n', expected=0)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tRoad\tSyntheticWidth\tSynthetic description\n', expected=2)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tRoad\tSyntheticWidth\tSynthetic description\n', expected=-1)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected=0)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected=2)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected=-1)
+AssertionError: ValueError not raised
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected=True)
+AssertionError: {'revision': 2, 'sources': ({'source_id': '8a7e5ab8b70[2352 chars]y'})} != {'revision': 1, 'sources': ({'source_id': '8a7e5ab8b70[1230 chars]'},)}
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected=1.0)
+AssertionError: {'revision': 2, 'sources': ({'source_id': '8a7e5ab8b70[2352 chars]y'})} != {'revision': 1, 'sources': ({'source_id': '8a7e5ab8b70[1230 chars]'},)}
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) (raw=b'property\tLane\tAnother\tNew literal\n', expected='1')
+AssertionError: {'revision': 2, 'sources': ({'source_id': '8a7e5ab8b70[2352 chars]y'})} != {'revision': 1, 'sources': ({'source_id': '8a7e5ab8b70[1230 chars]'},)}
+======================================================================
+FAIL: test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate)
+AssertionError: {'revision': 2, 'sources': ({'source_id': '8a7e5ab8b70[2352 chars]y'})} != {'revision': 1, 'sources': ({'source_id': '8a7e5ab8b70[1230 chars]'},)}
+Ran 1 test in 0.014s
+FAILED (failures=10)
+=== Mutación final T11 (exit 1; restaurada) ===
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ERROR
+======================================================================
+ERROR: test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry)
+sqlite3.OperationalError: cannot start a transaction within a transaction
+Ran 1 test in 0.007s
+FAILED (errors=1)
+=== Mutación final T12 (exit 1; restaurada) ===
+test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs) ... FAIL
+======================================================================
+FAIL: test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs)
+AssertionError: MigrationRequired not raised
+Ran 1 test in 0.011s
+FAILED (failures=1)
+=== Regresión final tras restaurar ===
+test_create_confirm_reopen (test_catalog.CatalogTests.test_create_confirm_reopen) ... ok
+test_data_states_original_and_adaptation_survive_reopen (test_catalog.CatalogTests.test_data_states_original_and_adaptation_survive_reopen) ... ok
+test_failure_after_insert_rolls_back_and_stale_write_rejected (test_catalog.CatalogTests.test_failure_after_insert_rolls_back_and_stale_write_rejected) ... ok
+test_identity_history_and_retirement (test_catalog.CatalogTests.test_identity_history_and_retirement) ... ok
+test_migration_explicit_backup_history_and_publication_reference (test_catalog.CatalogTests.test_migration_explicit_backup_history_and_publication_reference) ... ok
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots) ... ok
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... ok
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ok
+test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs) ... ok
+test_backup_failure_prevents_ddl (test_schema_v3.SchemaV3Tests.test_backup_failure_prevents_ddl) ... ok
+test_claim_states_and_foreign_keys_are_independent (test_schema_v3.SchemaV3Tests.test_claim_states_and_foreign_keys_are_independent) ... ok
+test_commit_failure_is_rolled_back (test_schema_v3.SchemaV3Tests.test_commit_failure_is_rolled_back) ... ok
+test_ddl_failure_rolls_back_and_retains_verified_backup (test_schema_v3.SchemaV3Tests.test_ddl_failure_rolls_back_and_retains_verified_backup) ... ok
+test_explicit_migration_preserves_history_and_verified_backup (test_schema_v3.SchemaV3Tests.test_explicit_migration_preserves_history_and_verified_backup) ... ok
+test_migration_from_v1_to_v2_remains_independent (test_schema_v3.SchemaV3Tests.test_migration_from_v1_to_v2_remains_independent) ... ok
+test_new_schema_empty_and_legacy_catalog_compatible (test_schema_v3.SchemaV3Tests.test_new_schema_empty_and_legacy_catalog_compatible) ... ok
+test_new_schema_rejects_fractional_ordinals_and_invalid_hashes (test_schema_v3.SchemaV3Tests.test_new_schema_rejects_fractional_ordinals_and_invalid_hashes) ... ok
+test_rejects_missing_and_unsupported_versions (test_schema_v3.SchemaV3Tests.test_rejects_missing_and_unsupported_versions) ... ok
+test_rejects_unrecognized_or_partial_schema_before_backup (test_schema_v3.SchemaV3Tests.test_rejects_unrecognized_or_partial_schema_before_backup) ... ok
+test_v2_open_requires_explicit_migration_without_changes (test_schema_v3.SchemaV3Tests.test_v2_open_requires_explicit_migration_without_changes) ... ok
+test_v3_rejects_unknown_version_zero_without_initializing (test_schema_v3.SchemaV3Tests.test_v3_rejects_unknown_version_zero_without_initializing) ... ok
+test_wal_backup_captures_committed_rows (test_schema_v3.SchemaV3Tests.test_wal_backup_captures_committed_rows) ... ok
+Ran 30 tests in 0.188s
+OK
