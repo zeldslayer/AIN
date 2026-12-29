@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-RAT-PROPUESTA",
+  "espacio": "AIN/AIN-S02/S02.2/RAT/FRONTERAS",
+  "origen": "Plan prospectivo de decisiones pendientes, sellado antes de presentación.",
+  "ids_esperados": [
+    "F1",
+    "F2",
+    "DP06-MIG"
+  ],
+  "decisiones": [
+    {
+      "id": "F1",
+      "referencia": "especificacion/ux/AIN-S02_2_RAT.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA.md",
+        "sha256": "8a501376a87c6a92da775407eb269bc9f8617ed037126fe9d71d486c26b5ea0f",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "F1"
+    },
+    {
+      "id": "F2",
+      "referencia": "especificacion/ux/AIN-S02_2_RAT.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA.md",
+        "sha256": "8a501376a87c6a92da775407eb269bc9f8617ed037126fe9d71d486c26b5ea0f",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "F2"
+    },
+    {
+      "id": "DP06-MIG",
+      "referencia": "especificacion/ux/AIN-S02_2_RAT.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA.md",
+        "sha256": "8a501376a87c6a92da775407eb269bc9f8617ed037126fe9d71d486c26b5ea0f",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "DP06-MIG"
+    }
+  ]
+}

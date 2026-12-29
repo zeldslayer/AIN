@@ -1,3 +1,9 @@
+# AIN-S02.2-RAT — propuesta pendiente (2026-12-28 Lima)
+
+F01 bilateral PASS 519 (run 52432776634); C01 96/429/0. Leer [propuesta](especificacion/ux/AIN-S02_2_RAT.md), [preguntas](continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA.md) y [perfil](.github/ain-s02-2-rat/profile.json). F1/F2/DP06-MIG no aprobadas; PQA bilateral sucesor obligatorio, C01 esperado 98/433/3. SQLite 2 y reservas B01–B05 vigentes. No implementación, DDL, S02.3, AIN-S04 ni AIN-04; no fusionar PR #9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-ENTRADA-F01 (2026-12-28 Lima)
 
 Leer [incidente F01](especificacion/ux/AIN-S02_2_ENTRADA_F01.md) y [perfil](.github/ain-s02-2-entrada-f01/profile.json). Entrada original falló por profundidad de alternates Git; F01 preserva 518 controles y añade uno, C01 96/429/0 intacto. Exigir PASS bilateral del SHA F01 antes de cerrar entrada. DP01–DP06, B01–B05, main, PR #9 y SQLite 2 protegidos. No implementación, S02.3, AIN-S04 ni AIN-04; no fusionar PR #9.

@@ -1,0 +1,4 @@
+# Preguntas prospectivas — pendientes
+F1 — ¿Ratificas la frontera pública de importación y consulta por revisión descrita en AIN-S02_2_RAT.md, con procedencia, identidad estable, literal y orden, contexto explícito, idempotencia, estados independientes y rechazo observable, sin exponer parser ni inferir efectos CS1?
+F2 — ¿Ratificas la frontera pública de persistencia central y reapertura por revisión descrita en AIN-S02_2_RAT.md, con atomicidad, historial, backup restaurable y rollback verificables, sin duplicar maestros ni modificar Candidate AS?
+DP06-MIG — ¿Ratificas delimitar el diseño de una posible evolución SQLite 2→3 aditiva, en el mismo maestro, con migración explícita no automática y provisión de respaldo/reversión, preservando versión 2 durante la planificación y exigiendo autorización ulterior específica para DDL, implementación y ejecución real?

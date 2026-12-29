@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-RAT. Presenta F1 y F2 y delimita el alcance de persistencia y migración SQLite conforme a DP06. Aplica C01 y PQA-01. Preserva B01–B05 y los 519 controles. No inicies implementación ni AIN-04 ni fusiones el PR #9.

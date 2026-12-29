@@ -1,0 +1,60 @@
+{
+  "base_commit": "f764032dda45364f941293c0ebc86fe392dcffff",
+  "base_tree": "31a4c2c3c23b462ec2e116dedfb556cefcc18d54",
+  "cambios": {
+    ".github/ain-s02-2-rat/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión documental"
+    },
+    ".github/ain-s02-2-rat/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay histórico F01 mediante transporte independiente y PQA de entrada/salida"
+    },
+    ".github/ain-s02-2-rat/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas de inventario exacto"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push exclusiva; conservar todas las anteriores"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Puntero RAT con historia anterior intacta"
+    },
+    "continuidad/cierres/AIN-S02-2-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 prospectivo o autorización retrospectiva literal"
+    },
+    "continuidad/fuentes/AIN-S02-2-RAT-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 prospectivo o autorización retrospectiva literal"
+    },
+    "continuidad/fuentes/AIN-S02-2-RAT-PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 prospectivo o autorización retrospectiva literal"
+    },
+    "continuidad/planes/AIN-S02-2-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 prospectivo o autorización retrospectiva literal"
+    },
+    "continuidad/planes/AIN-S02-2-RAT-PROPUESTA.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 prospectivo o autorización retrospectiva literal"
+    },
+    "especificacion/ux/AIN-S02_2_RAT.md": {
+      "accion": "nuevo",
+      "justificacion": "Fronteras F1/F2 y propuesta de alcance DP06, no ejecutadas"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión local de alcance, cotejo de ruta CI exclusiva y replay F01 sin alterar gates históricos; prueba bilateral sucesora pendiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Contraste local con contrato de entrada y Catalog SQLite 2; F1/F2/DP06-MIG pendientes, B01–B05 sin modificar, sin DDL ni implementación."
+  }
+}
