@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-3-CIERRE-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V2.3/CIERRE/AUT",
+  "origen": "Selección literal de cierre V2.3, registrada externamente en https://github.com/zeldslayer/AIN/pull/9#issuecomment-8199179633. Índice retrospectivo de selección espontánea, no nueva ronda ni presellado. 2026-12-29 (Lima), hora e ID exactos desconocidos.",
+  "ids_esperados": [
+    "AIN-S02.2-V2.3-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V2.3-CIERRE",
+      "referencia": "https://github.com/zeldslayer/AIN/pull/9#issuecomment-8199179633",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-3-CIERRE-AUT.md",
+        "sha256": "22eccf5a1b2796925c8d9fc0da5fc6b29e798fb3c9bca828fcc130e3b49ced96",
+        "desde": 1,
+        "hasta": 2
+      },
+      "ancla": "AIN-S02.2-V2.3-CIERRE"
+    }
+  ]
+}

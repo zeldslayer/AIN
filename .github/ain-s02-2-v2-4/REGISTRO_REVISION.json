@@ -1,0 +1,73 @@
+{
+  "base_commit": "27e8c9f807d5c4d2fc12c4a0e303351d95d10cb9",
+  "base_tree": "1401f15bffb8b234be899756c10f50ac6c5b3a36",
+  "cambios": {
+    ".github/ain-s02-2-v2-4/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de dos ejes independientes y límites de ejecución."
+    },
+    ".github/ain-s02-2-v2-4/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de caracterización GREEN y regresión local de 22 pruebas."
+    },
+    ".github/ain-s02-2-v2-4/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay exacto de V2.3, PQA entrada/salida, inventario, C01 y 145 pruebas producto, dos VT explícitos."
+    },
+    ".github/ain-s02-2-v2-4/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y SHA-256 del overlay, salvo perfil mismo."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta aislada push, fail-closed y rutas largas Windows; conserva rutas y runtimes."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador aditivo con cierre V2.3; historia intacta."
+    },
+    "codigo/tests/test_dictionary_v24.py": {
+      "accion": "nuevo",
+      "justificacion": "VT09–VT10 por API pública con fixtures temporales y fallos SQLite inducidos."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-3-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: selección literal y cierre V2.3 publicado, índice retrospectivo sin presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-4.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: selección literal y cierre V2.3 publicado, índice retrospectivo sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-3-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: selección literal y cierre V2.3 publicado, índice retrospectivo sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-4.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: selección literal y cierre V2.3 publicado, índice retrospectivo sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V2-3-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: selección literal y cierre V2.3 publicado, índice retrospectivo sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V2-4.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: selección literal y cierre V2.3 publicado, índice retrospectivo sin presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V2_4.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta alcance, límites y conciliación."
+    }
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente v24_spec, 4246843 contra VP01–VP06 VT09–VT10. 2/2 dirigidas y 22/22 proyección PASS. Atomicidad, reapertura, reintento e integridad transversal cubiertos; caracterización GREEN sin conducta nueva ni RED inventado. Sin alcance adicional.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente v24_standards 4246843 contra AGENTS, CONTROL_CALIDAD, PROTOCOLO, C01 y gate. 22/22, diff limpio; SQL solo fixture/inyección autorizada, C01 aditivo, workflow aislado. Duplicación de patrón gate/workflow justificada por inmutabilidad histórica y rutas versionadas; no refactor. Proyección parcial, CI remoto bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "V2-CIERRE, V3, S02.3, AIN-S04, AIN-04; sin migración real ni fusión PR #9"
+}
