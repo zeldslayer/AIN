@@ -1,0 +1,35 @@
+{
+  "base_commit": "5c5e427c07b7d41b655c1d190aeb734004128e07",
+  "base_tree": "89c5911576bedcb472f8082881da936931bfe473",
+  "added": [
+    ".github/wf-infra-01-f03/REGISTRO_REVISION.json",
+    ".github/wf-infra-01-f03/TDD.txt",
+    ".github/wf-infra-01-f03/gate.py",
+    ".github/wf-infra-01-f03/profile.json",
+    ".github/wf-infra-01-f03/runtime.py",
+    ".github/wf-infra-01-f03/test_policy.py",
+    "continuidad/cierres/WF-INFRA-01-F03-EXEC.json",
+    "continuidad/fuentes/WF-INFRA-01-F03-EXEC_PROPUESTA.md",
+    "continuidad/fuentes/WF-INFRA-01-F03-EXEC_RESPUESTA.md",
+    "continuidad/planes/WF-INFRA-01-F03-EXEC.json",
+    "especificacion/ux/WF-INFRA-01-F03-EXEC.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/wf-infra-01-f03/REGISTRO_REVISION.json": "e5ed3a12a78874af2acd8750aaa7bd09565c31a1a2862ffd76c60492b96990a0",
+    ".github/wf-infra-01-f03/TDD.txt": "a95198577f21d746ff1b15ca5d6260acd0ad50ba738310f6c5ac7cab4a18640d",
+    ".github/wf-infra-01-f03/gate.py": "50c01455e17b83672143ceb746ba58224e3a00fde17cc2d3d9eb7a8f563e16f1",
+    ".github/wf-infra-01-f03/runtime.py": "b7a90c5c979de2e99125f12c8943b2787629d8e2975aaa10a519893a5b2a6394",
+    ".github/wf-infra-01-f03/test_policy.py": "2c3f77abe6d8a5a52f52bf8ebe226212089e79f9cfe27eea405889da1fc2a5c3",
+    ".github/workflows/ain-ci.yml": "dde87080927909fd6dc5faf656ae6ff01843dfcb562e6ae6e69fa48c76cfb855",
+    "INICIO_SIGUIENTE_CHAT.md": "1327160027c20110a7a79b7a00a9439955aa1191fa05e6658415254b34d56944",
+    "continuidad/cierres/WF-INFRA-01-F03-EXEC.json": "586855f09af23d4d7241b6db57c1f1235f3838985fa9a5ac4a6f70222163b0d5",
+    "continuidad/fuentes/WF-INFRA-01-F03-EXEC_PROPUESTA.md": "8a696a370d219fe12416ef2db499e491a0cb60d30371c6bb3c1601835d49b3fc",
+    "continuidad/fuentes/WF-INFRA-01-F03-EXEC_RESPUESTA.md": "e1f19ee3066ad78f9c41b1baa53c15f732e177bb52663b340a2f313002fc2923",
+    "continuidad/planes/WF-INFRA-01-F03-EXEC.json": "d49fedc31b8994a796f88d00fbfb889d6e3fe195869498eda7d30ab2d3acfdc4",
+    "especificacion/ux/WF-INFRA-01-F03-EXEC.md": "fe1ce2579917dbd5d5f8e7d1ca99d813d5408e2b8a16f5a2b9aa1b7545cb7a2a"
+  }
+}

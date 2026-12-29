@@ -1,3 +1,9 @@
+# WF-INFRA-01-F03 — candidato de normalización CI
+
+Base F02 5c5e427c07b7d41b655c1d190aeb734004128e07; CI 52577820006 548 PASS bilateral y ausencia de aviso objetivo. [Acta F03](especificacion/ux/WF-INFRA-01-F03-EXEC.md); Python 3.15.3, pip 26.3.1, Qt 6.12.1. 548 históricos + 4, C01 112/474/0 previstos. Cierre únicamente tras PASS bilateral efectivo del SHA sucesor, logs finales y ratificación expresa de reserva C01-PROSPECTIVO (índice retrospectivo). B01–B05, main, PR #9 y código protegidos; no V2.1 ni AIN-04.
+
+--- HISTORIA PRESERVADA ---
+
 # WF-INFRA-01-F02 — candidato de corrección CI
 
 Base certificada 74c401ca792ea9d52ce89d81db596ab2faef3f1b; [dictamen](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8194015404). Autorización F02.1–F02.7 materializada; [acta](especificacion/ux/WF-INFRA-01-F02-EXEC.md). Candidato Node 24 nativo, 544 históricos + 4 controles de política, C01 111/467/0 previstos; cierre solo tras PASS bilateral y ausencia de aviso objetivo en logs. No V2.1 ni fusión PR #9; B01–B05 y main intactos.

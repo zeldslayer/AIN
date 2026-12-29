@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "WF-INFRA-01-F03-EXEC",
+  "origen": "Autorización colectiva expresa del propietario 2026-12-29 Lima; autoriza ejecución, no certifica resultados.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_RESPUESTA.md",
+    "sha256": "e1f19ee3066ad78f9c41b1baa53c15f732e177bb52663b340a2f313002fc2923",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo WF-INFRA-01-F03, F03.1–F03.7. Actualiza Python a 3.15.3 y pip a 26.3.1. Aplica TDD, Code Review, C01, regresión integral y PQA-01 bilateral. Preserva los 548 controles, B01–B05, los workflows históricos y las protecciones de main. No inicies V2.1 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "F03.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_RESPUESTA.md",
+        "sha256": "e1f19ee3066ad78f9c41b1baa53c15f732e177bb52663b340a2f313002fc2923",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F03.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_RESPUESTA.md",
+        "sha256": "e1f19ee3066ad78f9c41b1baa53c15f732e177bb52663b340a2f313002fc2923",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F03.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_RESPUESTA.md",
+        "sha256": "e1f19ee3066ad78f9c41b1baa53c15f732e177bb52663b340a2f313002fc2923",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F03.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_RESPUESTA.md",
+        "sha256": "e1f19ee3066ad78f9c41b1baa53c15f732e177bb52663b340a2f313002fc2923",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F03.5",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_RESPUESTA.md",
+        "sha256": "e1f19ee3066ad78f9c41b1baa53c15f732e177bb52663b340a2f313002fc2923",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F03.6",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_RESPUESTA.md",
+        "sha256": "e1f19ee3066ad78f9c41b1baa53c15f732e177bb52663b340a2f313002fc2923",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F03.7",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_RESPUESTA.md",
+        "sha256": "e1f19ee3066ad78f9c41b1baa53c15f732e177bb52663b340a2f313002fc2923",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+F
+======================================================================
+FAIL: test_python_exact_bilateral (__main__.PolicyTests.test_python_exact_bilateral)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 25, in test_python_exact_bilateral
+    self.assertEqual(re.findall(r"^\s+python-version: (.*)$", self.workflow, re.M), ["'3.15.3'"])
+AssertionError: Lists differ: ["'3.12'"] != ["'3.15.3'"]
+
+First differing element 0:
+"'3.12'"
+"'3.15.3'"
+
+- ["'3.12'"]
+?       ^
+
++ ["'3.15.3'"]
+?       ^^^
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)
+RED exit=1
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+GREEN exit=0
+F
+======================================================================
+FAIL: test_pip_exact_before_qt (__main__.PolicyTests.test_pip_exact_before_qt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 29, in test_pip_exact_before_qt
+    self.assertEqual(self.workflow.count(PIP_STEP), 1)
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)
+RED exit=1
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+GREEN exit=0
+F
+======================================================================
+FAIL: test_route_and_rest_of_workflow_preserved (__main__.PolicyTests.test_route_and_rest_of_workflow_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 36, in test_route_and_rest_of_workflow_preserved
+    self.assertIn("wf-infra-01/f02-node24, " + BRANCH + "]", self.workflow)
+AssertionError: 'wf-infra-01/f02-node24, wf-infra-01/f03-python315]' not found in 'name: AIN PQA-01\non:\n  push:\n    branches: [wf-infra-01/ci-v1.103.4, ain-03/cierre-v1.103.4, ain-s02/s02-0-rat, ain-s02/s02-1-diseno, ain-s02/s02-1-rat, ain-s02/s02-1-mt01, ain-s02/s02-1-mt01-e07, ain-s02/s02-2-entrada, ain-s02/s02-2-entrada-f01, ain-s02/s02-2-rat, ain-s02/s02-2-rat-cierre, ain-s02/s02-2-sqlite-design, ain-s02/s02-2-sqlite-rat, ain-s02/s02-2-ddl-01, ain-s02/s02-2-f1-f2-plan, ain-s02/s02-2-f1-f2-plan-rat, ain-s02/s02-2-v1-1, ain-s02/s02-2-v1-2, ain-s02/s02-2-v1-3, ain-s02/s02-2-v1-4, ain-s02/s02-2-v2-plan, ain-s02/s02-2-v2-plan-rat, wf-infra-01/f02-node24]\n  pull_request:\n    branches: [main]\npermissions:\n  contents: read\njobs:\n  pqa:\n    name: PQA (${{ matrix.os }})\n    runs-on: ${{ matrix.os }}\n    timeout-minutes: 25\n    strategy:\n      fail-fast: false\n      matrix:\n        os: [ubuntu-latest, windows-latest]\n    env:\n      S01_PREPARACION: ${{ github.event_name == \'pull_request\' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == \'ain-s01/preparacion-cierre\' && github.base_ref == \'main\' }}\n      S01_F03: ${{ github.event_name == \'pull_request\' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == \'ain-s01/s01-2\' && github.base_ref == \'main\' }}\n      S02_DESIGN_RAT: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-1-rat\' }}\n      S02_MT01: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-1-mt01\' }}\n      S02_MT01_E07: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-1-mt01-e07\' }}\n      S02_ENTRY: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-entrada\' }}\n      S02_ENTRY_F01: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-entrada-f01\' }}\n      S02_ENTRY_RAT: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-rat\' }}\n      S02_ENTRY_RAT_CLOSE: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-rat-cierre\' }}\n      S02_SQLITE_DESIGN: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-sqlite-design\' }}\n      INFRA_F02: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'wf-infra-01/f02-node24\' }}\n      S02_V2_PLAN_RAT: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-v2-plan-rat\' }}\n      S02_V2_PLAN: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-v2-plan\' }}\n      S02_V14: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-v1-4\' }}\n      S02_V13: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-v1-3\' }}\n      S02_V12: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-v1-2\' }}\n      S02_V11: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-v1-1\' }}\n      S02_F1_F2_PLAN_RAT: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-f1-f2-plan-rat\' }}\n      S02_F1_F2_PLAN: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-f1-f2-plan\' }}\n      S02_DDL_01: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-ddl-01\' }}\n      S02_SQLITE_RAT: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-2-sqlite-rat\' }}\n      S02_DESIGN: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-1-diseno\' }}\n      S02_RAT: ${{ github.event_name == \'push\' && github.repository == \'zeldslayer/AIN\' && github.ref_name == \'ain-s02/s02-0-rat\' }}\n      S02_AUDIT: ${{ github.event_name == \'pull_request\' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == \'ain-s02/s02-0-auditoria\' && github.base_ref == \'main\' }}\n      S01_FINAL: ${{ github.event_name == \'pull_request\' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == \'ain-s01/s01-7-cierre\' && github.base_ref == \'main\' }}\n      S01_3: ${{ github.event_name == \'pull_request\' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == \'ain-s01/s01-3\' && github.base_ref == \'main\' }}\n      LEGACY: ${{ github.event_name == \'push\' && github.ref_name == \'wf-infra-01/ci-v1.103.4\' || github.event_name == \'pull_request\' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == \'wf-infra-01/ci-v1.103.4\' && github.base_ref == \'main\' || github.event_name == \'push\' && github.ref_name == \'ain-03/cierre-v1.103.4\' || github.event_name == \'pull_request\' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == \'ain-03/cierre-v1.103.4\' && github.base_ref == \'main\' }}\n      QT_QPA_PLATFORM: offscreen\n      PYTHONUTF8: \'1\'\n      PYTHONIOENCODING: utf-8\n      PYTHONDONTWRITEBYTECODE: \'1\'\n    steps:\n      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n        with:\n          ref: ${{ github.event.pull_request.head.sha || github.sha }}\n          fetch-depth: 0\n          persist-credentials: false\n      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0\n        with:\n          python-version: \'3.15.3\'\n      - name: Bibliotecas Qt del sistema (Linux)\n        if: runner.os == \'Linux\'\n        run: |\n          sudo apt-get update\n          sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libfontconfig1 fonts-dejavu-core\n      - name: Normalizar pip\n        run: python -m pip install pip==26.3.1\n      - name: Dependencias Qt verificadas\n        run: python -m pip install PySide6-Essentials==6.12.1\n      - name: Diagnóstico Qt offscreen\n        run: python -c "from PySide6.QtWidgets import QApplication; app=QApplication([]); print(app.platformName())"\n      - name: Rechazar ruta no autorizada\n        if: env.LEGACY != \'true\' && env.S01_PREPARACION != \'true\' && env.S01_F03 != \'true\' && env.S01_3 != \'true\' && env.S01_FINAL != \'true\' && env.S02_AUDIT != \'true\' && env.S02_RAT != \'true\' && env.S02_DESIGN != \'true\' && env.S02_DESIGN_RAT != \'true\' && env.S02_MT01 != \'true\' && env.S02_MT01_E07 != \'true\' && env.S02_ENTRY != \'true\' && env.S02_ENTRY_F01 != \'true\' && env.S02_ENTRY_RAT != \'true\' && env.S02_ENTRY_RAT_CLOSE != \'true\' && env.S02_SQLITE_DESIGN != \'true\' && env.S02_SQLITE_RAT != \'true\' && env.S02_DDL_01 != \'true\' && env.S02_F1_F2_PLAN != \'true\' && env.S02_F1_F2_PLAN_RAT != \'true\' && env.S02_V11 != \'true\' && env.S02_V12 != \'true\' && env.S02_V13 != \'true\' && env.S02_V14 != \'true\' && env.S02_V2_PLAN != \'true\' && env.S02_V2_PLAN_RAT != \'true\' && env.INFRA_F02 != \'true\'\n        run: python -c "raise SystemExit(\'Ruta CI no autorizada\')"\n      - name: Git Windows rutas largas S01.7\n        if: runner.os == \'Windows\' && (env.S01_FINAL == \'true\' || env.S02_AUDIT == \'true\' || env.S02_RAT == \'true\' || env.S02_DESIGN == \'true\' || env.S02_DESIGN_RAT == \'true\' || env.S02_MT01 == \'true\' || env.S02_MT01_E07 == \'true\' || env.S02_ENTRY == \'true\' || env.S02_ENTRY_F01 == \'true\' || env.S02_ENTRY_RAT == \'true\' || env.S02_ENTRY_RAT_CLOSE == \'true\' || env.S02_SQLITE_DESIGN == \'true\' || env.S02_SQLITE_RAT == \'true\' || env.S02_DDL_01 == \'true\' || env.S02_F1_F2_PLAN == \'true\' || env.S02_F1_F2_PLAN_RAT == \'true\' || env.S02_V11 == \'true\' || env.S02_V12 == \'true\' || env.S02_V13 == \'true\' || env.S02_V14 == \'true\' || env.S02_V2_PLAN == \'true\' || env.S02_V2_PLAN_RAT == \'true\' || env.INFRA_F02 == \'true\')\n        shell: pwsh\n        run: |\n          git config --local core.longpaths true\n          if ($LASTEXITCODE -ne 0) { throw \'No se pudo configurar core.longpaths\' }\n          if ((git config --bool --get core.longpaths) -ne \'true\') { throw \'core.longpaths no activo\' }\n      - name: PQA-01 WF-INFRA-01-F02\n        if: env.INFRA_F02 == \'true\'\n        run: python -B .github/wf-infra-01-f02/gate.py\n      - name: PQA-01 S02.2 V2 PLAN RAT\n        if: env.S02_V2_PLAN_RAT == \'true\'\n        run: python -B .github/ain-s02-2-v2-plan-rat/gate.py\n      - name: PQA-01 S02.2 V2 PLAN\n        if: env.S02_V2_PLAN == \'true\'\n        run: python -B .github/ain-s02-2-v2-plan/gate.py\n      - name: PQA-01 S02.2 V1.4\n        if: env.S02_V14 == \'true\'\n        run: python -B .github/ain-s02-2-v1-4/gate.py\n      - name: PQA-01 S02.2 V1.3\n        if: env.S02_V13 == \'true\'\n        run: python -B .github/ain-s02-2-v1-3/gate.py\n      - name: PQA-01 S02.2 V1.2\n        if: env.S02_V12 == \'true\'\n        run: python -B .github/ain-s02-2-v1-2/gate.py\n      - name: PQA-01 S02.2 V1.1\n        if: env.S02_V11 == \'true\'\n        run: python -B .github/ain-s02-2-v1-1/gate.py\n      - name: PQA-01 S02.2 F1-F2 PLAN RAT\n        if: env.S02_F1_F2_PLAN_RAT == \'true\'\n        run: python -B .github/ain-s02-2-f1-f2-plan-rat/gate.py\n      - name: PQA-01 S02.2 F1-F2 PLAN\n        if: env.S02_F1_F2_PLAN == \'true\'\n        run: python -B .github/ain-s02-2-f1-f2-plan/gate.py\n      - name: PQA-01 S02.2 DDL-01\n        if: env.S02_DDL_01 == \'true\'\n        run: python -B .github/ain-s02-2-ddl-01/gate.py\n      - name: PQA-01 S02.2 SQLite RAT\n        if: env.S02_SQLITE_RAT == \'true\'\n        run: python -B .github/ain-s02-2-sqlite-rat/gate.py\n      - name: PQA-01 S02.2 SQLite diseno\n        if: env.S02_SQLITE_DESIGN == \'true\'\n        run: python -B .github/ain-s02-2-sqlite-design/gate.py\n      - name: PQA-01 S02.2 RAT CIERRE\n        if: env.S02_ENTRY_RAT_CLOSE == \'true\'\n        run: python -B .github/ain-s02-2-rat-cierre/gate.py\n      - name: PQA-01 S02.2 RAT\n        if: env.S02_ENTRY_RAT == \'true\'\n        run: python -B .github/ain-s02-2-rat/gate.py\n      - name: PQA-01 S02.2 entrada F01\n        if: env.S02_ENTRY_F01 == \'true\'\n        run: python -B .github/ain-s02-2-entrada-f01/gate.py\n      - name: PQA-01 S02.2 entrada documental\n        if: env.S02_ENTRY == \'true\'\n        run: python -B .github/ain-s02-2-entrada/gate.py\n      - name: PQA-01 S02.1-MT01-E07\n        if: env.S02_MT01_E07 == \'true\'\n        run: python -B .github/ain-s02-1-mt01-e07/gate.py\n      - name: PQA-01 S02.1-MT01\n        if: env.S02_MT01 == \'true\'\n        run: python -B .github/ain-s02-1-mt01/gate.py\n      - name: PQA-01 S02.1-RAT-CIERRE\n        if: env.S02_DESIGN_RAT == \'true\'\n        run: python -B .github/ain-s02-1-rat/gate.py\n      - name: PQA-01 S02.1 diseño candidato\n        if: env.S02_DESIGN == \'true\'\n        run: python -B .github/ain-s02-1/gate.py\n      - name: PQA-01 S02.0-RAT-F01 cierre integral\n        if: env.S02_RAT == \'true\'\n        run: python -B .github/ain-s02-0-rat-f01/gate.py\n      - name: PQA-01 S02.0 documental integral\n        if: env.S02_AUDIT == \'true\'\n        env:\n          S02_PR_BASE: ${{ github.event.pull_request.base.sha }}\n          S02_PR_HEAD: ${{ github.event.pull_request.head.sha }}\n        run: python -B .github/ain-s02-0/gate.py\n      - name: PQA-01 S01.7 integral\n        if: env.S01_FINAL == \'true\'\n        env:\n          S01_PR_BASE: ${{ github.event.pull_request.base.sha }}\n          S01_PR_HEAD: ${{ github.event.pull_request.head.sha }}\n        run: python -B .github/ain-s01-7/run_ci.py\n      - name: PQA-01 S01.3-CIERRE integral\n        if: env.S01_3 == \'true\'\n        run: python -B .github/ain-s01-3-cierre/run_ci.py\n      - name: PQA-01 F03 integral\n        if: env.S01_F03 == \'true\'\n        run: python -B .github/ain-s01-2-f03/run_ci.py\n      - name: Precedencia de la base sellada\n        if: env.LEGACY == \'true\'\n        run: git merge-base --is-ancestor 6e124bfa5db8540fc75d47920dc55406dd79fac0 HEAD\n      - name: PQA-01 entrada\n        if: env.LEGACY == \'true\'\n        run: python -B .github/ain-cierre/gate.py entrada\n      - name: Regresión del gate Git V1 en base exacta\n        if: env.LEGACY == \'true\'\n        run: |\n          git worktree add --detach ../ain-v1-base 6e124bfa5db8540fc75d47920dc55406dd79fac0\n          python -B -m unittest discover -s ../ain-v1-base/.github/ain-infra -p test_gate.py -v\n      - name: Regresión del gate Git V2\n        if: env.LEGACY == \'true\'\n        run: python -B -m unittest discover -s .github/ain-cierre -p test_gate.py -v\n      - name: PQA-01 salida y C01 acumulativo\n        if: env.LEGACY == \'true\'\n        run: python -B .github/ain-cierre/gate.py salida\n\n      - name: Preparación S01 — bases exactas\n        if: env.S01_PREPARACION == \'true\'\n        run: |\n          git worktree add --detach ../ain-v1-base 6e124bfa5db8540fc75d47920dc55406dd79fac0\n          git worktree add --detach ../ain-s01-main 4b14d4bc2229e8568bd3cdb4ca4641c985d33415\n          git worktree add --detach ../ain-s01-doc f4e013ba0104d309c8e1e661ca2812ff278c54b7\n      - name: PQA-01 entrada V3 DOC PR\n        if: env.S01_PREPARACION == \'true\'\n        run: python -B .github/ain-s01-pr/gate.py entrada --pr-base ${{ github.event.pull_request.base.sha }} --doc-worktree ../ain-s01-doc --main-worktree ../ain-s01-main\n      - name: Regresión histórica V1 (PR S01)\n        if: env.S01_PREPARACION == \'true\'\n        run: python -B -m unittest discover -s ../ain-v1-base/.github/ain-infra -p test_gate.py -v\n      - name: Regresión histórica V2 (PR S01)\n        if: env.S01_PREPARACION == \'true\'\n        run: python -B -m unittest discover -s ../ain-s01-main/.github/ain-cierre -p test_gate.py -v\n      - name: Regresión histórica V3 DOC (PR S01)\n        if: env.S01_PREPARACION == \'true\'\n        run: python -B -m unittest discover -s ../ain-s01-doc/.github/ain-s01 -p test_gate.py -v\n      - name: Regresión adicional V3 DOC PR\n        if: env.S01_PREPARACION == \'true\'\n        run: python -B -m unittest discover -s .github/ain-s01-pr -p test_gate.py -v\n      - name: PQA-01 salida V3 DOC PR y C01 acumulativo\n        if: env.S01_PREPARACION == \'true\'\n        run: python -B .github/ain-s01-pr/gate.py salida --pr-base ${{ github.event.pull_request.base.sha }} --doc-worktree ../ain-s01-doc --main-worktree ../ain-s01-main\n'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (failures=1)
+RED exit=1
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+GREEN exit=0
+FFFFFFFF
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='python')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 56, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='pip')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 56, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='qt')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 56, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='pyside6_essentials')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 56, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='shiboken6')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 56, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='sqlite')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 56, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='architecture_bits')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 56, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='qt_platform')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 56, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=8)
+RED exit=1
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.022s
+
+OK
+GREEN exit=0
+test_pip_exact_before_qt (__main__.PolicyTests.test_pip_exact_before_qt) ... ok
+test_python_exact_bilateral (__main__.PolicyTests.test_python_exact_bilateral) ... ok
+test_route_and_rest_of_workflow_preserved (__main__.PolicyTests.test_route_and_rest_of_workflow_preserved) ... ok
+test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.020s
+
+OK
+Ajuste revisión SPEC: distinguir x64 de ARM64
+F
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='architecture')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 56, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), self.assertRaises(ValueError):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.023s
+
+FAILED (failures=1)
+RED exit=1
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.013s
+
+OK
+GREEN exit=0
+test_pip_exact_before_qt (__main__.PolicyTests.test_pip_exact_before_qt) ... ok
+test_python_exact_bilateral (__main__.PolicyTests.test_python_exact_bilateral) ... ok
+test_route_and_rest_of_workflow_preserved (__main__.PolicyTests.test_route_and_rest_of_workflow_preserved) ... ok
+test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.025s
+
+OK
+
+Local: CPython 3.12.16, desde f03: AIN_F03_BASE_WORKFLOW="$PWD/base-workflow.yml" python -B .github/wf-infra-01-f03/test_policy.py -v
+Base real 5c5e427c07b7d41b655c1d190aeb734004128e07, proyección de solo rutas modificadas 527a053; override no permitido en GitHub Actions.
+test_pip_exact_before_qt (__main__.PolicyTests.test_pip_exact_before_qt) ... ok
+test_python_exact_bilateral (__main__.PolicyTests.test_python_exact_bilateral) ... ok
+test_route_and_rest_of_workflow_preserved (__main__.PolicyTests.test_route_and_rest_of_workflow_preserved) ... ok
+test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.013s
+
+OK
+Ajuste revisión ESTÁNDARES: emisión observable y validación en una única frontera
+FFFFFFFFF
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='python')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 62, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), redirect_stdout(io.StringIO()), self.assertRaises(ValueError):
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='pip')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 62, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), redirect_stdout(io.StringIO()), self.assertRaises(ValueError):
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='qt')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 62, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), redirect_stdout(io.StringIO()), self.assertRaises(ValueError):
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='pyside6_essentials')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 62, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), redirect_stdout(io.StringIO()), self.assertRaises(ValueError):
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='shiboken6')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 62, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), redirect_stdout(io.StringIO()), self.assertRaises(ValueError):
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='sqlite')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 62, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), redirect_stdout(io.StringIO()), self.assertRaises(ValueError):
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='architecture_bits')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 62, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), redirect_stdout(io.StringIO()), self.assertRaises(ValueError):
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='architecture')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 62, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), redirect_stdout(io.StringIO()), self.assertRaises(ValueError):
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) (key='qt_platform')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/f03/.github/wf-infra-01-f03/test_policy.py", line 62, in test_runtime_record_rejects_each_incompatible_version
+    with self.subTest(key=key), redirect_stdout(io.StringIO()), self.assertRaises(ValueError):
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.014s
+
+FAILED (failures=9)
+RED exit=1
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.016s
+
+OK
+GREEN exit=0
+test_pip_exact_before_qt (__main__.PolicyTests.test_pip_exact_before_qt) ... ok
+test_python_exact_bilateral (__main__.PolicyTests.test_python_exact_bilateral) ... ok
+test_route_and_rest_of_workflow_preserved (__main__.PolicyTests.test_route_and_rest_of_workflow_preserved) ... ok
+test_runtime_record_rejects_each_incompatible_version (__main__.PolicyTests.test_runtime_record_rejects_each_incompatible_version) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.015s
+
+OK

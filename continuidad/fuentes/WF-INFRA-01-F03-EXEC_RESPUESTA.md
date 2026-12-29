@@ -1,0 +1,1 @@
+Autorizo WF-INFRA-01-F03, F03.1–F03.7. Actualiza Python a 3.15.3 y pip a 26.3.1. Aplica TDD, Code Review, C01, regresión integral y PQA-01 bilateral. Preserva los 548 controles, B01–B05, los workflows históricos y las protecciones de main. No inicies V2.1 ni AIN-04 ni fusiones el PR #9.

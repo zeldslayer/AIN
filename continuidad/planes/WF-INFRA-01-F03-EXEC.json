@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lote": "WF-INFRA-01-F03-EXEC",
+  "espacio": "AIN/WF-INFRA-01/F03/EXEC",
+  "origen": "Registro retrospectivo de la propuesta presentada en conversación antes de la autorización. No acredita presellado del índice.",
+  "ids_esperados": [
+    "F03.1",
+    "F03.2",
+    "F03.3",
+    "F03.4",
+    "F03.5",
+    "F03.6",
+    "F03.7"
+  ],
+  "decisiones": [
+    {
+      "id": "F03.1",
+      "referencia": "especificacion/ux/WF-INFRA-01-F03-EXEC.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_PROPUESTA.md",
+        "sha256": "8a696a370d219fe12416ef2db499e491a0cb60d30371c6bb3c1601835d49b3fc",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "F03.1"
+    },
+    {
+      "id": "F03.2",
+      "referencia": "especificacion/ux/WF-INFRA-01-F03-EXEC.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_PROPUESTA.md",
+        "sha256": "8a696a370d219fe12416ef2db499e491a0cb60d30371c6bb3c1601835d49b3fc",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "F03.2"
+    },
+    {
+      "id": "F03.3",
+      "referencia": "especificacion/ux/WF-INFRA-01-F03-EXEC.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_PROPUESTA.md",
+        "sha256": "8a696a370d219fe12416ef2db499e491a0cb60d30371c6bb3c1601835d49b3fc",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "F03.3"
+    },
+    {
+      "id": "F03.4",
+      "referencia": "especificacion/ux/WF-INFRA-01-F03-EXEC.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_PROPUESTA.md",
+        "sha256": "8a696a370d219fe12416ef2db499e491a0cb60d30371c6bb3c1601835d49b3fc",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "F03.4"
+    },
+    {
+      "id": "F03.5",
+      "referencia": "especificacion/ux/WF-INFRA-01-F03-EXEC.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_PROPUESTA.md",
+        "sha256": "8a696a370d219fe12416ef2db499e491a0cb60d30371c6bb3c1601835d49b3fc",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "F03.5"
+    },
+    {
+      "id": "F03.6",
+      "referencia": "especificacion/ux/WF-INFRA-01-F03-EXEC.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_PROPUESTA.md",
+        "sha256": "8a696a370d219fe12416ef2db499e491a0cb60d30371c6bb3c1601835d49b3fc",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "F03.6"
+    },
+    {
+      "id": "F03.7",
+      "referencia": "especificacion/ux/WF-INFRA-01-F03-EXEC.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F03-EXEC_PROPUESTA.md",
+        "sha256": "8a696a370d219fe12416ef2db499e491a0cb60d30371c6bb3c1601835d49b3fc",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "F03.7"
+    }
+  ]
+}
