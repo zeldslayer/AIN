@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-0-RAT",
+  "origen": "Ratificación literal expresa del propietario, 2026-12-28 Lima; ID mensaje desconocido. CA01–CA08 identifica S02-CA01–S02-CA08 del plan presellado; S02.1–S02.5 ratifica planificación, no ejecución.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+    "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ratifico CA01–CA08 y S02.1–S02.5. Preserva B01–B05. Ejecuta AIN-S02.0-RAT-CIERRE mediante C01 y PQA-01. No inicies implementación, AIN-S04 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "S02-CA01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02-CA02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02-CA03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02-CA04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02-CA05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02-CA06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02-CA07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02-CA08",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "S02.5",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md",
+        "sha256": "2362c04fe84328f1e8959a746cc417b34ab3a0e634f83dcf90765e6c4d1171ba",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

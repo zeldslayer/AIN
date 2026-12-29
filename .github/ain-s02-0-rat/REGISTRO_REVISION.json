@@ -1,0 +1,52 @@
+{
+  "base_commit": "d40b7d8a34d3b85be27ca9e1fb40267f8971be12",
+  "base_tree": "2e6faf186c2efe241d3dc1ba77973fc1983e29cd",
+  "cambios": {
+    ".github/ain-s02-0-rat/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión de especificación y estándares"
+    },
+    ".github/ain-s02-0-rat/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA de entrada y salida, inventario exacto y replay histórico aislado"
+    },
+    ".github/ain-s02-0-rat/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil de delta exacto y huellas SHA-256"
+    },
+    ".github/ain-s02-0-rat/test_gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Seis controles positivos y negativos del contrato documental"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta de push limitada a rama RAT con matriz bilateral y permisos de lectura"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Puntero operativo aditivo, antecedentes byte a byte"
+    },
+    "continuidad/cierres/AIN-S02-0-RAT.json": {
+      "accion": "nuevo",
+      "justificacion": "Trece estados de aprobación explícita sin reescribir plan"
+    },
+    "continuidad/fuentes/AIN-S02-0-RAT_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente literal del propietario y localizador C01"
+    },
+    "especificacion/ux/AIN-S02_0_RAT_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta de ratificación y reserva de cierre hasta CI bilateral"
+    }
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente: 8 CA y 5 etapas coinciden con auditoría; 13 IDs, literal, anclas, huellas; B01–B05, alcance y propietarios preservados. Sin aceptación funcional."
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente estática: rutas, delta, anclajes, C01 y replay sin escrituras remotas. Seis tests locales PASS; C01 lote 13/13 PASS. C01 acumulativo y PQA bilateral pendientes de CI. PR #9 y main se cotejan por API externa."
+  }
+}

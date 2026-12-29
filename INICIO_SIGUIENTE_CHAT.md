@@ -1,3 +1,9 @@
+# AIN-S02.0-RAT-CIERRE — candidato documental (2026-12-28 Lima)
+
+Leer [acta](especificacion/ux/AIN-S02_0_RAT_CIERRE.md), [C01](continuidad/cierres/AIN-S02-0-RAT.json) y [perfil](.github/ain-s02-0-rat/profile.json). 13 ratificaciones explícitas; B01–B05 preservadas. C01 esperado 90 lotes/402 registros/0 pendientes; exigir CI bilateral del SHA exacto antes de dar por cerrado RAT. S02.1 requiere autorización posterior de diseño; no implementación, AIN-S04, AIN-04 ni fusión PR #9. main intacto.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.0 — auditoría documental candidata (2026-12-28 Lima)
 
 Base main 0f024e3dd8a489d589397276338ea9222d0119c5; AIN-S01 cerrado, PR #8 integrado, Issue #4 cerrado. Leer [auditoría](especificacion/ux/AIN-S02_0_AUDITORIA.md) y [perfil sucesor](.github/ain-s02-0/profile.json). Solo S02.0 autorizado. C01 esperado 89 lotes/389 registros/0 pendientes; exigir CI bilateral del SHA exacto. Criterios y plan candidatos, no ratificados para implementación; AIN-S02/04 y AIN-04 sin iniciar. No fusionar ni implementar sin aprobación expresa.

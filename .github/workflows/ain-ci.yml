@@ -1,7 +1,7 @@
 name: AIN PQA-01
 on:
   push:
-    branches: [wf-infra-01/ci-v1.103.4, ain-03/cierre-v1.103.4]
+    branches: [wf-infra-01/ci-v1.103.4, ain-03/cierre-v1.103.4, ain-s02/s02-0-rat]
   pull_request:
     branches: [main]
 permissions:
@@ -18,6 +18,7 @@ jobs:
     env:
       S01_PREPARACION: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s01/preparacion-cierre' && github.base_ref == 'main' }}
       S01_F03: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s01/s01-2' && github.base_ref == 'main' }}
+      S02_RAT: ${{ github.event_name == 'push' && github.repository == 'zeldslayer/AIN' && github.ref_name == 'ain-s02/s02-0-rat' }}
       S02_AUDIT: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s02/s02-0-auditoria' && github.base_ref == 'main' }}
       S01_FINAL: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s01/s01-7-cierre' && github.base_ref == 'main' }}
       S01_3: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ain-s01/s01-3' && github.base_ref == 'main' }}
@@ -45,15 +46,18 @@ jobs:
       - name: Diagnóstico Qt offscreen
         run: python -c "from PySide6.QtWidgets import QApplication; app=QApplication([]); print(app.platformName())"
       - name: Rechazar ruta no autorizada
-        if: env.LEGACY != 'true' && env.S01_PREPARACION != 'true' && env.S01_F03 != 'true' && env.S01_3 != 'true' && env.S01_FINAL != 'true' && env.S02_AUDIT != 'true'
+        if: env.LEGACY != 'true' && env.S01_PREPARACION != 'true' && env.S01_F03 != 'true' && env.S01_3 != 'true' && env.S01_FINAL != 'true' && env.S02_AUDIT != 'true' && env.S02_RAT != 'true'
         run: python -c "raise SystemExit('Ruta CI no autorizada')"
       - name: Git Windows rutas largas S01.7
-        if: runner.os == 'Windows' && (env.S01_FINAL == 'true' || env.S02_AUDIT == 'true')
+        if: runner.os == 'Windows' && (env.S01_FINAL == 'true' || env.S02_AUDIT == 'true' || env.S02_RAT == 'true')
         shell: pwsh
         run: |
           git config --local core.longpaths true
           if ($LASTEXITCODE -ne 0) { throw 'No se pudo configurar core.longpaths' }
           if ((git config --bool --get core.longpaths) -ne 'true') { throw 'core.longpaths no activo' }
+      - name: PQA-01 S02.0-RAT cierre integral
+        if: env.S02_RAT == 'true'
+        run: python -B .github/ain-s02-0-rat/gate.py
       - name: PQA-01 S02.0 documental integral
         if: env.S02_AUDIT == 'true'
         env:
