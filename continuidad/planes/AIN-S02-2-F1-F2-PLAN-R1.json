@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-F1-F2-PLAN-R1",
+  "espacio": "AIN/AIN-S02/S02.2/F1-F2/PLAN/FV",
+  "origen": "Plan prospectivo de propuestas, pendiente de ratificación; no implementar.",
+  "ids_esperados": [
+    "FV01",
+    "FV02",
+    "FV03",
+    "FV04",
+    "FV05",
+    "FV06"
+  ],
+  "decisiones": [
+    {
+      "id": "FV01",
+      "referencia": "especificacion/ux/AIN-S02_2_F1_F2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1.md",
+        "sha256": "900c931dcf905ee608407ba7805d18d13791915a043384821d5321d73fb7d373",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "FV01"
+    },
+    {
+      "id": "FV02",
+      "referencia": "especificacion/ux/AIN-S02_2_F1_F2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1.md",
+        "sha256": "900c931dcf905ee608407ba7805d18d13791915a043384821d5321d73fb7d373",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "FV02"
+    },
+    {
+      "id": "FV03",
+      "referencia": "especificacion/ux/AIN-S02_2_F1_F2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1.md",
+        "sha256": "900c931dcf905ee608407ba7805d18d13791915a043384821d5321d73fb7d373",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "FV03"
+    },
+    {
+      "id": "FV04",
+      "referencia": "especificacion/ux/AIN-S02_2_F1_F2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1.md",
+        "sha256": "900c931dcf905ee608407ba7805d18d13791915a043384821d5321d73fb7d373",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "FV04"
+    },
+    {
+      "id": "FV05",
+      "referencia": "especificacion/ux/AIN-S02_2_F1_F2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1.md",
+        "sha256": "900c931dcf905ee608407ba7805d18d13791915a043384821d5321d73fb7d373",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "FV05"
+    },
+    {
+      "id": "FV06",
+      "referencia": "especificacion/ux/AIN-S02_2_F1_F2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1.md",
+        "sha256": "900c931dcf905ee608407ba7805d18d13791915a043384821d5321d73fb7d373",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "FV06"
+    }
+  ]
+}

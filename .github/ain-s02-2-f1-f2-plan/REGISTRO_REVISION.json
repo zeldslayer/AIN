@@ -1,0 +1,66 @@
+{
+  "base_commit": "2f567084592768edfe2bd8404b15142e36dd94b8",
+  "base_tree": "9f25639186ddddec1ad044551b221a58b3d1dc65",
+  "cambios": {
+    ".github/ain-s02-2-f1-f2-plan/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión y alcance."
+    },
+    ".github/ain-s02-2-f1-f2-plan/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Reproduce base certificada y verifica diff, C01, huellas e inventario."
+    },
+    ".github/ain-s02-2-f1-f2-plan/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellado de contenido y lista exacta de cambios."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push específica; conserva las rutas históricas."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Estado vigente y enlaces con historia byte a byte."
+    },
+    "continuidad/cierres/AIN-S02-2-F1-F2-PLAN-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Disposición literal de autorización."
+    },
+    "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal de planificación."
+    },
+    "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "Seis preguntas prospectivas exactas."
+    },
+    "continuidad/planes/AIN-S02-2-F1-F2-PLAN-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo de autorización."
+    },
+    "continuidad/planes/AIN-S02-2-F1-F2-PLAN-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice prospectivo de seis decisiones pendientes."
+    },
+    "especificacion/ux/AIN-S02_2_F1_F2_PLAN.md": {
+      "accion": "nuevo",
+      "justificacion": "Delimitación de V1 y matriz de aceptación futura, sin implementar."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Cotejo local de rutas y anclajes; plan prospectivo separado de autorización, sin pruebas funcionales ni cambios de producto; gate sucesor exige replay exacto, inventario, huellas y C01; CI bilateral aún pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión documental F1/F2, DP01–06, PF01–06 y DDL-01: V1 restringida a fuente sintética, revisión, ocurrencias, definición y vínculo; no claims, importadores reales, cambios AS ni migración real. CA02/03/07 y B01–B05 no cerrados; FV pendientes, sin autorización de ejecución.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "AIN-S02.2-V1",
+    "AIN-S02.3",
+    "AIN-S04",
+    "AIN-04"
+  ]
+}

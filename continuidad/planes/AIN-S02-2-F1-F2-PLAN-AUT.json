@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-F1-F2-PLAN-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/F1-F2/PLAN/AUT",
+  "origen": "Registro retrospectivo literal de autorización de planificación; no acredita presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-F1/F2-PLAN"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-F1/F2-PLAN",
+      "referencia": "especificacion/ux/AIN-S02_2_F1_F2_PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-AUT.md",
+        "sha256": "cfb43d8a640e6db6afebc0dec502da4f2acd7e4c99db0c6364757f41bb040efa",
+        "desde": 1,
+        "hasta": 2
+      },
+      "ancla": "AIN-S02.2-F1/F2-PLAN"
+    }
+  ]
+}

@@ -1,3 +1,9 @@
+# AIN-S02.2-F1/F2-PLAN — espera prospectiva
+
+Base DDL-01 cerrada (532 controles, C01 101/441/0) por [certificación externa](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8184784582). Leer [plan](especificacion/ux/AIN-S02_2_F1_F2_PLAN.md), [preguntas](continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-R1.md), [C01](continuidad/planes/AIN-S02-2-F1-F2-PLAN-R1.json), [perfil](.github/ain-s02-2-f1-f2-plan/profile.json). FV01–FV06 pendientes; salida esperada C01 103/448/6, 532 históricos. Exigir PQA bilateral sobre SHA exacto antes de presentar/ratificar; autorización solo PLAN. No implementación ni importación, DDL, migración o recuperación real; Catalog/CLI v2 y B01–B05 preservadas; no S02.3, AIN-S04, AIN-04 ni fusión PR #9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-DDL-01 — candidato aislado
 
 Leer [dictamen](especificacion/ux/AIN-S02_2_DDL_01.md), [PQA](.github/ain-s02-2-ddl-01/profile.json), [C01](continuidad/cierres/AIN-S02-2-DDL-01.json). 519 históricos + 13 nuevos = 532 previstos; C01 101/441/0; verificar PASS bilateral del SHA sucesor. Catalog y CLI permanecen v2; CatalogV3 y migración explícita únicamente probados en fixtures. B01–B05, main y PR #9 protegidos. No migración real, importación, S02.3, AIN-S04 ni AIN-04; no fusionar PR #9.

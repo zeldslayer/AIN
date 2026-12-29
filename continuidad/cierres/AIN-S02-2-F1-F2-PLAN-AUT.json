@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-F1-F2-PLAN-AUT",
+  "origen": "Mensaje literal del propietario; únicamente planificación.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-AUT.md",
+    "sha256": "cfb43d8a640e6db6afebc0dec502da4f2acd7e4c99db0c6364757f41bb040efa",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa\nAIN-S02.2-F1/F2-PLAN",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-F1/F2-PLAN",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-F1-F2-PLAN-AUT.md",
+        "sha256": "cfb43d8a640e6db6afebc0dec502da4f2acd7e4c99db0c6364757f41bb040efa",
+        "desde": 1,
+        "hasta": 2
+      }
+    }
+  ]
+}
