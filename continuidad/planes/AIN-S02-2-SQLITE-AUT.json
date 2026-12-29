@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-SQLITE-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/SQLITE/AUT",
+  "origen": "Registro retrospectivo literal de autorización espontánea; no acredita presellado.",
+  "ids_esperados": [
+    "AIN-S02.2"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2",
+      "referencia": "especificacion/ux/AIN-S02_2_SQLITE_DISENO.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-SQLITE-AUT.md",
+        "sha256": "f5f517e10dc9dfd0d822e8993eb1c4165d32be354ee89a155adaa211725d3eb8",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "AIN-S02.2"
+    }
+  ]
+}

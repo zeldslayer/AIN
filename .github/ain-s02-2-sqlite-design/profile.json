@@ -1,0 +1,31 @@
+{
+  "base_commit": "17daa84889cdb768a111e7e45af62473cf66da30",
+  "base_tree": "b475e5b140047d8c5580df115df27c530dd95c0d",
+  "added": [
+    ".github/ain-s02-2-sqlite-design/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-sqlite-design/gate.py",
+    ".github/ain-s02-2-sqlite-design/profile.json",
+    "continuidad/cierres/AIN-S02-2-SQLITE-AUT.json",
+    "continuidad/fuentes/AIN-S02-2-SQLITE-AUT.md",
+    "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1.md",
+    "continuidad/planes/AIN-S02-2-SQLITE-AUT.json",
+    "continuidad/planes/AIN-S02-2-SQLITE-PF-R1.json",
+    "especificacion/ux/AIN-S02_2_SQLITE_DISENO.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-sqlite-design/REGISTRO_REVISION.json": "286a72613c3b49ecd44907734971317e5c84c1b9b074a20a49a1aeb59935d80f",
+    ".github/ain-s02-2-sqlite-design/gate.py": "39fd4e9d4ca48411164b845a60b95d8b87dd0438ccf5d68947b4a8031f1f99db",
+    ".github/workflows/ain-ci.yml": "2826e28a1735488c7534577e5b39f405f2f3d0bb77b45e892ad3cb833d555a9b",
+    "INICIO_SIGUIENTE_CHAT.md": "2ec616127c572f104a7d125c76d70034c8f43ccab1c2867235a4a7165ab05b98",
+    "continuidad/cierres/AIN-S02-2-SQLITE-AUT.json": "1c2abb597e97e1ec4f2e01b88573a0f20b892556c288fe901424772a56de447c",
+    "continuidad/fuentes/AIN-S02-2-SQLITE-AUT.md": "f5f517e10dc9dfd0d822e8993eb1c4165d32be354ee89a155adaa211725d3eb8",
+    "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1.md": "fa9f2f68fbe2b95c0d8c71b2458f79fa2b03c7cbb57c14e9db7d373accac8054",
+    "continuidad/planes/AIN-S02-2-SQLITE-AUT.json": "b584c9d76ba25a61433e5828a0f45720dcfb975b1a447c74b96e31efbe6777c7",
+    "continuidad/planes/AIN-S02-2-SQLITE-PF-R1.json": "b2c0371c86897c9532c7469e8b6dc02e13048509ca1b0f5f306ab670a8e81528",
+    "especificacion/ux/AIN-S02_2_SQLITE_DISENO.md": "755cafe98788333f310a51cf218320e45210f28ea6c0c55a2fa0b4c7d8444a65"
+  }
+}

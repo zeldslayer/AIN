@@ -1,0 +1,60 @@
+{
+  "base_commit": "17daa84889cdb768a111e7e45af62473cf66da30",
+  "base_tree": "b475e5b140047d8c5580df115df27c530dd95c0d",
+  "cambios": {
+    ".github/ain-s02-2-sqlite-design/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión de dos ejes"
+    },
+    ".github/ain-s02-2-sqlite-design/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay histórico RAT-CIERRE mediante copia independiente y PQA entrada/salida"
+    },
+    ".github/ain-s02-2-sqlite-design/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas de inventario exacto"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push documental exclusiva; conserva rutas y rechazo por defecto"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Puntero candidato e historia anterior byte a byte"
+    },
+    "continuidad/cierres/AIN-S02-2-SQLITE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 prospectivo PF o autorización retrospectiva literal"
+    },
+    "continuidad/fuentes/AIN-S02-2-SQLITE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 prospectivo PF o autorización retrospectiva literal"
+    },
+    "continuidad/fuentes/AIN-S02-2-SQLITE-PF-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 prospectivo PF o autorización retrospectiva literal"
+    },
+    "continuidad/planes/AIN-S02-2-SQLITE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 prospectivo PF o autorización retrospectiva literal"
+    },
+    "continuidad/planes/AIN-S02-2-SQLITE-PF-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 prospectivo PF o autorización retrospectiva literal"
+    },
+    "especificacion/ux/AIN-S02_2_SQLITE_DISENO.md": {
+      "accion": "nuevo",
+      "justificacion": "Diseño físico candidato de 12 tablas y migración explícita planificada, no DDL"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión local de inventario, anclas y alcance; tipos y claves descritos sin DDL, FK compuestas completas, índices candidatos, versionado del plan y preservación de rutas históricas. Prueba bilateral sucesora pendiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Contraste de las cuatro tablas de Catalog v2, DP01–DP06, F1/F2 y DP06-MIG, entrada CA02/03/07; opciones y fuentes no se confunden con IDs, estados independientes, donante/adaptación separados, rollback/recuperación planificados; PF01–PF06 no ratificados, sin implementación ni fusión."
+  }
+}

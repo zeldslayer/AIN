@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-SQLITE-AUT",
+  "origen": "Mensaje literal del propietario, ID desconocido; autorización exclusivamente de la etapa de diseño.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-SQLITE-AUT.md",
+    "sha256": "f5f517e10dc9dfd0d822e8993eb1c4165d32be354ee89a155adaa211725d3eb8",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente etapa&#x20;**\n\n**AIN-S02.2 — Diseño físico del esquema SQLite sucesor y planificación de la migración explícita conforme a DP06-MIG.**",
+  "resultados": [
+    {
+      "id": "AIN-S02.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-SQLITE-AUT.md",
+        "sha256": "f5f517e10dc9dfd0d822e8993eb1c4165d32be354ee89a155adaa211725d3eb8",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}
