@@ -1,3 +1,7 @@
+# AIN-S02.1-RAT-CIERRE — candidato de cierre (2026-12-28 Lima)
+
+DP01–DP06 ratificados expresamente. Leer [acta](especificacion/ux/AIN-S02_1_RAT_CIERRE.md), [cierre C01](continuidad/cierres/AIN-S02-1-DP-R1.json) y [perfil sucesor](.github/ain-s02-1-rat/profile.json). Exigir PQA bilateral del SHA exacto; 518 históricos, C01 93/416/0. B01–B05 conservadas; no iniciar implementación, S02.2, AIN-S04 ni AIN-04 ni fusionar PR #9. Preparación de evidencia ModTools opcional, no inicia etapas posteriores. Historia anterior intacta.
+
 # Estado sucesor — AIN-S02.1 diseño candidato (2026-12-28)
 F01 bilateral PASS 518 en 6c3220a8f8a429cd2bfb7c76a20b184e4c42b27f (run 52417829966). S02.1 autorizado únicamente para diseño; seis DP pendientes, preservados CA01–03/05, B01–B05 y 13 ratificaciones. Consultar especificacion/ux/AIN-S02_1_DISENO.md. PQA sucesor requiere replay 518 bilateral e integridad C01 antes de solicitar ratificación. No iniciar implementación, S02.2, AIN-S04 ni AIN-04; no fusionar PR #9. Historia anterior intacta.
 

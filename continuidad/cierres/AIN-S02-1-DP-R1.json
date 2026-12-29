@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-1-DP-R1",
+  "origen": "Mensaje literal del propietario 2026-12-28 Lima, ID desconocido. Ratificación colectiva expresa; ejecución solo documental.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_RESPUESTA.md",
+    "sha256": "a1c664072ee5a6ef0e220b3197c66cd7fa57f5c59fc98850a365a7c7e3c25693",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "Ratifico DP01–DP06. Ejecuta AIN-S02.1-RAT-CIERRE mediante C01, PQA-01 y regresión integral. Preserva B01–B05 y los 518 controles. No inicies implementación, S02.2, AIN-S04 ni AIN-04 ni fusiones el PR #9.\n\nAdemás indicame si necesitas mas extracciones de Cities Skyylines con ModTools para ir haciéndolas.",
+  "resultados": [
+    {
+      "id": "DP01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_RESPUESTA.md",
+        "sha256": "a1c664072ee5a6ef0e220b3197c66cd7fa57f5c59fc98850a365a7c7e3c25693",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "DP02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_RESPUESTA.md",
+        "sha256": "a1c664072ee5a6ef0e220b3197c66cd7fa57f5c59fc98850a365a7c7e3c25693",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "DP03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_RESPUESTA.md",
+        "sha256": "a1c664072ee5a6ef0e220b3197c66cd7fa57f5c59fc98850a365a7c7e3c25693",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "DP04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_RESPUESTA.md",
+        "sha256": "a1c664072ee5a6ef0e220b3197c66cd7fa57f5c59fc98850a365a7c7e3c25693",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "DP05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_RESPUESTA.md",
+        "sha256": "a1c664072ee5a6ef0e220b3197c66cd7fa57f5c59fc98850a365a7c7e3c25693",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "DP06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-1-DP-R1_RESPUESTA.md",
+        "sha256": "a1c664072ee5a6ef0e220b3197c66cd7fa57f5c59fc98850a365a7c7e3c25693",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

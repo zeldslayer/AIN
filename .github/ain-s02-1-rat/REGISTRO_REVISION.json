@@ -1,0 +1,48 @@
+{
+  "base_commit": "c954c971f35e53b1bb768951459dda12196b1af1",
+  "base_tree": "44cbf677144ff37f8b0265a76216764288cf35c5",
+  "cambios": {
+    ".github/ain-s02-1-rat/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre DP literal, acta y controles de integridad/replay"
+    },
+    ".github/ain-s02-1-rat/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Cierre DP literal, acta y controles de integridad/replay"
+    },
+    ".github/ain-s02-1-rat/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre DP literal, acta y controles de integridad/replay"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta exclusiva RAT; incluye ruta Windows larga; demás rutas preservadas"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad aditiva sin borrar antecedentes"
+    },
+    "continuidad/cierres/AIN-S02-1-DP-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre DP literal, acta y controles de integridad/replay"
+    },
+    "continuidad/fuentes/AIN-S02-1-DP-R1_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Cierre DP literal, acta y controles de integridad/replay"
+    },
+    "especificacion/ux/AIN-S02_1_RAT_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Cierre DP literal, acta y controles de integridad/replay"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión estática: inventario exacto, anclajes literales y SHA, perfil, ruta exclusiva, replay previo en clones hermanos, preservación de pruebas; pendiente ejecución bilateral."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Seis IDs exactos del plan previo, respuesta completa y restricción literal, reservas B01–B05 y CA01–03/05; orientación de extracción opcional sin iniciar fase, sin código funcional ni DDL."
+  }
+}
