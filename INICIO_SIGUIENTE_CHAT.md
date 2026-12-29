@@ -1,3 +1,9 @@
+# AIN-S02.2-V2-PLAN — candidato documental (2026-12-29 Lima)
+
+Base V1.4 cerrada: 6bf88bff72e7804cbb9e7514043c0d08bfc74985; CI 52562686202 Ubuntu/Windows PASS 544, C01 107/452/0. [Plan V2](especificacion/ux/AIN-S02_2_V2_PLAN.md); VP01–VP06 pendientes de presentación y ratificación tras PASS bilateral del nuevo SHA; C01 previsto 109/459/6. Autorización literal de PLAN únicamente. No implementación, DDL, migración real, S02.3, AIN-S04, AIN-04 ni fusión PR #9. B01–B05 preservadas.
+
+--- HISTORIA PRESERVADA ---
+
 # AIN-S02.2-V1.4 — candidato aislado
 
 T09–T12 caracterizados en fixtures sintéticas, sin cambio productivo. Leer [acta](especificacion/ux/AIN-S02_2_V1_4.md), [TDD](.github/ain-s02-2-v1-4/TDD.txt), [perfil](.github/ain-s02-2-v1-4/profile.json), [C01](continuidad/cierres/AIN-S02-2-V1-4.json). Base [V1.3 certificada](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8191809533), 540 controles; sucesor previsto 544, C01 107/452/0. Exigir PASS bilateral del SHA exacto antes de cierre. B01–B05 y Catalog/CLI v2 preservados; no V2, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9.

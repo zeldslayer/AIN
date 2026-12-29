@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-PLAN-R1",
+  "espacio": "AIN/AIN-S02/S02.2/V2/PLAN/R1",
+  "origen": "Plan prospectivo de ratificación; no presentado hasta PASS bilateral.",
+  "ids_esperados": [
+    "VP01",
+    "VP02",
+    "VP03",
+    "VP04",
+    "VP05",
+    "VP06"
+  ],
+  "decisiones": [
+    {
+      "id": "VP01",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1.md",
+        "sha256": "c37260234643f5bb8b51902841c4ee5f172e52b1facd1bece9ef8233c3e8d58c",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "VP01"
+    },
+    {
+      "id": "VP02",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1.md",
+        "sha256": "c37260234643f5bb8b51902841c4ee5f172e52b1facd1bece9ef8233c3e8d58c",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "VP02"
+    },
+    {
+      "id": "VP03",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1.md",
+        "sha256": "c37260234643f5bb8b51902841c4ee5f172e52b1facd1bece9ef8233c3e8d58c",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "VP03"
+    },
+    {
+      "id": "VP04",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1.md",
+        "sha256": "c37260234643f5bb8b51902841c4ee5f172e52b1facd1bece9ef8233c3e8d58c",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "VP04"
+    },
+    {
+      "id": "VP05",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1.md",
+        "sha256": "c37260234643f5bb8b51902841c4ee5f172e52b1facd1bece9ef8233c3e8d58c",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "VP05"
+    },
+    {
+      "id": "VP06",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1.md",
+        "sha256": "c37260234643f5bb8b51902841c4ee5f172e52b1facd1bece9ef8233c3e8d58c",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "VP06"
+    }
+  ]
+}

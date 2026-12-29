@@ -1,0 +1,68 @@
+{
+  "base_commit": "6bf88bff72e7804cbb9e7514043c0d08bfc74985",
+  "base_tree": "f419bdaa70bfc87d415389bdc27aaef0d9d8f4b3",
+  "cambios": {
+    ".github/ain-s02-2-v2-plan/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de dos revisiones independientes y justificación del diff."
+    },
+    ".github/ain-s02-2-v2-plan/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Reproduce gate V1.4 exacto, valida inventario, SHA, C01 y alcance."
+    },
+    ".github/ain-s02-2-v2-plan/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil SHA-256 de todos los archivos candidatos salvo autorreferencia."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Añade ruta push exclusiva V2 PLAN, conserva ramas, permisos y gates históricos."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualiza puntero vigente y conserva historia anterior byte a byte."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-PLAN-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Conciliación autorización literal retrospectiva, no ratificación VP."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-PLAN-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Fuente literal de autorización."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-PLAN-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "Preguntas prospectivas VP01–VP06, no presentadas antes de PQA."
+    },
+    "continuidad/planes/AIN-S02-2-V2-PLAN-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice de autorización retrospectiva."
+    },
+    "continuidad/planes/AIN-S02-2-V2-PLAN-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Población exacta y anclas prospectivas pendientes."
+    },
+    "especificacion/ux/AIN-S02_2_V2_PLAN.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría de requisitos y planificación, no implementación."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente del perfil y rutas: normas exactas AGENTS, CONTROL_CALIDAD, PROTOCOLO y continuidad; C01 hashes/anclas correctos; workflow aislado, gate reproduce V1.4, historia intacta. Duplicación del patrón CI justificada por perfiles inmutables. Perfil/registro completados y comprobados antes de publicar.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente de DP01–DP06, PF, F1/F2, FV y esquema exacto. Dos hallazgos documentales resueltos: preservar snapshots de claims/evidencias incluso en futuras importaciones V1 (VT08/10); exigir evidencia específica para observed/verified/efecto (VT05/07). Idempotencia V1 y replay obsoleto precisados. Sin implementación, B01–B05 preservadas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": [
+    "V2 implementación",
+    "S02.3",
+    "AIN-S04",
+    "AIN-04",
+    "DDL/migración real",
+    "fusión PR9"
+  ]
+}

@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-V2-PLAN. Ejecuta la auditoría de requisitos y planificación de estados tipados, claims, contexto y evidencias. Aplica C01 y PQA-01. Preserva los 544 controles y B01–B05. No implementes ni fusiones el PR #9.
