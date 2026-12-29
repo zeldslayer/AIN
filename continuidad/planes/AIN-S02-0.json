@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-0",
+  "espacio": "AIN/AIN-S02/EJECUCION",
+  "origen": "Orden de auditoría; índice retrospectivo, no acredita presellado de propuesta.",
+  "ids_esperados": [
+    "AIN-S02.0"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.0",
+      "referencia": ".scratch/ain-vanilla-edition/revision_ux/issues/AIN-S02.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0_PROPUESTA.md",
+        "sha256": "d47f30afc11c45bd2b1fb9214511c2d0b374ba6c23807a93abe17ea9fd8ca133",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.0"
+    }
+  ]
+}
