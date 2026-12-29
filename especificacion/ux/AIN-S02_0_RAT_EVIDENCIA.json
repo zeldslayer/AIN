@@ -1,0 +1,29 @@
+{
+  "base_commit": "d219f3bbfeb5580e4eebe5662f63c1147048bdd0",
+  "base_pqa": {
+    "run": 52413406063,
+    "ubuntu_job": 162130777217,
+    "windows_job": 162130777568,
+    "conclusion": "success",
+    "controles_por_plataforma": 507,
+    "c01": {
+      "lotes": 89,
+      "registros": 389,
+      "pendientes": 0
+    }
+  },
+  "delta": {
+    "control": "13/13 referencias verificadas localmente con reference() del verificador C01 histórico; IDs exactos; sin cierre",
+    "sha256": {
+      "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+      "continuidad/planes/AIN-S02-0-RAT.json": "16f7a7e5de078492d1399b36d6de0a716017cf62f2ac06b2f9694ab749ab312b"
+    },
+    "estado": "ESPERA_RATIFICACION",
+    "c01_poblacion_esperada": {
+      "lotes": 90,
+      "registros": 402,
+      "pendientes": 13
+    }
+  },
+  "limitacion": "PQA bilateral corresponde únicamente al SHA base. No se ejecuta perfil integral sobre esta rama de espera; exigir PQA sucesor antes de habilitar implementación. PR #9 intacto, no fusionar."
+}

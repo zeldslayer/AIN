@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-0-RAT",
+  "espacio": "AIN/AIN-S02/RATIFICACION-CA-PLAN",
+  "origen": "Propuesta prospectiva de criterios y plan; no ejecución. Base de auditoría validada bilateralmente.",
+  "ids_esperados": [
+    "S02-CA01",
+    "S02-CA02",
+    "S02-CA03",
+    "S02-CA04",
+    "S02-CA05",
+    "S02-CA06",
+    "S02-CA07",
+    "S02-CA08",
+    "S02.1",
+    "S02.2",
+    "S02.3",
+    "S02.4",
+    "S02.5"
+  ],
+  "decisiones": [
+    {
+      "id": "S02-CA01",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "S02-CA01"
+    },
+    {
+      "id": "S02-CA02",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "S02-CA02"
+    },
+    {
+      "id": "S02-CA03",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "S02-CA03"
+    },
+    {
+      "id": "S02-CA04",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 8,
+        "hasta": 8
+      },
+      "ancla": "S02-CA04"
+    },
+    {
+      "id": "S02-CA05",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 9,
+        "hasta": 9
+      },
+      "ancla": "S02-CA05"
+    },
+    {
+      "id": "S02-CA06",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 10,
+        "hasta": 10
+      },
+      "ancla": "S02-CA06"
+    },
+    {
+      "id": "S02-CA07",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 11,
+        "hasta": 11
+      },
+      "ancla": "S02-CA07"
+    },
+    {
+      "id": "S02-CA08",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 12,
+        "hasta": 12
+      },
+      "ancla": "S02-CA08"
+    },
+    {
+      "id": "S02.1",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 14,
+        "hasta": 14
+      },
+      "ancla": "S02.1"
+    },
+    {
+      "id": "S02.2",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 15,
+        "hasta": 15
+      },
+      "ancla": "S02.2"
+    },
+    {
+      "id": "S02.3",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 16,
+        "hasta": 16
+      },
+      "ancla": "S02.3"
+    },
+    {
+      "id": "S02.4",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 17,
+        "hasta": 17
+      },
+      "ancla": "S02.4"
+    },
+    {
+      "id": "S02.5",
+      "referencia": "especificacion/ux/AIN-S02_0_AUDITORIA.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-0-RAT_PROPUESTA.md",
+        "sha256": "bf691884e0bdc414878c826c034a8f659d552142752519f52a54d0e1461c814b",
+        "desde": 18,
+        "hasta": 18
+      },
+      "ancla": "S02.5"
+    }
+  ]
+}
