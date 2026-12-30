@@ -96,10 +96,13 @@ def _property_bindings(db, rev, records):
             descriptions.setdefault((entity, literal), set()).add(description)
     bindings = {}
     for (entity, literal), native_descriptions in descriptions.items():
-        prior = db.execute("""SELECT d.property_id,dr.native_description
+        prior = db.execute("""SELECT d.property_id,dr.native_description,dr.lifecycle
             FROM dict_definition d JOIN dict_definition_revision dr USING(property_id)
             WHERE dr.rev=? AND entity=? AND native_literal=? AND discriminator_kind='none' """,
             (rev, entity, literal)).fetchone()
+        if prior is not None and prior[2] == 'withdrawn':
+            bindings[entity, literal] = (None, 'ambiguous', 'prior definition withdrawn')
+            continue
         if prior is not None and native_descriptions != {prior[1]}:
             bindings[entity, literal] = (None, 'ambiguous', 'conflict with prior definition')
             continue

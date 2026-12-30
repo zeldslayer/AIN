@@ -1,4 +1,4 @@
-"""V3.1: metadata correction and consistent semantic snapshots, no new DDL."""
+"""V3.1–V3.2: semantic correction, retirement and consistent snapshots; no DDL."""
 import json
 
 from .dictionary_v11 import _append_revision, _rows, _snapshot
@@ -20,9 +20,10 @@ def _trace(text):
         value = json.loads(text)
     except (ValueError, RecursionError):
         return None
-    if (isinstance(value, dict) and set(value) == _TRACE_KEYS
+    if (isinstance(value, dict) and (set(value) == _TRACE_KEYS and value['action'] == 'correct_metadata'
+                 or set(value) == (_TRACE_KEYS - {'selected_root'} | {'superseded_by_property_id'})
+                 and value['action'] in ('withdraw','substitute'))
             and type(value['version']) is int and value['version'] == 1
-            and value['action'] == 'correct_metadata'
             and _canonical(value) == text):
         return value
     return None
@@ -48,7 +49,7 @@ def _occurrence(db, rev, location):
     return rows[0]
 
 
-def _evidence(db, rev, pid, entries):
+def _evidence(db, rev, pid, entries, target=None):
     if not isinstance(entries, (list, tuple)) or not entries:
         raise ValueError('Evidencia original requerida')
     originals = {}
@@ -60,13 +61,13 @@ def _evidence(db, rev, pid, entries):
             raise ValueError('Propósito y justificación de evidencia requeridos')
         row = _occurrence(db, rev, location)
         if entry['purpose'] == 'original':
-            if (row['kind'], row['binding_state'], row['property_id']) != ('property', 'linked', pid):
+            if (row['kind'], row['binding_state']) != ('property', 'linked') or row['property_id'] not in (pid,target) or row['property_id'] is None:
                 raise ValueError('Raíz original no vinculada al PID')
             originals[location] = row
         else:
             supports[location] = row
-    if not originals:
-        raise ValueError('Raíz original requerida')
+    if {row['property_id'] for row in originals.values()} != ({pid,target} if target is not None else {pid}):
+        raise ValueError('Raíces originales requeridas')
     return originals, supports
 
 
@@ -142,6 +143,60 @@ def _prepare(db, rev, action, reason):
     return pid, updated, changed or link, selected if link else None
 
 
+def _prepare_withdrawal(db, rev, action, reason):
+    required = {'action', 'property_id', 'evidence'}
+    if action['action'] == 'substitute':
+        required.add('superseded_by_property_id')
+    if set(action) not in (required, required | {'note'}):
+        raise ValueError('Campos de retiro inválidos')
+    pid = action['property_id']
+    if not isinstance(pid, str) or not pid:
+        raise ValueError('Property ID explícito requerido')
+    current = _rows(db, """SELECT lifecycle,note,superseded_by_property_id
+        FROM dict_definition_revision WHERE rev=? AND property_id=?""", (rev,pid))
+    if not current:
+        raise KeyError('Propiedad fuera de revisión')
+    current = current[0]
+    target = action.get('superseded_by_property_id')
+    if action['action'] == 'substitute':
+        if not isinstance(target,str) or not target or target == pid:
+            raise ValueError('Destino distinto requerido')
+    if target is not None and current['lifecycle'] == 'active':
+        _active_property(db, rev, target)
+    _evidence(db, rev, pid, action['evidence'], target)
+    old = _trace(current['note'])
+    note = action.get('note', old['note'] if old is not None else current['note'])
+    if note is not None and not isinstance(note,str):
+        raise ValueError('Nota libre inválida')
+    trace = _canonical(dict(version=1,action=action['action'],reason=reason,note=note,
+                            evidence=action['evidence'],superseded_by_property_id=target))
+    if current['lifecycle'] == 'withdrawn':
+        if current['note'] != trace or current['superseded_by_property_id'] != target:
+            raise ValueError('Retiro previo solo admite no-op exacto')
+        return pid, None, False, None
+    return pid, dict(lifecycle='withdrawn',note=trace,superseded_by_property_id=target), True, None
+
+
+def _validate_replacement_paths(db, rev, pending):
+    states = {row['property_id']: (row['lifecycle'],row['superseded_by_property_id'])
+              for row in _rows(db, """SELECT property_id,lifecycle,superseded_by_property_id
+                  FROM dict_definition_revision WHERE rev=?""", (rev,))}
+    for pid,(updated,changed,_) in pending.items():
+        if changed and 'lifecycle' in updated:
+            states[pid] = (updated['lifecycle'],updated['superseded_by_property_id'])
+    for pid,(state,target) in states.items():
+        if target is None:
+            continue
+        seen = {pid}
+        while target is not None:
+            if target in seen or target not in states:
+                raise ValueError('Ciclo o destino inexistente')
+            seen.add(target)
+            state,target = states[target]
+        if state != 'active':
+            raise ValueError('Cadena de sustitución sin destino activo')
+
+
 def publish_semantic_revision(catalog, expected_revision, actions, reason):
     if (not isinstance(actions, (list, tuple)) or not actions
             or not isinstance(reason, str) or not reason.strip()):
@@ -153,15 +208,23 @@ def publish_semantic_revision(catalog, expected_revision, actions, reason):
             raise ValueError('Revisión esperada obsoleta o inválida')
         pending = {}
         for action in actions:
-            pid, updated, changed, selected = _prepare(db, latest, action, reason)
+            if isinstance(action, dict) and action.get('action') in ('withdraw','substitute'):
+                pid, updated, changed, selected = _prepare_withdrawal(db, latest, action, reason)
+            else:
+                pid, updated, changed, selected = _prepare(db, latest, action, reason)
             if pid in pending:
                 raise ValueError('Acciones múltiples para el mismo PID')
             pending[pid] = updated, changed, selected
         if not any(changed for _, changed, _ in pending.values()):
             return dict(revision=latest, state='unchanged')
+        _validate_replacement_paths(db, latest, pending)
         rev = _append_revision(db, latest, reason)
         for pid, (updated, changed, selected) in pending.items():
-            if changed:
+            if changed and 'lifecycle' in updated:
+                db.execute("""UPDATE dict_definition_revision SET lifecycle=?,note=?,superseded_by_property_id=?
+                    WHERE rev=? AND property_id=?""",
+                           (updated['lifecycle'],updated['note'],updated['superseded_by_property_id'],rev,pid))
+            elif changed:
                 db.execute("""UPDATE dict_definition_revision SET native_description=?,
                     translation=?,interpretation=?,declared_type=?,note=? WHERE rev=? AND property_id=?""",
                            (*(updated[k] for k in _METADATA), rev, pid))
@@ -202,6 +265,15 @@ def query_semantic_revision(catalog, revision, *, property_id=None, context=None
         for row in snapshot['definitions']:
             row.update(by_pid[row['property_id']])
             row['trace'] = _trace(row['note'])
+            if row['lifecycle'] == 'withdrawn':
+                path = []
+                target = row['superseded_by_property_id']
+                while target is not None:
+                    if target == row['property_id'] or target in path:
+                        raise ValueError('Ciclo de sustitución')
+                    path.append(target)
+                    target = by_pid[target]['superseded_by_property_id']
+                row['replacement_path'] = tuple(path)
         for row in snapshot['bindings']:
             row['trace'] = _trace(row['reason'])
         if property_id is not None:

@@ -1,3 +1,9 @@
+# AIN-S02.2-V3.2 — implementación candidata, PQA bilateral pendiente
+
+Base `7786a9ce48a4552e236a024f4ff4322345b0590d`, [cierre certificado](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8220685130). Leer [acta](especificacion/ux/AIN-S02_2_V3_2.md), [perfil](.github/ain-s02-2-v3-2/profile.json). T03–T05 implementados, 581 controles previstos, 164 producto, C01 140/512/0 previsto, B01–B05 abiertas. Confirmar PASS bilateral exacto y cerrar V3.2 antes de siguiente corte. No V3.3, S02.3, AIN-S04, AIN-04, DDL, migración real ni fusión PR9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V3.1-IMPL — implementación candidata, PQA bilateral pendiente
 
 Base `84c31bb6ec164bda218a84c1d35efdac6dc25a92`, [cierre certificado](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8219586889). Leer [acta](especificacion/ux/AIN-S02_2_V3_1_IMPL.md), [contrato SI](especificacion/ux/AIN-S02_2_V3_1_SEAM.md), [perfil](.github/ain-s02-2-v3-1-impl/profile.json). T01–T02 implementados, 575 controles previstos, 158 producto, C01 138/510/0 previsto, B01–B05 abiertas. Confirmar PASS exacto bilateral y cierre V3.1 antes de solicitar siguiente corte. No V3.2, S02.3, AIN-04, DDL, migración real ni fusión PR #9.

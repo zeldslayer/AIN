@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-1-IMPL-CIERRE-AUT",
+  "origen": "Autorización espontánea literal; sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-IMPL-CIERRE-AUT.md",
+    "sha256": "01de4de5547b5f09e1c050052177ab36538e64f456aeb3c40b498f814920e4a1",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente etapa**\n\n**AIN-S02.2-V3.1-IMPL-CIERRE — Confirmación bilateral de los 575 controles, conciliación definitiva de C01 (138/510/0) y formalización del cierre de T01–T02.**",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3.1-IMPL-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-IMPL-CIERRE-AUT.md",
+        "sha256": "01de4de5547b5f09e1c050052177ab36538e64f456aeb3c40b498f814920e4a1",
+        "desde": 1,
+        "hasta": 3
+      }
+    }
+  ]
+}

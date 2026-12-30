@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-2-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V3/2/2-AUT",
+  "origen": "Autorización espontánea retrospectiva, sin presellado. Fecha Lima 2026-12-30; ID/hora exactos desconocidos.",
+  "ids_esperados": [
+    "AIN-S02.2-V3.2"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V3.2",
+      "referencia": "especificacion/ux/AIN-S02_2_V3_2.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-2-AUT.md",
+        "sha256": "fba0d0114dea6bd1f27252b5f8c7988e1cc0191c584e9392929dd8d034e93a7c",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V3.2"
+    }
+  ]
+}

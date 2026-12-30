@@ -1,0 +1,90 @@
+{
+  "base_commit": "7786a9ce48a4552e236a024f4ff4322345b0590d",
+  "base_tree": "22685877019b8753d7fa8cac113aed7a788891c3",
+  "cambios": {
+    ".github/ain-s02-2-v3-2/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro del delta y doble revisión independiente."
+    },
+    ".github/ain-s02-2-v3-2/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Cinco rojos reales, verde local parcial y corrección del hallazgo de revisión."
+    },
+    ".github/ain-s02-2-v3-2/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil de entrada/salida, replay certificado de 575 y pruebas sucesoras."
+    },
+    ".github/ain-s02-2-v3-2/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sello del delta exacto mediante SHA-256 por ruta."
+    },
+    "codigo/tests/test_dictionary_v32.py": {
+      "accion": "nuevo",
+      "justificacion": "Seis nuevas pruebas públicas T03–T05 sobre SQLite temporal."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-1-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización espontánea retrospectiva literal, sin presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-2-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización espontánea retrospectiva literal, sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-1-IMPL-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorización espontánea retrospectiva literal, sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-2-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorización espontánea retrospectiva literal, sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-1-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización espontánea retrospectiva literal, sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-2-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización espontánea retrospectiva literal, sin presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V3_2.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad, alcance y continuidad del corte T03–T05."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta aislada y delta reversible de workflow, sin modificar rutas históricas."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Trazabilidad, alcance y continuidad del corte T03–T05."
+    },
+    "codigo/ain/dictionary_v11.py": {
+      "accion": "modificado",
+      "justificacion": "Guarda de vínculo de importación V1 posterior al retiro."
+    },
+    "codigo/ain/dictionary_v31.py": {
+      "accion": "modificado",
+      "justificacion": "Extensión mínima de publicador/consulta V3 ya ratificados, validación integral de trayectorias y no-op."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Dos revisiones independientes (estándares y especificación). Estándares: 41/41 local independiente; hallazgo compartido de no-op histórico reproducido y corregido; revalidación 41/41, sin material abierto. Reservas: duplicación de recorrido de sustituciones, discriminador lifecycle, condición trace y agrupación de excepciones, sin refactorización fuera del corte. Delta documental/CI revisado por raíz: AST/YAML, reversibilidad workflow, literal C01 y continuidad histórica.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente T03–T05 DP01–DP07: no-op de A→B después de B→C inicialmente fallaba; RED5, destino activo solo para nueva sustitución desde origen activo; lote e individuo exactos tras importación y consulta V2 histórica comprobados. Revisión final independiente 6/6 sin defecto material abierto. No se acredita T11 o V3.5 por prueba de rollback. PQA integral bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "Overflow V1 histórico",
+    "Deuda acotada de proyecciones y recorridos",
+    "Sin acreditar aceptación bilateral hasta CI exacta"
+  ]
+}
