@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-F01-CIERRE-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V2/CIERRE/F02/AUT",
+  "origen": "Registro literal de selección del cierre F01: https://github.com/zeldslayer/AIN/pull/9#issuecomment-8204648281; 2026-12-29 Lima, ID/hora exactos desconocidos. Índice retrospectivo de selección espontánea; no presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-V2-CIERRE-F01-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V2-CIERRE-F01-CIERRE",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_CIERRE_F02_PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F01-CIERRE-AUT.md",
+        "sha256": "539b6856d1b70b30c3c6cf96de3a0d637123f924e8ba283c1833a756a7f25172",
+        "desde": 1,
+        "hasta": 3
+      },
+      "ancla": "AIN-S02.2-V2-CIERRE-F01-CIERRE"
+    }
+  ]
+}

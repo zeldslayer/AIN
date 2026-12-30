@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-F01-CIERRE-AUT",
+  "origen": "Registro literal de selección del cierre F01: https://github.com/zeldslayer/AIN/pull/9#issuecomment-8204648281; 2026-12-29 Lima, ID/hora exactos desconocidos. Índice retrospectivo de selección espontánea; no presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F01-CIERRE-AUT.md",
+    "sha256": "539b6856d1b70b30c3c6cf96de3a0d637123f924e8ba283c1833a756a7f25172",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente etapa**\n\n**AIN-S02.2-V2-CIERRE-F01-CIERRE — Confirmación bilateral de los 563 controles, conciliación de C01 y cierre formal del hallazgo H01.**",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V2-CIERRE-F01-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F01-CIERRE-AUT.md",
+        "sha256": "539b6856d1b70b30c3c6cf96de3a0d637123f924e8ba283c1833a756a7f25172",
+        "desde": 1,
+        "hasta": 3
+      }
+    }
+  ]
+}

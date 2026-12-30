@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-F02-PLAN-AUT",
+  "origen": "Autorización literal actual solo PLAN/RAT; 2026-12-29 Lima, ID/hora exactos desconocidos. Índice retrospectivo de selección espontánea; no presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-AUT.md",
+    "sha256": "f7b2babd99c7cc8c98cc97f48e4519b8f25bfcb00a69b564d93abf526859457b",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V2-CIERRE-F02-PLAN/RAT. Delimita H02 y las tres convenciones detectadas. Aplica C01 y PQA-01. Preserva los 563 controles y B01–B05. No implementes, inicies S02.3 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V2-CIERRE-F02-PLAN/RAT",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-AUT.md",
+        "sha256": "f7b2babd99c7cc8c98cc97f48e4519b8f25bfcb00a69b564d93abf526859457b",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

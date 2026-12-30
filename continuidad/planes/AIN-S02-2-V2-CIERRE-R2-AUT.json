@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-R2-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V2/CIERRE/F02/AUT",
+  "origen": "Registro literal de selección de auditoría R2, no aprobación de cierre: https://github.com/zeldslayer/AIN/pull/9#issuecomment-8204851973; 2026-12-29 Lima, ID/hora exactos desconocidos. Índice retrospectivo de selección espontánea; no presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-V2-CIERRE-R2"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V2-CIERRE-R2",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_CIERRE_F02_PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-R2-AUT.md",
+        "sha256": "5bf427aae6882ff05030e24c72062af2c957f318dfe20245bac3d20ef2d0747f",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V2-CIERRE-R2"
+    }
+  ]
+}

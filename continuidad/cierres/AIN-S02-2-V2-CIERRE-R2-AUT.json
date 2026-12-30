@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-R2-AUT",
+  "origen": "Registro literal de selección de auditoría R2, no aprobación de cierre: https://github.com/zeldslayer/AIN/pull/9#issuecomment-8204851973; 2026-12-29 Lima, ID/hora exactos desconocidos. Índice retrospectivo de selección espontánea; no presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-R2-AUT.md",
+    "sha256": "5bf427aae6882ff05030e24c72062af2c957f318dfe20245bac3d20ef2d0747f",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Continúa AIN-S02.2-V2-CIERRE-R2. Revalida VT01–VT10 y VP01–VP06, verifica los 563 controles, concilia C01 y formaliza el cierre de V2. Preserva B01–B05. No inicies S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V2-CIERRE-R2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-R2-AUT.md",
+        "sha256": "5bf427aae6882ff05030e24c72062af2c957f318dfe20245bac3d20ef2d0747f",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

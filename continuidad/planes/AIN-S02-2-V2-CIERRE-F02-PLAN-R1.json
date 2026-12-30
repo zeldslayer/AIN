@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-F02-PLAN-R1",
+  "espacio": "AIN/AIN-S02/S02.2/V2/CIERRE/F02/R1",
+  "origen": "Plan prospectivo, no ratificado; presentar tras PASS bilateral.",
+  "ids_esperados": [
+    "F02-DP01",
+    "F02-DP02",
+    "F02-DP03",
+    "F02-DP04"
+  ],
+  "decisiones": [
+    {
+      "id": "F02-DP01",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_CIERRE_F02_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-R1.md",
+        "sha256": "0d7553a5de41697672b70cf892703fca8b49a08830a41e3c12786fc51b5baa2a",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "F02-DP01"
+    },
+    {
+      "id": "F02-DP02",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_CIERRE_F02_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-R1.md",
+        "sha256": "0d7553a5de41697672b70cf892703fca8b49a08830a41e3c12786fc51b5baa2a",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "F02-DP02"
+    },
+    {
+      "id": "F02-DP03",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_CIERRE_F02_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-R1.md",
+        "sha256": "0d7553a5de41697672b70cf892703fca8b49a08830a41e3c12786fc51b5baa2a",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "F02-DP03"
+    },
+    {
+      "id": "F02-DP04",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_CIERRE_F02_PLAN.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-R1.md",
+        "sha256": "0d7553a5de41697672b70cf892703fca8b49a08830a41e3c12786fc51b5baa2a",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "F02-DP04"
+    }
+  ]
+}

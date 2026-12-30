@@ -1,3 +1,9 @@
+# AIN-S02.2-V2-CIERRE-F02-PLAN — candidato documental en espera
+
+Base 53b6b8b2ce6aedf8660b5d456f6c26627cd1f85c; [H01 cerrado](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8204648281), [R2/H02 abierto](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8204851973). [Plan](especificacion/ux/AIN-S02_2_V2_CIERRE_F02_PLAN.md). 563 históricos; C01 previsto 126/491/4, F02-DP01–DP04 pendientes. Antes de presentar el bloque verificar PASS bilateral del SHA exacto. No ratificación, implementación, V2-CIERRE, V3, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9. B01–B05 preservadas.
+
+--- HISTORIA PRESERVADA ---
+
 # AIN-S02.2-V2-CIERRE-F01 — candidato H01
 
 Base 443c504154f81f6415f16bea87b1b3c2bc1036ab; [cierre V2.4](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8202383262); [auditoría V2 pendiente](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8202588006). [Acta F01](especificacion/ux/AIN-S02_2_V2_CIERRE_F01.md). Previstos 563 controles, 146 producto, C01 122/484/0. Solo corrección de frontera; no V2-CIERRE definitivo, V3, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9. B01–B05 preservadas; cierre condicionado al PASS bilateral exacto.

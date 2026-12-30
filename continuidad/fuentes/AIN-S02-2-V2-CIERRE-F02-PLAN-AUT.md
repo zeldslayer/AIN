@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-V2-CIERRE-F02-PLAN/RAT. Delimita H02 y las tres convenciones detectadas. Aplica C01 y PQA-01. Preserva los 563 controles y B01–B05. No implementes, inicies S02.3 ni fusiones el PR #9.
