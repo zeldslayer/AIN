@@ -4,7 +4,7 @@ import re
 from fractions import Fraction
 from uuid import uuid4
 
-from .dictionary_v11 import _append_revision, _rows, _snapshot
+from .dictionary_v11 import _append_revision, _rows, _snapshot, _canonical_provenance
 from .dictionary_v21 import _AXES, _CLAIM_FIELDS, _CONTEXT_FIELDS, _CONTEXT_MATCH, _LOCATOR, _active_property, _context_key, _validate_evidence, _validate_support
 
 
@@ -45,13 +45,26 @@ def _locator(entry, fields):
 
 def _occurrence(db, rev, location):
     rows = _rows(db, """SELECT o.kind,o.entity_literal,o.literal,o.raw_text,
-        b.property_id,b.binding_state,b.reason FROM dict_occurrence_binding b
+        b.property_id,b.binding_state,b.reason,s.format,s.provenance_json FROM dict_occurrence_binding b
         JOIN dict_occurrence o USING(source_id,member_no,record_no,ordinal)
+        JOIN dict_source s USING(source_id)
         WHERE rev=? AND source_id=? AND member_no=? AND record_no=? AND ordinal=?""",
                  (rev, *location))
     if not rows:
         raise ValueError('Evidencia fuera de revisión')
     return rows[0]
+
+
+def _native_description(row):
+    provenance = json.loads(row['provenance_json'])
+    if (_canonical_provenance(provenance) != row['provenance_json']
+            or row['format'] != provenance['format']):
+        raise ValueError('Formato persistido incompatible con procedencia')
+    if provenance['dialect'] == 'propertiesc-text-v1':
+        return row['raw_text'].split(': ', 1)[1]
+    if provenance['dialect'] == 'synthetic-tsv-v1':
+        return row['raw_text'].split('\t')[3]
+    raise ValueError('Formato no admitido')
 
 
 def _evidence(db, rev, pid, entries, target=None):
@@ -91,7 +104,7 @@ def _selection(db, rev, pid, current, action, originals, supports):
     if (description is None or row['kind'] != 'property'
             or (row['entity_literal'], row['literal']) != (current['entity'], current['native_literal'])
             or current['discriminator_kind'] != 'none'
-            or row['raw_text'].split('\t')[3] != description
+            or _native_description(row) != description
             or not set(originals) - {location}
             or location not in supports
             or not set(supports) - set(originals) - {location}):
@@ -128,7 +141,7 @@ def _prepare(db, rev, action, reason):
     if 'selected_root' in action:
         selected, link = _selection(db, rev, pid, current, action, originals, supports)
     elif 'native_description' in changes and not any(
-            row['raw_text'].split('\t')[3] == changes['native_description'] for row in originals.values()):
+            _native_description(row) == changes['native_description'] for row in originals.values()):
         raise ValueError('Descripción sin respaldo literal')
     old_trace = _trace(current['note'])
     note = changes.get('note', old_trace['note'] if old_trace is not None else current['note'])
@@ -159,7 +172,7 @@ def _prepare_reconciliation(db, rev, action, reason):
     if root['kind'] != 'property':
         raise ValueError('Solo una raíz property puede conciliarse')
     key = root['entity_literal'], root['literal']
-    description = root['raw_text'].split('\t')[3]
+    description = _native_description(root)
     candidates = _rows(db, """SELECT d.property_id,d.discriminator_kind,dr.lifecycle,
         dr.native_description,dr.translation,dr.interpretation,dr.declared_type,dr.note
         FROM dict_definition d JOIN dict_definition_revision dr USING(property_id)

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-1-SEAM-RAT-CIERRE-AUT",
+  "origen": "Autorización retrospectiva literal sin presellado. Fecha Lima 2026-12-30; ID/hora exactos desconocidos.",
+  "espacio": "AIN/AIN-S02/S02.2/V4.1/AIN-S02-2-V4-1-SEAM-RAT-CIERRE-AUT",
+  "ids_esperados": [
+    "SI01–SI03"
+  ],
+  "decisiones": [
+    {
+      "id": "SI01–SI03",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_1_IMPL.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-RAT-CIERRE-AUT.md",
+        "sha256": "1d1dae1e5488f66dc8b938574dab85064b235daac6995661c20a00af6f6d466e",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "SI01–SI03"
+    }
+  ]
+}

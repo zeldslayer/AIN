@@ -1,0 +1,92 @@
+{
+  "base_commit": "391557963c006abb7c8aee802215e44d2073c756",
+  "base_tree": "c6530652b3f1285f92f8b229a08dc174ded1dae4",
+  "cambios": {
+    ".github/ain-s02-2-v4-1-impl/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión independiente y trazabilidad de diff."
+    },
+    ".github/ain-s02-2-v4-1-impl/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Señales RED/GREEN, regresión local, límites de validación."
+    },
+    ".github/ain-s02-2-v4-1-impl/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA entrada, replay 603, 193 producto, siete nuevas, salida inventario y C01."
+    },
+    ".github/ain-s02-2-v4-1-impl/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y SHA-256 de cambios."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta CI sucesora de push aislada; conserva rutas y protecciones anteriores."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador nuevo con historia byte a byte preservada."
+    },
+    "codigo/ain/dictionary_propertiesc.py": {
+      "accion": "nuevo",
+      "justificacion": "Parser aislado según SI02."
+    },
+    "codigo/ain/dictionary_v11.py": {
+      "accion": "modificado",
+      "justificacion": "Despacho explícito, persistencia raw/literal, formato concordante y preservación de entrada/snapshot V1."
+    },
+    "codigo/ain/dictionary_v31.py": {
+      "accion": "modificado",
+      "justificacion": "Descripción nativa por dialecto canónico; conserva reglas V3 y rechaza formato incoherente."
+    },
+    "codigo/tests/test_dictionary_v41.py": {
+      "accion": "nuevo",
+      "justificacion": "Siete pruebas públicas sintéticas T01–T02 y regresión de H01 detectado en revisión."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-1-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorizaciones literales, plan y cierre C01 retrospectivos; no presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-1-SEAM-RAT-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorizaciones literales, plan y cierre C01 retrospectivos; no presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-1-IMPL-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorizaciones literales, plan y cierre C01 retrospectivos; no presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-RAT-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorizaciones literales, plan y cierre C01 retrospectivos; no presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V4-1-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorizaciones literales, plan y cierre C01 retrospectivos; no presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V4-1-SEAM-RAT-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorizaciones literales, plan y cierre C01 retrospectivos; no presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V4_1_IMPL.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta de alcance, aceptación candidata y reservas."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente contra proyección exacta: v41_impl_std_review. H01 reproducido (formato redundante reinterpretaba evidencia), resuelto RED/GREEN; revisión final PASS, 83/83 local. Workflow y gate revisados, contadores actualizados 610/193/7/83. PQA bilateral pendiente. Revisión adicional de conciliación C01. Dos altas cotejadas con la condición de anclaje original, literales y huellas conservadas. Ruta de CI específica en rama hermana."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente v41_impl_spec_review del contrato SI01–SI03 y T01–T02; confirma 7/7 PASS y resolución de H01 sin ampliación material. B01–B05 preservadas. C01 y documentos cotejados con autorizaciones literales. SI01–SI03 identifica una solicitud conjunta de cierre en su lote, sin alterar las respuestas individuales. Candidato anterior preservado y mismo alcance."
+  },
+  "fase_no_iniciada": [
+    "V4.2",
+    "S02.3",
+    "AIN-S04",
+    "AIN-04",
+    "migracion real",
+    "merge PR #9"
+  ]
+}

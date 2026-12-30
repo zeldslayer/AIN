@@ -1,0 +1,21 @@
+AIN-S02.2-V4.1-IMPL — evidencia local de TDD
+Base Git remota: 391557963c006abb7c8aee802215e44d2073c756
+Entorno local: Linux, Python 3.12.16, proyección de blobs remotos verificados.
+Comando repetido: cd codigo; python -B -m unittest discover -s tests -p test_dictionary_v41.py -v
+RED 1: Ran 1; FAILED (errors=1), ValueError: Solo se admite TSV-V1 sintético UTF-8.
+GREEN 1: Ran 1; OK. Selección explícita de dialecto y fuente básica.
+RED 2: Ran 2; FAILED (errors=1), ValueError: not enough values to unpack (expected 2, got 1).
+GREEN 2: Ran 2; OK. Ámbitos, blancos, opciones y raw_text.
+RED 3: Ran 3; FAILED (failures=18, errors=3), gramática inválida aceptada o errores sin localizador; revisión modificada en el fixture de fallo.
+GREEN 3: Ran 3; OK. Rechazo previo a transacción con línea/byte y rollback observable.
+Caracterización T02 identidad mixta: verde en primera ejecución, se reutiliza binding/idempotencia V1; en la base original toda importación del nuevo dialecto era rechazada.
+RED 4: Ran 5; FAILED (errors=1), IndexError: list index out of range en dictionary_v31._prepare (split TSV para descripción PropertiesC).
+GREEN 4: Ran 81 tests; OK. Selección por formato persistido en los tres caminos de descripción existentes.
+Caracterización adicional V3 (selección y conciliación): verde al escribir; contraprueba aislada con dictionary_v31.py de la base: Ran 1; FAILED (errors=1), IndexError en _selection. Sin modificar base remota.
+Regresión local de entrada en proyección: Ran 76 tests; OK. Se recuperó antes legacy_v1.sql exacto, ausente en la proyección inicial.
+Regresión local de salida: cd codigo; python -B -W always::ResourceWarning -m unittest discover -s tests -v; Ran 82 tests; OK, 0 skip/error/failure.
+No se ejecutó localmente la suite completa de 186+6 ni se afirmará PASS bilateral antes de jobs remotos. Perfil candidato previo a H01: 603 controles históricos, suite 192 y 6 pruebas nuevas.
+RED 5 (H01 revisión independiente): fixture modifica solo formato redundante; Ran 1; FAILED (failures=1), ValueError not raised.
+GREEN 5: selección explícita por dialecto de procedencia canónica y rechazo de discordancia; Ran 83 tests; OK. Corrección de integridad sin DDL. Perfil definitivo: 603 históricos + 7 = 610, 193 producto, 7 nuevas.
+
+C01 salida 52831250460: FAIL bilateral después de 193 y 7 OK. Reproducción local de reference y condición de anclaje de verificar_continuidad.py sobre las dos altas: RED anclaje incorrecto en SEAM-RAT-CIERRE-AUT. GREEN con SI01–SI03 como ID y ancla literal de esa única solicitud. Misma fuente y hash. El control integral C01 corresponde a CI.
