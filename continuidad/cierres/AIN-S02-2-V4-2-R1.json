@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-2-R1",
+  "origen": "Respuesta conjunta explícita Z01–Z06 del propietario, 2026-12-30 Lima. Hora e ID de mensaje desconocidos. Plan prospectivo en fc984c1129afa40afe42f707d08481968095c496, PQA bilateral 52842709552. Una línea común para las seis disposiciones.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-R1-RESPUESTA.md",
+    "sha256": "1bc59b393045ebb06ceba72a24f415cf260326a2336ee60b455fb8b8d1500388",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Z01–Z06. Sí. Ratifico las seis decisiones. Consolida el contrato de AIN-S02.2-V4.2, actualiza C01 y ejecuta PQA-01 bilateral. Preserva los 610 controles y B01–B05. No inicies implementación todavía.",
+  "resultados": [
+    {
+      "id": "Z01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-R1-RESPUESTA.md",
+        "sha256": "1bc59b393045ebb06ceba72a24f415cf260326a2336ee60b455fb8b8d1500388",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "Z02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-R1-RESPUESTA.md",
+        "sha256": "1bc59b393045ebb06ceba72a24f415cf260326a2336ee60b455fb8b8d1500388",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "Z03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-R1-RESPUESTA.md",
+        "sha256": "1bc59b393045ebb06ceba72a24f415cf260326a2336ee60b455fb8b8d1500388",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "Z04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-R1-RESPUESTA.md",
+        "sha256": "1bc59b393045ebb06ceba72a24f415cf260326a2336ee60b455fb8b8d1500388",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "Z05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-R1-RESPUESTA.md",
+        "sha256": "1bc59b393045ebb06ceba72a24f415cf260326a2336ee60b455fb8b8d1500388",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "Z06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-R1-RESPUESTA.md",
+        "sha256": "1bc59b393045ebb06ceba72a24f415cf260326a2336ee60b455fb8b8d1500388",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}
