@@ -105,7 +105,7 @@ def _selection(db, rev, pid, current, action, originals, supports):
 
 
 def _selected_bindings(db, rev, location):
-    return _rows(db, """SELECT b.binding_state,b.property_id,b.reason FROM dict_occurrence_binding b
+    return _rows(db, """SELECT o.ordinal,b.binding_state,b.property_id,b.reason FROM dict_occurrence_binding b
         JOIN dict_occurrence o USING(source_id,member_no,record_no,ordinal)
         WHERE rev=? AND source_id=? AND member_no=? AND record_no=?
         AND (o.ordinal=? OR (o.kind='option' AND o.parent_ordinal=?)) ORDER BY o.ordinal""",
@@ -387,6 +387,22 @@ def _apply_conversion(db, rev, claim):
                    (rev,ordinal,evidence_no,entry['purpose'],*(entry[k] for k in _LOCATOR),entry['note']))
 
 
+def _validate_conversion_bindings(db, rev, pending):
+    """Reject a conversion whose evidence a sibling action would change."""
+    changed_locations = {
+        (*selected[:3], row['ordinal'])
+        for _, changed, selected in pending.values()
+        if changed and selected is not None
+        for row in _selected_bindings(db, rev, selected)
+    }
+    for updated, _, _ in pending.values():
+        if updated is not None and 'conversion' in updated:
+            support = {tuple(entry[key] for key in _LOCATOR)
+                       for entry in updated['conversion']['evidence']}
+            if changed_locations & support:
+                raise ValueError('Soporte de conversión incompatible con conciliación del lote')
+
+
 def publish_semantic_revision(catalog, expected_revision, actions, reason):
     if (not isinstance(actions, (list, tuple)) or not actions
             or not isinstance(reason, str) or not reason.strip()):
@@ -416,6 +432,7 @@ def publish_semantic_revision(catalog, expected_revision, actions, reason):
         if not any(changed for _, changed, _ in pending.values()):
             return dict(revision=latest, state='unchanged')
         _validate_replacement_paths(db, latest, pending)
+        _validate_conversion_bindings(db, latest, pending)
         rev = _append_revision(db, latest, reason)
         for pid, (updated, changed, selected) in pending.items():
             if changed and 'new_identity' in updated:

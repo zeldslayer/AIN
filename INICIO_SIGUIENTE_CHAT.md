@@ -1,3 +1,9 @@
+# AIN-S02.2-V3-CIERRE-F01 — H02 candidato; PQA bilateral pendiente
+
+Base certificada `6ddabc857cb6a6b269d1b96222577049fe2136f6`. [Auditoría H02](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8227920216), [acta](especificacion/ux/AIN-S02_2_V3_CIERRE_F01.md), [perfil](.github/ain-s02-2-v3-cierre-f01/profile.json). 603 controles previstos, 186 pruebas producto, C01 150/522/0 previstos. H01 cerrado, B01–B05 abiertas. Confirmar PASS bilateral exacto y cierre H02 antes de V3-CIERRE-R2. No V4, S02.3, AIN-S04, AIN-04, DDL, migración real ni fusión PR9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V3.5 — T11–T12 candidato, PQA bilateral pendiente
 
 Base `23faf49d7923ee5a1821ac0bfa265d4a050c7e85`, [cierre certificado H01](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8226748156). Leer [acta](especificacion/ux/AIN-S02_2_V3_5.md), [perfil](.github/ain-s02-2-v3-5/profile.json). 597 controles previstos, 180 producto, C01 147/519/0, B01–B05 abiertas. Cinco pruebas nuevas, sin cambio funcional. Confirmar PASS exacto bilateral y cierre T11–T12 antes de auditoría global V3. No V4, S02.3, AIN-S04, AIN-04, DDL, migración real ni fusión PR9.

@@ -1,0 +1,4 @@
+RED antes de cambio: 1 test, ValueError not raised. Probes: ambos órdenes en base, ambiguous -> linked; reintento ValueError Soporte del ancla ha cambiado. GREEN inicial 1/1.
+Sensibilidad sobre copia intacta de base con 6 pruebas: 4 FAIL esperados, 2 PASS compatibles.
+GREEN final: 6/6; 63/63 diccionarios (Python 3.12.16, sin PySide6), no regresión integral local.
+No instrumentación de producción ni migración real.

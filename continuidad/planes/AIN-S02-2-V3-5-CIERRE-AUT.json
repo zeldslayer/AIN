@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-5-CIERRE-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V3/CIERRE/F01",
+  "origen": "Selección espontánea retrospectiva sin presellado, 2026-12-30 Lima; ID y hora exactos desconocidos.",
+  "ids_esperados": [
+    "AIN-S02.2-V3.5-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V3.5-CIERRE",
+      "referencia": "especificacion/ux/AIN-S02_2_V3_CIERRE_F01.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-5-CIERRE-AUT.md",
+        "sha256": "181f527aeb126168b93091e40beada47084ffda2deddd3ce5f3bf909e39826cf",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V3.5-CIERRE"
+    }
+  ]
+}

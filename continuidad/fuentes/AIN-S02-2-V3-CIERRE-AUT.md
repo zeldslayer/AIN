@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-V3-CIERRE. Ejecuta la auditoría integral de T01–T12 y DP01–DP07, verifica los 597 controles, concilia H01 y C01 y formaliza el cierre de V3 si procede. Preserva B01–B05. No inicies V4, S02.3 ni AIN-04 ni fusiones el PR #9.

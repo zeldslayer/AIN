@@ -1,0 +1,47 @@
+{
+  "base_commit": "6ddabc857cb6a6b269d1b96222577049fe2136f6",
+  "base_tree": "c05ba45ec1048cbbf6b15559b38c84e47b9b1ae3",
+  "added": [
+    ".github/ain-s02-2-v3-cierre-f01/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v3-cierre-f01/TDD.txt",
+    ".github/ain-s02-2-v3-cierre-f01/gate.py",
+    ".github/ain-s02-2-v3-cierre-f01/profile.json",
+    "codigo/tests/test_dictionary_v3_cierre_f01.py",
+    "continuidad/cierres/AIN-S02-2-V3-5-CIERRE-AUT.json",
+    "continuidad/cierres/AIN-S02-2-V3-CIERRE-AUT.json",
+    "continuidad/cierres/AIN-S02-2-V3-CIERRE-F01-AUT.json",
+    "continuidad/fuentes/AIN-S02-2-V3-5-CIERRE-AUT.md",
+    "continuidad/fuentes/AIN-S02-2-V3-5-CIERRE-CONFIRMACION.md",
+    "continuidad/fuentes/AIN-S02-2-V3-CIERRE-AUT.md",
+    "continuidad/fuentes/AIN-S02-2-V3-CIERRE-F01-AUT.md",
+    "continuidad/planes/AIN-S02-2-V3-5-CIERRE-AUT.json",
+    "continuidad/planes/AIN-S02-2-V3-CIERRE-AUT.json",
+    "continuidad/planes/AIN-S02-2-V3-CIERRE-F01-AUT.json",
+    "especificacion/ux/AIN-S02_2_V3_CIERRE_F01.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md",
+    "codigo/ain/dictionary_v31.py"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v3-cierre-f01/REGISTRO_REVISION.json": "37b75de83eeaf716a8400b6a0b9a069f6bde75ff8fde111039bcf2ad4a6392f8",
+    ".github/ain-s02-2-v3-cierre-f01/TDD.txt": "0daef0546f569fc60a908a8af097f25843827114de7e8a2abe4480b0aa93bd9d",
+    ".github/ain-s02-2-v3-cierre-f01/gate.py": "5063066deda36d7c7a1c8d52bdb250022fb08c87e418312e2e57e7766513946e",
+    ".github/workflows/ain-ci.yml": "e915f61df82bc6813ee5def49557c508c9e41958ac19a2c14b2b853121d39651",
+    "INICIO_SIGUIENTE_CHAT.md": "ac0f61494e356e0b6dea185a47d09254737236813799e3efd78bd98821fd2cef",
+    "codigo/ain/dictionary_v31.py": "fc367c7bd2fb697025f8240f3d8cc045ed4bc0dc9dc895de07dbaee03324bc24",
+    "codigo/tests/test_dictionary_v3_cierre_f01.py": "8fb12c643c0a315f7f538d5aee5abbd4354e2e4efa43589d26524296643ffb61",
+    "continuidad/cierres/AIN-S02-2-V3-5-CIERRE-AUT.json": "4694decb60e54713c9f7e882678526611e8d609aa3361ae7b40e12072e756971",
+    "continuidad/cierres/AIN-S02-2-V3-CIERRE-AUT.json": "b10fe4be9cbd4b140a5cb02aab13aa5f41c7aa6d622c6de86d10ff35896304da",
+    "continuidad/cierres/AIN-S02-2-V3-CIERRE-F01-AUT.json": "728a57946b97f8640a6f02d1d060fe25c4c2c16d4459f3b75e1f8c091629156a",
+    "continuidad/fuentes/AIN-S02-2-V3-5-CIERRE-AUT.md": "181f527aeb126168b93091e40beada47084ffda2deddd3ce5f3bf909e39826cf",
+    "continuidad/fuentes/AIN-S02-2-V3-5-CIERRE-CONFIRMACION.md": "16c5ec4d4da6f00db67900257c9921ad4c6e34865c29650a63ac67be33fe05f8",
+    "continuidad/fuentes/AIN-S02-2-V3-CIERRE-AUT.md": "093ee38b1cf719ff336f94dcc1ab22f1b57ac77d88100f6c75249cdbe77a08b7",
+    "continuidad/fuentes/AIN-S02-2-V3-CIERRE-F01-AUT.md": "0e80172239e4c40bb03c53b9a139de6b8114620420104468f225f5005e0ba3e5",
+    "continuidad/planes/AIN-S02-2-V3-5-CIERRE-AUT.json": "b06baf3be93c21126691d116c89fe551fe77c6b8dee9899dd7581e60f0e10611",
+    "continuidad/planes/AIN-S02-2-V3-CIERRE-AUT.json": "b062eee33b80708df7f3dc6ebd7b7f957d8f367fac39c72301c8a7f96961d1cd",
+    "continuidad/planes/AIN-S02-2-V3-CIERRE-F01-AUT.json": "18030241a7f889e02334af94b97e2aa8b0eb54536e88276cd540142381886996",
+    "especificacion/ux/AIN-S02_2_V3_CIERRE_F01.md": "902786c4ae0d1106fa68c40825e3cf70f8b7d3ff91f4fd8a0749922c12c34f33"
+  }
+}

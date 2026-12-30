@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-5-CIERRE-AUT",
+  "origen": "Selección espontánea literal; sin presellado. Alcance limitado al paso indicado, sin certificar cierre.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-5-CIERRE-AUT.md",
+    "sha256": "181f527aeb126168b93091e40beada47084ffda2deddd3ce5f3bf909e39826cf",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Continúa AIN-S02.2-V3.5-CIERRE. Verifica el PASS bilateral de los 597 controles, concilia C01 (147/519/0) y formaliza el cierre de T11–T12. Preserva B01–B05. No inicies S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3.5-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-5-CIERRE-AUT.md",
+        "sha256": "181f527aeb126168b93091e40beada47084ffda2deddd3ce5f3bf909e39826cf",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

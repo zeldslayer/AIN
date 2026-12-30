@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-CIERRE-AUT",
+  "origen": "Selección espontánea literal; sin presellado. Alcance limitado al paso indicado, sin certificar cierre.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-CIERRE-AUT.md",
+    "sha256": "093ee38b1cf719ff336f94dcc1ab22f1b57ac77d88100f6c75249cdbe77a08b7",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V3-CIERRE. Ejecuta la auditoría integral de T01–T12 y DP01–DP07, verifica los 597 controles, concilia H01 y C01 y formaliza el cierre de V3 si procede. Preserva B01–B05. No inicies V4, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-CIERRE-AUT.md",
+        "sha256": "093ee38b1cf719ff336f94dcc1ab22f1b57ac77d88100f6c75249cdbe77a08b7",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

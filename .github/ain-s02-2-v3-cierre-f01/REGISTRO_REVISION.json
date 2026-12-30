@@ -1,0 +1,92 @@
+{
+  "base_commit": "6ddabc857cb6a6b269d1b96222577049fe2136f6",
+  "base_tree": "c05ba45ec1048cbbf6b15559b38c84e47b9b1ae3",
+  "cambios": {
+    ".github/ain-s02-2-v3-cierre-f01/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar dos ejes independientes y alcance exacto."
+    },
+    ".github/ain-s02-2-v3-cierre-f01/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Registrar RED auténtico, sensibilidad y regresión focal."
+    },
+    ".github/ain-s02-2-v3-cierre-f01/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Preservar replay histórico, verificaciones de inventario y C01; ejecutar 186 producto y 6 focales."
+    },
+    ".github/ain-s02-2-v3-cierre-f01/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellar huellas de cambios y padre certificado."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Añadir ruta bilateral autorizada, sin modificar versiones ni rutas anteriores."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Anteponer estado candidato, preservar historia exacta."
+    },
+    "codigo/ain/dictionary_v31.py": {
+      "accion": "modificado",
+      "justificacion": "Validar intersección entre localizadores de binding modificados y evidencia de conversiones antes de publicar."
+    },
+    "codigo/tests/test_dictionary_v3_cierre_f01.py": {
+      "accion": "nuevo",
+      "justificacion": "Seis pruebas de H02 en frontera pública; no alteran pruebas existentes."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-5-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Incorporar literal y anclaje C01 de AIN-S02-2-V3-5-CIERRE-AUT sin atribuir presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Incorporar literal y anclaje C01 de AIN-S02-2-V3-CIERRE-AUT sin atribuir presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-CIERRE-F01-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Incorporar literal y anclaje C01 de AIN-S02-2-V3-CIERRE-F01-AUT sin atribuir presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-5-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Incorporar literal y anclaje C01 de AIN-S02-2-V3-5-CIERRE-AUT sin atribuir presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-5-CIERRE-CONFIRMACION.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar confirmación literal complementaria de V3.5 sin duplicar ratificación."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Incorporar literal y anclaje C01 de AIN-S02-2-V3-CIERRE-AUT sin atribuir presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-CIERRE-F01-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Incorporar literal y anclaje C01 de AIN-S02-2-V3-CIERRE-F01-AUT sin atribuir presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-5-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Incorporar literal y anclaje C01 de AIN-S02-2-V3-5-CIERRE-AUT sin atribuir presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Incorporar literal y anclaje C01 de AIN-S02-2-V3-CIERRE-AUT sin atribuir presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-CIERRE-F01-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Incorporar literal y anclaje C01 de AIN-S02-2-V3-CIERRE-F01-AUT sin atribuir presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V3_CIERRE_F01.md": {
+      "accion": "nuevo",
+      "justificacion": "Formalizar alcance, causa, TDD, reservas y puerta bilateral."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente de proyección 5c303d6: 16 rutas nuevas/3 modificadas, diff --check limpio, huellas verificadas, literales externos V3.5 y V3 ambos contrastados; 63/63 diccionarios. Rutas CI y versiones precedentes intactas; nuevos controles de ruta y replay. Reservas no bloqueantes: selector SQL repetido con UPDATE preexistente, tuplas internas, routing/gates y fixtures compartidos. No afirmar C01 global ni PASS bilateral local."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente de proyección 5c303d6: DP01/DP05/DP06 y T11, cruza localizadores completos de raíces/opciones incluso conversión no-op; no rechaza conciliación no-op. Ambas operaciones de binding cubiertas antes de publicar. 63/63 diccionarios y reproductor literal H02 en ambos órdenes rechazado con snapshot inalterado. RED de test se detiene al primer fallo, probes públicos independientes confirman ambos órdenes. Sin DDL/API/V2/cálculo modificados."
+  }
+}
