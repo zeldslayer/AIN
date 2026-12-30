@@ -1,0 +1,76 @@
+{
+  "base_commit": "492f94446d9a733daf944eebec09322cb4f4755c",
+  "base_tree": "ea8371f7c410d1a44d368f719f702203bfa7281c",
+  "cambios": {
+    ".github/ain-s02-2-v4-2-impl/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Revisión de ambas dimensiones."
+    },
+    ".github/ain-s02-2-v4-2-impl/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Secuencia de fallos y regresión local."
+    },
+    ".github/ain-s02-2-v4-2-impl/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay del padre y controles sobre producto actualizado."
+    },
+    ".github/ain-s02-2-v4-2-impl/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario exacto y huellas."
+    },
+    ".github/ain-s02-2-v4-2-impl/scale.py": {
+      "accion": "nuevo",
+      "justificacion": "Medición opcional local con datos fabricados."
+    },
+    "codigo/ain/dictionary_zip.py": {
+      "accion": "nuevo",
+      "justificacion": "Gramática y localizadores Z02–Z04."
+    },
+    "codigo/ain/netinfo_container.py": {
+      "accion": "nuevo",
+      "justificacion": "Contenedor acotado Z01 y Z06."
+    },
+    "codigo/tests/test_dictionary_v42.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresión pública T03–T04."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-2-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Disposición explícita del mandato."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-2-IMPL-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Mandato literal."
+    },
+    "continuidad/planes/AIN-S02-2-V4-2-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Plan retrospectivo de autorización."
+    },
+    "especificacion/ux/AIN-S02_2_V4_2_IMPL.md": {
+      "accion": "nuevo",
+      "justificacion": "Alcance, pruebas, medición y reservas."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Activar la rama V4.2 IMPL."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar estado preservando historia."
+    },
+    "codigo/ain/dictionary_v11.py": {
+      "accion": "modificado",
+      "justificacion": "Integrar importación ZIP e inventario por miembro en CatalogV3."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Diff de 15 rutas frente a 492f944, verificado con Git sobre espejo parcial y cotejo remoto de los tres originales modificados. Revisión independiente de estándares repetida tras V42-H01 y V42-H02. Reproducción del LF pendiente y regresión verde. 15 pruebas nuevas locales, 5000 flujos Deflate válidos y sus variantes truncadas en la comprobación adicional del revisor. Sin hallazgos materiales abiertos. El inventario completo y la regresión de producto corresponden al replay bilateral.\nRevisión adicional del diferencial V42-H03 conforme. Diagnóstico histórico restaurado, misma validación, rama F01 separada y 27/27 pruebas locales.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente sobre el diff de 15 rutas contra 492f944. V42-H01 reproducido y corregido, segundo examen del caso sintético de 2 MiB rechazado al segundo bloque. Z01–Z06 y T03–T04 trazados, comprobación de tablas y archivos tras rechazo, umbral Deflate exacto y exceso mínimo, huellas cotejadas contra contrato. Sin datos reales, DDL, migración ni enlaces. Queda la reserva de capacidad de consulta.\nRevisión final V42-H02 conforme. Salida 4096 + 1 bytes, rechazo de truncación y sobrantes. 625 controles previstos.\nRevisión adicional del diferencial V42-H03 conforme. Diagnóstico histórico restaurado, misma validación, rama F01 separada y 27/27 pruebas locales.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

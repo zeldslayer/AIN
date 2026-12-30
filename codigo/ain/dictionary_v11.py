@@ -4,7 +4,7 @@ import hashlib
 import json
 from uuid import uuid4
 
-from . import dictionary_propertiesc
+from . import dictionary_propertiesc, dictionary_zip, netinfo_container
 
 
 _FIELDS = {'version', 'name', 'source_kind', 'format', 'dialect', 'encoding',
@@ -23,7 +23,7 @@ def _canonical_provenance(value):
     if type(value['version']) is not int or value['version'] != 1:
         raise ValueError('Versión de procedencia no admitida')
     if not any(all(value[k] == v for k, v in fmt.items())
-               for fmt in (_FORMAT, dictionary_propertiesc.FORMAT)):
+               for fmt in (_FORMAT, dictionary_propertiesc.FORMAT, dictionary_zip.FORMAT)):
         raise ValueError('Formato o dialecto UTF-8 no admitido')
     if any(not isinstance(value[k], str) or not value[k] for k in ('name', 'method')):
         raise ValueError('Nombre y método requeridos')
@@ -150,7 +150,13 @@ def import_source(catalog, raw, provenance, expected_revision):
     """Import an explicitly selected source atomically, or return its existing identity."""
     canonical = _canonical_provenance(provenance)
     propertiesc = provenance['dialect'] == dictionary_propertiesc.FORMAT['dialect']
-    records = dictionary_propertiesc.parse_records(raw) if propertiesc else _parse_records(raw)
+    donor = provenance['dialect'] == dictionary_zip.FORMAT['dialect']
+    if donor:
+        dictionary_zip.check_input(raw)
+        reason = 'NetInfo ZIP import'
+    else:
+        records = dictionary_propertiesc.parse_records(raw) if propertiesc else _parse_records(raw)
+        reason = "PropertiesC import" if propertiesc else "synthetic import"
     data_hash = _digest(raw)
     provenance_hash = _digest(canonical.encode('utf-8'))
     db = catalog.db
@@ -159,23 +165,29 @@ def import_source(catalog, raw, provenance, expected_revision):
         if type(expected_revision) is not int or expected_revision != latest:
             raise ValueError('Revisión esperada obsoleta o inválida')
         existing = db.execute(
-            'SELECT source_id,raw_bytes,provenance_json FROM dict_source '
+            'SELECT source_id,raw_bytes=?,provenance_json FROM dict_source '
             'WHERE content_sha256=? AND provenance_sha256=?',
-            (data_hash, provenance_hash)).fetchone()
+            (raw, data_hash, provenance_hash)).fetchone()
         if existing is not None:
-            if existing[1:] != (raw, canonical):
+            if existing[1:] != (1, canonical):
                 raise ValueError('Colisión de identidad de fuente')
             return {'revision': latest, 'source_id': existing[0], 'state': 'unchanged'}
-        rev = _append_revision(db, latest, "PropertiesC import" if propertiesc else "synthetic import")
+        if donor and db.execute('SELECT 1 FROM dict_source WHERE content_sha256=?',
+                                (data_hash,)).fetchone():
+            raise ValueError('Conflicto de procedencia o de contenido ZIP')
+        rev = _append_revision(db, latest, reason)
         source_id = uuid4().hex
         db.execute('INSERT INTO dict_source VALUES (?,?,?,?,?,?,?)',
-                   (source_id, data_hash, provenance_hash, 'property_document',
+                   (source_id, data_hash, provenance_hash, provenance['source_kind'],
                     provenance['format'], canonical, raw))
-        db.execute('INSERT INTO dict_member VALUES (?,1,?,?)',
-                   (source_id, provenance['name'], data_hash))
         db.execute('INSERT INTO dict_revision_source VALUES (?,?)', (rev, source_id))
-        bindings = _property_bindings(db, rev, records)
-        _insert_records(db, rev, source_id, records, bindings)
+        if donor:
+            dictionary_zip.insert(db, rev, source_id, raw)
+        else:
+            db.execute('INSERT INTO dict_member VALUES (?,1,?,?)',
+                       (source_id, provenance['name'], data_hash))
+            bindings = _property_bindings(db, rev, records)
+            _insert_records(db, rev, source_id, records, bindings)
     return {'revision': rev, 'source_id': source_id, 'state': 'new'}
 
 
@@ -211,14 +223,18 @@ def query_revision(catalog, revision):
 
 def _snapshot(db, rev):
     """Project V1 data inside the caller's consistent read transaction."""
+    if db.execute("""SELECT 1 FROM dict_source s JOIN dict_revision_source rs USING(source_id)
+        WHERE rs.rev=? AND s.format='zip' AND length(s.raw_bytes)>? LIMIT 1""",
+        (rev, netinfo_container.MAX_ZIP)).fetchone():
+        raise ValueError('ZIP persistido fuera de límites')
     source_rows = _rows(db, """SELECT s.source_id,s.raw_bytes,s.provenance_json,
-        s.content_sha256,s.provenance_sha256,s.format FROM dict_source s
+        s.content_sha256,s.provenance_sha256,s.format,s.source_kind FROM dict_source s
         JOIN dict_revision_source rs USING(source_id) WHERE rs.rev=?
         ORDER BY s.source_id""", (rev,))
     member_rows = _rows(db, """SELECT m.source_id,m.member_no,m.member_name,m.member_sha256
         FROM dict_member m JOIN dict_revision_source rs USING(source_id)
         WHERE rs.rev=? ORDER BY m.source_id,m.member_no""", (rev,))
-    raw_hashes = {}
+    expected_members = []
     sources = []
     for row in source_rows:
         raw = row['raw_bytes']
@@ -229,14 +245,17 @@ def _snapshot(db, rev):
         provenance = json.loads(canonical)
         if _canonical_provenance(provenance) != canonical:
             raise ValueError('Procedencia no canónica')
-        if row['format'] != provenance['format']:
+        if row['format'] != provenance['format'] or row['source_kind'] != provenance['source_kind']:
             raise ValueError('Formato persistido incompatible con procedencia')
-        raw_hashes[row['source_id']] = digest
+        inventory = (dictionary_zip.inventory(raw) if row['format'] == 'zip'
+                     else [(1, provenance['name'], digest)])
+        expected_members.extend((row['source_id'], *item) for item in inventory)
         sources.append(dict(source_id=row['source_id'], raw_bytes=raw, provenance=provenance))
+    if expected_members != [(m['source_id'], m['member_no'], m['member_name'], m['member_sha256'])
+                            for m in member_rows]:
+        raise ValueError('Miembro no íntegro')
     members = []
     for row in member_rows:
-        if row['member_sha256'] != raw_hashes[row['source_id']]:
-            raise ValueError('Miembro no íntegro')
         members.append({k: row[k] for k in ('source_id', 'member_no', 'member_name')})
     occurrences = _rows(db, """SELECT o.* FROM dict_occurrence o
         JOIN dict_revision_source rs USING(source_id) WHERE rs.rev=?
