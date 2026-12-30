@@ -1,3 +1,9 @@
+# AIN-S02.2-V4-PLAN-RAT-CIERRE — ratificación recibida; certificación pendiente
+
+Base `cc41407f7aacdeaf8ad6f6bba6b5e17a78f2fb82`, [PQA bilateral de espera](https://github.com/zeldslayer/AIN/actions/runs/52803954294). Leer [ratificación y alcance](especificacion/ux/AIN-S02_2_V4_PLAN_RAT_CIERRE.md), [contrato V4](especificacion/ux/AIN-S02_2_V4_PLAN.md), [cierre C01](continuidad/cierres/AIN-S02-2-V4-PLAN-R1.json), [perfil sucesor](.github/ain-s02-2-v4-plan-rat-cierre/profile.json). V4-DP01–07 aprobadas explícitamente; C01 previsto 155/533/0, 603 históricos, B01–B05 abiertas. Solo documentación. No implementación, DDL, migración real, V4.1, S02.3, AIN-S04, AIN-04 ni fusión PR #9. Confirmar PQA bilateral exacto antes de autorización separada de V4.1.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V4-PLAN — planificación candidata
 Base certificada V3 859c33d021bf2928299c6ff376a17f4ae38a7542; [acta](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8228782656). Leer [plan](especificacion/ux/AIN-S02_2_V4_PLAN.md), [perfil](.github/ain-s02-2-v4-plan/profile.json). 603 controles previstos, 186 producto, C01 154/532/7 previsto; B01–B05 abiertas. Confirmar PASS bilateral exacto antes de ratificar V4-DP01–07. No implementación, migración real, S02.3, AIN-04 ni fusión PR9.
 

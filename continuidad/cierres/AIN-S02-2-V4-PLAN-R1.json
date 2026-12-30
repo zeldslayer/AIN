@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-PLAN-R1",
+  "origen": "Respuesta explícita individual del propietario, 2026-12-30 (Lima); hora e ID exactos desconocidos. Plan prospectivo sellado en cc41407f7aacdeaf8ad6f6bba6b5e17a78f2fb82; presentación posterior al PASS bilateral, comentario 8229862039.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-R1-RESPUESTA.md",
+    "sha256": "ed170369ea1726400e843120ea3a116bf452829d3f3ab89c886f83921e248722",
+    "desde": 1,
+    "hasta": 9
+  },
+  "texto_respuesta": "Mis decisiones para AIN-S02.2-V4-PLAN-RAT:\nV4-DP01: Sí\nV4-DP02: Sí\nV4-DP03: Sí\nV4-DP04: Sí\nV4-DP05: Sí\nV4-DP06: Sí\nV4-DP07: Sí\nRegistra mis decisiones mediante C01 y PQA-01. Preserva los 603 controles y B01–B05. No inicies implementación, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "V4-DP01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-R1-RESPUESTA.md",
+        "sha256": "ed170369ea1726400e843120ea3a116bf452829d3f3ab89c886f83921e248722",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "V4-DP02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-R1-RESPUESTA.md",
+        "sha256": "ed170369ea1726400e843120ea3a116bf452829d3f3ab89c886f83921e248722",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "V4-DP03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-R1-RESPUESTA.md",
+        "sha256": "ed170369ea1726400e843120ea3a116bf452829d3f3ab89c886f83921e248722",
+        "desde": 4,
+        "hasta": 4
+      }
+    },
+    {
+      "id": "V4-DP04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-R1-RESPUESTA.md",
+        "sha256": "ed170369ea1726400e843120ea3a116bf452829d3f3ab89c886f83921e248722",
+        "desde": 5,
+        "hasta": 5
+      }
+    },
+    {
+      "id": "V4-DP05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-R1-RESPUESTA.md",
+        "sha256": "ed170369ea1726400e843120ea3a116bf452829d3f3ab89c886f83921e248722",
+        "desde": 6,
+        "hasta": 6
+      }
+    },
+    {
+      "id": "V4-DP06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-R1-RESPUESTA.md",
+        "sha256": "ed170369ea1726400e843120ea3a116bf452829d3f3ab89c886f83921e248722",
+        "desde": 7,
+        "hasta": 7
+      }
+    },
+    {
+      "id": "V4-DP07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-R1-RESPUESTA.md",
+        "sha256": "ed170369ea1726400e843120ea3a116bf452829d3f3ab89c886f83921e248722",
+        "desde": 8,
+        "hasta": 8
+      }
+    }
+  ]
+}

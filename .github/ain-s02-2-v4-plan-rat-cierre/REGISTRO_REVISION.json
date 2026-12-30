@@ -1,0 +1,60 @@
+{
+  "base_commit": "cc41407f7aacdeaf8ad6f6bba6b5e17a78f2fb82",
+  "base_tree": "eab2dbf65bf3b23f381806c18f8b4962b91d2b28",
+  "cambios": {
+    ".github/ain-s02-2-v4-plan-rat-cierre/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión independiente y justificación exacta de rutas"
+    },
+    ".github/ain-s02-2-v4-plan-rat-cierre/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Gate sucesor: valida árbol, inventario, respuestas literales, cierre y replay del perfil 603"
+    },
+    ".github/ain-s02-2-v4-plan-rat-cierre/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas SHA-256 y población exacta de cambios"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-PLAN-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre prospectivo: siete disposiciones expresas con líneas de evidencia"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-PLAN-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre retrospectivo de autorización RAT previa, sin presellado"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-PLAN-R1-RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Respuesta literal del propietario; siete decisiones y restricciones"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-PLAN-RAT-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Mensaje previo literal que autorizó presentar RAT"
+    },
+    "continuidad/planes/AIN-S02-2-V4-PLAN-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo de autorización RAT y referencia literal"
+    },
+    "especificacion/ux/AIN-S02_2_V4_PLAN_RAT_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta de ratificación; contratos, límites, reservas y conciliación C01"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta CI aditiva exclusiva V4 RAT CIERRE y longpaths, sin alterar perfiles anteriores."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Entrada vigente de ratificación, conserva sufijo histórico byte a byte."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Eje independiente e4e5cd7...a1c258b: 11 rutas (9 altas/2 cambios), 10 huellas, 21 referencias hash/línea, AST Python/JSON/YAML, diff limpio, sufijo histórico idéntico. Ruta CI aditiva; duplicación de perfil/gate y condiciones aceptada por inmutabilidad histórica. AUT retrospectiva sin presellado. Proyección local parcial: replay completo requiere CI bilateral SHA remoto."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Eje independiente e4e5cd7...a1c258b: siete IDs y líneas de respuesta exactas, C01 154/532/7 a 155/533/0; PLAN y preguntas previas intactos; B01–B05, contratos V1–V3 y alcance V4 como plan preservados; no código/pruebas, DDL, migración, implementación, S02.3, AIN-04 ni fusión. PASS documental no acredita replay remoto."
+  }
+}
