@@ -1,0 +1,5 @@
+Entrada local SHA blobs verificados: 52/52 diccionario; Python 3.12.16.
+Cinco pruebas T11/T12: 5/5 sobre base funcional intacta; no RED de defecto preexistente, no modificación funcional.
+Sensibilidad (copias aisladas no incorporadas): quitar CAS => FAIL ValueError not raised; forzar changed => FAIL revision 8 new vs 7 unchanged; omitir guarda >=2**63 => ERROR OverflowError. Mutantes descartados.
+Regresión de diccionario local: 57/57, ResourceWarning habilitado. Regresión integral bilateral por gate sucesor.
+Revisión: se amplía T12 para demostrar trace de conciliación, ruta de sustitución, fuentes, miembros, ocurrencias y bindings atravesando V1/V2; 5/5 focales sobre base intacta. Error sintáctico de gate candidato detectado en revisión, corregido antes de publicación.

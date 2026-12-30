@@ -1,0 +1,72 @@
+{
+  "base_commit": "23faf49d7923ee5a1821ac0bfa265d4a050c7e85",
+  "base_tree": "a895253663517b1607ce186a59bcf5ad4a40fb89",
+  "cambios": {
+    ".github/ain-s02-2-v3-5/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar alcance exacto, ambos dictámenes independientes y reservas."
+    },
+    ".github/ain-s02-2-v3-5/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Conservar resultados locales y sensibilidad negativa aislada sin simular defecto."
+    },
+    ".github/ain-s02-2-v3-5/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Repetir PQA F01 exacto, suite de producto y cinco focales, conciliar C01 y verificar inventario."
+    },
+    ".github/ain-s02-2-v3-5/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellar huellas de archivos nuevos y modificados y base Git certificada."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Añadir exclusivamente ruta de ejecución bilateral V3.5 y soporte Windows de rutas largas."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Anteponer estado vigente sin eliminar ni reescribir historia."
+    },
+    "codigo/tests/test_dictionary_v35.py": {
+      "accion": "nuevo",
+      "justificacion": "Cobertura pública T11/T12, rollback, recuperación, CAS, no-op histórico y preservación integral con intercalación V1/V2."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-4-F01-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Indexar disposición explícita y evidencia literal de cierre F01 sin presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-5-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Indexar disposición explícita y evidencia literal de autorización V3.5 sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-4-F01-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar mensaje íntegro del propietario: cierre F01."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-5-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar mensaje íntegro del propietario: autorización V3.5."
+    },
+    "continuidad/planes/AIN-S02-2-V3-4-F01-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Fijar población y anclaje retrospectivos de cierre F01."
+    },
+    "continuidad/planes/AIN-S02-2-V3-5-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Fijar población y anclaje retrospectivos de autorización V3.5."
+    },
+    "especificacion/ux/AIN-S02_2_V3_5.md": {
+      "accion": "nuevo",
+      "justificacion": "Conciliar T11/T12, C01, evidencias locales y exclusiones, sin declarar cierre prematuro."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente sobre proyección 8858c728: gate compila, literales y huellas exactos, inventario 12 nuevas/2 modificadas, razones específicas, 5/5 focales. SyntaxError candidato corregido. Reservas no bloqueantes: repetición de routing/gate versionado y reutilización de fixtures TestCase. No modificación productiva o histórica."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente sobre proyección 8858c728: T11 y T12 cubiertos; ampliación DP06 demuestra sustitución y binding conciliado tras V1/V2 y reapertura. 5/5 focales, gate compila, fuentes y huellas exactas. Sin desviaciones de alcance. Certificación bilateral pendiente."
+  }
+}
