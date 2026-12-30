@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-PLAN-AUT",
+  "origen": "Autorización espontánea, registro retrospectivo literal (sin presellado). 2026-12-30 Lima; hora/ID exactos desconocidos.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-AUT.md",
+    "sha256": "87c9ccfde197950de57d8c7f52ccadac7c215329ec8ae327c7f76726594a35a0",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V4-PLAN. Ejecuta la auditoría de requisitos y planificación. Aplica C01 y PQA-01. Preserva los 603 controles, B01–B05 y los contratos V1–V3. No implementes, inicies S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4-PLAN",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-AUT.md",
+        "sha256": "87c9ccfde197950de57d8c7f52ccadac7c215329ec8ae327c7f76726594a35a0",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

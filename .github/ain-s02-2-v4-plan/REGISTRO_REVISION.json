@@ -1,0 +1,84 @@
+{
+  "base_commit": "859c33d021bf2928299c6ff376a17f4ae38a7542",
+  "base_tree": "efbc4f61d4f245b9e861a6b155b9146d4e8963db",
+  "cambios": {
+    ".github/ain-s02-2-v4-plan/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro independiente por ejes, justificación de cada ruta y disposición de hallazgos."
+    },
+    ".github/ain-s02-2-v4-plan/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Gate PQA aditivo: valida base/árbol/remoto, inventario, C01, población DP/T, reservas y replay 603."
+    },
+    ".github/ain-s02-2-v4-plan/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil de rutas y SHA-256 de cada blob candidato; excluye autorreferencia."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Activar exclusivamente la rama V4 PLAN con guardas existentes, longpaths y gate sucesor."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar estado operativo y conservar byte a byte antecedentes."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-CIERRE-F01-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Disposición explícita de autorización AIN-S02-2-V3-CIERRE-F01-CIERRE-AUT con referencia de respuesta literal."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-CIERRE-R2-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Disposición explícita de autorización AIN-S02-2-V3-CIERRE-R2-AUT con referencia de respuesta literal."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-PLAN-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Disposición explícita de autorización AIN-S02-2-V4-PLAN-AUT con referencia de respuesta literal."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-CIERRE-F01-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Captura retrospectiva literal del mensaje AIN-S02-2-V3-CIERRE-F01-CIERRE-AUT; sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-CIERRE-R2-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Captura retrospectiva literal del mensaje AIN-S02-2-V3-CIERRE-R2-AUT; sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-PLAN-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Captura retrospectiva literal del mensaje AIN-S02-2-V4-PLAN-AUT; sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-PLAN-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "Presellado literal de las siete preguntas V4-DP01–07 pendientes."
+    },
+    "continuidad/planes/AIN-S02-2-V3-CIERRE-F01-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo de autorización AIN-S02-2-V3-CIERRE-F01-CIERRE-AUT con anclaje y población exacta."
+    },
+    "continuidad/planes/AIN-S02-2-V3-CIERRE-R2-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo de autorización AIN-S02-2-V3-CIERRE-R2-AUT con anclaje y población exacta."
+    },
+    "continuidad/planes/AIN-S02-2-V4-PLAN-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo de autorización AIN-S02-2-V4-PLAN-AUT con anclaje y población exacta."
+    },
+    "continuidad/planes/AIN-S02-2-V4-PLAN-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Población prospectiva y referencias exactas por línea para ratificación V4."
+    },
+    "especificacion/ux/AIN-S02_2_V4_PLAN.md": {
+      "accion": "nuevo",
+      "justificacion": "Auditoría CA02/03/07, brechas de esquema y API, evidencias agregadas, 7 DP y 12 escenarios pendientes."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Eje independiente, revisión 42b7adf...bc5c87c: 17 rutas y acciones exactas, 16/16 huellas, sufijo histórico, AST y diff check; IDs y reservas exactas. Hallazgos de justificaciones genéricas, población y precedencia corregidos y revalidados. Duplicación aditiva gate/workflow aceptada por inmutabilidad histórica. Proyección local parcial, no certifica replay; árbol remoto sellado + inventario integral protege autoridades, CI bilateral obligatoria."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Eje independiente, revisión 42b7adf...bc5c87c: brechas de compatibilidad transversal, relación/evidencia, aceptación poblacional y autoridades subsanadas; V1–V3 y B01–B05 preservados, sin ampliación a implementación. Ratificaciones prevalecen; fuentes verificadas en árbol remoto; S02.3 y AIN-04 no iniciadas, PR9 no fusionado. PASS documental no sustituye PQA bilateral."
+  }
+}

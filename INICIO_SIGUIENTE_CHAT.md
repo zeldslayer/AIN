@@ -1,3 +1,8 @@
+# AIN-S02.2-V4-PLAN — planificación candidata
+Base certificada V3 859c33d021bf2928299c6ff376a17f4ae38a7542; [acta](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8228782656). Leer [plan](especificacion/ux/AIN-S02_2_V4_PLAN.md), [perfil](.github/ain-s02-2-v4-plan/profile.json). 603 controles previstos, 186 producto, C01 154/532/7 previsto; B01–B05 abiertas. Confirmar PASS bilateral exacto antes de ratificar V4-DP01–07. No implementación, migración real, S02.3, AIN-04 ni fusión PR9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V3-CIERRE-F01 — H02 candidato; PQA bilateral pendiente
 
 Base certificada `6ddabc857cb6a6b269d1b96222577049fe2136f6`. [Auditoría H02](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8227920216), [acta](especificacion/ux/AIN-S02_2_V3_CIERRE_F01.md), [perfil](.github/ain-s02-2-v3-cierre-f01/profile.json). 603 controles previstos, 186 pruebas producto, C01 150/522/0 previstos. H01 cerrado, B01–B05 abiertas. Confirmar PASS bilateral exacto y cierre H02 antes de V3-CIERRE-R2. No V4, S02.3, AIN-S04, AIN-04, DDL, migración real ni fusión PR9.

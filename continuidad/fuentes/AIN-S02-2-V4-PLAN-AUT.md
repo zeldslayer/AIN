@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-V4-PLAN. Ejecuta la auditoría de requisitos y planificación. Aplica C01 y PQA-01. Preserva los 603 controles, B01–B05 y los contratos V1–V3. No implementes, inicies S02.3 ni AIN-04 ni fusiones el PR #9.

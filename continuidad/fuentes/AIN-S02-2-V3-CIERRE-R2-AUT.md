@@ -1,0 +1,1 @@
+Continúa AIN-S02.2-V3-CIERRE-R2. Revalida T01–T12 y DP01–DP07, verifica los 603 controles, concilia H01, H02 y C01 y formaliza el cierre de V3 si procede. Preserva B01–B05. No inicies V4, S02.3 ni AIN-04 ni fusiones el PR #9.

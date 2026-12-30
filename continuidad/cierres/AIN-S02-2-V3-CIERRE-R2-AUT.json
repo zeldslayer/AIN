@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-CIERRE-R2-AUT",
+  "origen": "Autorización espontánea, registro retrospectivo literal (sin presellado). 2026-12-30 Lima; hora/ID exactos desconocidos.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-CIERRE-R2-AUT.md",
+    "sha256": "22f94b54f3e13d2a799ac202bf53906fb7468996ea1910fbefd8afee0a927447",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Continúa AIN-S02.2-V3-CIERRE-R2. Revalida T01–T12 y DP01–DP07, verifica los 603 controles, concilia H01, H02 y C01 y formaliza el cierre de V3 si procede. Preserva B01–B05. No inicies V4, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3-CIERRE-R2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-CIERRE-R2-AUT.md",
+        "sha256": "22f94b54f3e13d2a799ac202bf53906fb7468996ea1910fbefd8afee0a927447",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

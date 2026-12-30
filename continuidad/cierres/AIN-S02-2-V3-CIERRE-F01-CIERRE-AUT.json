@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-CIERRE-F01-CIERRE-AUT",
+  "origen": "Autorización espontánea, registro retrospectivo literal (sin presellado). 2026-12-30 Lima; hora/ID exactos desconocidos.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-CIERRE-F01-CIERRE-AUT.md",
+    "sha256": "15fd5d327375853b67b8b4ca0cdc8f23133b68e2020eaa557cec9204405a31c6",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Continúa AIN-S02.2-V3-CIERRE-F01-CIERRE. Verifica el PASS bilateral de los 603 controles, concilia C01 (150/522/0) y formaliza el cierre de H02. Preserva B01–B05. No inicies V4, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3-CIERRE-F01-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-CIERRE-F01-CIERRE-AUT.md",
+        "sha256": "15fd5d327375853b67b8b4ca0cdc8f23133b68e2020eaa557cec9204405a31c6",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}
