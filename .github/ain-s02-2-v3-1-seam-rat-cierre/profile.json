@@ -1,0 +1,31 @@
+{
+  "base_commit": "878723165136f2234289cd63d52259c70c2602e3",
+  "base_tree": "a22f0d296fb3bdb55eced3ac5ca3a10012ab66a4",
+  "added": [
+    ".github/ain-s02-2-v3-1-seam-rat-cierre/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v3-1-seam-rat-cierre/gate.py",
+    ".github/ain-s02-2-v3-1-seam-rat-cierre/profile.json",
+    "continuidad/cierres/AIN-S02-2-V3-1-SEAM-R1.json",
+    "continuidad/cierres/AIN-S02-2-V3-1-SEAM-RAT-AUT.json",
+    "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1-RESPUESTA.md",
+    "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-RAT-AUT.md",
+    "continuidad/planes/AIN-S02-2-V3-1-SEAM-RAT-AUT.json",
+    "especificacion/ux/AIN-S02_2_V3_1_SEAM_RAT_CIERRE.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v3-1-seam-rat-cierre/REGISTRO_REVISION.json": "fe10beacc53e24cb536ded04dda94dcf7bcdcc67a4899d09ed475bc6a56ed4ba",
+    ".github/ain-s02-2-v3-1-seam-rat-cierre/gate.py": "ac643e33a33d4236e7c7eceacfe60be6e6fa1692d9fa4524ef614546b381b832",
+    ".github/workflows/ain-ci.yml": "b722353ed9481b2232225d545d0032caefef23fcb259aac78b8af313e248ad8c",
+    "INICIO_SIGUIENTE_CHAT.md": "2bfbf959c78aae0de10c883ab74b4bdc8c1827fc31dbf645903f9f0076714b68",
+    "continuidad/cierres/AIN-S02-2-V3-1-SEAM-R1.json": "915a925b878f714f1d3a89c477733a0bbf1ae4a884a3442c60e6e2fb43bb8b5b",
+    "continuidad/cierres/AIN-S02-2-V3-1-SEAM-RAT-AUT.json": "e09d0a1c2e35115cd631a26a8d678d6df50356c2f26022069f705b0d745705ff",
+    "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1-RESPUESTA.md": "a79cb2ca6a2dcdbf7cd42c51e4488077bae429cc22d9683176be1563a7edeed4",
+    "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-RAT-AUT.md": "ac1f15b11b3498869649840297a370c9ef050891b670d665a467e57f4bebc0f6",
+    "continuidad/planes/AIN-S02-2-V3-1-SEAM-RAT-AUT.json": "ed09c1c04d00b86364c3171ad73c2b623a2690ee26317678277aa0d63c972dc7",
+    "especificacion/ux/AIN-S02_2_V3_1_SEAM_RAT_CIERRE.md": "3531a926ce847708bbcc3022149f4548f70d54f49f5574c01787ec1ebf3d83bb"
+  }
+}

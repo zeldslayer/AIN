@@ -1,0 +1,65 @@
+{
+  "base_commit": "878723165136f2234289cd63d52259c70c2602e3",
+  "base_tree": "a22f0d296fb3bdb55eced3ac5ca3a10012ab66a4",
+  "cambios": {
+    ".github/ain-s02-2-v3-1-seam-rat-cierre/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar las dos pasadas de revisión y límites."
+    },
+    ".github/ain-s02-2-v3-1-seam-rat-cierre/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay histórico de 568 controles y verificación exacta C01 y árbol."
+    },
+    ".github/ain-s02-2-v3-1-seam-rat-cierre/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y huellas SHA-256 del delta."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta CI adicional aislada; reversión exacta del delta verificada."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Actualizar puntero operativo preservando historia byte a byte."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-1-SEAM-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia nueva sin alterar antecedentes."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-1-SEAM-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia nueva sin alterar antecedentes."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1-RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia nueva sin alterar antecedentes."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-RAT-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia nueva sin alterar antecedentes."
+    },
+    "continuidad/planes/AIN-S02-2-V3-1-SEAM-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar evidencia nueva sin alterar antecedentes."
+    },
+    "especificacion/ux/AIN-S02_2_V3_1_SEAM_RAT_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Formalizar alcance ratificado y preservar reservas."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Pasada estática: AST/YAML, huellas, localizadores y población C01 exactos; delta CI reversible y antecedente histórico intacto. PQA bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Pasada de alcance contra respuesta literal y plan presellado: dos respuestas expresas, autorización previa retrospectiva diferenciada, sin cambio al contrato, código ni pruebas; B01–B05 preservadas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "B01–B05 abiertas",
+    "PQA bilateral sucesor pendiente",
+    "Implementación V3.1 no iniciada en este checkpoint"
+  ]
+}

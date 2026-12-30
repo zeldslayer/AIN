@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-1-SEAM-RAT-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V3/1/SEAM/RAT/AUT",
+  "origen": "Autorización espontánea anterior registrada retrospectivamente; acta 8218379914; sin presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-V3.1-SEAM-RAT"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V3.1-SEAM-RAT",
+      "referencia": "especificacion/ux/AIN-S02_2_V3_1_SEAM_RAT_CIERRE.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-RAT-AUT.md",
+        "sha256": "ac1f15b11b3498869649840297a370c9ef050891b670d665a467e57f4bebc0f6",
+        "desde": 1,
+        "hasta": 2
+      },
+      "ancla": "AIN-S02.2-V3.1-SEAM-RAT"
+    }
+  ]
+}

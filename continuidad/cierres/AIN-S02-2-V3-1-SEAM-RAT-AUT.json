@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-1-SEAM-RAT-AUT",
+  "origen": "Autorización espontánea anterior, 2026-12-30 Lima; hora e ID desconocidos; sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-RAT-AUT.md",
+    "sha256": "ac1f15b11b3498869649840297a370c9ef050891b670d665a467e57f4bebc0f6",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa\nAIN-S02.2-V3.1-SEAM-RAT — Confirmación bilateral de los 568 controles y ratificación de SI01–SI02.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3.1-SEAM-RAT",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-RAT-AUT.md",
+        "sha256": "ac1f15b11b3498869649840297a370c9ef050891b670d665a467e57f4bebc0f6",
+        "desde": 1,
+        "hasta": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-1-SEAM-R1",
+  "origen": "Respuesta individual del propietario, 2026-12-30 Lima; hora e ID exactos desconocidos. Plan presellado en 878723165136f2234289cd63d52259c70c2602e3; presentación tras PASS bilateral, acta 8218379914.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1-RESPUESTA.md",
+    "sha256": "a79cb2ca6a2dcdbf7cd42c51e4488077bae429cc22d9683176be1563a7edeed4",
+    "desde": 1,
+    "hasta": 4
+  },
+  "texto_respuesta": "Mis decisiones para AIN-S02.2-V3.1-SEAM-RAT:\nV3.1-SI01: Sí\nV3.1-SI02: Sí\nRegistra mis decisiones mediante C01 y PQA-01. Preserva los 568 controles y B01–B05. No fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "V3.1-SI01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1-RESPUESTA.md",
+        "sha256": "a79cb2ca6a2dcdbf7cd42c51e4488077bae429cc22d9683176be1563a7edeed4",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "V3.1-SI02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1-RESPUESTA.md",
+        "sha256": "a79cb2ca6a2dcdbf7cd42c51e4488077bae429cc22d9683176be1563a7edeed4",
+        "desde": 3,
+        "hasta": 3
+      }
+    }
+  ]
+}
