@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.3-RAT-CIERRE · Enlaces de donantes
+
+Leer [contrato consolidado](especificacion/ux/AIN-S02_2_V4_3_RAT_CIERRE.md), [C01](continuidad/cierres/AIN-S02-2-V4-3-R1.json) y [perfil](.github/ain-s02-2-v4-3-rat-cierre/profile.json). Base 12b56c0ed2b48d032d5f7f1bb83ff96e2f136806. Verificar PQA bilateral de este commit para certificar el cierre de R1 con 625 controles y C01 169/560/0. E01–E07 ratificadas, conservar la condición de E02. T05–T06 sin ejecutar. Esperar autorización de implementación. B01–B05 y rendimiento abiertos. Sin datos reales, migración, V4.4, S02.3, AIN-S04, AIN-04 ni fusión del PR #9.
+
+## Historia
+
 # AIN-S02.2-V4.3 · Auditoría y contrato de enlaces en espera
 
 Base c6922488a4876d4b5fb1aa03a6fb4a8be4fdee65. [Cierre V4.2](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8237396505). Verificar la salida PQA bilateral del commit documental y [perfil](.github/ain-s02-2-v4-3/profile.json) antes de presentar [R1](continuidad/fuentes/AIN-S02-2-V4-3-R1.md). Leer [contrato propuesto](especificacion/ux/AIN-S02_2_V4_3.md). Previsión de 625 controles y C01 169/560/7. Conservar la respuesta antes de continuar. T05–T06 sin ejecutar. B01–B05 y rendimiento abiertos. Sin implementación, importación, migración, V4.4, S02.3, AIN-S04, AIN-04 ni fusión del PR #9.

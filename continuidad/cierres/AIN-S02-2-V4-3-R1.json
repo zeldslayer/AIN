@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-3-R1",
+  "origen": "Ratificación conjunta explícita E01–E07 del propietario, 2026-12-30 Lima. Hora e ID de mensaje desconocidos. Plan prospectivo 12b56c0ed2b48d032d5f7f1bb83ff96e2f136806, PQA bilateral 52859153104. Una respuesta literal para siete disposiciones.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-R1-RESPUESTA.md",
+    "sha256": "307edb049bd5f73dd84c336c55475b901a2e66c5e85e15acf9b1355d1d43b54f",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ratifico E01–E07. COntinua",
+  "resultados": [
+    {
+      "id": "E01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-R1-RESPUESTA.md",
+        "sha256": "307edb049bd5f73dd84c336c55475b901a2e66c5e85e15acf9b1355d1d43b54f",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "E02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-R1-RESPUESTA.md",
+        "sha256": "307edb049bd5f73dd84c336c55475b901a2e66c5e85e15acf9b1355d1d43b54f",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "E03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-R1-RESPUESTA.md",
+        "sha256": "307edb049bd5f73dd84c336c55475b901a2e66c5e85e15acf9b1355d1d43b54f",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "E04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-R1-RESPUESTA.md",
+        "sha256": "307edb049bd5f73dd84c336c55475b901a2e66c5e85e15acf9b1355d1d43b54f",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "E05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-R1-RESPUESTA.md",
+        "sha256": "307edb049bd5f73dd84c336c55475b901a2e66c5e85e15acf9b1355d1d43b54f",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "E06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-R1-RESPUESTA.md",
+        "sha256": "307edb049bd5f73dd84c336c55475b901a2e66c5e85e15acf9b1355d1d43b54f",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "E07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-R1-RESPUESTA.md",
+        "sha256": "307edb049bd5f73dd84c336c55475b901a2e66c5e85e15acf9b1355d1d43b54f",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}
