@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V2/CIERRE/AUT",
+  "origen": "Autorización literal de auditoría V2; no acredita cierre efectivo, H01 abierto. Referencia https://github.com/zeldslayer/AIN/pull/9#issuecomment-8202588006. Índice retrospectivo de selección espontánea, no nueva ronda ni presellado. 2026-12-29 (Lima), hora e ID exactos desconocidos.",
+  "ids_esperados": [
+    "AIN-S02.2-V2-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V2-CIERRE",
+      "referencia": "https://github.com/zeldslayer/AIN/pull/9#issuecomment-8202588006",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-AUT.md",
+        "sha256": "2936b20cd784447691907412add8044fe2d4844cdd794bac23ecdcfc706f8907",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V2-CIERRE"
+    }
+  ]
+}

@@ -181,6 +181,9 @@ def query_claims(catalog, revision, property_id, context):
     try:
         if revision == 'latest':
             rev = db.execute('SELECT max(rev) FROM dict_revision').fetchone()[0]
+        elif revision >= 2**63:
+            # Positive revisions outside SQLite INTEGER cannot exist.
+            rev = None
         else:
             row = db.execute('SELECT rev FROM dict_revision WHERE rev=?', (revision,)).fetchone()
             rev = row[0] if row else None

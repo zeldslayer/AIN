@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-F01",
+  "espacio": "AIN/AIN-S02/S02.2/V2/CIERRE/F01/AUT",
+  "origen": "Selección espontánea de corrección H01 conforme a VP01 y auditoría V2. Referencia especificacion/ux/AIN-S02_2_V2_CIERRE_F01.md. Índice retrospectivo de selección espontánea, no nueva ronda ni presellado. 2026-12-29 (Lima), hora e ID exactos desconocidos.",
+  "ids_esperados": [
+    "AIN-S02.2-V2-CIERRE-F01"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V2-CIERRE-F01",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_CIERRE_F01.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F01.md",
+        "sha256": "6fd16c907d46b35a9f164a012cb7119184f534b8ebb311afdc22efa668e858ee",
+        "desde": 1,
+        "hasta": 2
+      },
+      "ancla": "AIN-S02.2-V2-CIERRE-F01"
+    }
+  ]
+}

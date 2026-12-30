@@ -1,0 +1,89 @@
+{
+  "base_commit": "443c504154f81f6415f16bea87b1b3c2bc1036ab",
+  "base_tree": "6f0e00448efe3761f7dab566544e3992c8a298f3",
+  "cambios": {
+    ".github/ain-s02-2-v2-cierre-f01/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de dos ejes independientes, excepción textual y límites de ejecución."
+    },
+    ".github/ain-s02-2-v2-cierre-f01/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia RED dos veces, GREEN y regresión local; dos espacios finales provienen de stdout unittest literal, preservados."
+    },
+    ".github/ain-s02-2-v2-cierre-f01/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay exacto V2.4, PQA entrada/salida, inventario, C01, 146 producto y H01 explícito."
+    },
+    ".github/ain-s02-2-v2-cierre-f01/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y SHA-256 de overlay, salvo perfil mismo."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push aislada, fail-closed y rutas largas Windows; conserva rutas y runtimes."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador aditivo con cierre V2.4 y auditoría H01; historia intacta."
+    },
+    "codigo/ain/dictionary_v21.py": {
+      "accion": "modificado",
+      "justificacion": "Tres líneas: revisión positiva fuera de INTEGER se dirige a KeyError existente sin bind; sin DDL ni cambio V1."
+    },
+    "codigo/tests/test_dictionary_v2_cierre_f01.py": {
+      "accion": "nuevo",
+      "justificacion": "Una regresión H01 por seam público; límites, errores distintos, estado y reapertura."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-4-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: tres selecciones literales, dos con referencia externa, índice retrospectivo sin presellado ni cierre anticipado."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: tres selecciones literales, dos con referencia externa, índice retrospectivo sin presellado ni cierre anticipado."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-CIERRE-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: tres selecciones literales, dos con referencia externa, índice retrospectivo sin presellado ni cierre anticipado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-4-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: tres selecciones literales, dos con referencia externa, índice retrospectivo sin presellado ni cierre anticipado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: tres selecciones literales, dos con referencia externa, índice retrospectivo sin presellado ni cierre anticipado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F01.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: tres selecciones literales, dos con referencia externa, índice retrospectivo sin presellado ni cierre anticipado."
+    },
+    "continuidad/planes/AIN-S02-2-V2-4-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: tres selecciones literales, dos con referencia externa, índice retrospectivo sin presellado ni cierre anticipado."
+    },
+    "continuidad/planes/AIN-S02-2-V2-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: tres selecciones literales, dos con referencia externa, índice retrospectivo sin presellado ni cierre anticipado."
+    },
+    "continuidad/planes/AIN-S02-2-V2-CIERRE-F01.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 aditivo: tres selecciones literales, dos con referencia externa, índice retrospectivo sin presellado ni cierre anticipado."
+    },
+    "especificacion/ux/AIN-S02_2_V2_CIERRE_F01.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta de diagnóstico, alcance, pruebas y límites."
+    }
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente h01_spec, 9939681 contra VP01–VP06 y H01. 23/23 local, sonda adicional claims no vacíos y entero 2**5000 PASS. KeyError contractual y rollback, ninguna modificación V1, DDL o pruebas heredadas. Sin alcance adicional.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente h01_standards, 9939681 contra AGENTS, CONTROL_CALIDAD, PROTOCOLO, C01, gate/workflow. 23/23 independiente. Dos blancos finales TDD.txt líneas 4 y 41 son salida literal unittest RED, excepción documentada; duplicación de patrón versionado y constante estable sin refactor fuera de alcance. Proyección parcial; CI bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "fase_no_iniciada": "V2-CIERRE definitivo, V3, S02.3, AIN-S04, AIN-04; sin migración real ni fusión PR #9"
+}

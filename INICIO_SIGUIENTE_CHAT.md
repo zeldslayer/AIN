@@ -1,3 +1,9 @@
+# AIN-S02.2-V2-CIERRE-F01 — candidato H01
+
+Base 443c504154f81f6415f16bea87b1b3c2bc1036ab; [cierre V2.4](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8202383262); [auditoría V2 pendiente](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8202588006). [Acta F01](especificacion/ux/AIN-S02_2_V2_CIERRE_F01.md). Previstos 563 controles, 146 producto, C01 122/484/0. Solo corrección de frontera; no V2-CIERRE definitivo, V3, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9. B01–B05 preservadas; cierre condicionado al PASS bilateral exacto.
+
+--- HISTORIA PRESERVADA ---
+
 # AIN-S02.2-V2.4 — candidato VT09–VT10
 
 Base cerrada 27e8c9f807d5c4d2fc12c4a0e303351d95d10cb9; [cierre V2.3 560](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8199179633). [Alcance y evidencia](especificacion/ux/AIN-S02_2_V2_4.md). Previstos 562 controles, 145 producto, C01 119/481/0. Sin cambios funcionales, solo fixtures sintéticas. B01–B05 intactas; cierre sujeto a PASS bilateral exacto. No V2-CIERRE, V3, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9.
