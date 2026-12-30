@@ -1,0 +1,73 @@
+{
+  "base_commit": "f810aba8e5326fb69abe487c1d6d41a7cb9ef883",
+  "base_tree": "4c3a85386d26c9393e97650bad380d4878cbb437",
+  "cambios": {
+    ".github/ain-s02-2-v3-4-f01/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad y perfil sucesor F01, preserva historial del candidato fallido."
+    },
+    ".github/ain-s02-2-v3-4-f01/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad y perfil sucesor F01, preserva historial del candidato fallido."
+    },
+    ".github/ain-s02-2-v3-4-f01/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad y perfil sucesor F01, preserva historial del candidato fallido."
+    },
+    ".github/ain-s02-2-v3-4-f01/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad y perfil sucesor F01, preserva historial del candidato fallido."
+    },
+    "codigo/tests/test_dictionary_v34_f01.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresión pública T09 forzada sin acelerador y magnitudes largas, preserva anteriores."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-4-F01-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-4-F01-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-4-F01-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva sin presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V3_4_F01.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad y perfil sucesor F01, preserva historial del candidato fallido."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Trazabilidad y perfil sucesor F01, preserva historial del candidato fallido."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Trazabilidad y perfil sucesor F01, preserva historial del candidato fallido."
+    },
+    "codigo/ain/dictionary_v31.py": {
+      "accion": "modificado",
+      "justificacion": "H01: cálculo exacto independiente de Decimal, sin variar esquema."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente de estándares y doce smells: 0 materiales; focal 7/7 PASS. Repetición en enrutamiento CI histórico (cuatro ubicaciones) y fixture TestCase reutilizada no bloqueantes; refactor fuera de alcance. Historia y pruebas intactas.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente DP05/T08–T10: 0 materiales, focal 7/7 PASS. Exactitud por bloques, Fraction, límite global intacto, casos adicionales públicos y reapertura. Gate separa integridad documental de base fallida, replay certificado 585 y 7 focales; C01 144/516/0→145/517/0. No acredita cierre hasta CI bilateral.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "Overflow V1 histórico",
+    "Sin acreditar aceptación bilateral hasta CI exacta"
+  ]
+}

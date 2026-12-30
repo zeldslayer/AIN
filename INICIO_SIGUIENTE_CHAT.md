@@ -1,3 +1,9 @@
+# AIN-S02.2-V3.4-F01 — reparación candidata, PQA bilateral pendiente
+
+Base fallida `f810aba8e5326fb69abe487c1d6d41a7cb9ef883`, [bloqueo](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8225654227). Base certificada V3.3 `a78b984dd60d8742de2f65002ac60ae0ab90d9fb`. Leer [acta](especificacion/ux/AIN-S02_2_V3_4_F01.md), [perfil](.github/ain-s02-2-v3-4-f01/profile.json). 592 controles previstos, 175 producto, C01 145/517/0 previsto; B01–B05 abiertas. Confirmar PASS bilateral exacto y cerrar H01/V3.4 antes de siguiente corte. No V3.5, S02.3, AIN-S04, AIN-04, DDL, migración real ni fusión PR9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V3.4 — implementación candidata, PQA bilateral pendiente
 
 Base `a78b984dd60d8742de2f65002ac60ae0ab90d9fb`, [cierre certificado](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8224623198). Leer [acta](especificacion/ux/AIN-S02_2_V3_4.md), [perfil](.github/ain-s02-2-v3-4/profile.json). T08–T10 candidatos; 591 controles previstos, 174 producto, C01 144/516/0 previsto, B01–B05 abiertas. Confirmar PASS bilateral exacto y cerrar V3.4 antes de siguiente corte. No V3.5, S02.3, AIN-S04, AIN-04, DDL, migración real ni fusión PR9.

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-4-F01-AUT",
+  "origen": "Autorización espontánea literal; sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-4-F01-AUT.md",
+    "sha256": "99e05b6a6b3751b8b4c7a7fb31ab586b38381e17018453d5535062b432ab8d1f",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V3.4-F01, F01.1–F01.7. Corrige H01 mediante Diagnosing Bugs, TDD, Code Review, C01, regresión integral y PQA-01 bilateral. Preserva los 591 controles y B01–B05. No inicies V3.5, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3.4-F01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-4-F01-AUT.md",
+        "sha256": "99e05b6a6b3751b8b4c7a7fb31ab586b38381e17018453d5535062b432ab8d1f",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

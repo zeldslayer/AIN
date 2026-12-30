@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-V3.4-F01, F01.1–F01.7. Corrige H01 mediante Diagnosing Bugs, TDD, Code Review, C01, regresión integral y PQA-01 bilateral. Preserva los 591 controles y B01–B05. No inicies V3.5, S02.3 ni AIN-04 ni fusiones el PR #9.

@@ -1,7 +1,6 @@
 """V3.1–V3.4: semantic correction, retirement and consistent snapshots; no DDL."""
 import json
 import re
-from decimal import Decimal
 from fractions import Fraction
 from uuid import uuid4
 
@@ -270,22 +269,49 @@ _CONVERSION_FIELDS = ('property_id', 'context', 'native_unit', 'metric_unit', 'f
 _METRIC_FIELDS = ('metric_unit', 'metric_text', 'factor_num', 'factor_den')
 
 
+# Bound every int/text conversion to a small chunk: neither Decimal backend
+# nor the process-wide integer string limit participates in exact arithmetic.
+_DIGIT_CHUNK = 9
+_CHUNK_BASE = 10**_DIGIT_CHUNK
+
+
+def _unsigned_integer(digits):
+    number = 0
+    for offset in range(0, len(digits), _DIGIT_CHUNK):
+        chunk = digits[offset:offset+_DIGIT_CHUNK]
+        number = number * 10**len(chunk) + int(chunk)
+    return number
+
+
+def _integer_text(number):
+    sign = '-' if number < 0 else ''
+    number = abs(number)
+    chunks = []
+    while number >= _CHUNK_BASE:
+        number, remainder = divmod(number, _CHUNK_BASE)
+        chunks.append(f'{remainder:0{_DIGIT_CHUNK}d}')
+    return sign + str(number) + ''.join(reversed(chunks))
+
+
 def _positive_factor(text):
     if not isinstance(text, str) or re.fullmatch(r'[0-9]+', text) is None:
         raise ValueError('Factor exige lexema entero positivo ASCII')
-    number = int(Decimal(text))
+    number = _unsigned_integer(text)
     if number <= 0:
         raise ValueError('Factor debe ser positivo')
     return number
 
 
 def _exact_metric(text, numerator, denominator):
-    # Decimal construction and conversion to integer ratio are exact, independent
-    # of the decimal context and Python's integer string digit limit.
-    value = Fraction(Decimal(text)) * Fraction(numerator, denominator)
+    # V2 already validates the native ASCII integer/decimal lexeme.
+    whole, _, fractional = text.removeprefix('-').partition('.')
+    coefficient = _unsigned_integer(whole + fractional)
+    if text.startswith('-'):
+        coefficient = -coefficient
+    value = Fraction(coefficient * numerator, 10**len(fractional) * denominator)
     n, d = value.numerator, value.denominator
     if d == 1:
-        return format(Decimal(n), 'f')
+        return _integer_text(n)
     rest = d
     twos = fives = 0
     while rest % 2 == 0:
@@ -295,9 +321,9 @@ def _exact_metric(text, numerator, denominator):
         rest //= 5
         fives += 1
     if rest != 1:
-        return format(Decimal(n), 'f') + '/' + format(Decimal(d), 'f')
+        return _integer_text(n) + '/' + _integer_text(d)
     scale = max(twos, fives)
-    digits = format(Decimal(abs(n) * 2**(scale-twos) * 5**(scale-fives)), 'f').zfill(scale+1)
+    digits = _integer_text(abs(n) * 2**(scale-twos) * 5**(scale-fives)).zfill(scale+1)
     return ('-' if n < 0 else '') + digits[:-scale] + '.' + digits[-scale:]
 
 
