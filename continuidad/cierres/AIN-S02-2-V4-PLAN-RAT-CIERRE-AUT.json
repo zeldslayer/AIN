@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-PLAN-RAT-CIERRE-AUT",
+  "origen": "Autorización espontánea literal del propietario, 2026-12-30 (Lima); registro retrospectivo, sin presellado. Hora e ID exactos desconocidos; mensaje anterior de cierre de planificación.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-RAT-CIERRE-AUT.md",
+    "sha256": "fab5f2b777001d337e265c377e9101e46029ac2d1029a3566e424cc854c6b89e",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente etapa**\n\n**AIN-S02.2-V4-PLAN-RAT-CIERRE — Confirmación bilateral de los 603 controles, conciliación definitiva de C01 (155/533/0) y cierre formal de la planificación V4.**",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4-PLAN-RAT-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-PLAN-RAT-CIERRE-AUT.md",
+        "sha256": "fab5f2b777001d337e265c377e9101e46029ac2d1029a3566e424cc854c6b89e",
+        "desde": 1,
+        "hasta": 3
+      }
+    }
+  ]
+}

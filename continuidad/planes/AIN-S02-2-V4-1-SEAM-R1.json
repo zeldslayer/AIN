@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-1-SEAM-R1",
+  "espacio": "AIN/AIN-S02/S02.2/V4.1/SEAM",
+  "origen": "Preguntas prospectivas, no presentadas hasta PASS bilateral.",
+  "ids_esperados": [
+    "V4.1-SI01",
+    "V4.1-SI02",
+    "V4.1-SI03"
+  ],
+  "decisiones": [
+    {
+      "id": "V4.1-SI01",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_1_SEAM.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-R1.md",
+        "sha256": "179a5674905196cd302b1d070d04c8ced90464ec13d06f850f824f40bf1deb88",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "V4.1-SI01"
+    },
+    {
+      "id": "V4.1-SI02",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_1_SEAM.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-R1.md",
+        "sha256": "179a5674905196cd302b1d070d04c8ced90464ec13d06f850f824f40bf1deb88",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "V4.1-SI02"
+    },
+    {
+      "id": "V4.1-SI03",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_1_SEAM.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-R1.md",
+        "sha256": "179a5674905196cd302b1d070d04c8ced90464ec13d06f850f824f40bf1deb88",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "V4.1-SI03"
+    }
+  ]
+}

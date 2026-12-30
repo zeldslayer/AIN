@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-1-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V4.1/AUT",
+  "origen": "Autorización espontánea literal del propietario, 2026-12-30 (Lima); registro retrospectivo, sin presellado. Hora e ID exactos desconocidos; mensaje actual de autorización de V4.1.",
+  "ids_esperados": [
+    "AIN-S02.2-V4.1"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V4.1",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_1_SEAM.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-AUT.md",
+        "sha256": "740e6960720d196e95b5ce886dcaac64930652da0a4c3c91bd877e4f09c660da",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V4.1"
+    }
+  ]
+}

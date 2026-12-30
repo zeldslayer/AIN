@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-1-AUT",
+  "origen": "Autorización espontánea literal del propietario, 2026-12-30 (Lima); registro retrospectivo, sin presellado. Hora e ID exactos desconocidos; mensaje actual de autorización de V4.1.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-AUT.md",
+    "sha256": "740e6960720d196e95b5ce886dcaac64930652da0a4c3c91bd877e4f09c660da",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V4.1 conforme a DP01 y T01–T02. Aplica TDD, Code Review, C01, regresión integral y PQA-01 bilateral. Preserva los 603 controles y B01–B05. No migres la base real, inicies V4.2, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-AUT.md",
+        "sha256": "740e6960720d196e95b5ce886dcaac64930652da0a4c3c91bd877e4f09c660da",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}
