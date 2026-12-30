@@ -1,0 +1,87 @@
+{
+  "base_commit": "7ef20d6052bcac4e63b680510a6d0864db98cd31",
+  "base_tree": "99ba48c3196ad074f503b15e0d8e8cb4bbaa1640",
+  "cambios": {
+    ".github/ain-s02-2-v3-3/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T06–T07, preservando historial."
+    },
+    ".github/ain-s02-2-v3-3/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T06–T07, preservando historial."
+    },
+    ".github/ain-s02-2-v3-3/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T06–T07, preservando historial."
+    },
+    ".github/ain-s02-2-v3-3/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T06–T07, preservando historial."
+    },
+    "codigo/tests/test_dictionary_v33.py": {
+      "accion": "nuevo",
+      "justificacion": "Controles públicos T06–T07."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-2-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-3-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-2-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-3-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-2-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-3-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V3_3.md": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T06–T07, preservando historial."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T06–T07, preservando historial."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T06–T07, preservando historial."
+    },
+    "codigo/ain/dictionary_v31.py": {
+      "accion": "modificado",
+      "justificacion": "Conciliación pública DP04, sin cambios de esquema."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente del diff: hallazgo de cobertura T06/T07 corregido mediante aserciones de pertenencia literal de homónimos/Unicode, vínculos, trace, raw y preservación; revalidación independiente 45/45 local. C01 fuentes/anclas 2/2, reversibilidad CI, histórico INICIO e inventario revisados. Reservas de duplicación acotada en validación/evidencia, inserciones y dispatch/CI, sin refactor transversal.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente DP01–07 T06–07: clave/descripción exactas, soporte localizado, raíz property, no reasignación, CAS y lote, claims, V1 posterior, corrección indivisible. Sin defecto material. Soporte visible y justificado no equivale a identidad CS1 acreditada. Gate replay 581 + 4 y 168 producto; PQA bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "Overflow V1 histórico",
+    "Sin acreditar aceptación bilateral hasta CI exacta",
+    "Duplicación acotada de proyecciones, validación e inserción; dispatch CI histórico",
+    "Soporte documental sintético no acredita identidad CS1"
+  ]
+}

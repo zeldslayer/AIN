@@ -1,0 +1,161 @@
+test_t06_new_pid_only_selected_root_and_options (test_dictionary_v33.DictionaryV33Tests.test_t06_new_pid_only_selected_root_and_options) ... ERROR
+
+======================================================================
+ERROR: test_t06_new_pid_only_selected_root_and_options (test_dictionary_v33.DictionaryV33Tests.test_t06_new_pid_only_selected_root_and_options)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v33-local/codigo/tests/test_dictionary_v33.py", line 38, in test_t06_new_pid_only_selected_root_and_options
+    self.assertEqual(catalog.publish_semantic_revision(1,[action],'select'),dict(revision=2,state='new'))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/v33-local/codigo/ain/catalog_v3.py", line 42, in publish_semantic_revision
+    return dictionary_v31.publish_semantic_revision(self, expected_revision, actions, reason)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/v33-local/codigo/ain/dictionary_v31.py", line 214, in publish_semantic_revision
+    pid, updated, changed, selected = _prepare(db, latest, action, reason)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/v33-local/codigo/ain/dictionary_v31.py", line 114, in _prepare
+    raise ValueError('Acción correctiva explícita requerida')
+ValueError: Acción correctiva explícita requerida
+
+----------------------------------------------------------------------
+Ran 1 test in 0.007s
+
+FAILED (errors=1)
+test_t06_new_pid_only_selected_root_and_options (test_dictionary_v33.DictionaryV33Tests.test_t06_new_pid_only_selected_root_and_options) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.008s
+
+OK
+test_t07_existing_pid_compatible_root_claims_and_later_import (test_dictionary_v33.DictionaryV33Tests.test_t07_existing_pid_compatible_root_claims_and_later_import) ... ERROR
+
+======================================================================
+ERROR: test_t07_existing_pid_compatible_root_claims_and_later_import (test_dictionary_v33.DictionaryV33Tests.test_t07_existing_pid_compatible_root_claims_and_later_import)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/da568efa1ba5/v32-local/codigo/tests/test_dictionary_v33.py", line 71, in test_t07_existing_pid_compatible_root_claims_and_later_import
+    self.assertEqual(catalog.publish_semantic_revision(3,[action],'explicit'),dict(revision=4,state='new'))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/v32-local/codigo/ain/catalog_v3.py", line 42, in publish_semantic_revision
+    return dictionary_v31.publish_semantic_revision(self, expected_revision, actions, reason)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/v32-local/codigo/ain/dictionary_v31.py", line 214, in publish_semantic_revision
+    pid, updated, changed, selected = _prepare(db, latest, action, reason)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/da568efa1ba5/v32-local/codigo/ain/dictionary_v31.py", line 114, in _prepare
+    raise ValueError('Acción correctiva explícita requerida')
+ValueError: Acción correctiva explícita requerida
+
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+FAILED (errors=1)
+test_t06_new_pid_only_selected_root_and_options (test_dictionary_v33.DictionaryV33Tests.test_t06_new_pid_only_selected_root_and_options) ... ok
+test_t06_reject_incomplete_evidence_nonproperty_and_duplicate_key (test_dictionary_v33.DictionaryV33Tests.test_t06_reject_incomplete_evidence_nonproperty_and_duplicate_key) ... ok
+test_t07_existing_pid_compatible_root_claims_and_later_import (test_dictionary_v33.DictionaryV33Tests.test_t07_existing_pid_compatible_root_claims_and_later_import) ... ok
+test_t07_incompatible_pid_requires_indivisible_metadata_correction (test_dictionary_v33.DictionaryV33Tests.test_t07_incompatible_pid_requires_indivisible_metadata_correction) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.028s
+
+OK
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots) ... ok
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... ok
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ok
+test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs) ... ok
+test_vt01_register_and_reopen_snapshot (test_dictionary_v21.DictionaryV21Tests.test_vt01_register_and_reopen_snapshot) ... ok
+test_vt02_exact_context_axes_without_wildcards (test_dictionary_v21.DictionaryV21Tests.test_vt02_exact_context_axes_without_wildcards) ... ok
+test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen) ... ok
+test_vt04_independent_axes_and_explicit_support_without_conversion (test_dictionary_v22.DictionaryV22Tests.test_vt04_independent_axes_and_explicit_support_without_conversion) ... ok
+test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) ... ok
+test_vt06_exact_locators_order_reason_and_original_bytes (test_dictionary_v23.DictionaryV23Tests.test_vt06_exact_locators_order_reason_and_original_bytes) ... ok
+test_vt07_invalid_evidence_rejects_entire_lot (test_dictionary_v23.DictionaryV23Tests.test_vt07_invalid_evidence_rejects_entire_lot) ... ok
+test_vt08_multiple_claims_survive_interleaved_source_and_reopen (test_dictionary_v23.DictionaryV23Tests.test_vt08_multiple_claims_survive_interleaved_source_and_reopen) ... ok
+test_vt09_claim_batch_rollback_reopen_and_retry (test_dictionary_v24.DictionaryV24Tests.test_vt09_claim_batch_rollback_reopen_and_retry) ... ok
+test_vt10_explicit_fixture_migration_and_interleaved_legacy_integrity (test_dictionary_v24.DictionaryV24Tests.test_vt10_explicit_fixture_migration_and_interleaved_legacy_integrity) ... ok
+test_h01_nonexistent_positive_revision_outside_sqlite_range (test_dictionary_v2_cierre_f01.DictionaryV2CierreF01Tests.test_h01_nonexistent_positive_revision_outside_sqlite_range) ... ok
+test_ft01_h02_reject_unobserved_negative_and_preserve_revision (test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft01_h02_reject_unobserved_negative_and_preserve_revision) ... ok
+test_ft02_exact_negative_grammar_and_literal_roundtrip (test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft02_exact_negative_grammar_and_literal_roundtrip) ... ok
+test_ft03_effect_and_verification_remain_independent (test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft03_effect_and_verification_remain_independent) ... ok
+test_ft04_native_unit_original_exact_literal_no_conversion (test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft04_native_unit_original_exact_literal_no_conversion) ... ok
+test_ft05_original_property_not_linked_option_or_heading (test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft05_original_property_not_linked_option_or_heading) ... ok
+test_t01_metadata_revision_history_and_reopen (test_dictionary_v31.DictionaryV31Tests.test_t01_metadata_revision_history_and_reopen) ... ok
+test_t01_query_claims_exact_context_and_interleaving (test_dictionary_v31.DictionaryV31Tests.test_t01_query_claims_exact_context_and_interleaving) ... ok
+test_t01_real_description_selection_and_exact_replay (test_dictionary_v31.DictionaryV31Tests.test_t01_real_description_selection_and_exact_replay) ... ok
+test_t02_commit_failure_preserves_public_snapshot (test_dictionary_v31.DictionaryV31Tests.test_t02_commit_failure_preserves_public_snapshot) ... ok
+test_t02_invalid_actions_leave_snapshot_unchanged (test_dictionary_v31.DictionaryV31Tests.test_t02_invalid_actions_leave_snapshot_unchanged) ... ok
+test_t02_mixed_batch_and_rollback (test_dictionary_v31.DictionaryV31Tests.test_t02_mixed_batch_and_rollback) ... ok
+test_t02_nullable_empty_omitted_and_exact_support_noop (test_dictionary_v31.DictionaryV31Tests.test_t02_nullable_empty_omitted_and_exact_support_noop) ... ok
+test_t03_withdraw_preserves_history_and_claims (test_dictionary_v32.DictionaryV32Tests.test_t03_withdraw_preserves_history_and_claims) ... ok
+test_t04_substitution_no_transfer_and_explicit_path (test_dictionary_v32.DictionaryV32Tests.test_t04_substitution_no_transfer_and_explicit_path) ... ok
+test_t05_commit_failure_rolls_back_withdrawal (test_dictionary_v32.DictionaryV32Tests.test_t05_commit_failure_rolls_back_withdrawal) ... ok
+test_t05_import_after_retirement_never_rebinds (test_dictionary_v32.DictionaryV32Tests.test_t05_import_after_retirement_never_rebinds) ... ok
+test_t05_mixed_batch_atomic_and_interleaved_noop (test_dictionary_v32.DictionaryV32Tests.test_t05_mixed_batch_atomic_and_interleaved_noop) ... ok
+test_t05_reject_cycles_dangling_paths_and_invalid_support (test_dictionary_v32.DictionaryV32Tests.test_t05_reject_cycles_dangling_paths_and_invalid_support) ... ok
+test_t06_new_pid_only_selected_root_and_options (test_dictionary_v33.DictionaryV33Tests.test_t06_new_pid_only_selected_root_and_options) ... ok
+test_t06_reject_incomplete_evidence_nonproperty_and_duplicate_key (test_dictionary_v33.DictionaryV33Tests.test_t06_reject_incomplete_evidence_nonproperty_and_duplicate_key) ... ok
+test_t07_existing_pid_compatible_root_claims_and_later_import (test_dictionary_v33.DictionaryV33Tests.test_t07_existing_pid_compatible_root_claims_and_later_import) ... ok
+test_t07_incompatible_pid_requires_indivisible_metadata_correction (test_dictionary_v33.DictionaryV33Tests.test_t07_incompatible_pid_requires_indivisible_metadata_correction) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.364s
+
+OK
+test_t01_import_minimal_source_and_query_latest (test_dictionary_v11.DictionaryV11Tests.test_t01_import_minimal_source_and_query_latest) ... ok
+test_t02_reopen_exact_revision_and_preserve_asset_history (test_dictionary_v11.DictionaryV11Tests.test_t02_reopen_exact_revision_and_preserve_asset_history) ... ok
+test_t03_reimport_same_source_canonical_provenance (test_dictionary_v12.DictionaryV12Tests.test_t03_reimport_same_source_canonical_provenance) ... ok
+test_t04_distinct_provenance_new_revision_same_property (test_dictionary_v12.DictionaryV12Tests.test_t04_distinct_provenance_new_revision_same_property) ... ok
+test_t05_seven_physical_records_exact_occurrences_and_bytes (test_dictionary_v12.DictionaryV12Tests.test_t05_seven_physical_records_exact_occurrences_and_bytes) ... ok
+test_t06_exact_entity_case_unicode_and_duplicate_options (test_dictionary_v13.DictionaryV13Tests.test_t06_exact_entity_case_unicode_and_duplicate_options) ... ok
+test_t07_flag_and_conflicts_preserve_prior_definition (test_dictionary_v13.DictionaryV13Tests.test_t07_flag_and_conflicts_preserve_prior_definition) ... ok
+test_t08_explicit_missing_empty_and_exact_revision_snapshots (test_dictionary_v13.DictionaryV13Tests.test_t08_explicit_missing_empty_and_exact_revision_snapshots) ... ok
+test_t09_reject_invalid_source_and_provenance_without_mutation (test_dictionary_v14.DictionaryV14Tests.test_t09_reject_invalid_source_and_provenance_without_mutation) ... ok
+test_t10_stale_revision_rejected_even_for_duplicate (test_dictionary_v14.DictionaryV14Tests.test_t10_stale_revision_rejected_even_for_duplicate) ... ok
+test_t11_write_and_commit_failures_rollback_and_allow_retry (test_dictionary_v14.DictionaryV14Tests.test_t11_write_and_commit_failures_rollback_and_allow_retry) ... ok
+test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs (test_dictionary_v14.DictionaryV14Tests.test_t12_v2_stays_legacy_explicit_migration_preserves_assets_and_refs) ... ok
+test_vt01_register_and_reopen_snapshot (test_dictionary_v21.DictionaryV21Tests.test_vt01_register_and_reopen_snapshot) ... ok
+test_vt02_exact_context_axes_without_wildcards (test_dictionary_v21.DictionaryV21Tests.test_vt02_exact_context_axes_without_wildcards) ... ok
+test_vt03_typed_lexemes_and_distinct_null_states_reopen (test_dictionary_v22.DictionaryV22Tests.test_vt03_typed_lexemes_and_distinct_null_states_reopen) ... ok
+test_vt04_independent_axes_and_explicit_support_without_conversion (test_dictionary_v22.DictionaryV22Tests.test_vt04_independent_axes_and_explicit_support_without_conversion) ... ok
+test_vt05_contradictions_rejected_without_partial_revision (test_dictionary_v22.DictionaryV22Tests.test_vt05_contradictions_rejected_without_partial_revision) ... ok
+test_vt06_exact_locators_order_reason_and_original_bytes (test_dictionary_v23.DictionaryV23Tests.test_vt06_exact_locators_order_reason_and_original_bytes) ... ok
+test_vt07_invalid_evidence_rejects_entire_lot (test_dictionary_v23.DictionaryV23Tests.test_vt07_invalid_evidence_rejects_entire_lot) ... ok
+test_vt08_multiple_claims_survive_interleaved_source_and_reopen (test_dictionary_v23.DictionaryV23Tests.test_vt08_multiple_claims_survive_interleaved_source_and_reopen) ... ok
+test_vt09_claim_batch_rollback_reopen_and_retry (test_dictionary_v24.DictionaryV24Tests.test_vt09_claim_batch_rollback_reopen_and_retry) ... ok
+test_vt10_explicit_fixture_migration_and_interleaved_legacy_integrity (test_dictionary_v24.DictionaryV24Tests.test_vt10_explicit_fixture_migration_and_interleaved_legacy_integrity) ... ok
+test_h01_nonexistent_positive_revision_outside_sqlite_range (test_dictionary_v2_cierre_f01.DictionaryV2CierreF01Tests.test_h01_nonexistent_positive_revision_outside_sqlite_range) ... ok
+test_ft01_h02_reject_unobserved_negative_and_preserve_revision (test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft01_h02_reject_unobserved_negative_and_preserve_revision) ... ok
+test_ft02_exact_negative_grammar_and_literal_roundtrip (test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft02_exact_negative_grammar_and_literal_roundtrip) ... ok
+test_ft03_effect_and_verification_remain_independent (test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft03_effect_and_verification_remain_independent) ... ok
+test_ft04_native_unit_original_exact_literal_no_conversion (test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft04_native_unit_original_exact_literal_no_conversion) ... ok
+test_ft05_original_property_not_linked_option_or_heading (test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft05_original_property_not_linked_option_or_heading) ... ok
+test_t01_metadata_revision_history_and_reopen (test_dictionary_v31.DictionaryV31Tests.test_t01_metadata_revision_history_and_reopen) ... ok
+test_t01_query_claims_exact_context_and_interleaving (test_dictionary_v31.DictionaryV31Tests.test_t01_query_claims_exact_context_and_interleaving) ... ok
+test_t01_real_description_selection_and_exact_replay (test_dictionary_v31.DictionaryV31Tests.test_t01_real_description_selection_and_exact_replay) ... ok
+test_t02_commit_failure_preserves_public_snapshot (test_dictionary_v31.DictionaryV31Tests.test_t02_commit_failure_preserves_public_snapshot) ... ok
+test_t02_invalid_actions_leave_snapshot_unchanged (test_dictionary_v31.DictionaryV31Tests.test_t02_invalid_actions_leave_snapshot_unchanged) ... ok
+test_t02_mixed_batch_and_rollback (test_dictionary_v31.DictionaryV31Tests.test_t02_mixed_batch_and_rollback) ... ok
+test_t02_nullable_empty_omitted_and_exact_support_noop (test_dictionary_v31.DictionaryV31Tests.test_t02_nullable_empty_omitted_and_exact_support_noop) ... ok
+test_t03_withdraw_preserves_history_and_claims (test_dictionary_v32.DictionaryV32Tests.test_t03_withdraw_preserves_history_and_claims) ... ok
+test_t04_substitution_no_transfer_and_explicit_path (test_dictionary_v32.DictionaryV32Tests.test_t04_substitution_no_transfer_and_explicit_path) ... ok
+test_t05_commit_failure_rolls_back_withdrawal (test_dictionary_v32.DictionaryV32Tests.test_t05_commit_failure_rolls_back_withdrawal) ... ok
+test_t05_import_after_retirement_never_rebinds (test_dictionary_v32.DictionaryV32Tests.test_t05_import_after_retirement_never_rebinds) ... ok
+test_t05_mixed_batch_atomic_and_interleaved_noop (test_dictionary_v32.DictionaryV32Tests.test_t05_mixed_batch_atomic_and_interleaved_noop) ... ok
+test_t05_reject_cycles_dangling_paths_and_invalid_support (test_dictionary_v32.DictionaryV32Tests.test_t05_reject_cycles_dangling_paths_and_invalid_support) ... ok
+test_t06_new_pid_only_selected_root_and_options (test_dictionary_v33.DictionaryV33Tests.test_t06_new_pid_only_selected_root_and_options) ... ok
+test_t06_reject_incomplete_evidence_nonproperty_and_duplicate_key (test_dictionary_v33.DictionaryV33Tests.test_t06_reject_incomplete_evidence_nonproperty_and_duplicate_key) ... ok
+test_t07_existing_pid_compatible_root_claims_and_later_import (test_dictionary_v33.DictionaryV33Tests.test_t07_existing_pid_compatible_root_claims_and_later_import) ... ok
+test_t07_incompatible_pid_requires_indivisible_metadata_correction (test_dictionary_v33.DictionaryV33Tests.test_t07_incompatible_pid_requires_indivisible_metadata_correction) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.386s
+
+OK

@@ -1,5 +1,6 @@
-"""V3.1–V3.2: semantic correction, retirement and consistent snapshots; no DDL."""
+"""V3.1–V3.3: semantic correction, retirement and consistent snapshots; no DDL."""
 import json
+from uuid import uuid4
 
 from .dictionary_v11 import _append_revision, _rows, _snapshot
 from .dictionary_v21 import _AXES, _CLAIM_FIELDS, _CONTEXT_FIELDS, _CONTEXT_MATCH, _LOCATOR, _active_property, _context_key
@@ -22,7 +23,9 @@ def _trace(text):
         return None
     if (isinstance(value, dict) and (set(value) == _TRACE_KEYS and value['action'] == 'correct_metadata'
                  or set(value) == (_TRACE_KEYS - {'selected_root'} | {'superseded_by_property_id'})
-                 and value['action'] in ('withdraw','substitute'))
+                 and value['action'] in ('withdraw','substitute')
+                 or set(value) == (_TRACE_KEYS | {'property_id'})
+                 and value['action'] == 'reconcile_binding')
             and type(value['version']) is int and value['version'] == 1
             and _canonical(value) == text):
         return value
@@ -143,6 +146,69 @@ def _prepare(db, rev, action, reason):
     return pid, updated, changed or link, selected if link else None
 
 
+def _prepare_reconciliation(db, rev, action, reason):
+    if set(action) != {'action', 'property_id', 'selected_root', 'evidence'}:
+        raise ValueError('Conciliación explícita requerida')
+    requested = action['property_id']
+    if requested is not None and (not isinstance(requested, str) or not requested):
+        raise ValueError('PID explícito o null requerido')
+    selected = _locator(action['selected_root'], set(_LOCATOR))
+    root = _occurrence(db, rev, selected)
+    if root['kind'] != 'property':
+        raise ValueError('Solo una raíz property puede conciliarse')
+    key = root['entity_literal'], root['literal']
+    description = root['raw_text'].split('\t')[3]
+    candidates = _rows(db, """SELECT d.property_id,d.discriminator_kind,dr.lifecycle,
+        dr.native_description,dr.translation,dr.interpretation,dr.declared_type,dr.note
+        FROM dict_definition d JOIN dict_definition_revision dr USING(property_id)
+        WHERE rev=? AND entity=? AND native_literal=?""", (rev,*key))
+    current = next((row for row in candidates if row['property_id'] == requested), None)
+    if requested is None and root['binding_state'] == 'linked':
+        current = next((row for row in candidates if row['property_id'] == root['property_id']), None)
+    if current is None and (requested is not None or candidates):
+        raise ValueError('La clave ya tiene PID o el PID seleccionado no corresponde')
+    if current is not None and (current['lifecycle'] != 'active'
+            or current['discriminator_kind'] != 'none'
+            or current['native_description'] != description):
+        raise ValueError('PID activo y descripción compatible requeridos')
+    entries = action['evidence']
+    if not isinstance(entries, (list,tuple)) or not entries:
+        raise ValueError('Evidencia de conciliación requerida')
+    locations = set()
+    for entry in entries:
+        location = _locator(entry, set(_LOCATOR) | {'purpose','note'})
+        row = _occurrence(db, rev, location)
+        if (entry['purpose'] not in ('original','support')
+                or not isinstance(entry['note'],str) or not entry['note'].strip()
+                or (entry['purpose'] == 'original' and
+                    (current is None or location == selected or
+                     (row['kind'],row['binding_state'],row['property_id']) !=
+                     ('property','linked',current['property_id'])))):
+            raise ValueError('Evidencia de conciliación inválida')
+        locations.add(location)
+    if selected not in locations or not locations - {selected}:
+        raise ValueError('Seleccionar raíz y evidencia adicional distinta')
+    old = _trace(current['note']) if current is not None else None
+    note = (old['note'] if old is not None else current['note']) if current is not None else None
+    trace = _canonical(dict(version=1,action='reconcile_binding',reason=reason,note=note,
+                            evidence=entries,selected_root=action['selected_root'],property_id=requested))
+    bindings = _selected_bindings(db, rev, selected)
+    if current is not None and all((b['binding_state'],b['property_id'],b['reason']) ==
+            ('linked',current['property_id'],trace) for b in bindings):
+        return current['property_id'], None, False, None, key
+    if any((b['binding_state'],b['property_id']) != ('ambiguous',None) for b in bindings):
+        raise ValueError('Vínculo histórico no reasignable')
+    if requested is None:
+        if current is not None:
+            raise ValueError('PID existente exige selección explícita')
+        updated = dict(native_description=description,translation=None,interpretation=None,
+                       declared_type=None,note=trace,new_identity=key)
+        return uuid4().hex, updated, True, selected, key
+    updated = {k:current[k] for k in _METADATA}
+    updated['note'] = trace
+    return requested, updated, True, selected, key
+
+
 def _prepare_withdrawal(db, rev, action, reason):
     required = {'action', 'property_id', 'evidence'}
     if action['action'] == 'substitute':
@@ -207,9 +273,15 @@ def publish_semantic_revision(catalog, expected_revision, actions, reason):
         if type(expected_revision) is not int or expected_revision <= 0 or expected_revision != latest:
             raise ValueError('Revisión esperada obsoleta o inválida')
         pending = {}
+        reconciled_keys = set()
         for action in actions:
             if isinstance(action, dict) and action.get('action') in ('withdraw','substitute'):
                 pid, updated, changed, selected = _prepare_withdrawal(db, latest, action, reason)
+            elif isinstance(action, dict) and action.get('action') == 'reconcile_binding':
+                pid, updated, changed, selected, key = _prepare_reconciliation(db, latest, action, reason)
+                if key in reconciled_keys:
+                    raise ValueError('Conciliaciones múltiples para la misma clave')
+                reconciled_keys.add(key)
             else:
                 pid, updated, changed, selected = _prepare(db, latest, action, reason)
             if pid in pending:
@@ -220,7 +292,12 @@ def publish_semantic_revision(catalog, expected_revision, actions, reason):
         _validate_replacement_paths(db, latest, pending)
         rev = _append_revision(db, latest, reason)
         for pid, (updated, changed, selected) in pending.items():
-            if changed and 'lifecycle' in updated:
+            if changed and 'new_identity' in updated:
+                db.execute("INSERT INTO dict_definition VALUES (?,?,?,'none','',NULL,NULL,NULL,NULL)",
+                           (pid,*updated['new_identity']))
+                db.execute("INSERT INTO dict_definition_revision VALUES (?,?,'active',?,NULL,NULL,NULL,?,NULL)",
+                           (rev,pid,updated['native_description'],updated['note']))
+            elif changed and 'lifecycle' in updated:
                 db.execute("""UPDATE dict_definition_revision SET lifecycle=?,note=?,superseded_by_property_id=?
                     WHERE rev=? AND property_id=?""",
                            (updated['lifecycle'],updated['note'],updated['superseded_by_property_id'],rev,pid))

@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-V3.3 conforme a T06–T07 y DP01–DP07. Aplica TDD, Code Review, C01, regresión integral y PQA-01 bilateral. Preserva los 581 controles y B01–B05. No migres la base real, inicies V3.4, S02.3 ni AIN-04 ni fusiones el PR #9.
