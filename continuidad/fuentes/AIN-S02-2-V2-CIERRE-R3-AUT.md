@@ -1,0 +1,1 @@
+Continúa AIN-S02.2-V2-CIERRE-R3. Ejecuta la auditoría integral, verifica los 568 controles, concilia H01, H02 y C01 y formaliza el cierre de V2 si procede. Preserva B01–B05. No inicies S02.3 ni AIN-04 ni fusiones el PR #9.

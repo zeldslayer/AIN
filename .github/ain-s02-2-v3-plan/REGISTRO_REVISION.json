@@ -1,0 +1,90 @@
+{
+  "base_commit": "3eb2a0cb17cad64dd47a8c65b06673a87c233a13",
+  "base_tree": "40ef3eeddbebedd16b5c6410010ba82db6585813",
+  "cambios": {
+    ".github/ain-s02-2-v3-plan/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro exacto de 17 rutas, los dos ejes y límites del checkpoint documental."
+    },
+    ".github/ain-s02-2-v3-plan/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Verificar padre/árbol y ruta Git, autoridades, C01 aditivo, inventario/huellas, y ejecutar gate F02 IMPL histórico íntegro (568)."
+    },
+    ".github/ain-s02-2-v3-plan/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Manifiesto exacto de 15 altas/2 cambios y SHA-256 de las otras 16 rutas."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Añadir evento push aislado V3 PLAN, predicado de permiso, rutas largas Windows y paso PQA; mantener todos los workflows previos."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Anteponer apuntador candidato y condición bilateral sin modificar un byte de la historia previa."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-CIERRE-F02-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Conciliar solo la autorización expresa de AIN-S02-2-V2-CIERRE-F02-IMPL-CIERRE-AUT con localizador/hash de mensaje y disposición; no aceptar comportamiento."
+    },
+    "continuidad/cierres/AIN-S02-2-V2-CIERRE-R3-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Conciliar solo la autorización expresa de AIN-S02-2-V2-CIERRE-R3-AUT con localizador/hash de mensaje y disposición; no aceptar comportamiento."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-PLAN-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Conciliar solo la autorización expresa de AIN-S02-2-V3-PLAN-AUT con localizador/hash de mensaje y disposición; no aceptar comportamiento."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-IMPL-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Guardar bytes literales de selección espontánea AIN-S02-2-V2-CIERRE-F02-IMPL-CIERRE-AUT y procedencia retrospectiva."
+    },
+    "continuidad/fuentes/AIN-S02-2-V2-CIERRE-R3-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Guardar bytes literales de selección espontánea AIN-S02-2-V2-CIERRE-R3-AUT y procedencia retrospectiva."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Guardar bytes literales de selección espontánea AIN-S02-2-V3-PLAN-AUT y procedencia retrospectiva."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "Presellar fuente exacta de siete preguntas V3-DP01–07, no presentadas ni ratificadas."
+    },
+    "continuidad/planes/AIN-S02-2-V2-CIERRE-F02-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Indexar por ID y hash el enunciado literal de AIN-S02-2-V2-CIERRE-F02-IMPL-CIERRE-AUT, sin atribuir presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V2-CIERRE-R3-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Indexar por ID y hash el enunciado literal de AIN-S02-2-V2-CIERRE-R3-AUT, sin atribuir presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-PLAN-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Indexar por ID y hash el enunciado literal de AIN-S02-2-V3-PLAN-AUT, sin atribuir presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-PLAN-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Presellar población exacta de siete decisiones, referencia a contrato y localizadores de enunciados; sin cierre del lote."
+    },
+    "especificacion/ux/AIN-S02_2_V3_PLAN.md": {
+      "accion": "nuevo",
+      "justificacion": "Materializar auditoría VP06/PF03–05, siete decisiones propuestas, doce criterios, cinco cortes, límites materiales y reservas."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisor separado cotejó 15 altas/2 cambios, 16/16 huellas y 16/16 autoridades, sufijo histórico literal, sintaxis Python/JSON/YAML, ruta aislada y replay exacto 568; detectó justificación genérica del registro, individualizada en esta revisión. C01 local: cuatro lotes, diez registros adicionales, siete pendientes; todos los anclajes/hashes nuevos comprobados con reference histórico. Se añadieron además tres autoridades de producto con blob SHA cotejado en R3, 19/19 SHA-256 verificados localmente. 28/28 pruebas de diccionario locales en proyección, no suite Qt/CI local. PQA completo condicionado a CI del sucesor.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión separada VP06, PF02–05, CA02/03/07, código y B01–B05: localizó necesidad de excluir null en native_description, conservar toda evidencia/estados al derivar conversión y persistir evidencia/motivo de conciliación en binding.reason. Los tres ajustes materializados explícitamente en DP02/04/05 y T02/07/08. Matriz 12 criterios candidata, 7 decisiones pendientes, cinco cortes; sin cambio funcional o ratificación implícita. Refuerzos: sobre note no nulo, consulta de evidencia de conciliación tras reapertura, idempotencia/CAS con ancla histórica y exactitud o límite operativo explícitamente ratificado para lexemas extensos.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "V3-DP01–07 pendientes de ratificación",
+    "C01 3 autorizaciones espontáneas retrospectivas, sin presellado",
+    "Deuda V1 query_revision fuera de alcance; B01–B05 abiertas",
+    "CI bilateral del SHA sucesor pendiente a publicación"
+  ]
+}

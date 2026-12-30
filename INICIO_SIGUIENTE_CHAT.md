@@ -1,3 +1,9 @@
+# AIN-S02.2-V3-PLAN — checkpoint de espera candidato (2026-12-29 Lima)
+
+Base exacta 3eb2a0cb17cad64dd47a8c65b06673a87c233a13, árbol 40ef3eeddbebedd16b5c6410010ba82db6585813, [cierre V2 R3](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8206989029) y [adenda V1](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8206996634). PQA bilateral base 568/151, C01 127/492/0. Leer [contrato candidato](especificacion/ux/AIN-S02_2_V3_PLAN.md), [plan C01](continuidad/planes/AIN-S02-2-V3-PLAN-R1.json) y [perfil sucesor](.github/ain-s02-2-v3-plan/profile.json). C01 salida 131/502/7 esperada; siete decisiones NO ratificadas, no presentar hasta PASS bilateral del SHA exacto de espera. V2/H01/H02 cerrados; B01–B05 y deuda V1 preservadas; V3 solo PLAN, no implementación/DDL/migración real/AS, V4, S02.3, AIN-S04, AIN-04 ni fusión PR #9. Main y head PR intactos.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V2-CIERRE-F02-IMPL — candidato H02
 
 Base ratificada `8d6acb4c7a9f9b466ea559190f9fedc65311c27c`, [PASS bilateral](https://github.com/zeldslayer/AIN/actions/runs/52654105273), [cierre ratificación](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8206323785). [Acta F02](especificacion/ux/AIN-S02_2_V2_CIERRE_F02_IMPL.md). 568 previstos, 151 producto, C01 previsto 127/492/0. Local 28/28; confirmación bilateral exacta pendiente. H02 corrección candidata, V2 abierto; B01–B05 intactas. No V3/V4, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9.

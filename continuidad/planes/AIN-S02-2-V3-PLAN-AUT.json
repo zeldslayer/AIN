@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-PLAN-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V3/PLAN/AUT",
+  "origen": "Autorización espontánea actual. Solo planificación. 2026-12-29 Lima, hora/ID exactos desconocidos. Registro retrospectivo literal, sin presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-V3-PLAN"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V3-PLAN",
+      "referencia": "especificacion/ux/AIN-S02_2_V3_PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-PLAN-AUT.md",
+        "sha256": "fc9d7c47847edfea4e012c0a55066e8952703b249f0d0dbd45a7eee9e6141137",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V3-PLAN"
+    }
+  ]
+}

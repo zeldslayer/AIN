@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-F02-IMPL-CIERRE-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V3/PLAN/AUT",
+  "origen": "Confirmación H02 posterior al SHA sellado; acta https://github.com/zeldslayer/AIN/pull/9#issuecomment-8206822275. 2026-12-29 Lima, hora/ID exactos desconocidos. Registro retrospectivo literal, sin presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-V2-CIERRE-F02-IMPL-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V2-CIERRE-F02-IMPL-CIERRE",
+      "referencia": "especificacion/ux/AIN-S02_2_V3_PLAN.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-IMPL-CIERRE-AUT.md",
+        "sha256": "479bcb17a49f3e5fc69d4c8e81b7d8b36a30abffa86dfb8e354cd07b638e3982",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V2-CIERRE-F02-IMPL-CIERRE"
+    }
+  ]
+}
