@@ -1,0 +1,31 @@
+{
+  "base_commit": "1659f12bc6beabb3f195d086bf93f793a1f7121a",
+  "base_tree": "76e349cde863152e86d1d0d24cd39ef6d35daf0d",
+  "added": [
+    ".github/ain-s02-2-v3-plan-rat-cierre/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v3-plan-rat-cierre/gate.py",
+    ".github/ain-s02-2-v3-plan-rat-cierre/profile.json",
+    "continuidad/cierres/AIN-S02-2-V3-PLAN-R1.json",
+    "continuidad/cierres/AIN-S02-2-V3-PLAN-RAT-AUT.json",
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-R1-RESPUESTA.md",
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-RAT-AUT.md",
+    "continuidad/planes/AIN-S02-2-V3-PLAN-RAT-AUT.json",
+    "especificacion/ux/AIN-S02_2_V3_PLAN_RAT_CIERRE.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v3-plan-rat-cierre/REGISTRO_REVISION.json": "1748831b43ac89afb58d4f018cd46c61db3666e4a773dcc34bd8b937bb222d92",
+    ".github/ain-s02-2-v3-plan-rat-cierre/gate.py": "1e822cab59c6565bbfbd8ff538e44754c57221b4f705ea443f22261eab9128da",
+    ".github/workflows/ain-ci.yml": "5ac4f6ab77b321e871e6f4f5de6f9f21eeea27a3deaf622e4b796a0f29ffd969",
+    "INICIO_SIGUIENTE_CHAT.md": "7b1b566bf0b168a933bc032de9831c661a4ee2b14a6c05dc4c4129deb6ddbe55",
+    "continuidad/cierres/AIN-S02-2-V3-PLAN-R1.json": "69d03887a3d075fb5d8ab31921ed49fa9c78208aff8df6af7dca99d2df584513",
+    "continuidad/cierres/AIN-S02-2-V3-PLAN-RAT-AUT.json": "1fe9f4e9c132df797c67388b6364ca393cee93e09ab60414d5abdc94b41239b9",
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-R1-RESPUESTA.md": "eeba2e3ce8e8a6e8470cd149161a97285ace36ad74fcd4cf3c66ab39d1d007d8",
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-RAT-AUT.md": "074c24c09d4192df86e524f152a5631894b5b76369f8cc0cd3b62c776d28d375",
+    "continuidad/planes/AIN-S02-2-V3-PLAN-RAT-AUT.json": "bdd648ced700d50e13fbb3d1de12e7c40113b723c0cf255d05a58757ba29191e",
+    "especificacion/ux/AIN-S02_2_V3_PLAN_RAT_CIERRE.md": "df05a8ee799a0b14b3a0c01bc4117b986ec067fc3aa15cf6fe657d7522b5f6da"
+  }
+}

@@ -1,3 +1,9 @@
+# AIN-S02.2-V3-PLAN-RAT-CIERRE — ratificación recibida; certificación pendiente
+
+Base `1659f12bc6beabb3f195d086bf93f793a1f7121a`, [PASS bilateral de espera](https://github.com/zeldslayer/AIN/actions/runs/52663495313). Leer [ratificación y alcance](especificacion/ux/AIN-S02_2_V3_PLAN_RAT_CIERRE.md), [contrato V3](especificacion/ux/AIN-S02_2_V3_PLAN.md), [cierre C01](continuidad/cierres/AIN-S02-2-V3-PLAN-R1.json) y [perfil sucesor](.github/ain-s02-2-v3-plan-rat-cierre/profile.json). V3-DP01–07 ratificadas individualmente; C01 previsto 132/503/0, 568 históricos, B01–B05 abiertas. Solo documentación; no implementación, DDL, migración real, V3.1, S02.3, AIN-S04, AIN-04 ni fusión PR #9. Confirmar PQA bilateral antes de solicitar autorización separada de V3.1.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V3-PLAN — checkpoint de espera candidato (2026-12-29 Lima)
 
 Base exacta 3eb2a0cb17cad64dd47a8c65b06673a87c233a13, árbol 40ef3eeddbebedd16b5c6410010ba82db6585813, [cierre V2 R3](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8206989029) y [adenda V1](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8206996634). PQA bilateral base 568/151, C01 127/492/0. Leer [contrato candidato](especificacion/ux/AIN-S02_2_V3_PLAN.md), [plan C01](continuidad/planes/AIN-S02-2-V3-PLAN-R1.json) y [perfil sucesor](.github/ain-s02-2-v3-plan/profile.json). C01 salida 131/502/7 esperada; siete decisiones NO ratificadas, no presentar hasta PASS bilateral del SHA exacto de espera. V2/H01/H02 cerrados; B01–B05 y deuda V1 preservadas; V3 solo PLAN, no implementación/DDL/migración real/AS, V4, S02.3, AIN-S04, AIN-04 ni fusión PR #9. Main y head PR intactos.

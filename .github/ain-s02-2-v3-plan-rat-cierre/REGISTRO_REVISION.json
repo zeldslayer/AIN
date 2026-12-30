@@ -1,0 +1,65 @@
+{
+  "base_commit": "1659f12bc6beabb3f195d086bf93f793a1f7121a",
+  "base_tree": "76e349cde863152e86d1d0d24cd39ef6d35daf0d",
+  "cambios": {
+    ".github/ain-s02-2-v3-plan-rat-cierre/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar revisión independiente de ambos ejes y alcance documental."
+    },
+    ".github/ain-s02-2-v3-plan-rat-cierre/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Verificar entrada/salida, población y evidencia literal; replay íntegro de V3 PLAN 568 controles."
+    },
+    ".github/ain-s02-2-v3-plan-rat-cierre/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellar inventario de cambios y hashes SHA-256, base exacta."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Añadir solo ruta CI aislada de ratificación; conservar rutas y protecciones anteriores."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Preponer estado de ratificación, enlace al perfil y siguiente condición; historia intacta."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-PLAN-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Cerrar siete IDs prospectivos con siete evidencias individuales exactas."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-PLAN-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Cerrar autorización espontánea RAT anterior retrospectivamente, sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-R1-RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Conservar mensaje literal de nueve líneas, incluidas restricciones."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-RAT-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Conservar literal anterior registrado en acta 8207748230."
+    },
+    "continuidad/planes/AIN-S02-2-V3-PLAN-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Indexar la autorización espontánea previa como un lote separado."
+    },
+    "especificacion/ux/AIN-S02_2_V3_PLAN_RAT_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Formalizar ratificaciones sin alterar contrato fuente ni autorizar implementación."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente de sintaxis Python/JSON/YAML, 11 referencias de fuente hash/línea y preservación de historia/ruta CI. Se corrigió enlace al perfil, doble asignación y se añadió cotejo exacto del anclaje AUT. Validación local focal de las 8 disposiciones y 28/28 pruebas de diccionario; regresión bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisor independiente cotejó literal AUT con comentario 8207748230 y preguntas selladas; 7 respuestas, anclas individuales, transición 131/502/7→132/503/0, contrato fuente, matriz y reservas. Se aclaró que firmas exactas de DP01 aún no se fijaron y se enlazó perfil. Sin implementación.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "B01–B05 abiertas",
+    "Firmas exactas DP01 y eventual límite operativo sin decidir; antes de V3.1 según corresponda",
+    "Confirmación PQA bilateral pendiente; sin fusión ni implementación"
+  ]
+}

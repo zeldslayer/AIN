@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-PLAN-RAT-AUT",
+  "origen": "Registro retrospectivo literal, 2026-12-29 Lima, hora e ID exactos desconocidos; acta 8207748230. Sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-PLAN-RAT-AUT.md",
+    "sha256": "074c24c09d4192df86e524f152a5631894b5b76369f8cc0cd3b62c776d28d375",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Continúa AIN-S02.2-V3-PLAN-RAT. Verifica el PASS bilateral de los 568 controles y presenta V3-DP01–DP07 para ratificación. Preserva B01–B05. No inicies implementación, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3-PLAN-RAT",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-PLAN-RAT-AUT.md",
+        "sha256": "074c24c09d4192df86e524f152a5631894b5b76369f8cc0cd3b62c776d28d375",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

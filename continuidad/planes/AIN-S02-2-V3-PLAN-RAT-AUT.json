@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-PLAN-RAT-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V3/PLAN/RAT/AUT",
+  "origen": "Autorización espontánea anterior, registrada retrospectivamente desde el turno literal y acta 8207748230; no presellada.",
+  "ids_esperados": [
+    "AIN-S02.2-V3-PLAN-RAT"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V3-PLAN-RAT",
+      "referencia": "especificacion/ux/AIN-S02_2_V3_PLAN_RAT_CIERRE.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-PLAN-RAT-AUT.md",
+        "sha256": "074c24c09d4192df86e524f152a5631894b5b76369f8cc0cd3b62c776d28d375",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V3-PLAN-RAT"
+    }
+  ]
+}

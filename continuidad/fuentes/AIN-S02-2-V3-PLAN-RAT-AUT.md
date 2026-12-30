@@ -1,0 +1,1 @@
+Continúa AIN-S02.2-V3-PLAN-RAT. Verifica el PASS bilateral de los 568 controles y presenta V3-DP01–DP07 para ratificación. Preserva B01–B05. No inicies implementación, S02.3 ni AIN-04 ni fusiones el PR #9.
