@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.1-IMPL — implementación candidata, PQA bilateral pendiente
+
+Base certificada `391557963c006abb7c8aee802215e44d2073c756`; [acta](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8232644015). Leer [implementación](especificacion/ux/AIN-S02_2_V4_1_IMPL.md), [contrato](especificacion/ux/AIN-S02_2_V4_1_SEAM.md), [perfil](.github/ain-s02-2-v4-1-impl/profile.json). 610 controles previstos (193 pruebas producto), C01 161/541/0 previsto; B01–B05 abiertas. T01–T02 candidatos. Confirmar PASS bilateral exacto antes del cierre. Sin V4.2, S02.3, AIN-S04, AIN-04, migración/importación real ni fusión PR #9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V4.1-SEAM-RAT-CIERRE — ratificación recibida; certificación pendiente
 
 Base `4fc92d290fe84a3bd60ffa4fcaf1e3fd9ce0507f`, [PQA bilateral de espera](https://github.com/zeldslayer/AIN/actions/runs/52817345702). Leer [ratificación](especificacion/ux/AIN-S02_2_V4_1_SEAM_RAT_CIERRE.md), [contrato SEAM](especificacion/ux/AIN-S02_2_V4_1_SEAM.md), [cierre C01](continuidad/cierres/AIN-S02-2-V4-1-SEAM-R1.json), [perfil sucesor](.github/ain-s02-2-v4-1-seam-rat-cierre/profile.json). SI01–SI03 aprobadas explícitamente, C01 previsto 159/539/0, 603 históricos, B01–B05 abiertas. Solo documentación. No implementación, DDL, migración/importación real, V4.2, S02.3, AIN-S04, AIN-04 ni merge PR #9. Confirmar PASS bilateral exacto y solicitar autorización separada de V4.1-IMPL antes de TDD.

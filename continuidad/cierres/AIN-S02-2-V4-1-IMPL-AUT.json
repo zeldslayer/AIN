@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-1-IMPL-AUT",
+  "origen": "Autorización retrospectiva literal sin presellado. Fecha Lima 2026-12-30; ID/hora exactos desconocidos.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-IMPL-AUT.md",
+    "sha256": "e7a2eca03dd6adc912c9b7fb2fc73ef62b028b3fdfe07b9b507b828e7d5c7532",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V4.1-IMPL conforme a DP01, SI01–SI03 y T01–T02. Aplica TDD, Code Review, C01 y PQA-01 bilateral. Preserva los 603 controles y B01–B05. No migres la base real, inicies V4.2, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.1-IMPL",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-IMPL-AUT.md",
+        "sha256": "e7a2eca03dd6adc912c9b7fb2fc73ef62b028b3fdfe07b9b507b828e7d5c7532",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

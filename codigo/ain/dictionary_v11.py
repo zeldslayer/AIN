@@ -1,8 +1,10 @@
-"""Synthetic TSV dictionary vertical: source import and revision snapshots."""
+"""Dictionary source import and revision snapshots."""
 from datetime import date, datetime, timezone
 import hashlib
 import json
 from uuid import uuid4
+
+from . import dictionary_propertiesc
 
 
 _FIELDS = {'version', 'name', 'source_kind', 'format', 'dialect', 'encoding',
@@ -20,8 +22,9 @@ def _canonical_provenance(value):
         raise ValueError('Procedencia incompleta o desconocida')
     if type(value['version']) is not int or value['version'] != 1:
         raise ValueError('Versión de procedencia no admitida')
-    if any(value[k] != v for k, v in _FORMAT.items()):
-        raise ValueError('Solo se admite TSV-V1 sintético UTF-8')
+    if not any(all(value[k] == v for k, v in fmt.items())
+               for fmt in (_FORMAT, dictionary_propertiesc.FORMAT)):
+        raise ValueError('Formato o dialecto UTF-8 no admitido')
     if any(not isinstance(value[k], str) or not value[k] for k in ('name', 'method')):
         raise ValueError('Nombre y método requeridos')
     for key in ('edition', 'tool', 'tool_version', 'origin_date'):
@@ -59,7 +62,7 @@ def _parse_records(raw):
             _, entity, literal, description, *options = fields
             if entity not in ('Road', 'Lane', 'LaneProp', 'Segment', 'Node') or not literal or any(not option for option in options):
                 raise ValueError('Entidad, literal u opción inválidos')
-            records.append((number, kind, entity, literal, description, line, tuple(options)))
+            records.append((number, kind, entity, literal, description, line, tuple((option, option) for option in options)))
         else:
             raise ValueError('Registro TSV-V1 inválido')
     return records
@@ -134,8 +137,8 @@ def _insert_records(db, rev, source_id, records, property_bindings):
         binding = (property_bindings[entity, literal] if kind == 'property'
                    else (None, 'not_applicable', 'non-property record'))
         occurrences = [(0, None, kind, literal, line)]
-        occurrences.extend((ordinal, 0, 'option', option, option)
-                           for ordinal, option in enumerate(options, 1))
+        occurrences.extend((ordinal, 0, 'option', token, raw_text)
+                           for ordinal, (token, raw_text) in enumerate(options, 1))
         for ordinal, parent, occurrence_kind, token, raw_text in occurrences:
             db.execute('INSERT INTO dict_occurrence VALUES (?,1,?,?,?,?,?,?,?)',
                        (source_id, number, ordinal, parent, occurrence_kind, entity, token, raw_text))
@@ -144,9 +147,10 @@ def _insert_records(db, rev, source_id, records, property_bindings):
 
 
 def import_source(catalog, raw, provenance, expected_revision):
-    """Import synthetic TSV source atomically, or return its existing identity."""
+    """Import an explicitly selected source atomically, or return its existing identity."""
     canonical = _canonical_provenance(provenance)
-    records = _parse_records(raw)
+    propertiesc = provenance['dialect'] == dictionary_propertiesc.FORMAT['dialect']
+    records = dictionary_propertiesc.parse_records(raw) if propertiesc else _parse_records(raw)
     data_hash = _digest(raw)
     provenance_hash = _digest(canonical.encode('utf-8'))
     db = catalog.db
@@ -162,11 +166,11 @@ def import_source(catalog, raw, provenance, expected_revision):
             if existing[1:] != (raw, canonical):
                 raise ValueError('Colisión de identidad de fuente')
             return {'revision': latest, 'source_id': existing[0], 'state': 'unchanged'}
-        rev = _append_revision(db, latest)
+        rev = _append_revision(db, latest, "PropertiesC import" if propertiesc else "synthetic import")
         source_id = uuid4().hex
         db.execute('INSERT INTO dict_source VALUES (?,?,?,?,?,?,?)',
                    (source_id, data_hash, provenance_hash, 'property_document',
-                    'tsv', canonical, raw))
+                    provenance['format'], canonical, raw))
         db.execute('INSERT INTO dict_member VALUES (?,1,?,?)',
                    (source_id, provenance['name'], data_hash))
         db.execute('INSERT INTO dict_revision_source VALUES (?,?)', (rev, source_id))
@@ -208,7 +212,7 @@ def query_revision(catalog, revision):
 def _snapshot(db, rev):
     """Project V1 data inside the caller's consistent read transaction."""
     source_rows = _rows(db, """SELECT s.source_id,s.raw_bytes,s.provenance_json,
-        s.content_sha256,s.provenance_sha256 FROM dict_source s
+        s.content_sha256,s.provenance_sha256,s.format FROM dict_source s
         JOIN dict_revision_source rs USING(source_id) WHERE rs.rev=?
         ORDER BY s.source_id""", (rev,))
     member_rows = _rows(db, """SELECT m.source_id,m.member_no,m.member_name,m.member_sha256
@@ -225,6 +229,8 @@ def _snapshot(db, rev):
         provenance = json.loads(canonical)
         if _canonical_provenance(provenance) != canonical:
             raise ValueError('Procedencia no canónica')
+        if row['format'] != provenance['format']:
+            raise ValueError('Formato persistido incompatible con procedencia')
         raw_hashes[row['source_id']] = digest
         sources.append(dict(source_id=row['source_id'], raw_bytes=raw, provenance=provenance))
     members = []
