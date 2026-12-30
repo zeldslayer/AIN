@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-1-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V3/SEAM/AUT/AIN-S02.2-V3.1",
+  "origen": "Solicitud actual de ejecución V3.1; no equivale a confirmación de interfaces aún no presentadas. Registro retrospectivo literal sin presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-V3.1"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V3.1",
+      "referencia": "especificacion/ux/AIN-S02_2_V3_1_SEAM.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-AUT.md",
+        "sha256": "038e4c7286416bd05b1774a6536560db97bb984181c40e8a2346de988351aac7",
+        "desde": 1,
+        "hasta": 2
+      },
+      "ancla": "AIN-S02.2-V3.1"
+    }
+  ]
+}

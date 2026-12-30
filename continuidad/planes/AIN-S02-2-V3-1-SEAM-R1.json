@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-1-SEAM-R1",
+  "espacio": "AIN/AIN-S02/S02.2/V3/1/SEAM/R1",
+  "origen": "Confirmación prospectiva de seam y delimitación de T01; no ratificado.",
+  "ids_esperados": [
+    "V3.1-SI01",
+    "V3.1-SI02"
+  ],
+  "decisiones": [
+    {
+      "id": "V3.1-SI01",
+      "referencia": "especificacion/ux/AIN-S02_2_V3_1_SEAM.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1.md",
+        "sha256": "56088e3ce3169f6ac88a07deaabefe0f287fb4b1dbba84c58ba9863d83541b8f",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "V3.1-SI01"
+    },
+    {
+      "id": "V3.1-SI02",
+      "referencia": "especificacion/ux/AIN-S02_2_V3_1_SEAM.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1.md",
+        "sha256": "56088e3ce3169f6ac88a07deaabefe0f287fb4b1dbba84c58ba9863d83541b8f",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "V3.1-SI02"
+    }
+  ]
+}

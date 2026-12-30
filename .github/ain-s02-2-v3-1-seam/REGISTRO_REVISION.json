@@ -1,0 +1,77 @@
+{
+  "base_commit": "b90d95d44c6b2a1372ed407d51611e8b6ef1ab1b",
+  "base_tree": "ebf15e615927d1c28f3324136e1d9229d9bc5a5b",
+  "cambios": {
+    ".github/ain-s02-2-v3-1-seam/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar revisión de dos ejes y reservas del alcance."
+    },
+    ".github/ain-s02-2-v3-1-seam/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Verificar C01 exacto, autoridades e inventario, replay de 568 controles desde base."
+    },
+    ".github/ain-s02-2-v3-1-seam/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Declarar inventario y SHA-256 de los cambios, padre y árbol."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Añadir ruta CI aislada sin cambiar rutas anteriores ni protecciones."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Preponer estado de espera, enlaces, condición y conservar historia."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-1-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Cerrar autorización espontánea con referencia literal, sin anticipar ratificación SI."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Cerrar autorización espontánea con referencia literal, sin anticipar ratificación SI."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-1-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Conservar autorización literal anterior o actual con restricciones y sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "Sellar preguntas exactas SI01/SI02 y población prospectiva sin cierre."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Conservar autorización literal anterior o actual con restricciones y sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-1-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar índice retrospectivo individual de autorización espontánea."
+    },
+    "continuidad/planes/AIN-S02-2-V3-1-SEAM-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellar preguntas exactas SI01/SI02 y población prospectiva sin cierre."
+    },
+    "continuidad/planes/AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar índice retrospectivo individual de autorización espontánea."
+    },
+    "especificacion/ux/AIN-S02_2_V3_1_SEAM.md": {
+      "accion": "nuevo",
+      "justificacion": "Delimitar interfaz pendiente y corte de selección indispensable para T01."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente estática: cuatro autoridades, referencias C01 exactas y ruta CI aislada, replay base correcto. Se corrigieron etiquetas de error heredadas. Comprobaciones locales AST/YAML, 4 IDs y 28/28 pruebas de diccionario (proyección parcial); PQA bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente conceptual: DP02/DP04 y T01 justifican selección atómica indispensable sin conciliación general V3.3. Se precisaron salida de consulta, localizadores, condición de no-op total y excepción estricta de repetición ya linked. Dos decisiones prospectivas, sin implementación.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "B01–B05 abiertas",
+    "SI01–SI02 pendientes de ratificación tras PASS bilateral",
+    "No implementación ni TDD antes de confirmar interfaz"
+  ]
+}

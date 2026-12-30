@@ -1,0 +1,37 @@
+{
+  "base_commit": "b90d95d44c6b2a1372ed407d51611e8b6ef1ab1b",
+  "base_tree": "ebf15e615927d1c28f3324136e1d9229d9bc5a5b",
+  "added": [
+    ".github/ain-s02-2-v3-1-seam/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v3-1-seam/gate.py",
+    ".github/ain-s02-2-v3-1-seam/profile.json",
+    "continuidad/cierres/AIN-S02-2-V3-1-AUT.json",
+    "continuidad/cierres/AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT.json",
+    "continuidad/fuentes/AIN-S02-2-V3-1-AUT.md",
+    "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1.md",
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT.md",
+    "continuidad/planes/AIN-S02-2-V3-1-AUT.json",
+    "continuidad/planes/AIN-S02-2-V3-1-SEAM-R1.json",
+    "continuidad/planes/AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT.json",
+    "especificacion/ux/AIN-S02_2_V3_1_SEAM.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v3-1-seam/REGISTRO_REVISION.json": "15dd02ce0e05349d5ff997b2209b98f471f369bed3a7406d5e128dce63b2e432",
+    ".github/ain-s02-2-v3-1-seam/gate.py": "867a5cb93ae8c9d6aa035d6aa2005cd2dee0424da46c392e67fb5cab171d6ed4",
+    ".github/workflows/ain-ci.yml": "65fdbb8ee2caebdc3c3a1cf26c5cd4cdb850830a197ec659ec20a431905b5884",
+    "INICIO_SIGUIENTE_CHAT.md": "9af1739eaebb930a81184a00cd895723a00c6732e95c6b8b42a70eb12b4f2899",
+    "continuidad/cierres/AIN-S02-2-V3-1-AUT.json": "5d98ff132bc1632267956ffb8adf5f51a01a13a30ae922a48b4b376b9b25563a",
+    "continuidad/cierres/AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT.json": "5c227a98b985d8daf5720106c952e6950c929d93139b74532590e0a7fef01b72",
+    "continuidad/fuentes/AIN-S02-2-V3-1-AUT.md": "038e4c7286416bd05b1774a6536560db97bb984181c40e8a2346de988351aac7",
+    "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-R1.md": "56088e3ce3169f6ac88a07deaabefe0f287fb4b1dbba84c58ba9863d83541b8f",
+    "continuidad/fuentes/AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT.md": "2718469da0a2d47e95a12e8beebe25c0b009563c959ec7d202f10c5758beed92",
+    "continuidad/planes/AIN-S02-2-V3-1-AUT.json": "7dbb3e472b0eef9075728abae68173b6525fdcb2306c6e1d3c33ecd196e2988d",
+    "continuidad/planes/AIN-S02-2-V3-1-SEAM-R1.json": "c57758aadaf504fdb6cacfe0454aba3d82c5d1f8d83b111fcd1f57fae541d666",
+    "continuidad/planes/AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT.json": "548a97e98df0942f6e5cf82a0dfd61795d5eaaf2c13d2594820a43c3636cb039",
+    "especificacion/ux/AIN-S02_2_V3_1_SEAM.md": "17e2d0037a7f0542028df7734a20abd33309a64a07ba80ded92c1d88d0e90e1a"
+  }
+}

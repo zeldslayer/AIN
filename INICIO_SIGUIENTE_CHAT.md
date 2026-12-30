@@ -1,3 +1,9 @@
+# AIN-S02.2-V3.1 — checkpoint de espera de interfaz (candidato)
+
+Base b90d95d44c6b2a1372ed407d51611e8b6ef1ab1b; [cierre V3 PLAN](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8217609200). Leer [interfaz candidata](especificacion/ux/AIN-S02_2_V3_1_SEAM.md), [plan C01](continuidad/planes/AIN-S02-2-V3-1-SEAM-R1.json), [perfil sucesor](.github/ain-s02-2-v3-1-seam/profile.json). 568 históricos; C01 esperado 135/507/2; no presentar preguntas antes de PASS bilateral. Autorización V3.1 recibida, interfaz exacta y corte SI01/SI02 pendientes. No escribir TDD hasta confirmación. B01–B05 intactas; no V3.2–V3.5, S02.3, AIN-04 ni fusión.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V3-PLAN-RAT-CIERRE — ratificación recibida; certificación pendiente
 
 Base `1659f12bc6beabb3f195d086bf93f793a1f7121a`, [PASS bilateral de espera](https://github.com/zeldslayer/AIN/actions/runs/52663495313). Leer [ratificación y alcance](especificacion/ux/AIN-S02_2_V3_PLAN_RAT_CIERRE.md), [contrato V3](especificacion/ux/AIN-S02_2_V3_PLAN.md), [cierre C01](continuidad/cierres/AIN-S02-2-V3-PLAN-R1.json) y [perfil sucesor](.github/ain-s02-2-v3-plan-rat-cierre/profile.json). V3-DP01–07 ratificadas individualmente; C01 previsto 132/503/0, 568 históricos, B01–B05 abiertas. Solo documentación; no implementación, DDL, migración real, V3.1, S02.3, AIN-S04, AIN-04 ni fusión PR #9. Confirmar PQA bilateral antes de solicitar autorización separada de V3.1.

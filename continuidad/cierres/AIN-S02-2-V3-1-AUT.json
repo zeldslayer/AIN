@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-1-AUT",
+  "origen": "Solicitud actual de ejecución V3.1; no equivale a confirmación de interfaces aún no presentadas. 2026-12-30 Lima; hora e ID exactos desconocidos; sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-AUT.md",
+    "sha256": "038e4c7286416bd05b1774a6536560db97bb984181c40e8a2346de988351aac7",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa\nAIN-S02.2-V3.1 — Implementación mediante TDD de la revisión semántica, corrección de metadatos y consulta, conforme a V3-T01–T02 y V3-DP01–DP07.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-AUT.md",
+        "sha256": "038e4c7286416bd05b1774a6536560db97bb984181c40e8a2346de988351aac7",
+        "desde": 1,
+        "hasta": 2
+      }
+    }
+  ]
+}

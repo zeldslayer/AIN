@@ -1,0 +1,3 @@
+# V3.1 — confirmación prospectiva de frontera pública; presentar tras PASS bilateral
+V3.1-SI01 — ¿Ratifica las dos operaciones y el contrato de datos/error/consulta de SI01, usando CatalogV3.publish_semantic_revision(expected_revision, actions, reason) y CatalogV3.query_semantic_revision(revision, *, property_id=None, context=None), con pruebas exclusivamente por esa frontera y las interfaces históricas existentes? Recomendación: Sí.
+V3.1-SI02 — ¿Ratifica que T01 incluya la corrección real de native_description mediante selección explícita y vinculacion atómica de una raíz property ambigua de la misma clave, con evidencia adicional, solo cuando sea indispensable para la corrección, sin conciliación autónoma ni creación de PID hasta V3.3? Recomendación: Sí.

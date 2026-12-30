@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V3/SEAM/AUT/AIN-S02.2-V3-PLAN-RAT-CIERRE",
+  "origen": "Acta 8217609200; confirmación bilateral anterior. Registro retrospectivo literal sin presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-V3-PLAN-RAT-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V3-PLAN-RAT-CIERRE",
+      "referencia": "especificacion/ux/AIN-S02_2_V3_1_SEAM.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-PLAN-RAT-CIERRE-AUT.md",
+        "sha256": "2718469da0a2d47e95a12e8beebe25c0b009563c959ec7d202f10c5758beed92",
+        "desde": 1,
+        "hasta": 2
+      },
+      "ancla": "AIN-S02.2-V3-PLAN-RAT-CIERRE"
+    }
+  ]
+}
