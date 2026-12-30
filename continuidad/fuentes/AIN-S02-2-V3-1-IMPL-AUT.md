@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-V3.1-IMPL conforme a T01–T02, DP01–DP07 y SI01–SI02. Aplica TDD, Code Review, C01 y PQA-01 bilateral. Preserva los 568 controles y B01–B05. No inicies V3.2, S02.3 ni AIN-04 ni fusiones el PR #9.

@@ -1,0 +1,240 @@
+"""V3.1: metadata correction and consistent semantic snapshots, no new DDL."""
+import json
+
+from .dictionary_v11 import _append_revision, _rows, _snapshot
+from .dictionary_v21 import _AXES, _CLAIM_FIELDS, _CONTEXT_FIELDS, _CONTEXT_MATCH, _LOCATOR, _active_property, _context_key
+
+
+_METADATA = ('native_description', 'translation', 'interpretation', 'declared_type', 'note')
+_TRACE_KEYS = {'version', 'action', 'reason', 'note', 'evidence', 'selected_root'}
+
+
+def _canonical(value):
+    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+
+
+def _trace(text):
+    if text is None:
+        return None
+    try:
+        value = json.loads(text)
+    except (ValueError, RecursionError):
+        return None
+    if (isinstance(value, dict) and set(value) == _TRACE_KEYS
+            and type(value['version']) is int and value['version'] == 1
+            and value['action'] == 'correct_metadata'
+            and _canonical(value) == text):
+        return value
+    return None
+
+
+def _locator(entry, fields):
+    if (not isinstance(entry, dict) or set(entry) != fields
+            or not isinstance(entry['source_id'], str) or not entry['source_id']
+            or any(type(entry[k]) is not int or not minimum <= entry[k] < 2**63
+                   for k, minimum in (('member_no', 1), ('record_no', 1), ('ordinal', 0)))):
+        raise ValueError('Localizador inválido')
+    return tuple(entry[k] for k in _LOCATOR)
+
+
+def _occurrence(db, rev, location):
+    rows = _rows(db, """SELECT o.kind,o.entity_literal,o.literal,o.raw_text,
+        b.property_id,b.binding_state,b.reason FROM dict_occurrence_binding b
+        JOIN dict_occurrence o USING(source_id,member_no,record_no,ordinal)
+        WHERE rev=? AND source_id=? AND member_no=? AND record_no=? AND ordinal=?""",
+                 (rev, *location))
+    if not rows:
+        raise ValueError('Evidencia fuera de revisión')
+    return rows[0]
+
+
+def _evidence(db, rev, pid, entries):
+    if not isinstance(entries, (list, tuple)) or not entries:
+        raise ValueError('Evidencia original requerida')
+    originals = {}
+    supports = {}
+    for entry in entries:
+        location = _locator(entry, set(_LOCATOR) | {'purpose', 'note'})
+        if (entry['purpose'] not in ('original', 'support')
+                or not isinstance(entry['note'], str) or not entry['note'].strip()):
+            raise ValueError('Propósito y justificación de evidencia requeridos')
+        row = _occurrence(db, rev, location)
+        if entry['purpose'] == 'original':
+            if (row['kind'], row['binding_state'], row['property_id']) != ('property', 'linked', pid):
+                raise ValueError('Raíz original no vinculada al PID')
+            originals[location] = row
+        else:
+            supports[location] = row
+    if not originals:
+        raise ValueError('Raíz original requerida')
+    return originals, supports
+
+
+def _definition(db, rev, pid):
+    _active_property(db, rev, pid)
+    return _rows(db, """SELECT d.entity,d.native_literal,d.discriminator_kind,
+        dr.native_description,dr.translation,dr.interpretation,dr.declared_type,dr.note
+        FROM dict_definition d JOIN dict_definition_revision dr USING(property_id)
+        WHERE rev=? AND property_id=?""", (rev, pid))[0]
+
+
+def _selection(db, rev, pid, current, action, originals, supports):
+    location = _locator(action['selected_root'], set(_LOCATOR))
+    row = _occurrence(db, rev, location)
+    description = action['changes'].get('native_description')
+    if (description is None or row['kind'] != 'property'
+            or (row['entity_literal'], row['literal']) != (current['entity'], current['native_literal'])
+            or current['discriminator_kind'] != 'none'
+            or row['raw_text'].split('\t')[3] != description
+            or not set(originals) - {location}
+            or location not in supports
+            or not set(supports) - set(originals) - {location}):
+        raise ValueError('Selección sin respaldo documental explícito')
+    state = row['binding_state'], row['property_id']
+    if state == ('ambiguous', None) and description != current['native_description']:
+        return location, True
+    if state == ('linked', pid):
+        return location, False
+    raise ValueError('Raíz no seleccionable para corrección')
+
+
+def _selected_bindings(db, rev, location):
+    return _rows(db, """SELECT b.binding_state,b.property_id,b.reason FROM dict_occurrence_binding b
+        JOIN dict_occurrence o USING(source_id,member_no,record_no,ordinal)
+        WHERE rev=? AND source_id=? AND member_no=? AND record_no=?
+        AND (o.ordinal=? OR (o.kind='option' AND o.parent_ordinal=?)) ORDER BY o.ordinal""",
+                 (rev, *location, location[-1]))
+
+
+def _prepare(db, rev, action, reason):
+    required = {'action', 'property_id', 'changes', 'evidence'}
+    if (not isinstance(action, dict) or set(action) not in (required, required | {'selected_root'})
+            or action['action'] != 'correct_metadata'):
+        raise ValueError('Acción correctiva explícita requerida')
+    pid, changes = action['property_id'], action['changes']
+    current = _definition(db, rev, pid)
+    if (not isinstance(changes, dict) or not changes or not set(changes) <= set(_METADATA)
+            or any(value is not None and not isinstance(value, str) for value in changes.values())
+            or ('native_description' in changes and changes['native_description'] is None)):
+        raise ValueError('Metadato correctivo inválido')
+    originals, supports = _evidence(db, rev, pid, action['evidence'])
+    selected, link = None, False
+    if 'selected_root' in action:
+        selected, link = _selection(db, rev, pid, current, action, originals, supports)
+    elif 'native_description' in changes and not any(
+            row['raw_text'].split('\t')[3] == changes['native_description'] for row in originals.values()):
+        raise ValueError('Descripción sin respaldo literal')
+    old_trace = _trace(current['note'])
+    note = changes.get('note', old_trace['note'] if old_trace is not None else current['note'])
+    trace = dict(version=1, action='correct_metadata', reason=reason, note=note,
+                 evidence=action['evidence'], selected_root=action.get('selected_root'))
+    updated = {key: changes.get(key, current[key]) for key in _METADATA if key != 'note'}
+    updated['note'] = _canonical(trace)
+    changed = any(current[key] != updated[key] for key in _METADATA)
+    if selected is not None:
+        bindings = _selected_bindings(db, rev, selected)
+        if link:
+            if any((b['binding_state'], b['property_id']) != ('ambiguous', None) for b in bindings):
+                raise ValueError('Vínculo hijo incompatible')
+        elif changed or any((b['binding_state'], b['property_id'], b['reason'])
+                            != ('linked', pid, updated['note']) for b in bindings):
+            raise ValueError('Selección vinculada solo admite no-op exacto')
+    return pid, updated, changed or link, selected if link else None
+
+
+def publish_semantic_revision(catalog, expected_revision, actions, reason):
+    if (not isinstance(actions, (list, tuple)) or not actions
+            or not isinstance(reason, str) or not reason.strip()):
+        raise ValueError('Lote no vacío y motivo explícito requeridos')
+    db = catalog.db
+    with catalog.transaction():
+        latest = db.execute('SELECT max(rev) FROM dict_revision').fetchone()[0]
+        if type(expected_revision) is not int or expected_revision <= 0 or expected_revision != latest:
+            raise ValueError('Revisión esperada obsoleta o inválida')
+        pending = {}
+        for action in actions:
+            pid, updated, changed, selected = _prepare(db, latest, action, reason)
+            if pid in pending:
+                raise ValueError('Acciones múltiples para el mismo PID')
+            pending[pid] = updated, changed, selected
+        if not any(changed for _, changed, _ in pending.values()):
+            return dict(revision=latest, state='unchanged')
+        rev = _append_revision(db, latest, reason)
+        for pid, (updated, changed, selected) in pending.items():
+            if changed:
+                db.execute("""UPDATE dict_definition_revision SET native_description=?,
+                    translation=?,interpretation=?,declared_type=?,note=? WHERE rev=? AND property_id=?""",
+                           (*(updated[k] for k in _METADATA), rev, pid))
+            if selected is not None:
+                db.execute("""UPDATE dict_occurrence_binding SET property_id=?,binding_state='linked',reason=?
+                    WHERE rev=? AND source_id=? AND member_no=? AND record_no=? AND ordinal IN (
+                    SELECT ordinal FROM dict_occurrence WHERE source_id=? AND member_no=? AND record_no=?
+                    AND (ordinal=? OR (kind='option' AND parent_ordinal=?)))""",
+                           (pid, updated['note'], rev, *selected[:3], *selected, selected[-1]))
+    return dict(revision=rev, state='new')
+
+
+def query_semantic_revision(catalog, revision, *, property_id=None, context=None):
+    if revision != 'latest' and (type(revision) is not int or revision <= 0):
+        raise ValueError('Revisión positiva o latest requerida')
+    if property_id is not None and (not isinstance(property_id, str) or not property_id):
+        raise ValueError('Property ID explícito requerido')
+    key = None if context is None else _context_key(context)
+    db = catalog.db
+    db.execute('BEGIN')
+    try:
+        if revision == 'latest':
+            rev = db.execute('SELECT max(rev) FROM dict_revision').fetchone()[0]
+        elif revision >= 2**63:
+            rev = None
+        else:
+            row = db.execute('SELECT rev FROM dict_revision WHERE rev=?', (revision,)).fetchone()
+            rev = row[0] if row else None
+        if rev is None:
+            raise KeyError('Revisión de diccionario inexistente')
+        snapshot = _snapshot(db, rev)
+        snapshot['reason'] = db.execute('SELECT reason FROM dict_revision WHERE rev=?', (rev,)).fetchone()[0]
+        definitions = _rows(db, """SELECT property_id,translation,interpretation,declared_type,note,
+            superseded_by_property_id FROM dict_definition_revision WHERE rev=?""", (rev,))
+        by_pid = {row['property_id']: row for row in definitions}
+        if property_id is not None and property_id not in by_pid:
+            raise KeyError('Propiedad fuera de revisión')
+        for row in snapshot['definitions']:
+            row.update(by_pid[row['property_id']])
+            row['trace'] = _trace(row['note'])
+        for row in snapshot['bindings']:
+            row['trace'] = _trace(row['reason'])
+        if property_id is not None:
+            for collection in ('definitions', 'bindings'):
+                snapshot[collection] = tuple(row for row in snapshot[collection]
+                                             if row['property_id'] == property_id)
+        snapshot['claims'] = _claims(db, rev, property_id, key)
+        db.commit()
+        return snapshot
+    except BaseException:
+        db.rollback()
+        raise
+
+
+def _claims(db, rev, property_id, key):
+    conditions = ['rev=?']
+    args = [rev]
+    if property_id is not None:
+        conditions.append('property_id=?')
+        args.append(property_id)
+    if key is not None:
+        conditions.append(_CONTEXT_MATCH)
+        args.extend(key)
+    rows = _rows(db, f"""SELECT claim_no,property_id,{','.join(_CLAIM_FIELDS)},
+        metric_unit,metric_text,factor_num,factor_den,{_CONTEXT_FIELDS}
+        FROM dict_claim JOIN dict_context USING(context_id)
+        WHERE {' AND '.join(conditions)} ORDER BY claim_no""", args)
+    for row in rows:
+        row['context'] = {}
+        for axis in _AXES:
+            state, literal = row.pop(axis+'_state'), row.pop(axis+'_literal')
+            row['context'][axis] = dict(state=state, literal=literal if state == 'known' else None)
+        row['evidence'] = _rows(db, """SELECT source_id,member_no,record_no,ordinal,purpose,note
+            FROM dict_claim_evidence WHERE rev=? AND claim_no=? ORDER BY evidence_no""",
+                                (rev, row['claim_no']))
+    return rows

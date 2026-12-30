@@ -10,7 +10,7 @@ import tempfile
 
 from .catalog import Catalog, SCHEMA, MigrationRequired
 from .schema_v3 import DICTIONARY_SCHEMA
-from . import dictionary_v11, dictionary_v21
+from . import dictionary_v11, dictionary_v21, dictionary_v31
 
 
 class CatalogV3(Catalog):
@@ -37,6 +37,12 @@ class CatalogV3(Catalog):
 
     def query_claims(self, revision, property_id, context):
         return dictionary_v21.query_claims(self, revision, property_id, context)
+
+    def publish_semantic_revision(self, expected_revision, actions, reason):
+        return dictionary_v31.publish_semantic_revision(self, expected_revision, actions, reason)
+
+    def query_semantic_revision(self, revision, *, property_id=None, context=None):
+        return dictionary_v31.query_semantic_revision(self, revision, property_id=property_id, context=context)
 
 
 @dataclass(frozen=True)

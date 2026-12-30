@@ -1,0 +1,92 @@
+{
+  "base_commit": "84c31bb6ec164bda218a84c1d35efdac6dc25a92",
+  "base_tree": "dafa130d02015fdf2b12cf8d69b153b9d66c98fd",
+  "cambios": {
+    ".github/ain-s02-2-v3-1-impl/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Conciliación del delta y revisión independiente de especificación y estándares."
+    },
+    ".github/ain-s02-2-v3-1-impl/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia real de dos ciclos rojo–verde y regresión parcial."
+    },
+    ".github/ain-s02-2-v3-1-impl/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA de entrada/salida, replay íntegro y siete pruebas nuevas."
+    },
+    ".github/ain-s02-2-v3-1-impl/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sello SHA-256 por ruta y árbol base."
+    },
+    "codigo/ain/dictionary_v31.py": {
+      "accion": "nuevo",
+      "justificacion": "Corrección semántica CAS y consulta consistente sin DDL."
+    },
+    "codigo/tests/test_dictionary_v31.py": {
+      "accion": "nuevo",
+      "justificacion": "Corrección semántica CAS y consulta consistente sin DDL."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-1-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro literal retrospectivo de autorización espontánea, sin presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-1-SEAM-RAT-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro literal retrospectivo de autorización espontánea, sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-1-IMPL-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro literal retrospectivo de autorización espontánea, sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-RAT-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro literal retrospectivo de autorización espontánea, sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-1-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro literal retrospectivo de autorización espontánea, sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-1-SEAM-RAT-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro literal retrospectivo de autorización espontánea, sin presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V3_1_IMPL.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad y continuidad del corte autorizado T01–T02."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta CI aislada, delta reversible sin cambios a jobs históricos."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Trazabilidad y continuidad del corte autorizado T01–T02."
+    },
+    "codigo/ain/catalog_v3.py": {
+      "accion": "modificado",
+      "justificacion": "Exposición opt-in de las dos firmas públicas SI01/SI02."
+    },
+    "codigo/ain/dictionary_v11.py": {
+      "accion": "modificado",
+      "justificacion": "Extracción de snapshot preexistente sin modificar salida V1."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente del diff de cuatro archivos; 35/35 pruebas locales confirmadas. Se eliminó acoplamiento a clase de prueba V2 y se agregó oráculo literal de claims; regresión final 35/35. Duplicación acotada de proyecciones/localizadores y helper privado V2 como deuda no bloqueante; no refactorización extra.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente SI01/SI02 y DP01–07 sin defecto funcional demostrado. Brechas de cobertura resueltas en los siete casos: selección real con dos claims y evidencias, vínculos originales y V2/V3 tras reapertura; replay con cambio de motivo, orden, soporte, nota, interpretación o tipo rechazado. Coherencia semántica de soporte no automatizable fuera de reglas ratificadas; no inventar restricción. Regresión final 35/35; PQA bilateral integral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "Sin acreditar aceptación bilateral hasta CI exacta"
+  ]
+}

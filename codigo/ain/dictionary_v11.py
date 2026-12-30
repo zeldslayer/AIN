@@ -194,45 +194,51 @@ def query_revision(catalog, revision):
             if revision == 'latest':
                 raise KeyError('Diccionario vacío')
             raise KeyError('Revisión de diccionario inexistente')
-        source_rows = _rows(db, """SELECT s.source_id,s.raw_bytes,s.provenance_json,
-            s.content_sha256,s.provenance_sha256 FROM dict_source s
-            JOIN dict_revision_source rs USING(source_id) WHERE rs.rev=?
-            ORDER BY s.source_id""", (rev,))
-        member_rows = _rows(db, """SELECT m.source_id,m.member_no,m.member_name,m.member_sha256
-            FROM dict_member m JOIN dict_revision_source rs USING(source_id)
-            WHERE rs.rev=? ORDER BY m.source_id,m.member_no""", (rev,))
-        raw_hashes = {}
-        sources = []
-        for row in source_rows:
-            raw = row['raw_bytes']
-            canonical = row['provenance_json']
-            digest = _digest(raw)
-            if digest != row['content_sha256'] or _digest(canonical.encode('utf-8')) != row['provenance_sha256']:
-                raise ValueError('Fuente no íntegra')
-            provenance = json.loads(canonical)
-            if _canonical_provenance(provenance) != canonical:
-                raise ValueError('Procedencia no canónica')
-            raw_hashes[row['source_id']] = digest
-            sources.append(dict(source_id=row['source_id'], raw_bytes=raw, provenance=provenance))
-        members = []
-        for row in member_rows:
-            if row['member_sha256'] != raw_hashes[row['source_id']]:
-                raise ValueError('Miembro no íntegro')
-            members.append({k: row[k] for k in ('source_id', 'member_no', 'member_name')})
-        occurrences = _rows(db, """SELECT o.* FROM dict_occurrence o
-            JOIN dict_revision_source rs USING(source_id) WHERE rs.rev=?
-            ORDER BY o.source_id,o.member_no,o.record_no,o.ordinal""", (rev,))
-        definitions = _rows(db, """SELECT d.property_id,d.entity,d.native_literal,
-            d.discriminator_kind,d.discriminator,dr.lifecycle,dr.native_description
-            FROM dict_definition d JOIN dict_definition_revision dr USING(property_id)
-            WHERE dr.rev=? ORDER BY d.property_id""", (rev,))
-        bindings = _rows(db, """SELECT source_id,member_no,record_no,ordinal,
-            property_id,binding_state,reason FROM dict_occurrence_binding WHERE rev=?
-            ORDER BY source_id,member_no,record_no,ordinal""", (rev,))
-        result = dict(revision=rev, sources=tuple(sources), members=tuple(members),
-                      occurrences=occurrences, definitions=definitions, bindings=bindings)
+        result = _snapshot(db, rev)
         db.commit()
         return result
     except BaseException:
         db.rollback()
         raise
+
+
+def _snapshot(db, rev):
+    """Project V1 data inside the caller's consistent read transaction."""
+    source_rows = _rows(db, """SELECT s.source_id,s.raw_bytes,s.provenance_json,
+        s.content_sha256,s.provenance_sha256 FROM dict_source s
+        JOIN dict_revision_source rs USING(source_id) WHERE rs.rev=?
+        ORDER BY s.source_id""", (rev,))
+    member_rows = _rows(db, """SELECT m.source_id,m.member_no,m.member_name,m.member_sha256
+        FROM dict_member m JOIN dict_revision_source rs USING(source_id)
+        WHERE rs.rev=? ORDER BY m.source_id,m.member_no""", (rev,))
+    raw_hashes = {}
+    sources = []
+    for row in source_rows:
+        raw = row['raw_bytes']
+        canonical = row['provenance_json']
+        digest = _digest(raw)
+        if digest != row['content_sha256'] or _digest(canonical.encode('utf-8')) != row['provenance_sha256']:
+            raise ValueError('Fuente no íntegra')
+        provenance = json.loads(canonical)
+        if _canonical_provenance(provenance) != canonical:
+            raise ValueError('Procedencia no canónica')
+        raw_hashes[row['source_id']] = digest
+        sources.append(dict(source_id=row['source_id'], raw_bytes=raw, provenance=provenance))
+    members = []
+    for row in member_rows:
+        if row['member_sha256'] != raw_hashes[row['source_id']]:
+            raise ValueError('Miembro no íntegro')
+        members.append({k: row[k] for k in ('source_id', 'member_no', 'member_name')})
+    occurrences = _rows(db, """SELECT o.* FROM dict_occurrence o
+        JOIN dict_revision_source rs USING(source_id) WHERE rs.rev=?
+        ORDER BY o.source_id,o.member_no,o.record_no,o.ordinal""", (rev,))
+    definitions = _rows(db, """SELECT d.property_id,d.entity,d.native_literal,
+        d.discriminator_kind,d.discriminator,dr.lifecycle,dr.native_description
+        FROM dict_definition d JOIN dict_definition_revision dr USING(property_id)
+        WHERE dr.rev=? ORDER BY d.property_id""", (rev,))
+    bindings = _rows(db, """SELECT source_id,member_no,record_no,ordinal,
+        property_id,binding_state,reason FROM dict_occurrence_binding WHERE rev=?
+        ORDER BY source_id,member_no,record_no,ordinal""", (rev,))
+    result = dict(revision=rev, sources=tuple(sources), members=tuple(members),
+                  occurrences=occurrences, definitions=definitions, bindings=bindings)
+    return result

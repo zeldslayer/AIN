@@ -1,3 +1,9 @@
+# AIN-S02.2-V3.1-IMPL — implementación candidata, PQA bilateral pendiente
+
+Base `84c31bb6ec164bda218a84c1d35efdac6dc25a92`, [cierre certificado](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8219586889). Leer [acta](especificacion/ux/AIN-S02_2_V3_1_IMPL.md), [contrato SI](especificacion/ux/AIN-S02_2_V3_1_SEAM.md), [perfil](.github/ain-s02-2-v3-1-impl/profile.json). T01–T02 implementados, 575 controles previstos, 158 producto, C01 138/510/0 previsto, B01–B05 abiertas. Confirmar PASS exacto bilateral y cierre V3.1 antes de solicitar siguiente corte. No V3.2, S02.3, AIN-04, DDL, migración real ni fusión PR #9.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V3.1-SEAM-RAT-CIERRE — ratificación recibida; certificación pendiente
 
 Base `878723165136f2234289cd63d52259c70c2602e3`, [PASS bilateral de espera](https://github.com/zeldslayer/AIN/actions/runs/52731879236). Leer [cierre candidato](especificacion/ux/AIN-S02_2_V3_1_SEAM_RAT_CIERRE.md), [contrato íntegro](especificacion/ux/AIN-S02_2_V3_1_SEAM.md), [C01](continuidad/cierres/AIN-S02-2-V3-1-SEAM-R1.json) y [perfil](.github/ain-s02-2-v3-1-seam-rat-cierre/profile.json). SI01/SI02 afirmativas; C01 esperado 136/508/0, 568 históricos y B01–B05 abiertas. Verificar PASS bilateral del SHA sucesor antes de V3.1-IMPL (T01–T02 únicamente); no código, DDL, migración real, V3.2–V3.5, S02.3, AIN-S04, AIN-04 ni fusión PR #9 en este cierre.

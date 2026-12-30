@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-1-SEAM-RAT-CIERRE-AUT",
+  "origen": "Autorización espontánea literal; sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-RAT-CIERRE-AUT.md",
+    "sha256": "2d8ab9ef0295ad7aaa56f2003b0c338e085a169055e387a848b3ad92002282cf",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## **Siguiente etapa**\n\n**AIN-S02.2-V3.1-SEAM-RAT-CIERRE — Confirmación bilateral de los 568 controles y conciliación definitiva de C01 (136/508/0).**",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3.1-SEAM-RAT-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-1-SEAM-RAT-CIERRE-AUT.md",
+        "sha256": "2d8ab9ef0295ad7aaa56f2003b0c338e085a169055e387a848b3ad92002282cf",
+        "desde": 1,
+        "hasta": 3
+      }
+    }
+  ]
+}
