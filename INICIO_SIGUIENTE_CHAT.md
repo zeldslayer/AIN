@@ -1,3 +1,9 @@
+# AIN-S02.2-V2-CIERRE-F02-RAT-CIERRE — candidato documental
+
+Base PLAN `b855977ec3e18509cab8fc05557d9daff23be23a`, [PASS bilateral](https://github.com/zeldslayer/AIN/actions/runs/52649034069). F02-DP01–DP04 ratificadas expresamente; [acta](especificacion/ux/AIN-S02_2_V2_CIERRE_F02_RAT_CIERRE.md). 563 históricos; C01 previsto 126/491/0. Confirmar PASS bilateral del SHA sucesor antes de habilitar cierre. H02 y V2 abiertos; B01–B05 intactas. No implementación F02 sin autorización expresa, V3/V4, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9.
+
+--- HISTORIA PRESERVADA ---
+
 # AIN-S02.2-V2-CIERRE-F02-PLAN — candidato documental en espera
 
 Base 53b6b8b2ce6aedf8660b5d456f6c26627cd1f85c; [H01 cerrado](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8204648281), [R2/H02 abierto](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8204851973). [Plan](especificacion/ux/AIN-S02_2_V2_CIERRE_F02_PLAN.md). 563 históricos; C01 previsto 126/491/4, F02-DP01–DP04 pendientes. Antes de presentar el bloque verificar PASS bilateral del SHA exacto. No ratificación, implementación, V2-CIERRE, V3, S02.3, AIN-S04, AIN-04, migración real ni fusión PR #9. B01–B05 preservadas.

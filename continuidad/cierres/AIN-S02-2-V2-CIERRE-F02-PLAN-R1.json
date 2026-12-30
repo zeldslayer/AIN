@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-F02-PLAN-R1",
+  "origen": "Ratificación explícita colectiva del propietario, respuesta literal recibida 2026-12-29 (Lima); ID y hora exactos desconocidos. Plan prospectivo sellado en b855977ec3e18509cab8fc05557d9daff23be23a; presentación tras PASS bilateral, comentario 8205805768.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-R1-RESPUESTA.md",
+    "sha256": "3fd58a854acb4a13104b255661b60ce05570696809392178e1714fb68a535f03",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Ratifico F02-DP01–DP04. Ejecuta AIN-S02.2-V2-CIERRE-F02-RAT-CIERRE mediante C01 y PQA-01 bilateral. Preserva los 563 controles y B01–B05. No inicies implementación, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "F02-DP01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-R1-RESPUESTA.md",
+        "sha256": "3fd58a854acb4a13104b255661b60ce05570696809392178e1714fb68a535f03",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02-DP02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-R1-RESPUESTA.md",
+        "sha256": "3fd58a854acb4a13104b255661b60ce05570696809392178e1714fb68a535f03",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02-DP03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-R1-RESPUESTA.md",
+        "sha256": "3fd58a854acb4a13104b255661b60ce05570696809392178e1714fb68a535f03",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F02-DP04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-PLAN-R1-RESPUESTA.md",
+        "sha256": "3fd58a854acb4a13104b255661b60ce05570696809392178e1714fb68a535f03",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}
