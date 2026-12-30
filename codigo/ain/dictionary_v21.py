@@ -115,11 +115,13 @@ def _validate_support(claim, purposes):
         if not (claim['observation'] or '').strip() or 'observation' not in purposes:
             raise ValueError('Observación y evidencia explícitas requeridas')
     if claim['effect_state'] == 'no_effect_observed':
-        lines = (claim['observation'] or '').splitlines()
-        scopes = [line[len('scope: '):] for line in lines if line.startswith('scope: ')]
-        if len(scopes) != 1 or not scopes[0].strip() or not any(
-            line.strip() and not line.startswith('scope: ') for line in lines
-        ):
+        # Parse only LF/CRLF and one optional terminal newline; retain the
+        # original observation for storage. Other line separators are not scope text.
+        lines = claim['observation'].replace('\r\n', '\n').removesuffix('\n').split('\n')
+        if (len(lines) != 2 or not lines[0].startswith('scope: ')
+                or not lines[0][len('scope: '):].strip()
+                or lines[0].splitlines() != [lines[0]]
+                or lines[1] not in ('result: no_effect_observed', 'No effect observed')):
             raise ValueError('Ausencia de efecto exige alcance y resultado explícitos de observación')
     if claim['verification'] == 'verified' and 'verification' not in purposes:
         raise ValueError('Verificación exige evidencia explícita')

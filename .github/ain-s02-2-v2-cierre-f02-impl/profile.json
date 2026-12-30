@@ -1,0 +1,33 @@
+{
+  "base_commit": "8d6acb4c7a9f9b466ea559190f9fedc65311c27c",
+  "base_tree": "10089e539852d3fca80576ca0ed67623da6e168e",
+  "added": [
+    ".github/ain-s02-2-v2-cierre-f02-impl/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v2-cierre-f02-impl/TDD.txt",
+    ".github/ain-s02-2-v2-cierre-f02-impl/gate.py",
+    ".github/ain-s02-2-v2-cierre-f02-impl/profile.json",
+    "codigo/tests/test_dictionary_v2_cierre_f02.py",
+    "continuidad/cierres/AIN-S02-2-V2-CIERRE-F02-IMPL-AUT.json",
+    "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-IMPL-AUT.md",
+    "continuidad/planes/AIN-S02-2-V2-CIERRE-F02-IMPL-AUT.json",
+    "especificacion/ux/AIN-S02_2_V2_CIERRE_F02_IMPL.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md",
+    "codigo/ain/dictionary_v21.py"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v2-cierre-f02-impl/REGISTRO_REVISION.json": "fe62e743bb4e5b729517ab554b34dff16ddc8c550a04cc9a471d7ac2626c47a7",
+    ".github/ain-s02-2-v2-cierre-f02-impl/TDD.txt": "2325ba77d66215852e453096d5b22153d7734f683fc361f03b9355b971dbc4e0",
+    ".github/ain-s02-2-v2-cierre-f02-impl/gate.py": "e061d394b19554185445fa08feb6a41a1627f1357bd6819e17c0d2f6c2ff9ea1",
+    ".github/workflows/ain-ci.yml": "d08f8154afaad28407ac96dc50ce6f385020c7e6a6284b9b72dee4025e821b28",
+    "INICIO_SIGUIENTE_CHAT.md": "c38dce0075c8deebf52de3767845e7f70f08cf804d094d5888beb4b04dd95974",
+    "codigo/ain/dictionary_v21.py": "2a1528ec5fee276db45628f1db99173fa72953e201787e0095ce92da149a78da",
+    "codigo/tests/test_dictionary_v2_cierre_f02.py": "cf8356ba0d10bac4cbe0fa5541c36eac8ad5c5f266d0ee8db75ed0f14d8112b3",
+    "continuidad/cierres/AIN-S02-2-V2-CIERRE-F02-IMPL-AUT.json": "91584a9b270e89273adfb93c9ca75b1e35a6660fede05ef6f71236bfcca417f6",
+    "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-IMPL-AUT.md": "6295a2beaf45bdc11de6415a4c82d969d7ea3d5f06e3204ce6ef438967e31212",
+    "continuidad/planes/AIN-S02-2-V2-CIERRE-F02-IMPL-AUT.json": "f436596526ad0f0305f39183350e8bc7d73172a5f39912a8eae9538dc1f48554",
+    "especificacion/ux/AIN-S02_2_V2_CIERRE_F02_IMPL.md": "8c31f1c3bf6f4a76d9c5b8e0a244cd490473420749264c1c84808a09f26c2c2e"
+  }
+}

@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-V2-CIERRE-F02-IMPL conforme a DP01–DP04 y FT01–FT05. Aplica Diagnosing Bugs, TDD, Code Review, C01, regresión y PQA-01 bilateral. Preserva los 563 controles y B01–B05. No inicies S02.3 ni AIN-04 ni fusiones el PR #9.

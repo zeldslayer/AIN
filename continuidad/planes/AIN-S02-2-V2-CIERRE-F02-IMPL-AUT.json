@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V2-CIERRE-F02-IMPL-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V2/CIERRE/F02/IMPL/AUT",
+  "origen": "Autorización espontánea literal de implementación F02; recibida 2026-12-29 Lima, ID y hora exactos desconocidos. Registro retrospectivo, no presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-V2-CIERRE-F02-IMPL"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V2-CIERRE-F02-IMPL",
+      "referencia": "especificacion/ux/AIN-S02_2_V2_CIERRE_F02_IMPL.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V2-CIERRE-F02-IMPL-AUT.md",
+        "sha256": "6295a2beaf45bdc11de6415a4c82d969d7ea3d5f06e3204ce6ef438967e31212",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V2-CIERRE-F02-IMPL"
+    }
+  ]
+}

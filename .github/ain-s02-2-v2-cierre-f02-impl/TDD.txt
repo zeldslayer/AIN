@@ -1,0 +1,15 @@
+Diagnóstico H02 — frontera CatalogV3, SQLite temporal; Python 3.12.16.
+Base 8d6acb4c7a9f9b466ea559190f9fedc65311c27c: 19 archivos de proyección cotejados con SHA blob remoto.
+Comando estrecho desde codigo: PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=tests:. python -B -m unittest -v test_dictionary_v2_cierre_f02.DictionaryV2CierreF02Tests.test_ft01_h02_reject_unobserved_negative_and_preserve_revision
+RED ejecutado dos veces antes de cambiar product: Ran 1 test; AssertionError: ValueError not raised; FAILED (failures=1); exit=1 (0.008s ambas).
+Hipótesis: guarda de resultado laxa (acepta cualquiera); bypass verification (cambiar verification alteraría resultado); mera evidencia (quitarla no impediría fallo si guarda ausente); separador de línea (CRLF diferiría).
+Probes públicos, una variable por intento, BD nuevas:
+original ACCEPT 2; positive legacy ACCEPT 2; arbitrary result ACCEPT 2;
+no scope REJECT Ausencia de efecto exige alcance y resultado explícitos de observación;
+no evidence REJECT Observación y evidencia explícitas requeridas;
+independent verification ACCEPT 2; CRLF ACCEPT 2.
+Causa: línea no-scope cualquiera; los demás controles sí operan, verification independiente, CRLF no es causa.
+GREEN después de ajuste literal: FT01 Ran 1 test, OK.
+Ampliación FT02–FT05; repetición en copia base: FT01 y FT02 fallan (FT02 primer resultado contrario aceptado y consecuencias de avance de revisión); FT03, FT04, FT05 ok. No atribuir rojo a estas tres caracterizaciones ni a todos los subcasos FT02.
+Sucesor: PYTHONDONTWRITEBYTECODE=1 python -B -W always::ResourceWarning -m unittest discover -s tests -v
+Ran 28 tests; OK, 23 históricos + 5 nuevos, sin skips. Suite integral 151 y replay acumulado 568 pendientes CI bilateral.
