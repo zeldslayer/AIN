@@ -1,9 +1,12 @@
-"""V3.1–V3.3: semantic correction, retirement and consistent snapshots; no DDL."""
+"""V3.1–V3.4: semantic correction, retirement and consistent snapshots; no DDL."""
 import json
+import re
+from decimal import Decimal
+from fractions import Fraction
 from uuid import uuid4
 
 from .dictionary_v11 import _append_revision, _rows, _snapshot
-from .dictionary_v21 import _AXES, _CLAIM_FIELDS, _CONTEXT_FIELDS, _CONTEXT_MATCH, _LOCATOR, _active_property, _context_key
+from .dictionary_v21 import _AXES, _CLAIM_FIELDS, _CONTEXT_FIELDS, _CONTEXT_MATCH, _LOCATOR, _active_property, _context_key, _validate_evidence, _validate_support
 
 
 _METADATA = ('native_description', 'translation', 'interpretation', 'declared_type', 'note')
@@ -263,6 +266,101 @@ def _validate_replacement_paths(db, rev, pending):
             raise ValueError('Cadena de sustitución sin destino activo')
 
 
+_CONVERSION_FIELDS = ('property_id', 'context', 'native_unit', 'metric_unit', 'factor_num', 'factor_den')
+_METRIC_FIELDS = ('metric_unit', 'metric_text', 'factor_num', 'factor_den')
+
+
+def _positive_factor(text):
+    if not isinstance(text, str) or re.fullmatch(r'[0-9]+', text) is None:
+        raise ValueError('Factor exige lexema entero positivo ASCII')
+    number = int(Decimal(text))
+    if number <= 0:
+        raise ValueError('Factor debe ser positivo')
+    return number
+
+
+def _exact_metric(text, numerator, denominator):
+    # Decimal construction and conversion to integer ratio are exact, independent
+    # of the decimal context and Python's integer string digit limit.
+    value = Fraction(Decimal(text)) * Fraction(numerator, denominator)
+    n, d = value.numerator, value.denominator
+    if d == 1:
+        return format(Decimal(n), 'f')
+    rest = d
+    twos = fives = 0
+    while rest % 2 == 0:
+        rest //= 2
+        twos += 1
+    while rest % 5 == 0:
+        rest //= 5
+        fives += 1
+    if rest != 1:
+        return format(Decimal(n), 'f') + '/' + format(Decimal(d), 'f')
+    scale = max(twos, fives)
+    digits = format(Decimal(abs(n) * 2**(scale-twos) * 5**(scale-fives)), 'f').zfill(scale+1)
+    return ('-' if n < 0 else '') + digits[:-scale] + '.' + digits[-scale:]
+
+
+def _prepare_conversion(db, rev, action, reason):
+    if set(action) != {'action', 'anchor', 'evidence', *_CONVERSION_FIELDS}:
+        raise ValueError('Conversión explícita requiere todos sus campos')
+    pid = action['property_id']
+    _active_property(db, rev, pid)
+    key = _context_key(action['context'])
+    anchor = action['anchor']
+    if (not isinstance(anchor, dict) or set(anchor) != {'revision', 'claim_no'}
+            or type(anchor['revision']) is not int or not 0 < anchor['revision'] <= rev
+            or type(anchor['claim_no']) is not int or not 0 < anchor['claim_no'] < 2**63):
+        raise ValueError('Ancla de conversión inválida')
+    claim = next((c for c in _claims(db, anchor['revision'], pid, key)
+                  if c['claim_no'] == anchor['claim_no']), None)
+    current = _claims(db, rev, pid, key)
+    if (claim is None or claim not in current or claim['context'] != action['context']
+            or claim['role'] != 'definition' or claim['value_state'] != 'known'
+            or claim['value_type'] not in ('int','decimal')
+            or claim['metric_state'] == 'converted'):
+        raise ValueError('Ancla numérica, original y vigente requerida')
+    if (any(not isinstance(action[k], str) or not action[k].strip()
+            for k in ('native_unit','metric_unit'))
+            or claim['native_unit'] != action['native_unit']):
+        raise ValueError('Unidad nativa y métrica explícitas y compatibles requeridas')
+    for entry in claim['evidence']:
+        evidence_location = tuple(entry[k] for k in _LOCATOR)
+        if _occurrence(db, anchor['revision'], evidence_location) != _occurrence(db, rev, evidence_location):
+            raise ValueError('Soporte del ancla ha cambiado')
+    purposes = _validate_evidence(db, rev, pid, claim['evidence'])
+    _validate_support(claim, purposes)
+    numerator = _positive_factor(action['factor_num'])
+    denominator = _positive_factor(action['factor_den'])
+    location = _locator(action['evidence'], set(_LOCATOR))
+    row = _occurrence(db, rev, location)
+    declaration = {k: action[k] for k in _CONVERSION_FIELDS}
+    if (row['kind'] != 'heading' or location[-1] != 0
+            or row['literal'] != 'conversion: ' + _canonical(declaration)
+            or any(tuple(e[k] for k in _LOCATOR) == location for e in claim['evidence'])):
+        raise ValueError('Factor exige declaración sintética exacta y evidencia adicional')
+    note = _canonical(dict(version=1, anchor=anchor, **declaration))
+    derived = {k:v for k,v in claim.items() if k != 'claim_no'}
+    derived.update(reason=reason, metric_state='converted', metric_unit=action['metric_unit'],
+                   factor_num=action['factor_num'], factor_den=action['factor_den'],
+                   metric_text=_exact_metric(claim['value_text'], numerator, denominator),
+                   evidence=(*claim['evidence'],dict(action['evidence'],purpose='conversion',note=note)))
+    changed = not any({k:v for k,v in c.items() if k != 'claim_no'} == derived for c in current)
+    return pid, {'conversion': derived}, changed, None
+
+
+def _apply_conversion(db, rev, claim):
+    key = _context_key(claim['context'])
+    context_id, = db.execute(f'SELECT context_id FROM dict_context WHERE {_CONTEXT_MATCH}', key).fetchone()
+    ordinal, = db.execute('SELECT coalesce(max(claim_no),0)+1 FROM dict_claim WHERE rev=?', (rev,)).fetchone()
+    fields = ('rev','claim_no','property_id','context_id',*_CLAIM_FIELDS,*_METRIC_FIELDS)
+    values = (rev,ordinal,claim['property_id'],context_id,*(claim[k] for k in (*_CLAIM_FIELDS,*_METRIC_FIELDS)))
+    db.execute(f"INSERT INTO dict_claim({','.join(fields)}) VALUES ({','.join('?' for _ in values)})", values)
+    for evidence_no, entry in enumerate(claim['evidence'], 1):
+        db.execute('INSERT INTO dict_claim_evidence VALUES (?,?,?,?,?,?,?,?,?)',
+                   (rev,ordinal,evidence_no,entry['purpose'],*(entry[k] for k in _LOCATOR),entry['note']))
+
+
 def publish_semantic_revision(catalog, expected_revision, actions, reason):
     if (not isinstance(actions, (list, tuple)) or not actions
             or not isinstance(reason, str) or not reason.strip()):
@@ -282,6 +380,8 @@ def publish_semantic_revision(catalog, expected_revision, actions, reason):
                 if key in reconciled_keys:
                     raise ValueError('Conciliaciones múltiples para la misma clave')
                 reconciled_keys.add(key)
+            elif isinstance(action, dict) and action.get('action') == 'convert_dimension':
+                pid, updated, changed, selected = _prepare_conversion(db, latest, action, reason)
             else:
                 pid, updated, changed, selected = _prepare(db, latest, action, reason)
             if pid in pending:
@@ -297,6 +397,8 @@ def publish_semantic_revision(catalog, expected_revision, actions, reason):
                            (pid,*updated['new_identity']))
                 db.execute("INSERT INTO dict_definition_revision VALUES (?,?,'active',?,NULL,NULL,NULL,?,NULL)",
                            (rev,pid,updated['native_description'],updated['note']))
+            elif changed and 'conversion' in updated:
+                _apply_conversion(db, rev, updated['conversion'])
             elif changed and 'lifecycle' in updated:
                 db.execute("""UPDATE dict_definition_revision SET lifecycle=?,note=?,superseded_by_property_id=?
                     WHERE rev=? AND property_id=?""",

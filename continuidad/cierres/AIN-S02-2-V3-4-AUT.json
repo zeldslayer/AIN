@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-4-AUT",
+  "origen": "Autorización espontánea literal; sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-4-AUT.md",
+    "sha256": "dccfa45a60fb1f17c0e3b186799f9b2c0a47e220c037dee05233258540b9e240",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V3.4 conforme a T08–T10 y DP01–DP07. Aplica TDD, Code Review, C01, regresión integral y PQA-01 bilateral. Preserva 585 controles y B01–B05. No migres la base real, inicies V3.5, S02.3 ni AIN-04 ni fusiones PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-4-AUT.md",
+        "sha256": "dccfa45a60fb1f17c0e3b186799f9b2c0a47e220c037dee05233258540b9e240",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V3-3-CIERRE-AUT",
+  "origen": "Autorización espontánea literal; sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V3-3-CIERRE-AUT.md",
+    "sha256": "75bb2df2f44e8900101d46789233efe2ad0e5e4065df415b029ec25cd96ccf81",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Continúa AIN-S02.2-V3.3-CIERRE. Verifica el PASS bilateral de los 585 controles, concilia C01 (142/514/0) y formaliza el cierre de T06–T07. Preserva B01–B05. No inicies V3.4, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V3.3-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V3-3-CIERRE-AUT.md",
+        "sha256": "75bb2df2f44e8900101d46789233efe2ad0e5e4065df415b029ec25cd96ccf81",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

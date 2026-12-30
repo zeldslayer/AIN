@@ -1,0 +1,85 @@
+{
+  "base_commit": "a78b984dd60d8742de2f65002ac60ae0ab90d9fb",
+  "base_tree": "3877c321246498c2ab113bc8bc4bb8646e588da9",
+  "cambios": {
+    ".github/ain-s02-2-v3-4/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T08–T10, preservando historial."
+    },
+    ".github/ain-s02-2-v3-4/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T08–T10, preservando historial."
+    },
+    ".github/ain-s02-2-v3-4/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T08–T10, preservando historial."
+    },
+    ".github/ain-s02-2-v3-4/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T08–T10, preservando historial."
+    },
+    "codigo/tests/test_dictionary_v34.py": {
+      "accion": "nuevo",
+      "justificacion": "Controles públicos T08–T10."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-3-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V3-4-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-3-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V3-4-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-3-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V3-4-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Autorización literal retrospectiva, sin presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V3_4.md": {
+      "accion": "nuevo",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T08–T10, preservando historial."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T08–T10, preservando historial."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Perfil sucesor CI/PQA y trazabilidad del corte T08–T10, preservando historial."
+    },
+    "codigo/ain/dictionary_v31.py": {
+      "accion": "modificado",
+      "justificacion": "Conversión pública DP05, sin cambios de esquema."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente de estándares y doce smells: sin hallazgos materiales; 51/51. Duplicación SQL de inserción acotada, deliberada para preservar V2; se corrige precisión del caso CAS y evidencia invisible. Rojo auténtico registrado en TDD.txt, no acreditación de presellado.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente DP01–07/T08–10: sin defectos bloqueantes; seis pruebas PASS. Recomendaciones incorporadas: caso factor significativo de 4601 dígitos, salida de 9200; fuente invisible con CAS vigente y distinción CAS obsoleto. T11–T12 fuera de alcance. Regresión local actualizada 51/51.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "reservas": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "Overflow V1 histórico",
+    "Sin acreditar aceptación bilateral hasta CI exacta"
+  ]
+}
