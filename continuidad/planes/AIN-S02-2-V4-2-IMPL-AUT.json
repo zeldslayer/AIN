@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-2-IMPL-AUT",
+  "espacio": "AIN/AIN-S02/S02.2/V4.2/IMPL",
+  "origen": "Mandato explícito del propietario, 2026-12-30 Lima, ID y hora del mensaje desconocidos. Registro retrospectivo sin presellado.",
+  "ids_esperados": [
+    "AIN-S02.2-V4.2-IMPL"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V4.2-IMPL",
+      "forma": "ratificacion",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_2_IMPL.md",
+      "ancla": "AIN-S02.2-V4.2-IMPL",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-IMPL-AUT.md",
+        "desde": 1,
+        "hasta": 1,
+        "sha256": "e0ac1345c58fbbf030f2e83922eadd2fd1ed4359f38839244afd7febd6765354"
+      }
+    }
+  ]
+}

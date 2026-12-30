@@ -1,0 +1,362 @@
+Z04. CatalogV3.import_source y query_revision, reapertura y query_semantic_revision. T03 observa proyección, T04 atomicidad y rechazo. Mapa sintético interno solo en pruebas. No aceptación con datos privados.
+Linux CPython 3.12.16, secuencia local acumulada. Rutas locales abreviadas.
+cd codigo && python -B -W error::ResourceWarning -m unittest discover -s tests -p test_dictionary_v42.py -v
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ERROR
+
+======================================================================
+ERROR: test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_dictionary_v42.py", line 52, in test_t03_round_trip
+    result = c.import_source(raw, ZIP, 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "codigo/ain/catalog_v3.py", line 30, in import_source
+    return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "codigo/ain/dictionary_v11.py", line 151, in import_source
+    canonical = _canonical_provenance(provenance)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "codigo/ain/dictionary_v11.py", line 27, in _canonical_provenance
+    raise ValueError('Formato o dialecto UTF-8 no admitido')
+ValueError: Formato o dialecto UTF-8 no admitido
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+FAILED (errors=1)
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.014s
+
+OK
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ERROR
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... FAIL
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... FAIL
+
+======================================================================
+ERROR: test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_dictionary_v42.py", line 114, in test_t04_inclusive_record_budgets
+    with patch.object(dictionary_zip, key, limit - 1):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python3.12/unittest/mock.py", line 1467, in __enter__
+    original, local = self.get_original()
+                      ^^^^^^^^^^^^^^^^^^^
+  File "python3.12/unittest/mock.py", line 1437, in get_original
+    raise AttributeError(
+AttributeError: <module 'ain.dictionary_zip' from 'codigo/ain/dictionary_zip.py'> does not have the attribute 'MAX_LINES'
+
+======================================================================
+FAIL: test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_dictionary_v42.py", line 106, in test_t04_no_synthetic_fallback
+    self.rejected(archive())
+  File "codigo/tests/test_dictionary_v42.py", line 85, in rejected
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_dictionary_v42.py", line 99, in test_t04_text_contract
+    self.rejected(archive({**fixture(), name: bad}))
+  File "codigo/tests/test_dictionary_v42.py", line 85, in rejected
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.025s
+
+FAILED (failures=2, errors=1)
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.136s
+
+OK
+test_t03_dos_metadata_and_reordered_directory (test_dictionary_v42.DictionaryV42Tests.test_t03_dos_metadata_and_reordered_directory) ... ok
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits) ... ERROR
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory) ... FAIL
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure) ... ERROR
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+======================================================================
+ERROR: test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_dictionary_v42.py", line 179, in test_t04_byte_limits
+    with patch.object(dictionary_zip, key, limit-1):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python3.12/unittest/mock.py", line 1467, in __enter__
+    original, local = self.get_original()
+                      ^^^^^^^^^^^^^^^^^^^
+  File "python3.12/unittest/mock.py", line 1437, in get_original
+    raise AttributeError(
+AttributeError: <module 'ain.dictionary_zip' from 'codigo/ain/dictionary_zip.py'> does not have the attribute 'MAX_ZIP'
+
+======================================================================
+ERROR: test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_dictionary_v42.py", line 144, in test_t04_structure
+    self.rejected(bad)
+  File "codigo/tests/test_dictionary_v42.py", line 86, in rejected
+    c.import_source(raw, provenance, 0)
+  File "codigo/ain/catalog_v3.py", line 30, in import_source
+    return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "codigo/ain/dictionary_v11.py", line 183, in import_source
+    dictionary_zip.insert(db, rev, source_id, raw)
+  File "codigo/ain/dictionary_zip.py", line 81, in insert
+    for number, (name, data) in enumerate(members(raw), 1):
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "codigo/ain/dictionary_zip.py", line 52, in members
+    with zipfile.ZipFile(io.BytesIO(raw)) as archive:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python3.12/zipfile/__init__.py", line 1396, in __init__
+    self._RealGetContents()
+  File "python3.12/zipfile/__init__.py", line 1463, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+
+======================================================================
+FAIL: test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_dictionary_v42.py", line 127, in test_t04_inventory
+    self.rejected(archive(files))
+  File "codigo/tests/test_dictionary_v42.py", line 85, in rejected
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.173s
+
+FAILED (failures=1, errors=2)
+test_t03_dos_metadata_and_reordered_directory (test_dictionary_v42.DictionaryV42Tests.test_t03_dos_metadata_and_reordered_directory) ... ok
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits) ... ok
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory) ... ok
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure) ... ok
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.256s
+
+OK
+test_t03_dos_metadata_and_reordered_directory (test_dictionary_v42.DictionaryV42Tests.test_t03_dos_metadata_and_reordered_directory) ... ok
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits) ... ok
+test_t04_identity_and_history (test_dictionary_v42.DictionaryV42Tests.test_t04_identity_and_history) ... FAIL
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory) ... ok
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_read_integrity (test_dictionary_v42.DictionaryV42Tests.test_t04_read_integrity) ... ok
+test_t04_rollback_after_writes (test_dictionary_v42.DictionaryV42Tests.test_t04_rollback_after_writes) ... ok
+test_t04_source_collision (test_dictionary_v42.DictionaryV42Tests.test_t04_source_collision) ... ok
+test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure) ... ok
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+======================================================================
+FAIL: test_t04_identity_and_history (test_dictionary_v42.DictionaryV42Tests.test_t04_identity_and_history)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_dictionary_v42.py", line 191, in test_t04_identity_and_history
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.298s
+
+FAILED (failures=1)
+test_t03_dos_metadata_and_reordered_directory (test_dictionary_v42.DictionaryV42Tests.test_t03_dos_metadata_and_reordered_directory) ... ok
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits) ... ok
+test_t04_identity_and_history (test_dictionary_v42.DictionaryV42Tests.test_t04_identity_and_history) ... ok
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory) ... ok
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_read_integrity (test_dictionary_v42.DictionaryV42Tests.test_t04_read_integrity) ... ok
+test_t04_rollback_after_writes (test_dictionary_v42.DictionaryV42Tests.test_t04_rollback_after_writes) ... ok
+test_t04_source_collision (test_dictionary_v42.DictionaryV42Tests.test_t04_source_collision) ... ok
+test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure) ... ok
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.324s
+
+OK
+test_t03_dos_metadata_and_reordered_directory (test_dictionary_v42.DictionaryV42Tests.test_t03_dos_metadata_and_reordered_directory) ... ok
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_boundaries_and_large_stream (test_dictionary_v42.DictionaryV42Tests.test_t04_boundaries_and_large_stream) ... ok
+test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits) ... ok
+test_t04_crc_flags_and_undeclared_bytes (test_dictionary_v42.DictionaryV42Tests.test_t04_crc_flags_and_undeclared_bytes) ... ok
+test_t04_identity_and_history (test_dictionary_v42.DictionaryV42Tests.test_t04_identity_and_history) ... ok
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory) ... ok
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_read_integrity (test_dictionary_v42.DictionaryV42Tests.test_t04_read_integrity) ... ok
+test_t04_rollback_after_writes (test_dictionary_v42.DictionaryV42Tests.test_t04_rollback_after_writes) ... ok
+test_t04_source_collision (test_dictionary_v42.DictionaryV42Tests.test_t04_source_collision) ... ok
+test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure) ... ok
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.396s
+
+OK
+test_t03_dos_metadata_and_reordered_directory (test_dictionary_v42.DictionaryV42Tests.test_t03_dos_metadata_and_reordered_directory) ... ok
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_boundaries_and_large_stream (test_dictionary_v42.DictionaryV42Tests.test_t04_boundaries_and_large_stream) ... ok
+test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits) ... FAIL
+test_t04_crc_flags_and_undeclared_bytes (test_dictionary_v42.DictionaryV42Tests.test_t04_crc_flags_and_undeclared_bytes) ... ok
+test_t04_identity_and_history (test_dictionary_v42.DictionaryV42Tests.test_t04_identity_and_history) ... ok
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory) ... ok
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_read_integrity (test_dictionary_v42.DictionaryV42Tests.test_t04_read_integrity) ... ok
+test_t04_rollback_after_writes (test_dictionary_v42.DictionaryV42Tests.test_t04_rollback_after_writes) ... ok
+test_t04_source_collision (test_dictionary_v42.DictionaryV42Tests.test_t04_source_collision) ... ok
+test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure) ... ok
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+======================================================================
+FAIL: test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits)
+----------------------------------------------------------------------
+ValueError: Estructura o integridad ZIP inválida
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "codigo/tests/test_dictionary_v42.py", line 205, in test_t04_byte_limits
+    with self.assertRaisesRegex(ValueError, 'Celda'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Celda" does not match "Estructura o integridad ZIP inválida"
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.448s
+
+FAILED (failures=1)
+test_t03_dos_metadata_and_reordered_directory (test_dictionary_v42.DictionaryV42Tests.test_t03_dos_metadata_and_reordered_directory) ... ok
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_boundaries_and_large_stream (test_dictionary_v42.DictionaryV42Tests.test_t04_boundaries_and_large_stream) ... ok
+test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits) ... ok
+test_t04_crc_flags_and_undeclared_bytes (test_dictionary_v42.DictionaryV42Tests.test_t04_crc_flags_and_undeclared_bytes) ... ok
+test_t04_identity_and_history (test_dictionary_v42.DictionaryV42Tests.test_t04_identity_and_history) ... ok
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory) ... ok
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_read_integrity (test_dictionary_v42.DictionaryV42Tests.test_t04_read_integrity) ... ok
+test_t04_rollback_after_writes (test_dictionary_v42.DictionaryV42Tests.test_t04_rollback_after_writes) ... ok
+test_t04_source_collision (test_dictionary_v42.DictionaryV42Tests.test_t04_source_collision) ... ok
+test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure) ... ok
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.504s
+
+OK
+test_t03_dos_metadata_and_reordered_directory (test_dictionary_v42.DictionaryV42Tests.test_t03_dos_metadata_and_reordered_directory) ... ok
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_boundaries_and_large_stream (test_dictionary_v42.DictionaryV42Tests.test_t04_boundaries_and_large_stream) ... ok
+test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits) ... ok
+test_t04_crc_flags_and_undeclared_bytes (test_dictionary_v42.DictionaryV42Tests.test_t04_crc_flags_and_undeclared_bytes) ... ok
+test_t04_identity_and_history (test_dictionary_v42.DictionaryV42Tests.test_t04_identity_and_history) ... ok
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory) ... ok
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_read_integrity (test_dictionary_v42.DictionaryV42Tests.test_t04_read_integrity) ... ok
+test_t04_rollback_after_writes (test_dictionary_v42.DictionaryV42Tests.test_t04_rollback_after_writes) ... ok
+test_t04_source_collision (test_dictionary_v42.DictionaryV42Tests.test_t04_source_collision) ... ok
+test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure) ... ok
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.507s
+
+OK
+test_t03_dos_metadata_and_reordered_directory (test_dictionary_v42.DictionaryV42Tests.test_t03_dos_metadata_and_reordered_directory) ... ok
+test_t03_pending_deflate_output_at_block_boundary (test_dictionary_v42.DictionaryV42Tests.test_t03_pending_deflate_output_at_block_boundary) ... ERROR
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_boundaries_and_large_stream (test_dictionary_v42.DictionaryV42Tests.test_t04_boundaries_and_large_stream) ... ok
+test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits) ... ok
+test_t04_crc_flags_and_undeclared_bytes (test_dictionary_v42.DictionaryV42Tests.test_t04_crc_flags_and_undeclared_bytes) ... ok
+test_t04_identity_and_history (test_dictionary_v42.DictionaryV42Tests.test_t04_identity_and_history) ... ok
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory) ... ok
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_read_integrity (test_dictionary_v42.DictionaryV42Tests.test_t04_read_integrity) ... ok
+test_t04_rollback_after_writes (test_dictionary_v42.DictionaryV42Tests.test_t04_rollback_after_writes) ... ok
+test_t04_source_collision (test_dictionary_v42.DictionaryV42Tests.test_t04_source_collision) ... ok
+test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure) ... ok
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+======================================================================
+ERROR: test_t03_pending_deflate_output_at_block_boundary (test_dictionary_v42.DictionaryV42Tests.test_t03_pending_deflate_output_at_block_boundary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "codigo/tests/test_dictionary_v42.py", line 321, in test_t03_pending_deflate_output_at_block_boundary
+    c.import_source(archive({**fixture(), LIST: data}), ZIP, 0)
+  File "codigo/ain/catalog_v3.py", line 30, in import_source
+    return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "codigo/ain/dictionary_v11.py", line 185, in import_source
+    dictionary_zip.insert(db, rev, source_id, raw)
+  File "codigo/ain/dictionary_zip.py", line 100, in insert
+    verified = tuple(inventory(raw))
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "codigo/ain/dictionary_zip.py", line 81, in inventory
+    for _ in _lines(name, blocks, digest):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "codigo/ain/dictionary_zip.py", line 53, in _lines
+    for chunk in blocks:
+                 ^^^^^^
+  File "codigo/ain/netinfo_container.py", line 132, in _checked_blocks
+    yield from _payload(payload, entry)
+  File "codigo/ain/netinfo_container.py", line 116, in _payload
+    _check(stream is None or stream.eof)
+  File "codigo/ain/netinfo_container.py", line 31, in _check
+    raise ValueError('Estructura o integridad ZIP inválida')
+ValueError: Estructura o integridad ZIP inválida
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.473s
+
+FAILED (errors=1)
+test_t03_dos_metadata_and_reordered_directory (test_dictionary_v42.DictionaryV42Tests.test_t03_dos_metadata_and_reordered_directory) ... ok
+test_t03_pending_deflate_output_at_block_boundary (test_dictionary_v42.DictionaryV42Tests.test_t03_pending_deflate_output_at_block_boundary) ... ok
+test_t03_round_trip (test_dictionary_v42.DictionaryV42Tests.test_t03_round_trip) ... ok
+test_t04_boundaries_and_large_stream (test_dictionary_v42.DictionaryV42Tests.test_t04_boundaries_and_large_stream) ... ok
+test_t04_byte_limits (test_dictionary_v42.DictionaryV42Tests.test_t04_byte_limits) ... ok
+test_t04_crc_flags_and_undeclared_bytes (test_dictionary_v42.DictionaryV42Tests.test_t04_crc_flags_and_undeclared_bytes) ... ok
+test_t04_identity_and_history (test_dictionary_v42.DictionaryV42Tests.test_t04_identity_and_history) ... ok
+test_t04_inclusive_record_budgets (test_dictionary_v42.DictionaryV42Tests.test_t04_inclusive_record_budgets) ... ok
+test_t04_inventory (test_dictionary_v42.DictionaryV42Tests.test_t04_inventory) ... ok
+test_t04_no_synthetic_fallback (test_dictionary_v42.DictionaryV42Tests.test_t04_no_synthetic_fallback) ... ok
+test_t04_read_integrity (test_dictionary_v42.DictionaryV42Tests.test_t04_read_integrity) ... ok
+test_t04_rollback_after_writes (test_dictionary_v42.DictionaryV42Tests.test_t04_rollback_after_writes) ... ok
+test_t04_source_collision (test_dictionary_v42.DictionaryV42Tests.test_t04_source_collision) ... ok
+test_t04_structure (test_dictionary_v42.DictionaryV42Tests.test_t04_structure) ... ok
+test_t04_text_contract (test_dictionary_v42.DictionaryV42Tests.test_t04_text_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.489s
+
+OK

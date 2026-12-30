@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.2-IMPL · T03–T04
+
+Leer [implementación](especificacion/ux/AIN-S02_2_V4_2_IMPL.md), [contrato](especificacion/ux/AIN-S02_2_V4_2_RAT_CIERRE.md) y [perfil](.github/ain-s02-2-v4-2-impl/profile.json). Base 492f94446d9a733daf944eebec09322cb4f4755c. Verificar en el SHA de entrega PQA bilateral de entrada y salida, 625 controles (610 + 15), C01 166/551/0 y DO 115/115. Detenerse aquí tras verificar. B01–B05 abiertas. Sin importación real, migración, V4.3, S02.3, AIN-S04, AIN-04 ni fusión PR #9.
+
+## Historia
+
 # AIN-S02.2-V4.2-RAT-CIERRE · Contrato ratificado, implementación detenida
 
 Leer [contrato consolidado](especificacion/ux/AIN-S02_2_V4_2_RAT_CIERRE.md), [C01](continuidad/cierres/AIN-S02-2-V4-2-R1.json) y [perfil](.github/ain-s02-2-v4-2-rat-cierre/profile.json). Base fc984c1129afa40afe42f707d08481968095c496. Comprobar el PASS bilateral de este commit para certificar el cierre documental de Z01–Z06, 610 controles y C01 165/550/0. No volver a solicitar las seis decisiones. T03–T04 sin ejecutar, requieren autorización separada. B01–B05 abiertas. Sin importación real, migración, V4.3, S02.3, AIN-S04, AIN-04 ni fusión del PR #9.

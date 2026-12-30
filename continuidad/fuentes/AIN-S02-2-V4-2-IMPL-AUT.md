@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-V4.2-IMPL según DP02, DP07, Z01–Z06 y T03–T04. Aplica TDD, Code Review, C01 y PQA-01 bilateral. Preserva los 610 controles y B01–B05. Solo fixtures sintéticos, sin migrar, iniciar V4.3 ni fusionar el PR #9.
