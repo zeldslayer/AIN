@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-1-SEAM-R1",
+  "origen": "Respuesta explícita individual del propietario, 2026-12-30 (Lima); hora e ID exactos desconocidos. Plan prospectivo sellado en 4fc92d290fe84a3bd60ffa4fcaf1e3fd9ce0507f; presentación posterior al PASS bilateral, comentario 8231784513.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-R1-RESPUESTA.md",
+    "sha256": "52d2d5b52af83ab7d3d0406689049613c41ecdab3e45fcae0d5f5bea6e820ca2",
+    "desde": 1,
+    "hasta": 6
+  },
+  "texto_respuesta": "Mis decisiones para AIN-S02.2-V4.1-SEAM-RAT:\nV4.1-SI01: Sí\nV4.1-SI02: Sí\nV4.1-SI03: Sí\nObservaciones: Ninguna\nRegistra mis decisiones mediante C01 y PQA-01 bilateral. Preserva los 603 controles y B01–B05. No inicies implementación, V4.2, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "V4.1-SI01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-R1-RESPUESTA.md",
+        "sha256": "52d2d5b52af83ab7d3d0406689049613c41ecdab3e45fcae0d5f5bea6e820ca2",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "V4.1-SI02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-R1-RESPUESTA.md",
+        "sha256": "52d2d5b52af83ab7d3d0406689049613c41ecdab3e45fcae0d5f5bea6e820ca2",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "V4.1-SI03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-R1-RESPUESTA.md",
+        "sha256": "52d2d5b52af83ab7d3d0406689049613c41ecdab3e45fcae0d5f5bea6e820ca2",
+        "desde": 4,
+        "hasta": 4
+      }
+    }
+  ]
+}

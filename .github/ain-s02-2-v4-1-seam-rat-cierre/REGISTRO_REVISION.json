@@ -1,0 +1,60 @@
+{
+  "base_commit": "4fc92d290fe84a3bd60ffa4fcaf1e3fd9ce0507f",
+  "base_tree": "643ba3199918cb9d27435c78419b1255b13aac5d",
+  "cambios": {
+    ".github/ain-s02-2-v4-1-seam-rat-cierre/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión independiente y justificación exacta de rutas"
+    },
+    ".github/ain-s02-2-v4-1-seam-rat-cierre/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Gate sucesor: valida árbol, inventario, respuesta literal, C01, contrato sellado y replay 603"
+    },
+    ".github/ain-s02-2-v4-1-seam-rat-cierre/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas SHA-256 y población exacta de cambios"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-1-SEAM-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre prospectivo: tres disposiciones explícitas con líneas de evidencia"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-1-SEAM-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Cierre retrospectivo de autorización RAT previa, sin presellado"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-R1-RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Respuesta literal del propietario; tres decisiones, observaciones y restricciones"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-RAT-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Mensaje anterior literal que autorizó confirmar y presentar RAT"
+    },
+    "continuidad/planes/AIN-S02-2-V4-1-SEAM-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Índice retrospectivo de autorización RAT y referencia literal"
+    },
+    "especificacion/ux/AIN-S02_2_V4_1_SEAM_RAT_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Acta de ratificación; contrato, límites, reservas y conciliación C01"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta CI aditiva exclusiva V4.1 SEAM RAT CIERRE y longpaths, sin alterar perfiles anteriores."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Entrada vigente de ratificación, conserva sufijo histórico byte a byte."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente de 11 rutas, anclajes y hashes C01, inventario y huellas, replay y workflow aditivos, continuidad byte a byte. Sin hallazgos materiales. Proyección local parcial; certificación bilateral remota pendiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión independiente del candidato: contrato y plan sellados intactos, tres aprobaciones literales, autorización retrospectiva separada, reservas y límites preservados; T01–T02 no ejecutadas. Sin hallazgos materiales."
+  }
+}

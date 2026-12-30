@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-1-SEAM-RAT-AUT",
+  "origen": "Autorización espontánea anterior registrada retrospectivamente desde turno literal, 2026-12-30 Lima; hora e ID exactos desconocidos; acta 8231784513, sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-RAT-AUT.md",
+    "sha256": "aa601943b2a865973118902c1266ae2b8bd64252775645f9669b1b37b30680fb",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Continúa AIN-S02.2-V4.1-SEAM-RAT. Verifica el PASS bilateral de los 603 controles y presenta SI01–SI03 para ratificación. Preserva B01–B05. No inicies implementación ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.1-SEAM-RAT",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-SEAM-RAT-AUT.md",
+        "sha256": "aa601943b2a865973118902c1266ae2b8bd64252775645f9669b1b37b30680fb",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

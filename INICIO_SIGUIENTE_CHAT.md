@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.1-SEAM-RAT-CIERRE — ratificación recibida; certificación pendiente
+
+Base `4fc92d290fe84a3bd60ffa4fcaf1e3fd9ce0507f`, [PQA bilateral de espera](https://github.com/zeldslayer/AIN/actions/runs/52817345702). Leer [ratificación](especificacion/ux/AIN-S02_2_V4_1_SEAM_RAT_CIERRE.md), [contrato SEAM](especificacion/ux/AIN-S02_2_V4_1_SEAM.md), [cierre C01](continuidad/cierres/AIN-S02-2-V4-1-SEAM-R1.json), [perfil sucesor](.github/ain-s02-2-v4-1-seam-rat-cierre/profile.json). SI01–SI03 aprobadas explícitamente, C01 previsto 159/539/0, 603 históricos, B01–B05 abiertas. Solo documentación. No implementación, DDL, migración/importación real, V4.2, S02.3, AIN-S04, AIN-04 ni merge PR #9. Confirmar PASS bilateral exacto y solicitar autorización separada de V4.1-IMPL antes de TDD.
+
+## Antecedentes preservados (no operativos)
+
 # AIN-S02.2-V4.1-SEAM — revisión de frontera previa, pendiente PQA bilateral
 
 Base `6d6b01bc82b707c8df2dba4b6b6df6d59af21591`. Leer [frontera](especificacion/ux/AIN-S02_2_V4_1_SEAM.md), [preguntas prospectivas](continuidad/fuentes/AIN-S02-2-V4-1-SEAM-R1.md), [perfil](.github/ain-s02-2-v4-1-seam/profile.json). Autorización V4.1 registrada; falta ratificación específica de SI01–SI03 según DP07. C01 esperado 158/538/3, 603 controles históricos. B01–B05 abiertas. No implementación, importación real, DDL, migración, V4.2, S02.3, AIN-S04, AIN-04 ni merge PR #9. Confirmar PASS bilateral antes de presentar SI.
