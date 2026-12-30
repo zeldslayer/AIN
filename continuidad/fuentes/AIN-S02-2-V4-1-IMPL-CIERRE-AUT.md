@@ -1,0 +1,1 @@
+Continúa AIN-S02.2-V4.1-IMPL-CIERRE. Verifica el PASS bilateral de los 610 controles, concilia C01 (161/541/0) y formaliza el cierre de T01–T02. Preserva B01–B05. No inicies V4.2, S02.3 ni AIN-04 ni fusiones el PR #9.

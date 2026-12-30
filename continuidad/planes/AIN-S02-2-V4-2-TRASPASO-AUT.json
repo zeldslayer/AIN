@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-2-TRASPASO-AUT",
+  "origen": "Retrospectivo sin presellado. 01_AUTORIZACION.md, solo encargo de archivos. Fase contextual. Registro 2026-12-30 Lima, ID y hora desconocidos.",
+  "espacio": "AIN/AIN-S02/S02.2/AIN-S02-2-V4-2-TRASPASO-AUT",
+  "ids_esperados": [
+    "archivos"
+  ],
+  "decisiones": [
+    {
+      "id": "archivos",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_2.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-TRASPASO-AUT.md",
+        "sha256": "67ddc798976d2fa5488c319865a5178c7a1ea8268a2177363779d1674268634f",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "archivos"
+    }
+  ]
+}

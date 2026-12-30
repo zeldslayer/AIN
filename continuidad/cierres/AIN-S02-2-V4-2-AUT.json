@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-2-AUT",
+  "origen": "Retrospectivo sin presellado. Mensaje actual con cercas Markdown. Registro 2026-12-30 Lima, ID y hora desconocidos.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-AUT.md",
+    "sha256": "874b3f913f4767c943d6abaf0b10244c41c698e032da81a3ac728687e0396fbd",
+    "desde": 1,
+    "hasta": 16
+  },
+  "texto_respuesta": "```text\nRecupera AIN desde AIN_TRASPASO_V4.2.zip y el repositorio\nzeldslayer/AIN en GitHub. Lee 00_INICIO.md y los documentos\nde continuidad.\n\nAutorizo AIN-S02.2-V4.2 conforme a DP02, DP07 y T03–T04.\nEjecuta la auditoría de entrada y definición del contrato\nde importación ZIP, aplicando las skills pertinentes de\nMatt Pocock, C01 y PQA-01 bilateral.\n\nPreserva los 610 controles y B01–B05. Presenta las decisiones\npendientes para ratificación antes de implementar.\n\nNo importes datos reales, no migres la base, no inicies\nV4.3, S02.3, AIN-S04 ni AIN-04 ni fusiones el PR #9.\n```",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-2-AUT.md",
+        "sha256": "874b3f913f4767c943d6abaf0b10244c41c698e032da81a3ac728687e0396fbd",
+        "desde": 1,
+        "hasta": 16
+      }
+    }
+  ]
+}

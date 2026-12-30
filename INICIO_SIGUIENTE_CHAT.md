@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.2 · Espera de ratificación ZIP
+
+Verificar PASS bilateral del SHA de este checkpoint antes de presentar [R1](continuidad/fuentes/AIN-S02-2-V4-2-R1.md). Leer [auditoría y contrato](especificacion/ux/AIN-S02_2_V4_2.md) y [perfil](.github/ain-s02-2-v4-2/profile.json). Base cc542fbbe1450212485494a36614fdc35d7e43e9, [cierre V4.1](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8234810067). Previsión 610 controles, C01 165/550/6. Registrar respuesta literal antes de continuar. T03–T04 sin ejecutar. B01–B05 abiertas. Sin implementación, datos reales, migración, V4.3, S02.3, AIN-S04, AIN-04 ni fusión PR #9.
+
+## Historia conservada
+
 # AIN-S02.2-V4.1-IMPL — implementación candidata, PQA bilateral pendiente
 
 Base certificada `391557963c006abb7c8aee802215e44d2073c756`; [acta](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8232644015). Leer [implementación](especificacion/ux/AIN-S02_2_V4_1_IMPL.md), [contrato](especificacion/ux/AIN-S02_2_V4_1_SEAM.md), [perfil](.github/ain-s02-2-v4-1-impl/profile.json). 610 controles previstos (193 pruebas producto), C01 161/541/0 previsto; B01–B05 abiertas. T01–T02 candidatos. Confirmar PASS bilateral exacto antes del cierre. Sin V4.2, S02.3, AIN-S04, AIN-04, migración/importación real ni fusión PR #9.

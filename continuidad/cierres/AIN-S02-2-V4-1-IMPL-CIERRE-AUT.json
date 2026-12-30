@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-1-IMPL-CIERRE-AUT",
+  "origen": "Retrospectivo sin presellado. Cierre previo, historial disponible. Registro 2026-12-30 Lima, ID y hora desconocidos.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-IMPL-CIERRE-AUT.md",
+    "sha256": "2cab1c1c105533ad8b08ccd1f1cd33a4ff0515899634eb0ce0e4be0fb9d1b6fb",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Continúa AIN-S02.2-V4.1-IMPL-CIERRE. Verifica el PASS bilateral de los 610 controles, concilia C01 (161/541/0) y formaliza el cierre de T01–T02. Preserva B01–B05. No inicies V4.2, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.1-IMPL-CIERRE",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-IMPL-CIERRE-AUT.md",
+        "sha256": "2cab1c1c105533ad8b08ccd1f1cd33a4ff0515899634eb0ce0e4be0fb9d1b6fb",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

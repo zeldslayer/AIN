@@ -1,0 +1,84 @@
+{
+  "base_commit": "cc542fbbe1450212485494a36614fdc35d7e43e9",
+  "base_tree": "1c96194b5767a1da6877335443fb3a1a2f82dff5",
+  "cambios": {
+    ".github/ain-s02-2-v4-2/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Control de integridad, inventario y repetición de PQA bilateral."
+    },
+    ".github/ain-s02-2-v4-2/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control de integridad, inventario y repetición de PQA bilateral."
+    },
+    ".github/ain-s02-2-v4-2/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Control de integridad, inventario y repetición de PQA bilateral."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-1-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-2-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-2-TRASPASO-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-1-IMPL-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-2-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-2-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-2-TRASPASO-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "continuidad/planes/AIN-S02-2-V4-1-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "continuidad/planes/AIN-S02-2-V4-2-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "continuidad/planes/AIN-S02-2-V4-2-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "continuidad/planes/AIN-S02-2-V4-2-TRASPASO-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia literal y disposición C01 según lote, R1 sin cierre."
+    },
+    "especificacion/ux/AIN-S02_2_V4_2.md": {
+      "accion": "nuevo",
+      "justificacion": "Estado de espera, contrato y trazabilidad de límites y criterios."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Control de integridad, inventario y repetición de PQA bilateral."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Estado de espera, contrato y trazabilidad de límites y criterios."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Anclas y líneas de las tres fuentes y seis preguntas, huellas, diff permitido, ruta CI y replay del padre. Sin cambios protegidos.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "DP02/07 y T03–04 trazados a Z01–06. Reservas abiertas, semántica y enlaces excluidos. Solo metadatos agregados, sin producto ni datos importados.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-1-IMPL-CIERRE-AUT",
+  "origen": "Retrospectivo sin presellado. Cierre previo, historial disponible. Registro 2026-12-30 Lima, ID y hora desconocidos.",
+  "espacio": "AIN/AIN-S02/S02.2/AIN-S02-2-V4-1-IMPL-CIERRE-AUT",
+  "ids_esperados": [
+    "AIN-S02.2-V4.1-IMPL-CIERRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V4.1-IMPL-CIERRE",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_2.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-1-IMPL-CIERRE-AUT.md",
+        "sha256": "2cab1c1c105533ad8b08ccd1f1cd33a4ff0515899634eb0ce0e4be0fb9d1b6fb",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V4.1-IMPL-CIERRE"
+    }
+  ]
+}
