@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-3-AUT",
+  "origen": "Registro retrospectivo sin presellado. 2026-12-30 Lima, ID y hora desconocidos. Selección del título propuesto. Alcance contextual limitado al contrato documental.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-AUT.md",
+    "sha256": "98ec840bc51a884ef1732f01b022300fcd56667dd71df11dc9f4561441af3e2a",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "## Siguiente etapa autorizable\n\n**AIN-S02.2-V4.3 — Auditoría de entrada y definición del contrato de enlaces de donantes.**",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.3",
+      "estado": "aprobacion_contextual",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-AUT.md",
+        "sha256": "98ec840bc51a884ef1732f01b022300fcd56667dd71df11dc9f4561441af3e2a",
+        "desde": 1,
+        "hasta": 3
+      }
+    }
+  ],
+  "confirmacion_asistente": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-CONTEXTO.md",
+    "sha256": "da81b5a0adf0007431921857f7349eb4c5fa8b564c08b59fa4ec40ab5084b712",
+    "desde": 1,
+    "hasta": 1
+  }
+}

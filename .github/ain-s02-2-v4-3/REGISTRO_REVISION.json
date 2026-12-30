@@ -1,0 +1,76 @@
+{
+  "base_commit": "c6922488a4876d4b5fb1aa03a6fb4a8be4fdee65",
+  "base_tree": "62edbffdb20f7fa5ddc74d1be214177d638b55db",
+  "cambios": {
+    ".github/ain-s02-2-v4-3/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazar el diff en dos ejes."
+    },
+    ".github/ain-s02-2-v4-3/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Repetir V4.2 y verificar alcance, C01 y perfil."
+    },
+    ".github/ain-s02-2-v4-3/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Fijar inventario y SHA-256 excepto el propio perfil."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-2-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Preservar evidencia de AIN-S02-2-V4-2-IMPL-CIERRE-AUT según C01."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-3-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Preservar evidencia de AIN-S02-2-V4-3-AUT según C01."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-2-IMPL-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar evidencia de AIN-S02-2-V4-2-IMPL-CIERRE-AUT según C01."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-3-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar evidencia de AIN-S02-2-V4-3-AUT según C01."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-3-CONTEXTO.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar evidencia de AIN-S02-2-V4-3-CONTEXTO según C01."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-3-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar evidencia de AIN-S02-2-V4-3-R1 según C01."
+    },
+    "continuidad/planes/AIN-S02-2-V4-2-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Preservar evidencia de AIN-S02-2-V4-2-IMPL-CIERRE-AUT según C01."
+    },
+    "continuidad/planes/AIN-S02-2-V4-3-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Preservar evidencia de AIN-S02-2-V4-3-AUT según C01."
+    },
+    "continuidad/planes/AIN-S02-2-V4-3-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Preservar evidencia de AIN-S02-2-V4-3-R1 según C01."
+    },
+    "especificacion/ux/AIN-S02_2_V4_3.md": {
+      "accion": "nuevo",
+      "justificacion": "Definir propuestas DP03/07, evidencia, cardinalidad, historial y T05–T06."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Agregar enrutamiento de la rama documental."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Anteponer el estado vigente y conservar historia."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente del diferencial de 15 rutas frente a c6922488. 13 altas y dos modificaciones. Verificados anclajes, distinción de mandatos, siete preguntas literales, enlaces, huellas, perfil y ruta de CI con repetición de V4.2. Historial preservado.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "DP03/DP07, PF05, CA03 y T05–T06. Se aclaró T05-A con una evidencia por relación, 14 usos de nueve campos distintos, de acuerdo con el esquema. Las claves y el significado de las referencias quedan pendientes de ratificación. Sin cambios de producto ni de reservas.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

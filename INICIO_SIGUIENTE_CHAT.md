@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.3 · Auditoría y contrato de enlaces en espera
+
+Base c6922488a4876d4b5fb1aa03a6fb4a8be4fdee65. [Cierre V4.2](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8237396505). Verificar la salida PQA bilateral del commit documental y [perfil](.github/ain-s02-2-v4-3/profile.json) antes de presentar [R1](continuidad/fuentes/AIN-S02-2-V4-3-R1.md). Leer [contrato propuesto](especificacion/ux/AIN-S02_2_V4_3.md). Previsión de 625 controles y C01 169/560/7. Conservar la respuesta antes de continuar. T05–T06 sin ejecutar. B01–B05 y rendimiento abiertos. Sin implementación, importación, migración, V4.4, S02.3, AIN-S04, AIN-04 ni fusión del PR #9.
+
+## Historia
+
 # AIN-S02.2-V4.2-IMPL · T03–T04
 
 Leer [implementación](especificacion/ux/AIN-S02_2_V4_2_IMPL.md), [contrato](especificacion/ux/AIN-S02_2_V4_2_RAT_CIERRE.md) y [perfil](.github/ain-s02-2-v4-2-impl/profile.json). Base 492f94446d9a733daf944eebec09322cb4f4755c. Verificar en el SHA de entrega PQA bilateral de entrada y salida, 625 controles (610 + 15), C01 166/551/0 y DO 115/115. Detenerse aquí tras verificar. B01–B05 abiertas. Sin importación real, migración, V4.3, S02.3, AIN-S04, AIN-04 ni fusión PR #9.
