@@ -1,0 +1,88 @@
+{
+  "base_commit": "971beec6d20c78cf225d6988abf5c9b7f7bb48b1",
+  "base_tree": "133b5c2e8b1fc504afc9bfc42806b2cabdd023f0",
+  "cambios": {
+    ".github/ain-s02-2-v4-3-impl/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Disposición por eje y ruta"
+    },
+    ".github/ain-s02-2-v4-3-impl/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Señales RED y GREEN"
+    },
+    ".github/ain-s02-2-v4-3-impl/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay, población exacta y C01"
+    },
+    ".github/ain-s02-2-v4-3-impl/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Huellas del delta"
+    },
+    ".github/ain-s02-2-v4-3-impl/scale.py": {
+      "accion": "nuevo",
+      "justificacion": "Mediciones E07 sintéticas"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Rama bilateral aislada"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad sin activar V4.4"
+    },
+    "codigo/ain/catalog_v3.py": {
+      "accion": "modificado",
+      "justificacion": "Exponer E06"
+    },
+    "codigo/ain/dictionary_links.py": {
+      "accion": "nuevo",
+      "justificacion": "Resolución, verificación y publicación E01–E06"
+    },
+    "codigo/ain/dictionary_v11.py": {
+      "accion": "modificado",
+      "justificacion": "Copia E05 en cada sucesor"
+    },
+    "codigo/tests/test_dictionary_v43.py": {
+      "accion": "nuevo",
+      "justificacion": "Casos independientes T05 y T06"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-3-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Conservar mandato literal y trazabilidad de AIN-S02-2-V4-3-IMPL-AUT en cierres"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-3-REANUDAR.json": {
+      "accion": "nuevo",
+      "justificacion": "Conservar mandato literal y trazabilidad de AIN-S02-2-V4-3-REANUDAR en cierres"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-3-IMPL-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Conservar mandato literal y trazabilidad de AIN-S02-2-V4-3-IMPL-AUT en fuentes"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-3-REANUDAR.md": {
+      "accion": "nuevo",
+      "justificacion": "Conservar mandato literal y trazabilidad de AIN-S02-2-V4-3-REANUDAR en fuentes"
+    },
+    "continuidad/planes/AIN-S02-2-V4-3-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Conservar mandato literal y trazabilidad de AIN-S02-2-V4-3-IMPL-AUT en planes"
+    },
+    "continuidad/planes/AIN-S02-2-V4-3-REANUDAR.json": {
+      "accion": "nuevo",
+      "justificacion": "Conservar mandato literal y trazabilidad de AIN-S02-2-V4-3-REANUDAR en planes"
+    },
+    "especificacion/ux/AIN-S02_2_V4_3_IMPL.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad de DP03 y DP07"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "AGENTS, protocolo y calidad. Inventario, C01 literal, TDD, historial y consistencia de copias. Dos revisiones independientes sobre proyección Git de la base, 18 rutas. H01 procedencia y H02 copia, materiales corregidos y revalidados en de0a3ae local. 14/14 focales y 112/112 en proyección. Perfil y registro sellados tras revisión. Verificar el SHA remoto en ambos sistemas. B01–B05 y rendimiento abiertos.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "DP03 y DP07 según contrato E01–E07 y mandato literal. T05 y T06 solo sintéticos. Sin DDL ni migración, V4.4, S02.3, AIN-04 o fusión. Dos revisiones independientes sobre proyección Git de la base, 18 rutas. H01 procedencia y H02 copia, materiales corregidos y revalidados en de0a3ae local. 14/14 focales y 112/112 en proyección. Perfil y registro sellados tras revisión. Verificar el SHA remoto en ambos sistemas. B01–B05 y rendimiento abiertos.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

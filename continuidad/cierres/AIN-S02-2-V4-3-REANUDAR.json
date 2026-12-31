@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-3-REANUDAR",
+  "origen": "Propietario, orden 1 de 2. 2026-12-30 Lima, hora e ID desconocidos. Transcripción retrospectiva sin presellado. Solo reanudación.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-REANUDAR.md",
+    "desde": 1,
+    "hasta": 1,
+    "sha256": "0bcd7b78b169694cd438a04cd44f29461bd8130b0966d2045f52d21f1d2c9f45"
+  },
+  "texto_respuesta": "continuar desde V4.3",
+  "resultados": [
+    {
+      "id": "V4.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-REANUDAR.md",
+        "desde": 1,
+        "hasta": 1,
+        "sha256": "0bcd7b78b169694cd438a04cd44f29461bd8130b0966d2045f52d21f1d2c9f45"
+      }
+    }
+  ]
+}

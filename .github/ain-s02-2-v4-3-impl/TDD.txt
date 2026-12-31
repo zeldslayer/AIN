@@ -1,0 +1,43 @@
+cd codigo
+python -B -m unittest discover -s tests -p test_dictionary_v43.py -v
+Extracto de ciclos locales, acumulativos. Proyección inicial de 98 pruebas.
+1 frontera ausente. 4 cardinalidad y orden. 7 sucesores y argumentos.
+11 inyección SQL (primera ejecución con transacciones de fixture pendientes,
+corregidas con commit explícito antes de verificar el error de evidencia).
+12 omisión de escritura. Ordinales de prueba ajustados al mapa de V4.3.
+AttributeError: 'CatalogV3' object has no attribute 'publish_donor_links'
+Ran 1 test in 0.006s
+FAILED (errors=1)
+Ran 1 test in 0.008s
+OK
+AssertionError: Lists differ: [(2, None), (2, None)] != [(2, 'ambiguous_target'), (2, 'ambiguous_target')]
+Ran 4 tests in 0.039s
+FAILED (failures=1, errors=2)
+Ran 4 tests in 0.040s
+OK
+AssertionError: {'links': ({'edge_no': 1, 'role': 'Master_v[5852 chars] 1})} != {'revision': 1, 'source_id': 'ad1f4e6bba294[83 chars]: ()}
+Ran 7 tests in 0.058s
+FAILED (failures=1, errors=2)
+Ran 7 tests in 0.090s
+OK
+AssertionError: IntegrityError not raised
+Ran 11 tests in 0.135s
+FAILED (failures=1, errors=8)
+AssertionError: ValueError not raised
+Ran 11 tests in 0.192s
+FAILED (failures=1)
+Ran 11 tests in 0.221s
+OK
+AssertionError: ValueError not raised
+Ran 12 tests in 0.223s
+FAILED (failures=1)
+Ran 12 tests in 0.220s
+OK
+Revisión H01/H02. Procedencia contradictoria y copia parcial. Reejecución focal.
+AssertionError: ValueError not raised
+AssertionError: Lists differ: ['BEG[13042 chars]);', 'INSERT INTO "dict_donor_edge" VALUES(4,1[512973 chars]IT;'] != ['BEG[13042 chars]);', "CREATE TABLE dict_member(\n        sourc[380221 chars]IT;']
+AssertionError: ValueError not raised
+Ran 14 tests in 0.305s
+FAILED (failures=3)
+Ran 14 tests in 0.315s
+OK

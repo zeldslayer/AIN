@@ -68,6 +68,13 @@ def _parse_records(raw):
     return records
 
 
+def _identical_prefix(db, rev, size):
+    sql = 'SELECT * FROM dict_donor_edge WHERE rev=? AND edge_no<=? ORDER BY edge_no'
+    parent = db.execute(sql, (rev-1, size))
+    child = db.execute(sql, (rev, size))
+    return all(child.fetchone() == (rev, *row[1:]) for row in parent)
+
+
 def _append_revision(db, latest, reason="synthetic import"):
     rev = latest + 1
     db.execute('INSERT INTO dict_revision VALUES (?,?,?,?)',
@@ -89,6 +96,15 @@ def _append_revision(db, latest, reason="synthetic import"):
         db.execute("""INSERT INTO dict_claim_evidence
             SELECT ?,claim_no,evidence_no,purpose,source_id,member_no,record_no,ordinal,note
             FROM dict_claim_evidence WHERE rev=?""", (rev, latest))
+        db.execute("""INSERT INTO dict_donor_edge
+            SELECT ?,edge_no,from_source_id,from_member_no,from_record_no,from_ordinal,
+                   to_source_id,to_member_no,to_record_no,to_ordinal,relation_literal,raw_reference,
+                   relation_state,evidence_source_id,evidence_member_no,evidence_record_no,evidence_ordinal
+            FROM dict_donor_edge WHERE rev=?""", (rev, latest))
+        size = db.execute('SELECT count(*) FROM dict_donor_edge WHERE rev=?', (latest,)).fetchone()[0]
+        copied = db.execute('SELECT count(*) FROM dict_donor_edge WHERE rev=?', (rev,)).fetchone()[0]
+        if copied != size or (size and not _identical_prefix(db, rev, size)):
+            raise ValueError('Copia de enlaces incompleta')
     return rev
 
 
