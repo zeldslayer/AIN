@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.4-RAT-CIERRE · Contrato ratificado, implementación detenida
+
+Leer [contrato consolidado](especificacion/ux/AIN-S02_2_V4_4_RAT_CIERRE.md), [C01](continuidad/cierres/AIN-S02-2-V4-4-R1.json) y [perfil](.github/ain-s02-2-v4-4-rat-cierre/profile.json). Base 77317fb1d2b7d45fb63f0be721611783a448cfd0; [PQA previo 52891672503](https://github.com/zeldslayer/AIN/actions/runs/52891672503). A01–A07 ratificadas sin observaciones. Confirmar PQA bilateral del SHA de cierre con 639 controles por sistema, 222 pruebas de producto, DO115/115 y C01 174/571/0. T07–T08 sin ejecutar, requieren autorización separada. B01–B05 y rendimiento abiertos. Solo fixtures sintéticos en eventual implementación; sin migración real, V4.5, S02.3, AIN-04 ni fusión PR #9.
+
+## Historia
+
 # AIN-S02.2-V4.4 · Auditoría y contrato en espera de R1
 
 Base cd6aa5136ab1820c90f308660e8a460264dd24e1. [Cierre V4.3](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8242428110). Verificar PQA bilateral del SHA documental y [perfil](.github/ain-s02-2-v4-4/profile.json) antes de presentar [A01–A07](continuidad/fuentes/AIN-S02-2-V4-4-R1.md). Leer [contrato candidato](especificacion/ux/AIN-S02_2_V4_4.md). 639 controles históricos, 222 de producto, DO 115/115 y C01 previsto 174/571/7. Registrar respuesta literal y cierre R1 antes de solicitar implementación. B01–B05 y rendimiento abiertos. Sin implementación, migración real, V4.5, S02.3, AIN-04 ni fusión PR #9.

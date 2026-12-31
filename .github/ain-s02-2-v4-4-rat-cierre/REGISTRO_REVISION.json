@@ -1,0 +1,48 @@
+{
+  "base_commit": "77317fb1d2b7d45fb63f0be721611783a448cfd0",
+  "base_tree": "9bb57f4e67fa05b5764723194c0a3dd6cf4c6680",
+  "cambios": {
+    ".github/ain-s02-2-v4-4-rat-cierre/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registrar ambos ejes de revisión y delta exacto."
+    },
+    ".github/ain-s02-2-v4-4-rat-cierre/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "PQA bilateral con replay íntegro del padre y verificación exacta de ratificaciones, contrato e inventario."
+    },
+    ".github/ain-s02-2-v4-4-rat-cierre/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Fijar huellas SHA-256 de todas las rutas salvo el perfil mismo."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-4-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Cerrar individualmente los siete registros del plan prospectivo, con evidencia por línea."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-4-R1-RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Preservar ocho líneas literales del propietario."
+    },
+    "especificacion/ux/AIN-S02_2_V4_4_RAT_CIERRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Consolidar las siete cláusulas ratificadas por reproducción exacta y referencia inmutable de criterios."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Enrutar únicamente nueva rama documental sin alterar rutas previas."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Anteponer el estado vigente y preservar íntegro el historial."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Ocho rutas, fuente literal con ocho líneas, anclajes individuales, inventario exacto; las siete cláusulas reproducidas sin cambios, preguntas y plan sellados intactos; workflow aditivo y replay del padre.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Ratificación explícita A01–A07 sin observaciones; se conserva contrato completo, escenarios T07–T08 y reserva B01–B05 y rendimiento. No se autoriza implementación, cambios de esquema ni fusión.",
+    "hallazgos_materiales_abiertos": []
+  }
+}
