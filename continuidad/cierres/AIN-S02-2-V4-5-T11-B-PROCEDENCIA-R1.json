@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1",
+  "origen": "Respuestas literales del propietario, 2026-12-31 Lima; ID y hora exactos desconocidos. Plan prospectivo certificado antes de presentación.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1-RESPUESTA.md",
+    "sha256": "3010a04abab35d5527ca34dc8f8be782e912a05414701036ed997b2e986e95cb",
+    "desde": 1,
+    "hasta": 8
+  },
+  "texto_respuesta": "Mis respuestas para AIN-S02.2-V4.5-T11-B-PROCEDENCIA-RAT:\nPRV01: Si lo confirmo\nPRV02: Si lo he extraido\nPRV03: 1.21.2-f5 todosblos dlc con modtools y harmony\nPRV04: Sí\nPRV05: Sí\nObservaciones: Ninguna\nRegistra las respuestas mediante C01 y PQA-01 bilateral. Preserva los 676 controles, B01–B05 y la reserva de rendimiento. No ejecutes cotejo real, importación ni migración, no inicies T12, S02.3, AIN-S04 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "PRV01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1-RESPUESTA.md",
+        "sha256": "3010a04abab35d5527ca34dc8f8be782e912a05414701036ed997b2e986e95cb",
+        "desde": 2,
+        "hasta": 2
+      },
+      "alcance": "Confirma tercera versión y documento aportado por propietario; no confirma método, herramienta/versión, fecha ni null."
+    },
+    {
+      "id": "PRV02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1-RESPUESTA.md",
+        "sha256": "3010a04abab35d5527ca34dc8f8be782e912a05414701036ed997b2e986e95cb",
+        "desde": 3,
+        "hasta": 3
+      },
+      "alcance": "Confirma extracción por propietario; herramienta se confirma en PRV03, no edición, fecha ni versión de herramienta."
+    },
+    {
+      "id": "PRV03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1-RESPUESTA.md",
+        "sha256": "3010a04abab35d5527ca34dc8f8be782e912a05414701036ed997b2e986e95cb",
+        "desde": 4,
+        "hasta": 4
+      },
+      "alcance": "Confirma CS1 1.21.2-f5, todos los DLC, ModTools y Harmony; no entorno de captura ni versiones de herramientas."
+    },
+    {
+      "id": "PRV04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1-RESPUESTA.md",
+        "sha256": "3010a04abab35d5527ca34dc8f8be782e912a05414701036ed997b2e986e95cb",
+        "desde": 5,
+        "hasta": 5
+      },
+      "alcance": "Ratifica aislamiento según texto presellado, no ejecución."
+    },
+    {
+      "id": "PRV05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1-RESPUESTA.md",
+        "sha256": "3010a04abab35d5527ca34dc8f8be782e912a05414701036ed997b2e986e95cb",
+        "desde": 6,
+        "hasta": 6
+      },
+      "alcance": "Ratifica alcance de eventual lectura diagnóstica según texto presellado, no ejecución."
+    }
+  ]
+}

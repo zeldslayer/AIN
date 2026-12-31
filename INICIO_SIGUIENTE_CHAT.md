@@ -1,3 +1,7 @@
+# Estado candidato — AIN-S02.2-V4.5-T11-B-PROCEDENCIA-RAT
+
+[Respuestas PRV01–PRV05 registradas y PRV06 pendiente](especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA_RAT.md), base a47e21ad86b572f20bda0dfe08ae3e483f4f68a1. PQA bilateral 676, C01 187/600/1 previstos. Tres confirmaciones parciales y dos ratificaciones completas, no cierre definitivo de procedencia. Presentar PRV06 solo después de PASS bilateral. B01–B05 y rendimiento abiertos. Sin cotejo real, importación, migración, T12, S02.3, AIN-S04, AIN-04 ni fusión PR #9.
+
 # Estado candidato — AIN-S02.2-V4.5-T11-B-PROCEDENCIA
 
 PRE cerrado por acta #8261484213. [Expediente y plan de procedencia](especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA.md), base ebc5c521fe6eb1ea8f893d8afa0c8ae0102f3f2b; 676 controles, C01 185/598/5 previstos. No presentar PRV01–PRV05 hasta PASS bilateral. No abrir fuentes, cotejo real, importación, migración, T12, S02.3, AIN-S04, AIN-04 ni fusión PR #9. B01–B05 y rendimiento abiertos. Siguiente: PROCEDENCIA-RAT.

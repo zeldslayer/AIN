@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2",
+  "origen": "Plan complementario prospectivo 2026-12-31 Lima; presentar tras PASS bilateral del sucesor.",
+  "espacio": "AIN/AIN-S02/S02.2/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2",
+  "ids_esperados": [
+    "PRV06"
+  ],
+  "decisiones": [
+    {
+      "id": "PRV06",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA_RAT.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2.md",
+        "sha256": "d27ca2646e5f27a7ce22916a02bd5c000307a9ef9038d7678796c3bcb6af7ab6",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "PRV06"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT",
+  "origen": "Mandato del propietario, 2026-12-31 Lima; ID y hora exactos desconocidos. Registro retrospectivo sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.md",
+    "sha256": "8af14bc87c556d82ae37fbdf1d3c7f98846dd8bc648c0b23489cb2b7c379e896",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa\nAIN-S02.2-V4.5-T11-B-PROCEDENCIA-RAT — Confirmación bilateral de los 676 controles y presentación de PRV01–PRV05 para ratificación.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.5-T11-B-PROCEDENCIA-RAT",
+      "estado": "aprobacion_contextual",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.md",
+        "sha256": "8af14bc87c556d82ae37fbdf1d3c7f98846dd8bc648c0b23489cb2b7c379e896",
+        "desde": 1,
+        "hasta": 2
+      }
+    }
+  ],
+  "confirmacion_asistente": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-CONF.md",
+    "sha256": "47bbb44006b8dc990cc7c5f3f4212d79d8a9a9fa325abdb3ea7f7df85684b0b5",
+    "desde": 3,
+    "hasta": 3
+  }
+}

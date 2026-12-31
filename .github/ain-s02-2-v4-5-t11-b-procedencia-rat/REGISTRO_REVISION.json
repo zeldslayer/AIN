@@ -1,0 +1,72 @@
+{
+  "base_commit": "a47e21ad86b572f20bda0dfe08ae3e483f4f68a1",
+  "base_tree": "6e8f89d1f3b6c4fca49ef55080fccc587a534628",
+  "cambios": {
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-rat/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellado, revisión y replay documental."
+    },
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-rat/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Sellado, revisión y replay documental."
+    },
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-rat/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellado, revisión y replay documental."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta CI aislada y aditiva."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador histórico preservado."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 respuesta literal, disposición acotada o complemento prospectivo."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 respuesta literal, disposición acotada o complemento prospectivo."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1-RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 respuesta literal, disposición acotada o complemento prospectivo."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 respuesta literal, disposición acotada o complemento prospectivo."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 respuesta literal, disposición acotada o complemento prospectivo."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-CONF.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 respuesta literal, disposición acotada o complemento prospectivo."
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 respuesta literal, disposición acotada o complemento prospectivo."
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 respuesta literal, disposición acotada o complemento prospectivo."
+    },
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA_RAT.md": {
+      "accion": "nuevo",
+      "justificacion": "Confirmaciones, límites y faltantes sin inferencia."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Pasada estándares: literal, anclajes, C01 prospectivo complementario, hashes, inventario y rutas CI. Mismo revisor, no revisión independiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Pasada especificación: confirmaciones parciales registradas dentro de su alcance, PRV06 pendiente bloqueante de ejecución, sin transferir datos de otra extracción. Revisión documental no equivale a procedencia completa ni PASS bilateral."
+  }
+}

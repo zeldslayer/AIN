@@ -1,0 +1,37 @@
+{
+  "base_commit": "a47e21ad86b572f20bda0dfe08ae3e483f4f68a1",
+  "base_tree": "6e8f89d1f3b6c4fca49ef55080fccc587a534628",
+  "added": [
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-rat/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-rat/gate.py",
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-rat/profile.json",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.json",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.json",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1-RESPUESTA.md",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2.md",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.md",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-CONF.md",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2.json",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.json",
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA_RAT.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-rat/REGISTRO_REVISION.json": "2e51b570b49b6cea75c8ab919441c959fdc1c6dddb6eabad233585041e3ebade",
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-rat/gate.py": "2e0b04f574a8ebd78e5437a466017277028b16b1c711b3b2231613b243755a41",
+    ".github/workflows/ain-ci.yml": "93aa2194bb4cf69816a08c2d95cb4d5c8911b3bd303b9590c9e93cbe571a1a84",
+    "INICIO_SIGUIENTE_CHAT.md": "0b0c656ab3f47713e7ca4b8e6bc7bde38cdcb32df46d3a1c69d920ab46a7d768",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.json": "0912f41c3128300d639ae1c4642beff71271d686bad265fbe38a02825c9b1be1",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.json": "005f01010658b4240765be403a6853ede753ee0522021e7923daffd1f0bcac9d",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1-RESPUESTA.md": "3010a04abab35d5527ca34dc8f8be782e912a05414701036ed997b2e986e95cb",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2.md": "d27ca2646e5f27a7ce22916a02bd5c000307a9ef9038d7678796c3bcb6af7ab6",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.md": "8af14bc87c556d82ae37fbdf1d3c7f98846dd8bc648c0b23489cb2b7c379e896",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-CONF.md": "47bbb44006b8dc990cc7c5f3f4212d79d8a9a9fa325abdb3ea7f7df85684b0b5",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2.json": "28bcd5aa1d3131f9c71456bcd1da8cc67282f15a33adfde82aae025f7f849ec6",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-RAT-AUT.json": "ed98d4df80422a4a5a80c0b2228a914b4968a5735180309b1734a5abb9149049",
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA_RAT.md": "2b9c280d55e0e295b381b05e5b21cfbc6db78f7c212f0b8ca501f95008f67e73"
+  }
+}
