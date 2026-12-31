@@ -1,3 +1,7 @@
+# Estado candidato — AIN-S02.2-V4.5-T11-B-PROCEDENCIA-R2
+
+[PRV06 ratificada](especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA_R2.md), base ed8a599c838bd71dd9b79b38ecb6a6ab244d152e. PQA bilateral 676, C01 187/600/0 previstos. Métodos limitados y null aceptados; nueva extracción ModTools solo si brecha concreta y autorización separada. No cierre definitivo hasta PASS bilateral; CB01–CB07 no_evaluado, B01–B05 y rendimiento abiertos. Sin cotejo real, importación, migración, T12, S02.3, AIN-S04, AIN-04 ni fusión PR #9. Siguiente: PROCEDENCIA-R2-CIERRE.
+
 # Estado candidato — AIN-S02.2-V4.5-T11-B-PROCEDENCIA-RAT
 
 [Respuestas PRV01–PRV05 registradas y PRV06 pendiente](especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA_RAT.md), base a47e21ad86b572f20bda0dfe08ae3e483f4f68a1. PQA bilateral 676, C01 187/600/1 previstos. Tres confirmaciones parciales y dos ratificaciones completas, no cierre definitivo de procedencia. Presentar PRV06 solo después de PASS bilateral. B01–B05 y rendimiento abiertos. Sin cotejo real, importación, migración, T12, S02.3, AIN-S04, AIN-04 ni fusión PR #9.

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2",
+  "origen": "Respuesta literal del propietario posterior al acta #8265030923; fecha local 2026-12-31, ID y hora exactos no disponibles.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2-RESPUESTA.md",
+    "sha256": "bb250014bac7e434c2d5b76e717988bddb17718271ca4f568ff67195403bc1a6",
+    "desde": 1,
+    "hasta": 3
+  },
+  "texto_respuesta": "PRV06: Sí, ratifico.\nObservaciones: De todas maneras si tienes alguna duda, cuando se necesites me puedes enviar los scripts completos para una nueva extraccion con modtools\nRegistra mi decisión mediante C01 y PQA-01 bilateral. Preserva los 676 controles, B01–B05 y la reserva de rendimiento. No ejecutes cotejo real, importación ni migración, no inicies T12, S02.3, AIN-S04 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "PRV06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2-RESPUESTA.md",
+        "sha256": "bb250014bac7e434c2d5b76e717988bddb17718271ca4f568ff67195403bc1a6",
+        "desde": 1,
+        "hasta": 1
+      },
+      "alcance": "Ratifica íntegramente null y métodos limitados del plan R2 presellado. Observación admite solicitar scripts completos para nueva extracción ModTools si necesaria; no autoriza extraer, leer, importar ni ejecutar T11-B."
+    }
+  ]
+}

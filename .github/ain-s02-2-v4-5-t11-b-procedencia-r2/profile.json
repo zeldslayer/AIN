@@ -1,0 +1,25 @@
+{
+  "base_commit": "ed8a599c838bd71dd9b79b38ecb6a6ab244d152e",
+  "base_tree": "c40e06d73ea2e822534e15c5fd26c9a8bca014b8",
+  "added": [
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-r2/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-r2/gate.py",
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-r2/profile.json",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2.json",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2-RESPUESTA.md",
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA_R2.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-r2/REGISTRO_REVISION.json": "50893c66b6387cc12e4ad02b0cf6568f90c2baeaaf10415bfcb504fe79e71bc8",
+    ".github/ain-s02-2-v4-5-t11-b-procedencia-r2/gate.py": "6f838a433cfa9d630c589fa4e73dd9a5eb6b96834def32cd5a5204b1b549644f",
+    ".github/workflows/ain-ci.yml": "0e35cb6b81c96d9c6b39298d49a1021d698d3aea17a32f25bbcc9d80da934881",
+    "INICIO_SIGUIENTE_CHAT.md": "ceb830cd91f774199aa2009e88fb6bb814b371548547877e6fec19c56e0801f4",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2.json": "bed8c4f79578d1ed79eed71c395db2bdee5e3e2dadd7bdb278a9f311dda848fd",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R2-RESPUESTA.md": "bb250014bac7e434c2d5b76e717988bddb17718271ca4f568ff67195403bc1a6",
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA_R2.md": "8c7c759b07712b7f4facf48ab934c53546b7d019530c3692de138b4a4c787493"
+  }
+}
