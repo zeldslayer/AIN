@@ -1,0 +1,39 @@
+{
+  "base_commit": "ebc5c521fe6eb1ea8f893d8afa0c8ae0102f3f2b",
+  "base_tree": "74ce07ddc1c782fe65c3025c10331e1604101474",
+  "added": [
+    ".github/ain-s02-2-v4-5-t11-b-procedencia/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v4-5-t11-b-procedencia/gate.py",
+    ".github/ain-s02-2-v4-5-t11-b-procedencia/profile.json",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.json",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-AUT.json",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.md",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-CONF.md",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-AUT.md",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.md",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.json",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-AUT.json",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.json",
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v4-5-t11-b-procedencia/REGISTRO_REVISION.json": "ba70f322606f126c9a2dbf4902f640ad0f67de8351b1fa2d2a52c591180f7f2f",
+    ".github/ain-s02-2-v4-5-t11-b-procedencia/gate.py": "a24007a366da31434bb942f2379820fffeb58eea936bc20da631b5c55d67c63e",
+    ".github/workflows/ain-ci.yml": "3d222ff3fac87d5f4565208c18875772996b5bfef2e17eb30642b6abb3a144ea",
+    "INICIO_SIGUIENTE_CHAT.md": "79be8d523988f831a07e757c5d87783779d3e3e1f64939ccb36764df1dcc70f2",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.json": "feb4a9fda4af20d4e4f15999fd7b4c7196c9024eed8dd125edd8ef56b25ebf88",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-AUT.json": "496bbd6c9745ed17e560c24335f681e6276423fdc7d32cd7dd10a0e1c67777fb",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.md": "99108de9de11249e0d6785e31b55c8249fc6cb3882e20fc206a352b0e3d4bf30",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-CONF.md": "879db0a5e332be681558402185726b1668507239e8cc25e3267f134cff5a15fd",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-AUT.md": "a9bc58ebc58ce85de0ed3caf74818b13a6d5bf949eb631b35068399e7c530ceb",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.md": "f901507f3ab0680a26ee25d7adcdae006a33149cfa63b14a50465f987455983b",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.json": "09a371069ab4df9e2638521eb1532a7f2a2749c9137a20cc2102137606ee6988",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-AUT.json": "592a7284697936ce5a3b2c3ee81012c8fbe9d9fa1bce3849db8e7ca87f4df3c7",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.json": "67e4359d5f962619d79d6227958d918a6d2d5d3dd6be5239cda3314c68789b93",
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA.md": "21619446dcaef55a19274fe712e5d19aa59d1ef317d19c9998dce40ea5a2ba74"
+  }
+}

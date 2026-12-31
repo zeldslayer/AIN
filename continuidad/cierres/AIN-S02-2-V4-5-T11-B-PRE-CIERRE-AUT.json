@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT",
+  "origen": "Mandato del propietario, 2026-12-31 Lima; ID y hora exactos desconocidos. Registro retrospectivo sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.md",
+    "sha256": "99108de9de11249e0d6785e31b55c8249fc6cb3882e20fc206a352b0e3d4bf30",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa\nAIN-S02.2-V4.5-T11-B-PRE-CIERRE — Confirmación bilateral de los 676 controles, conciliación definitiva de C01 (182/591/0) y formalización del protocolo.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.5-T11-B-PRE-CIERRE",
+      "estado": "aprobacion_contextual",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.md",
+        "sha256": "99108de9de11249e0d6785e31b55c8249fc6cb3882e20fc206a352b0e3d4bf30",
+        "desde": 1,
+        "hasta": 2
+      }
+    }
+  ],
+  "confirmacion_asistente": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-CONF.md",
+    "sha256": "879db0a5e332be681558402185726b1668507239e8cc25e3267f134cff5a15fd",
+    "desde": 3,
+    "hasta": 3
+  }
+}

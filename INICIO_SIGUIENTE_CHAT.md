@@ -1,3 +1,7 @@
+# Estado candidato — AIN-S02.2-V4.5-T11-B-PROCEDENCIA
+
+PRE cerrado por acta #8261484213. [Expediente y plan de procedencia](especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA.md), base ebc5c521fe6eb1ea8f893d8afa0c8ae0102f3f2b; 676 controles, C01 185/598/5 previstos. No presentar PRV01–PRV05 hasta PASS bilateral. No abrir fuentes, cotejo real, importación, migración, T12, S02.3, AIN-S04, AIN-04 ni fusión PR #9. B01–B05 y rendimiento abiertos. Siguiente: PROCEDENCIA-RAT.
+
 # Estado candidato — AIN-S02.2-V4.5-T11-B-PRE
 
 T09–T10 y T11-A cerrados por acta #8260182015, base e7601c384bdc70a7130b94f210000855b908fcf8, 676 controles. [Protocolo PRE](especificacion/ux/AIN-S02_2_V4_5_T11_B_PRE.md), C01 previsto 182/591/0, PASS bilateral pendiente. Sin cotejo real, T12, migración, S02.3, AIN-S04, AIN-04 ni fusión PR #9. B01–B05 y rendimiento abiertos. Siguiente: PRE-CIERRE.

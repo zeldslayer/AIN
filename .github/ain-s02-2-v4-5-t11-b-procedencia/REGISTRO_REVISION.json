@@ -1,0 +1,76 @@
+{
+  "base_commit": "ebc5c521fe6eb1ea8f893d8afa0c8ae0102f3f2b",
+  "base_tree": "74ce07ddc1c782fe65c3025c10331e1604101474",
+  "cambios": {
+    ".github/ain-s02-2-v4-5-t11-b-procedencia/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellado y replay documental del checkpoint."
+    },
+    ".github/ain-s02-2-v4-5-t11-b-procedencia/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Sellado y replay documental del checkpoint."
+    },
+    ".github/ain-s02-2-v4-5-t11-b-procedencia/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellado y replay documental del checkpoint."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta CI nueva estrictamente aditiva."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntador histórico preservado."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 mandato o plan prospectivo, con localizador y hash."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 mandato o plan prospectivo, con localizador y hash."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 mandato o plan prospectivo, con localizador y hash."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-CONF.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 mandato o plan prospectivo, con localizador y hash."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 mandato o plan prospectivo, con localizador y hash."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "C01 mandato o plan prospectivo, con localizador y hash."
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PRE-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 mandato o plan prospectivo, con localizador y hash."
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 mandato o plan prospectivo, con localizador y hash."
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "C01 mandato o plan prospectivo, con localizador y hash."
+    },
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA.md": {
+      "accion": "nuevo",
+      "justificacion": "Inventario documental, incertidumbre, aislamiento y plan de autorización."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Pasada de estándares contra inventario, C01, ruta CI, hashes y preservación histórica; mismo revisor, no revisión independiente."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Pasada de especificación contra K05–K07 y PRE, fuentes documentales y restricciones; metadatos desconocidos conservados, sin ejecución. PQA bilateral pendiente."
+  }
+}

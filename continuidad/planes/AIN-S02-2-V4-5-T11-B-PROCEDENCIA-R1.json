@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1",
+  "origen": "Plan prospectivo 2026-12-31 Lima; presentar solo tras PASS bilateral.",
+  "espacio": "AIN/AIN-S02/S02.2/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1",
+  "ids_esperados": [
+    "PRV01",
+    "PRV02",
+    "PRV03",
+    "PRV04",
+    "PRV05"
+  ],
+  "decisiones": [
+    {
+      "id": "PRV01",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.md",
+        "sha256": "f901507f3ab0680a26ee25d7adcdae006a33149cfa63b14a50465f987455983b",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "PRV01"
+    },
+    {
+      "id": "PRV02",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.md",
+        "sha256": "f901507f3ab0680a26ee25d7adcdae006a33149cfa63b14a50465f987455983b",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "PRV02"
+    },
+    {
+      "id": "PRV03",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.md",
+        "sha256": "f901507f3ab0680a26ee25d7adcdae006a33149cfa63b14a50465f987455983b",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "PRV03"
+    },
+    {
+      "id": "PRV04",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.md",
+        "sha256": "f901507f3ab0680a26ee25d7adcdae006a33149cfa63b14a50465f987455983b",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "PRV04"
+    },
+    {
+      "id": "PRV05",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PROCEDENCIA-R1.md",
+        "sha256": "f901507f3ab0680a26ee25d7adcdae006a33149cfa63b14a50465f987455983b",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "PRV05"
+    }
+  ]
+}
