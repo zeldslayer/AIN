@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-4-AUT",
+  "origen": "Mandato del propietario, 2026-12-30 Lima; ID y hora exactos desconocidos. Registro retrospectivo sin presellado. Alcance documental V4.4.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-4-AUT.md",
+    "sha256": "fd86524de927c89b47616347a3c6ba1f2f9771f68338de48537af59ab53cb57e",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V4.4. Ejecuta la auditoría de entrada y definición del contrato conforme a T07–T08. Aplica C01 y PQA-01 bilateral. Preserva los 639 controles, B01–B05 y la reserva de rendimiento. No inicies implementación, V4.5, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-4-AUT.md",
+        "sha256": "fd86524de927c89b47616347a3c6ba1f2f9771f68338de48537af59ab53cb57e",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}

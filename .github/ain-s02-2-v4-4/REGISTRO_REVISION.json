@@ -1,0 +1,76 @@
+{
+  "base_commit": "cd6aa5136ab1820c90f308660e8a460264dd24e1",
+  "base_tree": "f960a747a44168a134ba74d648bd40f54257d4d0",
+  "cambios": {
+    ".github/ain-s02-2-v4-4/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro de revisión documental"
+    },
+    ".github/ain-s02-2-v4-4/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay histórico íntegro y comprobaciones de delta, población y C01"
+    },
+    ".github/ain-s02-2-v4-4/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellar huellas del delta exacto"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta bilateral documental aislada, preservando obligaciones CI"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Apuntar a checkpoint y espera R1, conservando historia"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-3-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencias literales y trazabilidad C01, sin modificar historia"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-4-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencias literales y trazabilidad C01, sin modificar historia"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-3-IMPL-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencias literales y trazabilidad C01, sin modificar historia"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-4-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencias literales y trazabilidad C01, sin modificar historia"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-4-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "Evidencias literales y trazabilidad C01, sin modificar historia"
+    },
+    "continuidad/planes/AIN-S02-2-V4-3-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencias literales y trazabilidad C01, sin modificar historia"
+    },
+    "continuidad/planes/AIN-S02-2-V4-4-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencias literales y trazabilidad C01, sin modificar historia"
+    },
+    "continuidad/planes/AIN-S02-2-V4-4-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Evidencias literales y trazabilidad C01, sin modificar historia"
+    },
+    "especificacion/ux/AIN-S02_2_V4_4.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato candidato, brechas contrastadas y prueba documental de vínculo sin DDL"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-3-IMPL-CIERRE-CONF.md": {
+      "accion": "nuevo",
+      "justificacion": "Confirmación posterior trazable al acta 8242428110 para la selección contextual; no acredita presellado."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión documental de todas las rutas frente a AGENTS, PROTOCOLO_CONTINUIDAD y CONTROL_CALIDAD. Gate sucesor basado en V4.3 documental; C01 distingue mandatos retrospectivos y preguntas prospectivas, historial protegido. Verificación bilateral pendiente del SHA.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Contraste separado de DP04/05/07, PF04–06, VP01–06, V3 y E01–07 con esquema, API y validadores vigentes. Vínculo representable mediante ancla histórica en evidencia donor y cotejo exacto con declaración de adaptación, sin DDL. T07–T08 propuestos solamente. B01–B05 y rendimiento abiertos, no datos reales ni fases posteriores.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

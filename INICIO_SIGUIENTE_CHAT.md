@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.4 · Auditoría y contrato en espera de R1
+
+Base cd6aa5136ab1820c90f308660e8a460264dd24e1. [Cierre V4.3](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8242428110). Verificar PQA bilateral del SHA documental y [perfil](.github/ain-s02-2-v4-4/profile.json) antes de presentar [A01–A07](continuidad/fuentes/AIN-S02-2-V4-4-R1.md). Leer [contrato candidato](especificacion/ux/AIN-S02_2_V4_4.md). 639 controles históricos, 222 de producto, DO 115/115 y C01 previsto 174/571/7. Registrar respuesta literal y cierre R1 antes de solicitar implementación. B01–B05 y rendimiento abiertos. Sin implementación, migración real, V4.5, S02.3, AIN-04 ni fusión PR #9.
+
+## Historia
+
 # AIN-S02.2-V4.3-IMPL · T05–T06
 
 [Implementación](especificacion/ux/AIN-S02_2_V4_3_IMPL.md) y [perfil](.github/ain-s02-2-v4-3-impl/profile.json). Cotejar el SHA de entrega en Ubuntu y Windows con 639 controles, DO 115/115 y C01 171/562/0. Esperar cierre de implementación. B01–B05 y rendimiento abiertos. Sin migración real, V4.4, S02.3, AIN-04 ni fusión del PR #9.

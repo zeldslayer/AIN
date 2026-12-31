@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-3-IMPL-CIERRE-AUT",
+  "origen": "Mandato del propietario, 2026-12-30 Lima; ID y hora exactos desconocidos. Registro retrospectivo sin presellado. Selección del cierre, acta 8242428110.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-IMPL-CIERRE-AUT.md",
+    "sha256": "0cca697470ef8a98da1e13f217997b5d65df60e6ec9e3f850070c4ef088e629a",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa\nAIN-S02.2-V4.3-IMPL-CIERRE — Conciliación definitiva de C01 (171/562/0), evaluación de las mediciones de rendimiento y formalización del cierre de T05–T06.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.3-IMPL-CIERRE",
+      "estado": "aprobacion_contextual",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-IMPL-CIERRE-AUT.md",
+        "sha256": "0cca697470ef8a98da1e13f217997b5d65df60e6ec9e3f850070c4ef088e629a",
+        "desde": 1,
+        "hasta": 2
+      }
+    }
+  ],
+  "confirmacion_asistente": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-3-IMPL-CIERRE-CONF.md",
+    "sha256": "dd61b0a6ca520dc882d323fb55481ff7e6497f28a8a8987d3dba2b6ecb2fc54c",
+    "desde": 3,
+    "hasta": 3
+  }
+}

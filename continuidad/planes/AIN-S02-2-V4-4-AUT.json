@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-4-AUT",
+  "origen": "Mandato del propietario, 2026-12-30 Lima; ID y hora exactos desconocidos. Registro retrospectivo sin presellado. Alcance documental V4.4.",
+  "espacio": "AIN/AIN-S02/S02.2/AIN-S02-2-V4-4-AUT",
+  "ids_esperados": [
+    "AIN-S02.2-V4.4"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V4.4",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_4.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-4-AUT.md",
+        "sha256": "fd86524de927c89b47616347a3c6ba1f2f9771f68338de48537af59ab53cb57e",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V4.4"
+    }
+  ]
+}

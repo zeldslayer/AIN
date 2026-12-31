@@ -1,0 +1,1 @@
+Autorizo AIN-S02.2-V4.4. Ejecuta la auditoría de entrada y definición del contrato conforme a T07–T08. Aplica C01 y PQA-01 bilateral. Preserva los 639 controles, B01–B05 y la reserva de rendimiento. No inicies implementación, V4.5, S02.3 ni AIN-04 ni fusiones el PR #9.
