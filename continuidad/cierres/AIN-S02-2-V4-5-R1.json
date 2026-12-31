@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-R1",
+  "origen": "Ratificación explícita individual K01–K07 del propietario; 2026-12-31 Lima. Hora e ID de mensaje desconocidos. Plan prospectivo 634ca132e9b8120c0af1f11ce4eaa5ec7e63ede6, PQA bilateral 52904854735 y acta 8245788480. Observación literal y restricciones conservadas.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1-RESPUESTA.md",
+    "sha256": "0452df0b774c480c36dfa0818abb0a818a9390610df67137008f9ff32bf691bb",
+    "desde": 1,
+    "hasta": 10
+  },
+  "texto_respuesta": "Mis decisiones para AIN-S02.2-V4.5-RAT:\nK01: Sí\nK02: Sí\nK03: Sí\nK04: Sí\nK05: Sí\nK06: Sí\nK07: Sí\nObservaciones: Verifca que todo lo axeptado tiene respaldo en github\nRegistra mis decisiones mediante C01 y PQA-01 bilateral. Preserva los 656 controles, B01–B05 y la reserva de rendimiento. No inicies implementación, cotejo real, migración, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "K01",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1-RESPUESTA.md",
+        "sha256": "0452df0b774c480c36dfa0818abb0a818a9390610df67137008f9ff32bf691bb",
+        "desde": 2,
+        "hasta": 2
+      }
+    },
+    {
+      "id": "K02",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1-RESPUESTA.md",
+        "sha256": "0452df0b774c480c36dfa0818abb0a818a9390610df67137008f9ff32bf691bb",
+        "desde": 3,
+        "hasta": 3
+      }
+    },
+    {
+      "id": "K03",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1-RESPUESTA.md",
+        "sha256": "0452df0b774c480c36dfa0818abb0a818a9390610df67137008f9ff32bf691bb",
+        "desde": 4,
+        "hasta": 4
+      }
+    },
+    {
+      "id": "K04",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1-RESPUESTA.md",
+        "sha256": "0452df0b774c480c36dfa0818abb0a818a9390610df67137008f9ff32bf691bb",
+        "desde": 5,
+        "hasta": 5
+      }
+    },
+    {
+      "id": "K05",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1-RESPUESTA.md",
+        "sha256": "0452df0b774c480c36dfa0818abb0a818a9390610df67137008f9ff32bf691bb",
+        "desde": 6,
+        "hasta": 6
+      }
+    },
+    {
+      "id": "K06",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1-RESPUESTA.md",
+        "sha256": "0452df0b774c480c36dfa0818abb0a818a9390610df67137008f9ff32bf691bb",
+        "desde": 7,
+        "hasta": 7
+      }
+    },
+    {
+      "id": "K07",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1-RESPUESTA.md",
+        "sha256": "0452df0b774c480c36dfa0818abb0a818a9390610df67137008f9ff32bf691bb",
+        "desde": 8,
+        "hasta": 8
+      }
+    }
+  ]
+}

@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.5-RAT-CIERRE — siete decisiones registradas
+
+Base 634ca132e9b8120c0af1f11ce4eaa5ec7e63ede6, [contrato ratificado](especificacion/ux/AIN-S02_2_V4_5_RAT_CIERRE.md), [C01](continuidad/cierres/AIN-S02-2-V4-5-R1.json), [perfil](.github/ain-s02-2-v4-5-rat-cierre/profile.json). PQA candidato pendiente: 656 controles por plataforma, C01 178/581/0. Respaldo GitHub por inventario, huellas y referencias C01; no cierre hasta PASS bilateral. Sin implementación, cotejo real, migración, T12, S02.3, AIN-04 ni fusión PR #9; B01–B05 y rendimiento abiertos.
+
+## Historia
+
 # AIN-S02.2-V4.5 — contrato candidato T09–T11
 
 Base 9a91074b188b0601b42d5a731daed3c53eb7b1e8, [cierre V4.4](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8244534362). [Contrato](especificacion/ux/AIN-S02_2_V4_5.md), [perfil](.github/ain-s02-2-v4-5/profile.json). PQA bilateral pendiente de conciliación: 656 controles y C01 178/581/7 previstos. K01–K07 no presentar antes del PASS bilateral exacto. Sin implementación, cotejo real, migración, T12, S02.3, AIN-04 ni fusión PR #9; reservas B01–B05 y rendimiento abiertas.
