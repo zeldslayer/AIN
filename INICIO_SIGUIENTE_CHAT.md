@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.5-IMPL — checkpoint candidato
+
+Base f046196d10ce9b3526291d245de001a108169aa1; [acta F04](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8257948629), [implementación y límites](especificacion/ux/AIN-S02_2_V4_5_IMPL.md). PQA previsto 676 controles (657 + 19), C01 180/589/0. Pendiente PASS bilateral y cierre. T09–T10 sintéticos; T11-A ensayo sintético, T11-B real no ejecutado. B01–B05 y rendimiento abiertos. No cotejo real, migración, T12, S02.3, AIN-S04, AIN-04 ni fusión PR #9.
+
+## Historia
+
 # WF-INFRA-01-F04 — timeout Windows 45 min
 
 Base e79486274741dea851deaaeedf3c5f05bb4daf1a. [Diagnóstico y mandato](especificacion/ux/WF-INFRA-01-F04-EXEC.md), [perfil](.github/wf-infra-01-f04/profile.json). PQA previsto 656 históricos + 1 control F04 = 657, C01 179/588/0. Cierre F04 y V4.5-RAT-CIERRE pendientes PASS bilateral del sucesor. B01–B05 y rendimiento abiertos. No implementación, cotejo real, migración, S02.3, AIN-04 ni fusión PR #9.

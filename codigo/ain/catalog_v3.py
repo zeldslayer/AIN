@@ -10,7 +10,7 @@ import tempfile
 
 from .catalog import Catalog, SCHEMA, MigrationRequired
 from .schema_v3 import DICTIONARY_SCHEMA
-from . import dictionary_v11, dictionary_v21, dictionary_v31, dictionary_links, dictionary_donor_claims
+from . import dictionary_v11, dictionary_v21, dictionary_v31, dictionary_links, dictionary_donor_claims, dictionary_reconciliation
 
 
 class CatalogV3(Catalog):
@@ -40,6 +40,9 @@ class CatalogV3(Catalog):
 
     def import_source(self, raw, provenance, expected_revision):
         return dictionary_v11.import_source(self, raw, provenance, expected_revision)
+
+    def query_reconciliation(self, revision):
+        return dictionary_reconciliation.query(self, revision)
 
     def query_revision(self, revision):
         return dictionary_v11.query_revision(self, revision)

@@ -5,7 +5,7 @@ from fractions import Fraction
 from uuid import uuid4
 
 from .dictionary_v11 import _append_revision, _rows, _snapshot, _canonical_provenance
-from .dictionary_v21 import _AXES, _CLAIM_FIELDS, _CONTEXT_FIELDS, _CONTEXT_MATCH, _LOCATOR, _active_property, _context_key, _validate_evidence, _validate_support
+from .dictionary_v21 import _AXES, _CLAIM_FIELDS, _CONTEXT_FIELDS, _CONTEXT_MATCH, _LOCATOR, _active_property, _context_key, _validate_evidence, _validate_support, _verify_claim_write
 
 
 _METADATA = ('native_description', 'translation', 'interpretation', 'declared_type', 'note')
@@ -398,6 +398,7 @@ def _apply_conversion(db, rev, claim):
     for evidence_no, entry in enumerate(claim['evidence'], 1):
         db.execute('INSERT INTO dict_claim_evidence VALUES (?,?,?,?,?,?,?,?,?)',
                    (rev,ordinal,evidence_no,entry['purpose'],*(entry[k] for k in _LOCATOR),entry['note']))
+    _verify_claim_write(db,fields,values,key,claim['evidence'])
 
 
 def _validate_conversion_bindings(db, rev, pending):
@@ -469,6 +470,18 @@ def publish_semantic_revision(catalog, expected_revision, actions, reason):
                     SELECT ordinal FROM dict_occurrence WHERE source_id=? AND member_no=? AND record_no=?
                     AND (ordinal=? OR (kind='option' AND parent_ordinal=?)))""",
                            (pid, updated['note'], rev, *selected[:3], *selected, selected[-1]))
+            if changed and 'conversion' not in updated:
+                columns = tuple(k for k in (*_METADATA,'lifecycle','superseded_by_property_id') if k in updated)
+                actual = db.execute(f"SELECT {','.join(columns)} FROM dict_definition_revision WHERE rev=? AND property_id=?",
+                                    (rev,pid)).fetchone()
+                if actual != tuple(updated[k] for k in columns):
+                    raise ValueError('Revisión semántica incompleta')
+            if selected is not None:
+                expected = tuple(dict(ordinal=b['ordinal'],binding_state='linked',
+                                      property_id=pid,reason=updated['note'])
+                                 for b in _selected_bindings(db,latest,selected))
+                if _selected_bindings(db,rev,selected) != expected:
+                    raise ValueError('Conciliación de binding incompleta')
     return dict(revision=rev, state='new')
 
 

@@ -1,0 +1,23 @@
+TDD — solo fixtures fabricados, Python 3.12.16.
+RED 1: test_t09_a_independent_denominators_and_member_roles: AttributeError, frontera ausente.
+GREEN 1: 1/1.
+RED 2: discrepancia ambigua no devuelta y binding documental alterado no rechazado (2 fallos; corregida preparación transaccional del fixture, no regla).
+GREEN 2: 4/4.
+RED 3: evidencia omitida en revisión 5 no rechazada, 1 fallo.
+GREEN 3: 5/5, historia de claims/edges comprobada.
+RED H01: test_t10_b_silent_copy_omission_must_rollback: ValueError not raised.
+Repro: retorno new rev=2, no transaction, 2 fuentes vs 1 binding. Lectura posterior ValueError Binding ausente o inválido.
+GREEN H01: 6/6, igualdad de copia antes del commit y reintento.
+Regresiones de ampliación de escenario (no todas tuvieron rojo independiente): 12/12, incluye WAL, conversión, V4.4, abort/stale, mutación, protocolo T11-A.
+Comando: cd codigo && python -B -m unittest discover -s tests -p test_dictionary_v45.py -v
+PQA histórico local: falta PySide6 (no se atribuye al producto); evidencia bilateral F04 exacta en GitHub run 52984975219. PQA sucesor debe repetir íntegramente el histórico en CI.
+RED H02: test_t09_c_binding_history_coherent_tampering (manipulación coherente de PID/estado/motivo y omisión histórica).
+RED H03: test_t10_b_new_binding_omission_must_rollback (omisión nueva vs copia).
+GREEN H02/H03: 15/15, incluye transiciones V3 válidas.
+RED adicional: flag legítimo con opción tras property, omisión silenciosa de evidencia V2 y modificación de metadato V3.
+GREEN: 17/17, controles previos conservados.
+RED lifecycle: retirada sin traza en rev2; RED opción perdida por trigger tras UPDATE V3.
+GREEN: 18/18; 134/134 pruebas dictionary_v*.py (116 históricas + 18 nuevas).
+Comparación de fuente nueva con hashes de entrada, revisión cruzada y test sintético de T11 ampliado: hash y procedencia, raíces, hijos, delta/causa/estado, ausencia y diferencia.
+RED definición fantasma: alta sin raíz vinculada en rev1 inicialmente contabilizada.
+GREEN: 19/19 pruebas V4.5; 135/135 suite diccionario (116 antiguas +19 nuevas).

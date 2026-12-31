@@ -133,6 +133,20 @@ def _validate_support(claim, purposes):
         raise ValueError('Unidad nativa exige declaración literal en evidencia original')
 
 
+def _verify_claim_write(db, fields, values, key, evidence):
+    rev, number, _, cid = values[:4]
+    actual = db.execute(f"SELECT {','.join(fields)} FROM dict_claim WHERE rev=? AND claim_no=?",
+                        (rev,number)).fetchone()
+    if actual != values or db.execute(f'SELECT {_CONTEXT_FIELDS} FROM dict_context WHERE context_id=?',
+                                      (cid,)).fetchone() != key:
+        raise ValueError('Claim o contexto publicado incompleto')
+    expected = tuple((rev,number,i,e['purpose'],*(e[k] for k in _LOCATOR),e['note'])
+                     for i,e in enumerate(evidence,1))
+    if tuple(db.execute('SELECT * FROM dict_claim_evidence WHERE rev=? AND claim_no=? ORDER BY evidence_no',
+                        (rev,number))) != expected:
+        raise ValueError('Evidencia publicada incompleta')
+
+
 def register_claims(catalog, expected_revision, claims):
     """Publish a complete additive revision, with no implicit value or context."""
     if not isinstance(claims, (list, tuple)) or not claims:
@@ -170,6 +184,7 @@ def register_claims(catalog, expected_revision, claims):
             for evidence_no, entry in enumerate(claim['evidence'], 1):
                 db.execute('INSERT INTO dict_claim_evidence VALUES (?,?,?,?,?,?,?,?,?)',
                            (rev, ordinal, evidence_no, entry['purpose'], *(entry[k] for k in _LOCATOR), entry['note']))
+            _verify_claim_write(db,fields,values,key,claim['evidence'])
     return rev
 
 

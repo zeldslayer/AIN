@@ -1,0 +1,80 @@
+{
+  "base_commit": "f046196d10ce9b3526291d245de001a108169aa1",
+  "base_tree": "237ddea6f4750f157165c65310bdfd1a201e48b9",
+  "cambios": {
+    ".github/ain-s02-2-v4-5-impl/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y disposición de revisiones independientes y hallazgos."
+    },
+    ".github/ain-s02-2-v4-5-impl/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia RED/GREEN y límites de la regresión local."
+    },
+    ".github/ain-s02-2-v4-5-impl/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Replay íntegro F04 y producto sucesor; validación de C01, alcance, hashes y revisión."
+    },
+    ".github/ain-s02-2-v4-5-impl/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Sellar inventario y SHA-256 de archivos cambiados."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta push aislada V4.5; preservar timeout y rutas históricas."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad candidata, conservar bloque histórico íntegro."
+    },
+    "codigo/ain/catalog_v3.py": {
+      "accion": "modificado",
+      "justificacion": "Exponer seam público de lectura T09 sin cambiar APIs previas."
+    },
+    "codigo/ain/dictionary_reconciliation.py": {
+      "accion": "nuevo",
+      "justificacion": "Consulta de conciliación consistente, poblaciones e historial T09."
+    },
+    "codigo/ain/dictionary_v11.py": {
+      "accion": "modificado",
+      "justificacion": "H01/H03: verificar copias y nuevas fuentes antes del commit."
+    },
+    "codigo/tests/test_dictionary_v45.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresiones sintéticas T09/T10 y ensayo T11-A."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-5-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Conciliar respuesta literal C01 sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-IMPL-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Custodiar mandato explícito del usuario."
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Anclar autorización retrospectiva al contrato ratificado."
+    },
+    "especificacion/ux/AIN-S02_2_V4_5_IMPL.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad, resultados locales, límites y reservas."
+    },
+    "codigo/ain/dictionary_v21.py": {
+      "accion": "modificado",
+      "justificacion": "H03: verificar nueva evidencia y claim V2 antes del commit."
+    },
+    "codigo/ain/dictionary_v31.py": {
+      "accion": "modificado",
+      "justificacion": "H03: verificar definición, conversión y opciones seleccionadas antes del commit."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente Matt Pocock: gate C01, copias, altas, binding histórico, flag option, transición y PID fantasma. Reproducidos, corregidos y revalidados; 135/135 diccionario. Rendimiento reservado.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisión independiente Matt Pocock: K01–K07/T09–T11, repros y correcciones H01–H03, retirada, sustitución, import post-retiro, conciliación nuevo/existente; 19/19. T11-B real y rendimiento permanecen abiertos.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

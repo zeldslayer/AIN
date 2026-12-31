@@ -105,6 +105,16 @@ def _append_revision(db, latest, reason="synthetic import"):
         copied = db.execute('SELECT count(*) FROM dict_donor_edge WHERE rev=?', (rev,)).fetchone()[0]
         if copied != size or (size and not _identical_prefix(db, rev, size)):
             raise ValueError('Copia de enlaces incompleta')
+        # Each inherited physical key and value must survive the additive
+        # revision. SQLite RAISE(IGNORE) does not raise or roll back by itself.
+        for table in ('dict_revision_source', 'dict_definition_revision',
+                      'dict_occurrence_binding', 'dict_claim', 'dict_claim_evidence'):
+            columns = ','.join(row[1] for row in db.execute('PRAGMA table_info('+table+')')
+                               if row[1] != 'rev')
+            selection = f'SELECT {columns} FROM {table} WHERE rev=?'
+            if any(db.execute(selection+' EXCEPT '+selection, pair).fetchone()
+                   for pair in ((latest, rev), (rev, latest))):
+                raise ValueError('Copia histórica incompleta o alterada: '+table)
     return rev
 
 
@@ -204,6 +214,24 @@ def import_source(catalog, raw, provenance, expected_revision):
                        (source_id, provenance['name'], data_hash))
             bindings = _property_bindings(db, rev, records)
             _insert_records(db, rev, source_id, records, bindings)
+        # Validate new data before commit, not merely the inherited copy.
+        from .dictionary_reconciliation import _sources, _counts
+        totals = dict(_counts(), sources=0, members=0)
+        verified = _sources(db, rev, totals, [], source_id)
+        if (set(verified) != {source_id} or
+                (verified[source_id]['content_sha256'],verified[source_id]['provenance_sha256'])
+                != (data_hash,provenance_hash)):
+            raise ValueError('Fuente nueva ausente en revisión')
+        if not donor:
+            for number, kind, entity, literal, _, _, options in records:
+                expected = (bindings[entity,literal] if kind == 'property'
+                            else (None,'not_applicable','non-property record'))
+                actual = tuple(db.execute('''SELECT property_id,binding_state,reason
+                    FROM dict_occurrence_binding WHERE rev=? AND source_id=?
+                    AND member_no=1 AND record_no=? ORDER BY ordinal''',
+                    (rev,source_id,number)))
+                if actual != (expected,)*(1+len(options)):
+                    raise ValueError('Binding nuevo alterado')
     return {'revision': rev, 'source_id': source_id, 'state': 'new'}
 
 

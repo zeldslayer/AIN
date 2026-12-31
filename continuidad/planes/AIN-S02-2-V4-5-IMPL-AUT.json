@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-IMPL-AUT",
+  "origen": "Propietario, 2026-12-31 Lima; hora e ID desconocidos. Mandato explícito registrado retrospectivamente, sin acreditar presellado; K01–K07 ya ratificadas prospectivamente.",
+  "espacio": "AIN/AIN-S02/S02.2/AIN-S02-2-V4-5-IMPL-AUT",
+  "ids_esperados": [
+    "AIN-S02.2-V4.5-IMPL"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V4.5-IMPL",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5_RAT_CIERRE.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-IMPL-AUT.md",
+        "desde": 1,
+        "hasta": 1,
+        "sha256": "0ac840bd945235893bb517a1769ffcdb05029c47ce11e9b9e69e5900db0d2df1"
+      },
+      "ancla": "AIN-S02.2-V4.5-IMPL"
+    }
+  ]
+}
