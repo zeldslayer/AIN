@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-T11-B-EXEC",
+  "origen": "Respuesta literal del propietario posterior a propuesta #8266444228; ID y hora exactos desconocidos.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-EXEC-RESPUESTA.md",
+    "sha256": "93e05ec428979630cbb6ec058e0a63e506a9df6492bb713a564500cef57c9f59",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo AIN-S02.2-V4.5-T11-B-EXEC, EXEC.1–EXEC.7, conforme a K05–K07, PRV01–PRV06 y CB01–CB07. Prepara y valida los scripts de auditoría para ejecución aislada en mi PC Windows. Autorizo únicamente las importaciones en una base SQLite temporal nueva y la lectura diagnóstica de dicha base. Aplica C01 y PQA-01 bilateral. Preserva los 676 controles, B01–B05 y la reserva de rendimiento. No migres ni modifiques la base real, no publiques datos reales, no inicies T12, S02.3, AIN-S04 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.5-T11-B-EXEC",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-EXEC-RESPUESTA.md",
+        "sha256": "93e05ec428979630cbb6ec058e0a63e506a9df6492bb713a564500cef57c9f59",
+        "desde": 1,
+        "hasta": 1
+      },
+      "alcance": "Preparar y validar herramientas auxiliares; cotejo real solo por propietario en Windows privado; importaciones temporales y lectura diagnóstica aprobadas; no ejecución real en CI."
+    }
+  ]
+}

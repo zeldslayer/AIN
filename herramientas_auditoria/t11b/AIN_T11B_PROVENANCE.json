@@ -1,0 +1,28 @@
+[
+  {
+    "version": 1,
+    "encoding": "utf-8",
+    "tool_version": null,
+    "origin_date": null,
+    "name": "PropertiesC.txt",
+    "source_kind": "property_document",
+    "format": "text",
+    "dialect": "propertiesc-text-v1",
+    "edition": "tercera versión",
+    "tool": null,
+    "method": "documento aportado por propietario; elaboración no documentada"
+  },
+  {
+    "version": 1,
+    "encoding": "utf-8",
+    "tool_version": null,
+    "origin_date": null,
+    "name": "addons.zip",
+    "source_kind": "donor_export",
+    "format": "zip",
+    "dialect": "netinfo-zip-v1",
+    "edition": null,
+    "tool": "ModTools y Harmony",
+    "method": "exportación NetInfo extraída por propietario con ModTools y Harmony; método exacto de extracción no documentado"
+  }
+]

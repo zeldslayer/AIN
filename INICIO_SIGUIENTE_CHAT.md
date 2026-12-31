@@ -1,3 +1,7 @@
+# Estado candidato — AIN-S02.2-V4.5-T11-B-EXEC
+
+[Herramientas auxiliares y mandato](especificacion/ux/AIN-S02_2_V4_5_T11_B_EXEC.md), base c630e1992f3cf2aebd7d93d0888117a63b7ee437. C01 188/601/0 y PQA 676 históricos + 5 auxiliares sintéticos previstos; cotejo real solo Windows propietario después de PASS bilateral. CB01–CB07 no_evaluado; B01–B05 y rendimiento abiertos. Sin migración, base real, T12, S02.3, AIN-S04, AIN-04 ni fusión PR #9.
+
 # Estado candidato — AIN-S02.2-V4.5-T11-B-PROCEDENCIA-R2
 
 [PRV06 ratificada](especificacion/ux/AIN-S02_2_V4_5_T11_B_PROCEDENCIA_R2.md), base ed8a599c838bd71dd9b79b38ecb6a6ab244d152e. PQA bilateral 676, C01 187/600/0 previstos. Métodos limitados y null aceptados; nueva extracción ModTools solo si brecha concreta y autorización separada. No cierre definitivo hasta PASS bilateral; CB01–CB07 no_evaluado, B01–B05 y rendimiento abiertos. Sin cotejo real, importación, migración, T12, S02.3, AIN-S04, AIN-04 ni fusión PR #9. Siguiente: PROCEDENCIA-R2-CIERRE.

@@ -1,0 +1,1 @@
+AIN-S02.2-V4.5-T11-B-EXEC — propuesta de mandato presentada en conversación PR #9, acta #8266444228. Plan C01 incorporado retrospectivamente; no se acredita presellado C01. Alcance autorizado literal íntegro en respuesta separada.

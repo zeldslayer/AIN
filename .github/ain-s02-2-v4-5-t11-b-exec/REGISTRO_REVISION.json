@@ -1,0 +1,80 @@
+{
+  "base_commit": "c630e1992f3cf2aebd7d93d0888117a63b7ee437",
+  "base_tree": "53f2109eace3e364e257f702b62f59932b0e591f",
+  "cambios": {
+    ".github/ain-s02-2-v4-5-t11-b-exec/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    ".github/ain-s02-2-v4-5-t11-b-exec/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    ".github/ain-s02-2-v4-5-t11-b-exec/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    ".github/ain-s02-2-v4-5-t11-b-exec/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-EXEC.json": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-EXEC-PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-EXEC-RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-EXEC.json": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_EXEC.md": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "herramientas_auditoria/t11b/AIN_T11B_AUDIT.py": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "herramientas_auditoria/t11b/AIN_T11B_EXEC.ps1": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "herramientas_auditoria/t11b/AIN_T11B_INSTRUCCIONES.md": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "herramientas_auditoria/t11b/AIN_T11B_PROVENANCE.json": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "herramientas_auditoria/t11b/test_audit.py": {
+      "accion": "nuevo",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Herramientas auxiliares, evidencia de autorización, continuidad o enrutamiento PQA aditivo."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Dos pasadas mismo revisor: inventario, huellas, pruebas sintéticas y guardias privadas; sin revisión independiente ni prueba real Windows."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Comparador independiente por localizador, DB temporal aislada, no publicación ni ejecución real, C01 literal. CB01–CB07 no_evaluado."
+  }
+}

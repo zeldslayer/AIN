@@ -1,0 +1,1 @@
+Rojo inicial: import de herramienta aún inexistente (no acredita señal funcional). Prueba integración sintética falló 1 != 0 discrepancias; contrato de query_reconciliation documenta RAW_WITHOUT_CLAIM, corregida expectativa a código y multiplicidad exactos. Local Python 3.12: 5/5 auxiliares PASS; no pruebas de producto nuevas, no ejecución Windows real.

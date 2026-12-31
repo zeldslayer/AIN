@@ -1,0 +1,19 @@
+# T11-B — ejecución local (Windows propietario)
+No ejecutar hasta PASS bilateral del perfil EXEC y confirmación de aislamiento. Solo fuentes históricas exactas; no sustituir por nueva extracción. Repositorio raíz existente, SHA de código c630e1992f3cf2aebd7d93d0888117a63b7ee437. Python 3.15.3. La herramienta copia únicamente módulos Python del árbol certificado a una carpeta de trabajo nueva; no modifica el repositorio, no requiere PySide6, ni usa una BD real. No ejecutar dentro de CI, red sincronizada o producción. Confirmar carpeta privada, unidad local fija con espacio, ACL adecuada y red desconectada si viable. Guardia operativa conservadora: al menos 4 GiB RAM disponible y 8 GiB disco libre; no constituye umbral de aceptación de rendimiento. No liberar reservas por superar la guardia.
+
+1. Obtener esta carpeta de herramientas del commit candidato certificado (archivos de texto). Colocarla fuera del repositorio. Crear una carpeta privada de entradas, distinta de la carpeta de salida (la salida aún no debe existir). Copiar el addons.zip histórico sin abrirlo. Copiar PropertiesC y el inventario exactos, sin normalización de saltos de línea. Si las copias no están disponibles, el propietario puede exportar **solo esos blobs** desde el repositorio usando Python, preservando bytes:
+```powershell
+$py = 'D:\APPS\AIN\codigo\.venv\Scripts\python.exe'
+$repo = 'D:\APPS\AIN-GIT'
+$inputs = 'D:\AIN-T11B-PRIVATE\inputs'
+New-Item -ItemType Directory -Path $inputs -ErrorAction Stop
+& $py -I -c "import pathlib,subprocess,sys; r,p=sys.argv[1:]; p=pathlib.Path(p); [(p/n).open('xb').write(subprocess.check_output(['git','-C',r,'cat-file','blob',h])) for n,h in [('PropertiesC.txt','d877fbb87d8027bab58f9929990805f80f3d4bda'),('DICCIONARIO_INVENTARIO.tsv','9f571d6b3296d1095fc27a8ff1a58ac2474124f8')]]" $repo $inputs
+```
+Copy addons.zip into inputs locally; do not unzip it. If identity mismatch or missing blob, stop. Ensure the repository contains the checkpoint (fetch while network available, before private run).
+2. Execute from the tools directory, after preparing source copies and confirming private conditions. Replace paths if necessary:
+```powershell
+.\AIN_T11B_EXEC.ps1 -Python $py -Repo $repo -Properties "$inputs\PropertiesC.txt" -Addons "$inputs\addons.zip" -Inventory "$inputs\DICCIONARIO_INVENTARIO.tsv" -Work 'D:\AIN-T11B-PRIVATE\run-001' -ConfirmPrivate
+```
+No writable handle to sources; verifies hashes before and after. The independent comparator uses csv, zipfile and literal grammar (not product parsers) and matches every localizer and raw literal against read-only SQLite; it materializes at most one bounded ZIP member. Product import uses certified CatalogV3 and revisions 1/2. Two imports only, no migrations, no claims/edges, no external DDL. Reconciliation queries revisions 1/2 and reopen. Diagnostic connection mode=ro/query_only, four approved tables and integrity PRAGMAs.
+3. Read PRIVATE_REPORT.json locally. It includes private discrepancy locators/source IDs, source/member hashes and resource information; **do not upload** this report or SQLite. Review AGGREGATE_REVIEW_BEFORE_SHARING.json (counts, status, times, peak RSS bytes, no source IDs/values/locators). Share only after approving the aggregate; remove anything sensitive. A physical mismatch blocks PASS; RAW_WITHOUT_CLAIM is a documentary distinction and does not certify claims or resolve reserves. Other documentary discrepancies require review. Do not clean/delete data automatically. Keep original sources and all private evidence unchanged.
+4. Do not run if space, isolation or hashes fail; provide only non-sensitive failure category. Do not change references or repair real data to force PASS. A new extraction is a separate evidence source. Report local outcome for CB01–CB07 and C01 closure. No T12/S02.3/AIN-S04/AIN-04 or merge PR #9.

@@ -1,0 +1,41 @@
+{
+  "base_commit": "c630e1992f3cf2aebd7d93d0888117a63b7ee437",
+  "base_tree": "53f2109eace3e364e257f702b62f59932b0e591f",
+  "added": [
+    ".github/ain-s02-2-v4-5-t11-b-exec/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v4-5-t11-b-exec/TDD.txt",
+    ".github/ain-s02-2-v4-5-t11-b-exec/gate.py",
+    ".github/ain-s02-2-v4-5-t11-b-exec/profile.json",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-EXEC.json",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-EXEC-PROPUESTA.md",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-EXEC-RESPUESTA.md",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-EXEC.json",
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_EXEC.md",
+    "herramientas_auditoria/t11b/AIN_T11B_AUDIT.py",
+    "herramientas_auditoria/t11b/AIN_T11B_EXEC.ps1",
+    "herramientas_auditoria/t11b/AIN_T11B_INSTRUCCIONES.md",
+    "herramientas_auditoria/t11b/AIN_T11B_PROVENANCE.json",
+    "herramientas_auditoria/t11b/test_audit.py"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v4-5-t11-b-exec/REGISTRO_REVISION.json": "d703fa6004c95ea7bed1d2603d36d7abeb5e5aee10a7ce23497da4001051d747",
+    ".github/ain-s02-2-v4-5-t11-b-exec/TDD.txt": "db03685558d96e7cbf180dde2531128edaa7b4bd68b0f8eaa21443d381e587d4",
+    ".github/ain-s02-2-v4-5-t11-b-exec/gate.py": "c37e7408966a86ce34e8ee5d8f4bb914c56f4c99c98c4ab538644ec054334975",
+    ".github/workflows/ain-ci.yml": "44e3851d52d6420aac654abcbb440494b9b7137b8724d566537ba28e5ea80300",
+    "INICIO_SIGUIENTE_CHAT.md": "9dda188f91fa9e6e7e4cf7a638b8bb1194d38a759ee0ac93067b29ee46c9049e",
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-EXEC.json": "4635c0a8a51864fe8ef5e0210466fd651351ef5c6ec07f1032d65aef22acf879",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-EXEC-PROPUESTA.md": "7c34dbb47a622fe6120af17503966421d1a4821c4bc9385d185b34399e0f0801",
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-EXEC-RESPUESTA.md": "93e05ec428979630cbb6ec058e0a63e506a9df6492bb713a564500cef57c9f59",
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-EXEC.json": "52a69d31d4041b654c69ceca06b382ce97fdff62199613d74d0f8db5b59a9167",
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_EXEC.md": "e1f2b7a09803aff62f19decb83b52540c2a463b5a8ef18d3aa23ab5a4d39369b",
+    "herramientas_auditoria/t11b/AIN_T11B_AUDIT.py": "9fb3de50c188627bcf7da11ed0a80a497f59fb43a59c4ba851faa6ee06fdc057",
+    "herramientas_auditoria/t11b/AIN_T11B_EXEC.ps1": "a0ed963179879d6854ecaffa8e2725ef2a2a903100f142cefa1ce21d3ec2c6d0",
+    "herramientas_auditoria/t11b/AIN_T11B_INSTRUCCIONES.md": "7317a30bac0ed6804e919e55efb6f91ef45912167f6caa3c6df54a2de6faf654",
+    "herramientas_auditoria/t11b/AIN_T11B_PROVENANCE.json": "9220ea64621b3b3ba5f690223c1138cca65ae2841d74d5f50493849c2ca6e1cd",
+    "herramientas_auditoria/t11b/test_audit.py": "aad09ef55034ad77c1f1fe061cae19037ca1d12061bee03e6ee87e3632d473a9"
+  }
+}

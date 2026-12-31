@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-T11-B-EXEC",
+  "origen": "Registro retrospectivo de propuesta documentada en acta #8266444228; no presellado C01.",
+  "espacio": "AIN/AIN-S02/S02.2/AIN-S02-2-V4-5-T11-B-EXEC",
+  "ids_esperados": [
+    "AIN-S02.2-V4.5-T11-B-EXEC"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V4.5-T11-B-EXEC",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5_T11_B_EXEC.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-EXEC-PROPUESTA.md",
+        "sha256": "7c34dbb47a622fe6120af17503966421d1a4821c4bc9385d185b34399e0f0801",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "AIN-S02.2-V4.5-T11-B-EXEC"
+    }
+  ]
+}
