@@ -1,3 +1,9 @@
+# AIN-S02.2-V4.5 — contrato candidato T09–T11
+
+Base 9a91074b188b0601b42d5a731daed3c53eb7b1e8, [cierre V4.4](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8244534362). [Contrato](especificacion/ux/AIN-S02_2_V4_5.md), [perfil](.github/ain-s02-2-v4-5/profile.json). PQA bilateral pendiente de conciliación: 656 controles y C01 178/581/7 previstos. K01–K07 no presentar antes del PASS bilateral exacto. Sin implementación, cotejo real, migración, T12, S02.3, AIN-04 ni fusión PR #9; reservas B01–B05 y rendimiento abiertas.
+
+## Historia
+
 # AIN — checkpoint candidato AIN-S02.2-V4.4-IMPL
 
 T07–T08 implementados, PQA bilateral pendiente de conciliación; base 70e3e55ae791d8cd92a16b90a61eebaf74664e43. 639 históricos + 17 nuevos = 656 previstos. C01 175/572/0 previsto. [Contrato y evidencia](especificacion/ux/AIN-S02_2_V4_4_IMPL.md). B01–B05 y rendimiento abiertos. No migrar, iniciar V4.5/S02.3/AIN-04 ni fusionar PR #9. Siguiente paso: IMPL-CIERRE, no implementación adicional.

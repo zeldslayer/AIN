@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-R1",
+  "origen": "Contrato propuesto T09–T11; 2026-12-30 Lima. Lote prospectivo sujeto a PQA bilateral antes de presentación.",
+  "espacio": "AIN/AIN-S02/S02.2/V4.5/AIN-S02-2-V4-5-R1",
+  "ids_esperados": [
+    "K01",
+    "K02",
+    "K03",
+    "K04",
+    "K05",
+    "K06",
+    "K07"
+  ],
+  "decisiones": [
+    {
+      "id": "K01",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1.md",
+        "sha256": "3777c88a87f440ebd83b4b0c3375987195d51a757a7fbe7c648b92c3eb3b3479",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "K01"
+    },
+    {
+      "id": "K02",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1.md",
+        "sha256": "3777c88a87f440ebd83b4b0c3375987195d51a757a7fbe7c648b92c3eb3b3479",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "K02"
+    },
+    {
+      "id": "K03",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1.md",
+        "sha256": "3777c88a87f440ebd83b4b0c3375987195d51a757a7fbe7c648b92c3eb3b3479",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "K03"
+    },
+    {
+      "id": "K04",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1.md",
+        "sha256": "3777c88a87f440ebd83b4b0c3375987195d51a757a7fbe7c648b92c3eb3b3479",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "K04"
+    },
+    {
+      "id": "K05",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1.md",
+        "sha256": "3777c88a87f440ebd83b4b0c3375987195d51a757a7fbe7c648b92c3eb3b3479",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "K05"
+    },
+    {
+      "id": "K06",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1.md",
+        "sha256": "3777c88a87f440ebd83b4b0c3375987195d51a757a7fbe7c648b92c3eb3b3479",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "K06"
+    },
+    {
+      "id": "K07",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-R1.md",
+        "sha256": "3777c88a87f440ebd83b4b0c3375987195d51a757a7fbe7c648b92c3eb3b3479",
+        "desde": 8,
+        "hasta": 8
+      },
+      "ancla": "K07"
+    }
+  ]
+}

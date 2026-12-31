@@ -1,0 +1,76 @@
+{
+  "base_commit": "9a91074b188b0601b42d5a731daed3c53eb7b1e8",
+  "base_tree": "621c335e41f59310606d0194f13e5f19f17c6f74",
+  "cambios": {
+    ".github/ain-s02-2-v4-5/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    ".github/ain-s02-2-v4-5/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    ".github/ain-s02-2-v4-5/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-4-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-5-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-4-IMPL-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-4-IMPL-CIERRE-CONF.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-R1.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "continuidad/planes/AIN-S02-2-V4-4-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-R1.json": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    },
+    "especificacion/ux/AIN-S02_2_V4_5.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, continuidad, mandato explícito y gate aislado; sin código funcional"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Pasada documental local: inventario, referencias, exactitud C01 y ruta CI aislada; sin cambios funcionales."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Pasada documental local: cotejo con DP06/DP07, T09–T11, V4.4 y mandato; T11 real diferido; B01–B05 y rendimiento abiertos."
+  }
+}
