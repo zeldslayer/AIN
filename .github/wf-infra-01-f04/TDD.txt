@@ -1,0 +1,11 @@
+F04 — política observable de GitHub Actions (no simulación del runner).
+Base e79486274741dea851deaaeedf3c5f05bb4daf1a, run 52956160931.
+Windows 163957557849 y 164019068112: cancelaciones a los 25 min.
+Comando local antes y después: python -B .github/wf-infra-01-f04/test_policy.py
+RED antes de cambiar workflow: FAILED (failures=1), exit=1; ['25'] distinto de ["${{ matrix.os == 'windows-latest' && 45 || 25 }}"]; 1 test.
+GREEN después de cambio: Ran 1 test in 0.003s; OK, exit=0.
+La prueba verifica también que el resto del workflow se recupera exactamente al retirar la ruta y timeout nuevos.
+PQA bilateral futuro acredita ejecución efectiva; no se declara PASS bilateral ni mejora de rendimiento local.
+Code Review / estándares: se comprobó que un mutante desplazando la exclusión de rama desde el paso de rechazo a longpaths pasaba el primer test.
+Corrección de la prueba: anclaje de ambas condiciones a los pasos específicos. Reejecución del mutante: exit=1 por exclusión ausente del paso de rechazo; restauración del workflow: 1/1 OK. No aumenta el número de pruebas, fortalece su cobertura.
+Segunda revisión: mutante de longpaths fuera del paréntesis podía invertir la condición Ubuntu. Se sustituye la comprobación inversa por comparación de la derivada exacta del workflow base con inserciones ancladas. Ambos mutantes anteriores fallan por cambio no autorizado/desplazado, original verde 1/1.

@@ -1,0 +1,1 @@
+Autorizo WF-INFRA-01-F04, F04.1–F04.7. Amplía el timeout de Windows a 45 minutos. Aplica Diagnosing Bugs, Code Review, C01 y PQA-01 bilateral. Preserva los 656 controles, B01–B05, la reserva de rendimiento y las protecciones de main. No inicies V4.5-IMPL, cotejo real, migración, S02.3 ni AIN-04 ni fusiones el PR #9.

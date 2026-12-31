@@ -1,0 +1,64 @@
+{
+  "base_commit": "e79486274741dea851deaaeedf3c5f05bb4daf1a",
+  "base_tree": "dbe56cca56ca120c450a65b84997dfdfbc55ccc2",
+  "cambios": {
+    ".github/wf-infra-01-f04/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Inventario y dos revisiones independientes con hallazgo resuelto."
+    },
+    ".github/wf-infra-01-f04/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Evidencia de diagnóstico y red/green, incluidos dos mutantes del Code Review."
+    },
+    ".github/wf-infra-01-f04/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Puerta C01 y replay íntegro del padre, más control F04 obligatorio."
+    },
+    ".github/wf-infra-01-f04/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Identidad exacta del padre, conjunto de rutas y hashes."
+    },
+    ".github/wf-infra-01-f04/test_policy.py": {
+      "accion": "nuevo",
+      "justificacion": "Regresión roja/verde de timeout y guardas, derivada exacta del workflow protegido."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Windows 45 y Ubuntu 25, ruta push aislada; nada más."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Estado vigente y preservación de toda la historia."
+    },
+    "continuidad/cierres/WF-INFRA-01-F04-EXEC.json": {
+      "accion": "nuevo",
+      "justificacion": "Siete aprobaciones explícitas vinculadas al mandato y sin sustituir registros previos."
+    },
+    "continuidad/fuentes/WF-INFRA-01-F04-EXEC_PROPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Siete filas de la propuesta literal presentada en chat, no presellada."
+    },
+    "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md": {
+      "accion": "nuevo",
+      "justificacion": "Mandato literal del propietario, sin inventar fecha/hora exacta."
+    },
+    "continuidad/planes/WF-INFRA-01-F04-EXEC.json": {
+      "accion": "nuevo",
+      "justificacion": "Anclas C01 F04.1–F04.7, con origen retrospectivo explícito."
+    },
+    "especificacion/ux/WF-INFRA-01-F04-EXEC.md": {
+      "accion": "nuevo",
+      "justificacion": "Contrato, diagnóstico, alcance y criterios de cierre F04, sin implementación."
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "evidencia": "Revisor independiente estándares: 12 rutas, 11 hashes y C01; dos mutantes de guardas inicialmente verdes corregidos por derivada exacta con anclas; revalidación independiente de ambos mutantes rojos y configuración correcta 1/1 verde. Preserva permisos, acciones y triggers. Reserva procedimental: C01 retrospectivo sin presellado, visible; no se acredita prospectivo. CI bilateral pendiente.",
+    "hallazgos_materiales_abiertos": []
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "evidencia": "Revisor independiente especificación: 0 hallazgos materiales; mandato literal, siete anclas, C01 179/588/0 y DO 115/115; Windows 45 / Ubuntu 25, replay exacto y reservas preservadas. No certificar timeout efectivo ni cierre hasta PASS bilateral y SHA remoto. Revisión final solo fortalece control de infraestructura.",
+    "hallazgos_materiales_abiertos": []
+  }
+}

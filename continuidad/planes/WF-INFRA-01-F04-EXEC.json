@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "lote": "WF-INFRA-01-F04-EXEC",
+  "origen": "Mandato explícito del propietario, 2026-12-31 Lima; ID y hora exactos desconocidos. Propuesta presentada en chat; registro retrospectivo, sin acreditar presellado.",
+  "espacio": "AIN/WF-INFRA-01/WF-INFRA-01-F04-EXEC",
+  "ids_esperados": [
+    "F04.1",
+    "F04.2",
+    "F04.3",
+    "F04.4",
+    "F04.5",
+    "F04.6",
+    "F04.7"
+  ],
+  "decisiones": [
+    {
+      "id": "F04.1",
+      "referencia": "especificacion/ux/WF-INFRA-01-F04-EXEC.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_PROPUESTA.md",
+        "sha256": "4f92754f38a1c01b4b4e2e9409406ffe4376e1599a8f5df31c705892708174a9",
+        "desde": 1,
+        "hasta": 1
+      },
+      "ancla": "F04.1"
+    },
+    {
+      "id": "F04.2",
+      "referencia": "especificacion/ux/WF-INFRA-01-F04-EXEC.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_PROPUESTA.md",
+        "sha256": "4f92754f38a1c01b4b4e2e9409406ffe4376e1599a8f5df31c705892708174a9",
+        "desde": 2,
+        "hasta": 2
+      },
+      "ancla": "F04.2"
+    },
+    {
+      "id": "F04.3",
+      "referencia": "especificacion/ux/WF-INFRA-01-F04-EXEC.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_PROPUESTA.md",
+        "sha256": "4f92754f38a1c01b4b4e2e9409406ffe4376e1599a8f5df31c705892708174a9",
+        "desde": 3,
+        "hasta": 3
+      },
+      "ancla": "F04.3"
+    },
+    {
+      "id": "F04.4",
+      "referencia": "especificacion/ux/WF-INFRA-01-F04-EXEC.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_PROPUESTA.md",
+        "sha256": "4f92754f38a1c01b4b4e2e9409406ffe4376e1599a8f5df31c705892708174a9",
+        "desde": 4,
+        "hasta": 4
+      },
+      "ancla": "F04.4"
+    },
+    {
+      "id": "F04.5",
+      "referencia": "especificacion/ux/WF-INFRA-01-F04-EXEC.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_PROPUESTA.md",
+        "sha256": "4f92754f38a1c01b4b4e2e9409406ffe4376e1599a8f5df31c705892708174a9",
+        "desde": 5,
+        "hasta": 5
+      },
+      "ancla": "F04.5"
+    },
+    {
+      "id": "F04.6",
+      "referencia": "especificacion/ux/WF-INFRA-01-F04-EXEC.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_PROPUESTA.md",
+        "sha256": "4f92754f38a1c01b4b4e2e9409406ffe4376e1599a8f5df31c705892708174a9",
+        "desde": 6,
+        "hasta": 6
+      },
+      "ancla": "F04.6"
+    },
+    {
+      "id": "F04.7",
+      "referencia": "especificacion/ux/WF-INFRA-01-F04-EXEC.md",
+      "forma": "pregunta_individual",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_PROPUESTA.md",
+        "sha256": "4f92754f38a1c01b4b4e2e9409406ffe4376e1599a8f5df31c705892708174a9",
+        "desde": 7,
+        "hasta": 7
+      },
+      "ancla": "F04.7"
+    }
+  ]
+}

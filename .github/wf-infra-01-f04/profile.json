@@ -1,0 +1,33 @@
+{
+  "base_commit": "e79486274741dea851deaaeedf3c5f05bb4daf1a",
+  "base_tree": "dbe56cca56ca120c450a65b84997dfdfbc55ccc2",
+  "added": [
+    ".github/wf-infra-01-f04/REGISTRO_REVISION.json",
+    ".github/wf-infra-01-f04/TDD.txt",
+    ".github/wf-infra-01-f04/gate.py",
+    ".github/wf-infra-01-f04/profile.json",
+    ".github/wf-infra-01-f04/test_policy.py",
+    "continuidad/cierres/WF-INFRA-01-F04-EXEC.json",
+    "continuidad/fuentes/WF-INFRA-01-F04-EXEC_PROPUESTA.md",
+    "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md",
+    "continuidad/planes/WF-INFRA-01-F04-EXEC.json",
+    "especificacion/ux/WF-INFRA-01-F04-EXEC.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md"
+  ],
+  "hashes": {
+    ".github/wf-infra-01-f04/REGISTRO_REVISION.json": "40f61c914ba14cf0955fef442536199eeb688bf92188731fcc81fc8be236af9a",
+    ".github/wf-infra-01-f04/TDD.txt": "44ec84c22c004638a8ee46bd3a53c1b103fad757834b222ae96cff1717dbe37b",
+    ".github/wf-infra-01-f04/gate.py": "b3d055c53103fa09e22a28d5dace1182e8317add5e822685494833f7c2de07ce",
+    ".github/wf-infra-01-f04/test_policy.py": "e5c08e6665018f5452191c8e63a98826241e33306bac8add5ec8f65d3897f54e",
+    ".github/workflows/ain-ci.yml": "62dd77a683eb861dfbeb50170b2f06e917479a082c00778cb68e322bf129ad47",
+    "INICIO_SIGUIENTE_CHAT.md": "0afc5a38b6d6d49dec0e8bac18d23b7252de8a468af2e878759874d133ee0421",
+    "continuidad/cierres/WF-INFRA-01-F04-EXEC.json": "2f93bd03c68d43e8251ff77249680f944b2b6b364ba858befe71490d13a0c4d6",
+    "continuidad/fuentes/WF-INFRA-01-F04-EXEC_PROPUESTA.md": "4f92754f38a1c01b4b4e2e9409406ffe4376e1599a8f5df31c705892708174a9",
+    "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md": "e78ecb427fcefd56227124580f1fcbdd70d580d6d9e2e8ae607d1123164ec080",
+    "continuidad/planes/WF-INFRA-01-F04-EXEC.json": "7dd90f58c40336a2b0780a40c2447033df90aeea9ce89c549cc68694fc5d245c",
+    "especificacion/ux/WF-INFRA-01-F04-EXEC.md": "c1ec19ef9a525ff7613cf736240bc0cb3d6c7aca588ce25779e09b68a5f2ac95"
+  }
+}

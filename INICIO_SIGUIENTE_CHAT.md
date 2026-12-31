@@ -1,3 +1,9 @@
+# WF-INFRA-01-F04 — timeout Windows 45 min
+
+Base e79486274741dea851deaaeedf3c5f05bb4daf1a. [Diagnóstico y mandato](especificacion/ux/WF-INFRA-01-F04-EXEC.md), [perfil](.github/wf-infra-01-f04/profile.json). PQA previsto 656 históricos + 1 control F04 = 657, C01 179/588/0. Cierre F04 y V4.5-RAT-CIERRE pendientes PASS bilateral del sucesor. B01–B05 y rendimiento abiertos. No implementación, cotejo real, migración, S02.3, AIN-04 ni fusión PR #9.
+
+## Historia
+
 # AIN-S02.2-V4.5-RAT-CIERRE — siete decisiones registradas
 
 Base 634ca132e9b8120c0af1f11ce4eaa5ec7e63ede6, [contrato ratificado](especificacion/ux/AIN-S02_2_V4_5_RAT_CIERRE.md), [C01](continuidad/cierres/AIN-S02-2-V4-5-R1.json), [perfil](.github/ain-s02-2-v4-5-rat-cierre/profile.json). PQA candidato pendiente: 656 controles por plataforma, C01 178/581/0. Respaldo GitHub por inventario, huellas y referencias C01; no cierre hasta PASS bilateral. Sin implementación, cotejo real, migración, T12, S02.3, AIN-04 ni fusión PR #9; B01–B05 y rendimiento abiertos.

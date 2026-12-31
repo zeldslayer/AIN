@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "lote": "WF-INFRA-01-F04-EXEC",
+  "origen": "Mandato explícito del propietario, 2026-12-31 Lima; ID y hora exactos desconocidos. Propuesta presentada en chat; registro retrospectivo, sin acreditar presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md",
+    "sha256": "e78ecb427fcefd56227124580f1fcbdd70d580d6d9e2e8ae607d1123164ec080",
+    "desde": 1,
+    "hasta": 1
+  },
+  "texto_respuesta": "Autorizo WF-INFRA-01-F04, F04.1–F04.7. Amplía el timeout de Windows a 45 minutos. Aplica Diagnosing Bugs, Code Review, C01 y PQA-01 bilateral. Preserva los 656 controles, B01–B05, la reserva de rendimiento y las protecciones de main. No inicies V4.5-IMPL, cotejo real, migración, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "F04.1",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md",
+        "sha256": "e78ecb427fcefd56227124580f1fcbdd70d580d6d9e2e8ae607d1123164ec080",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F04.2",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md",
+        "sha256": "e78ecb427fcefd56227124580f1fcbdd70d580d6d9e2e8ae607d1123164ec080",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F04.3",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md",
+        "sha256": "e78ecb427fcefd56227124580f1fcbdd70d580d6d9e2e8ae607d1123164ec080",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F04.4",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md",
+        "sha256": "e78ecb427fcefd56227124580f1fcbdd70d580d6d9e2e8ae607d1123164ec080",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F04.5",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md",
+        "sha256": "e78ecb427fcefd56227124580f1fcbdd70d580d6d9e2e8ae607d1123164ec080",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F04.6",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md",
+        "sha256": "e78ecb427fcefd56227124580f1fcbdd70d580d6d9e2e8ae607d1123164ec080",
+        "desde": 1,
+        "hasta": 1
+      }
+    },
+    {
+      "id": "F04.7",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/WF-INFRA-01-F04-EXEC_RESPUESTA.md",
+        "sha256": "e78ecb427fcefd56227124580f1fcbdd70d580d6d9e2e8ae607d1123164ec080",
+        "desde": 1,
+        "hasta": 1
+      }
+    }
+  ]
+}
