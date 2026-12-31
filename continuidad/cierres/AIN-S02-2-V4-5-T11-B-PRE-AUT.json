@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-T11-B-PRE-AUT",
+  "origen": "Mandato del propietario, 2026-12-31 Lima; ID y hora exactos desconocidos. Registro retrospectivo sin presellado.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-AUT.md",
+    "sha256": "ad622263a0573219b78a8056cb4368ad44a3360d3cdffe453ee11522655f7285",
+    "desde": 1,
+    "hasta": 2
+  },
+  "texto_respuesta": "Siguiente etapa autorizable\nAIN-S02.2-V4.5-T11-B-PRE — Preparación del protocolo de cotejo real, conforme a K05–K07, incluyendo identificación de fuentes, procedencia, criterios de aceptación y condiciones de aislamiento.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.5-T11-B-PRE",
+      "estado": "aprobacion_contextual",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-AUT.md",
+        "sha256": "ad622263a0573219b78a8056cb4368ad44a3360d3cdffe453ee11522655f7285",
+        "desde": 1,
+        "hasta": 2
+      }
+    }
+  ],
+  "confirmacion_asistente": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CONF.md",
+    "sha256": "609296ea4d4bc042b600b6aac1be7b3e11f91be91cae6e9ef52954fb1205e56c",
+    "desde": 2,
+    "hasta": 2
+  }
+}

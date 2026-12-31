@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-5-T11-B-PRE-AUT",
+  "origen": "Mandato del propietario, 2026-12-31 Lima; ID y hora exactos desconocidos. Registro retrospectivo sin presellado.",
+  "espacio": "AIN/AIN-S02/S02.2/AIN-S02-2-V4-5-T11-B-PRE-AUT",
+  "ids_esperados": [
+    "AIN-S02.2-V4.5-T11-B-PRE"
+  ],
+  "decisiones": [
+    {
+      "id": "AIN-S02.2-V4.5-T11-B-PRE",
+      "referencia": "especificacion/ux/AIN-S02_2_V4_5_T11_B_PRE.md",
+      "forma": "ratificacion",
+      "pregunta": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-AUT.md",
+        "sha256": "ad622263a0573219b78a8056cb4368ad44a3360d3cdffe453ee11522655f7285",
+        "desde": 1,
+        "hasta": 2
+      },
+      "ancla": "AIN-S02.2-V4.5-T11-B-PRE"
+    }
+  ]
+}

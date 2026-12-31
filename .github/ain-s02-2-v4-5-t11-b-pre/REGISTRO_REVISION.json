@@ -1,0 +1,72 @@
+{
+  "base_commit": "e7601c384bdc70a7130b94f210000855b908fcf8",
+  "base_tree": "0fb8afd613e1b380f2fadd4b7b8389f8a5f43aec",
+  "cambios": {
+    ".github/ain-s02-2-v4-5-t11-b-pre/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Control de alcance, inventario y revisión documental."
+    },
+    ".github/ain-s02-2-v4-5-t11-b-pre/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Control de alcance, inventario y revisión documental."
+    },
+    ".github/ain-s02-2-v4-5-t11-b-pre/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Control de alcance, inventario y revisión documental."
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Ruta aislada de regresión, preservar rutas y timeout."
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Continuidad candidata, conservar historia."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-5-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro retrospectivo verificable del mandato contextual; sin presellado."
+    },
+    "continuidad/cierres/AIN-S02-2-V4-5-T11-B-PRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro retrospectivo verificable del mandato contextual; sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-IMPL-CIERRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro retrospectivo verificable del mandato contextual; sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-IMPL-CIERRE-CONF.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro retrospectivo verificable del mandato contextual; sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro retrospectivo verificable del mandato contextual; sin presellado."
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-5-T11-B-PRE-CONF.md": {
+      "accion": "nuevo",
+      "justificacion": "Registro retrospectivo verificable del mandato contextual; sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-IMPL-CIERRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro retrospectivo verificable del mandato contextual; sin presellado."
+    },
+    "continuidad/planes/AIN-S02-2-V4-5-T11-B-PRE-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Registro retrospectivo verificable del mandato contextual; sin presellado."
+    },
+    "especificacion/ux/AIN-S02_2_V4_5_T11_B_PRE.md": {
+      "accion": "nuevo",
+      "justificacion": "Protocolo de cotejo real futuro y criterios no evaluados."
+    }
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión documental contra K05–K07, T11-A/B y APIs CatalogV3: identidad, procedencia, agregados, límites, criterios y prohibiciones preservados; sin ejecutar datos reales."
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "Revisión de alcance y trazabilidad: cambios documentales/CI aislados, C01 retrospectivo explícito, preservación de main, replay exacto y hashes. PQA bilateral pendiente. Dos pasadas por el mismo revisor, no revisión independiente."
+  }
+}

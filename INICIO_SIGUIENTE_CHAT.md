@@ -1,3 +1,7 @@
+# Estado candidato — AIN-S02.2-V4.5-T11-B-PRE
+
+T09–T10 y T11-A cerrados por acta #8260182015, base e7601c384bdc70a7130b94f210000855b908fcf8, 676 controles. [Protocolo PRE](especificacion/ux/AIN-S02_2_V4_5_T11_B_PRE.md), C01 previsto 182/591/0, PASS bilateral pendiente. Sin cotejo real, T12, migración, S02.3, AIN-S04, AIN-04 ni fusión PR #9. B01–B05 y rendimiento abiertos. Siguiente: PRE-CIERRE.
+
 # AIN-S02.2-V4.5-IMPL — checkpoint candidato
 
 Base f046196d10ce9b3526291d245de001a108169aa1; [acta F04](https://github.com/zeldslayer/AIN/pull/9#issuecomment-8257948629), [implementación y límites](especificacion/ux/AIN-S02_2_V4_5_IMPL.md). PQA previsto 676 controles (657 + 19), C01 180/589/0. Pendiente PASS bilateral y cierre. T09–T10 sintéticos; T11-A ensayo sintético, T11-B real no ejecutado. B01–B05 y rendimiento abiertos. No cotejo real, migración, T12, S02.3, AIN-S04, AIN-04 ni fusión PR #9.
