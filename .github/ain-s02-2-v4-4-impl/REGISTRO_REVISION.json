@@ -1,0 +1,68 @@
+{
+  "base_commit": "70e3e55ae791d8cd92a16b90a61eebaf74664e43",
+  "base_tree": "7e873a2e047600c807fac0fe7668b04bcc754b43",
+  "cambios": {
+    ".github/ain-s02-2-v4-4-impl/REGISTRO_REVISION.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad, inventario, mandato y control PQA aislado"
+    },
+    ".github/ain-s02-2-v4-4-impl/TDD.txt": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad, inventario, mandato y control PQA aislado"
+    },
+    ".github/ain-s02-2-v4-4-impl/gate.py": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad, inventario, mandato y control PQA aislado"
+    },
+    ".github/ain-s02-2-v4-4-impl/profile.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad, inventario, mandato y control PQA aislado"
+    },
+    ".github/workflows/ain-ci.yml": {
+      "accion": "modificado",
+      "justificacion": "Trazabilidad, inventario, mandato y control PQA aislado"
+    },
+    "INICIO_SIGUIENTE_CHAT.md": {
+      "accion": "modificado",
+      "justificacion": "Trazabilidad, inventario, mandato y control PQA aislado"
+    },
+    "codigo/ain/catalog_v3.py": {
+      "accion": "modificado",
+      "justificacion": "Frontera T07–T08 y pruebas sintéticas"
+    },
+    "codigo/ain/dictionary_donor_claims.py": {
+      "accion": "nuevo",
+      "justificacion": "Frontera T07–T08 y pruebas sintéticas"
+    },
+    "codigo/tests/test_dictionary_v44.py": {
+      "accion": "nuevo",
+      "justificacion": "Frontera T07–T08 y pruebas sintéticas"
+    },
+    "continuidad/cierres/AIN-S02-2-V4-4-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad, inventario, mandato y control PQA aislado"
+    },
+    "continuidad/fuentes/AIN-S02-2-V4-4-IMPL-AUT.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad, inventario, mandato y control PQA aislado"
+    },
+    "continuidad/planes/AIN-S02-2-V4-4-IMPL-AUT.json": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad, inventario, mandato y control PQA aislado"
+    },
+    "especificacion/ux/AIN-S02_2_V4_4_IMPL.md": {
+      "accion": "nuevo",
+      "justificacion": "Trazabilidad, inventario, mandato y control PQA aislado"
+    }
+  },
+  "revision_estandares": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "R3 candidato funcional d253aa2a50c1fafee42762d550aca6e4182d5303; contraste independiente con base 70e3e55; 17/17 focales. R1/R2 FAIL corregidos con regresiones. Propuesta malformada ValueError, archivo retirado comprobado. Duplicación de inserción y rendimiento no bloqueantes."
+  },
+  "revision_especificacion": {
+    "estado": "PASS",
+    "hallazgos_materiales_abiertos": [],
+    "evidencia": "R3 candidato funcional d253aa2a50c1fafee42762d550aca6e4182d5303; contraste independiente con base 70e3e55; 17/17 focales. R1/R2 FAIL corregidos con regresiones. A07 revisión espuria bloqueada. Reserva de cobertura: fuente futura simulada con ID inexistente."
+  }
+}

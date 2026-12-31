@@ -1,0 +1,10 @@
+TDD V4.4 — evidencia local (Python 3.12; fixtures sintéticos)
+RED: test_t07_a API ausente (AttributeError). GREEN: original mapeado.
+RED: adaptación no implementada / original no anclable. GREEN: ancla exacta y propuesta.
+RED: trigger omite evidencia o altera razón; GREEN: comparación de prefijo y bloque.
+Revisión R1: FAIL ambos ejes, reprod. tamper fuente/contexto, binding original, purpose no hashable.
+RED: 3 fallos + 1 error en población focal 14; GREEN: 14/14 tras corrección.
+Cobertura complementaria (no todos los escenarios exigieron modificación del producto): 17 focales.
+Regresión diccionario local: 116/116, 0 fallos, errores o skips (unittest).
+Limitación: PySide6 no disponible en Python local; la regresión integral se delega al gate bilateral.
+R2 revisión: RED nueva revisión espuria y conversión no serializable (1 fallo, 1 error). GREEN: 116/116 diccionario, incluye 17 focales. R3 ambos ejes PASS en d253aa2a50c1fafee42762d550aca6e4182d5303. Archivo retirado con binding no vinculado probado independientemente; no es prueba retenida adicional.

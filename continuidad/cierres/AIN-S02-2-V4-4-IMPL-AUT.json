@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lote": "AIN-S02-2-V4-4-IMPL-AUT",
+  "origen": "Propietario, 2026-12-30 Lima, hora e ID desconocidos. Mandato espontáneo transcrito retrospectivamente, sin presellado. T07–T08.",
+  "respuesta": {
+    "ruta": "continuidad/fuentes/AIN-S02-2-V4-4-IMPL-AUT.md",
+    "desde": 1,
+    "hasta": 1,
+    "sha256": "81b92c2ba6f8c5e5fddb967f13b56423bba8a292e4a8c82b20d98e99a046059d"
+  },
+  "texto_respuesta": "BAutorizo AIN-S02.2-V4.4-IMPL conforme a DP04, DP05, DP07, A01–A07 y T07–T08. Aplica TDD, Code Review, C01, regresión integral y PQA-01 bilateral. Preserva los 639 controles, B01–B05 y la reserva de rendimiento. Utiliza exclusivamente fixtures sintéticos. No migres la base real, inicies V4.5, S02.3 ni AIN-04 ni fusiones el PR #9.",
+  "resultados": [
+    {
+      "id": "AIN-S02.2-V4.4-IMPL",
+      "estado": "aprobacion_explicita",
+      "evidencia": {
+        "ruta": "continuidad/fuentes/AIN-S02-2-V4-4-IMPL-AUT.md",
+        "desde": 1,
+        "hasta": 1,
+        "sha256": "81b92c2ba6f8c5e5fddb967f13b56423bba8a292e4a8c82b20d98e99a046059d"
+      }
+    }
+  ]
+}

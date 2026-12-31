@@ -1,3 +1,7 @@
+# AIN — checkpoint candidato AIN-S02.2-V4.4-IMPL
+
+T07–T08 implementados, PQA bilateral pendiente de conciliación; base 70e3e55ae791d8cd92a16b90a61eebaf74664e43. 639 históricos + 17 nuevos = 656 previstos. C01 175/572/0 previsto. [Contrato y evidencia](especificacion/ux/AIN-S02_2_V4_4_IMPL.md). B01–B05 y rendimiento abiertos. No migrar, iniciar V4.5/S02.3/AIN-04 ni fusionar PR #9. Siguiente paso: IMPL-CIERRE, no implementación adicional.
+
 # AIN-S02.2-V4.4-RAT-CIERRE · Contrato ratificado, implementación detenida
 
 Leer [contrato consolidado](especificacion/ux/AIN-S02_2_V4_4_RAT_CIERRE.md), [C01](continuidad/cierres/AIN-S02-2-V4-4-R1.json) y [perfil](.github/ain-s02-2-v4-4-rat-cierre/profile.json). Base 77317fb1d2b7d45fb63f0be721611783a448cfd0; [PQA previo 52891672503](https://github.com/zeldslayer/AIN/actions/runs/52891672503). A01–A07 ratificadas sin observaciones. Confirmar PQA bilateral del SHA de cierre con 639 controles por sistema, 222 pruebas de producto, DO115/115 y C01 174/571/0. T07–T08 sin ejecutar, requieren autorización separada. B01–B05 y rendimiento abiertos. Solo fixtures sintéticos en eventual implementación; sin migración real, V4.5, S02.3, AIN-04 ni fusión PR #9.

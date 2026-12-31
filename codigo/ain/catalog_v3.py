@@ -10,7 +10,7 @@ import tempfile
 
 from .catalog import Catalog, SCHEMA, MigrationRequired
 from .schema_v3 import DICTIONARY_SCHEMA
-from . import dictionary_v11, dictionary_v21, dictionary_v31, dictionary_links
+from . import dictionary_v11, dictionary_v21, dictionary_v31, dictionary_links, dictionary_donor_claims
 
 
 class CatalogV3(Catalog):
@@ -25,6 +25,12 @@ class CatalogV3(Catalog):
         except BaseException:
             self.db.close()
             raise
+
+    def register_donor_claims(self, expected_revision, claims):
+        return dictionary_donor_claims.register(self, expected_revision, claims)
+
+    def query_donor_claims(self, revision, property_id, context):
+        return dictionary_donor_claims.query(self, revision, property_id, context)
 
     def publish_donor_links(self, expected_revision, source_id):
         return dictionary_links.publish(self, expected_revision, source_id)

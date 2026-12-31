@@ -1,0 +1,35 @@
+{
+  "base_commit": "70e3e55ae791d8cd92a16b90a61eebaf74664e43",
+  "base_tree": "7e873a2e047600c807fac0fe7668b04bcc754b43",
+  "added": [
+    ".github/ain-s02-2-v4-4-impl/REGISTRO_REVISION.json",
+    ".github/ain-s02-2-v4-4-impl/TDD.txt",
+    ".github/ain-s02-2-v4-4-impl/gate.py",
+    ".github/ain-s02-2-v4-4-impl/profile.json",
+    "codigo/ain/dictionary_donor_claims.py",
+    "codigo/tests/test_dictionary_v44.py",
+    "continuidad/cierres/AIN-S02-2-V4-4-IMPL-AUT.json",
+    "continuidad/fuentes/AIN-S02-2-V4-4-IMPL-AUT.md",
+    "continuidad/planes/AIN-S02-2-V4-4-IMPL-AUT.json",
+    "especificacion/ux/AIN-S02_2_V4_4_IMPL.md"
+  ],
+  "modified": [
+    ".github/workflows/ain-ci.yml",
+    "INICIO_SIGUIENTE_CHAT.md",
+    "codigo/ain/catalog_v3.py"
+  ],
+  "hashes": {
+    ".github/ain-s02-2-v4-4-impl/REGISTRO_REVISION.json": "e790433ad5ee66b4b3988c572c044e39bfdbf401764f4fc6c71e562064d6df5f",
+    ".github/ain-s02-2-v4-4-impl/TDD.txt": "a827856d423f481d3fa5f6faf6c851523139a3fffcff50bbfb8a11855c9dce1e",
+    ".github/ain-s02-2-v4-4-impl/gate.py": "7790ce1e202a62d59745a5b7c373f27bbcaf2357c581d6bf2ac227a77a715e18",
+    ".github/workflows/ain-ci.yml": "fe3664887f7f9f25aea40bc01335a0ef6097493cc855abebd347f7f335763fc3",
+    "INICIO_SIGUIENTE_CHAT.md": "b01786a72f8277c1440cb1a1e386ee6995e010c3a75f5fdafc7822e6dbc9a889",
+    "codigo/ain/catalog_v3.py": "a6dac1bee3cc40d28ac58884dd45a5045b0ed2e916e33191a153f43235a9fa09",
+    "codigo/ain/dictionary_donor_claims.py": "cbc884231726d922de35c4de4bbbe14e13367d2d4a1d30365b131f2df549a68d",
+    "codigo/tests/test_dictionary_v44.py": "3f8727a42f4b49bb32646f94944319df9389e3c864a578f6229315ff6780c000",
+    "continuidad/cierres/AIN-S02-2-V4-4-IMPL-AUT.json": "56025f35fab8c06028bcee0dc17f316e10f9ea2db2bfdaaa9567dda039d94918",
+    "continuidad/fuentes/AIN-S02-2-V4-4-IMPL-AUT.md": "81b92c2ba6f8c5e5fddb967f13b56423bba8a292e4a8c82b20d98e99a046059d",
+    "continuidad/planes/AIN-S02-2-V4-4-IMPL-AUT.json": "3e8abf32bf855ed372a38d458d38a1920f295144244e72a3c75ca3004adc26ca",
+    "especificacion/ux/AIN-S02_2_V4_4_IMPL.md": "be9cd12ec4ce01dcb4d1e94f2c7835ae6b8fb7aaad1f75110bb2c6e456cdc193"
+  }
+}

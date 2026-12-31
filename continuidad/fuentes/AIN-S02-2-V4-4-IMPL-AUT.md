@@ -1,0 +1,1 @@
+BAutorizo AIN-S02.2-V4.4-IMPL conforme a DP04, DP05, DP07, A01–A07 y T07–T08. Aplica TDD, Code Review, C01, regresión integral y PQA-01 bilateral. Preserva los 639 controles, B01–B05 y la reserva de rendimiento. Utiliza exclusivamente fixtures sintéticos. No migres la base real, inicies V4.5, S02.3 ni AIN-04 ni fusiones el PR #9.
